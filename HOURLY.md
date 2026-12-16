@@ -1,21 +1,46 @@
 # Hourly Claude run (Claude traders + dashboard refresh)
 
-Runs once an hour during US market hours, from a scheduled Claude task.
-Needs: ALPACA_API_KEY_ID / ALPACA_API_SECRET_KEY in the environment, and network
-access to paper-api.alpaca.markets and data.alpaca.markets.
+Runs once an hour during US market hours from a scheduled Claude task (fresh session each time).
+Needs ALPACA_API_KEY_ID / ALPACA_API_SECRET_KEY in the cloud environment and network access to
+paper-api.alpaca.markets and data.alpaca.markets. Everything is paper: no broker orders exist.
 
-1. `git pull --rebase` in the repo.
-2. For each Claude trader (`claude_news`, `claude_discretionary`):
-   - `python -m sim.claude_cli context <id> > /tmp/<id>.json`
-   - If `market_open` is false, skip trading.
-   - Decide orders (see the trader's summary in config/traders.json). Rules:
-     long only, every buy has a stop below price, at most `claude_limits`.
-     `claude_news` checks news/filings for its candidates and holdings before buying.
-     `claude_discretionary` chooses only from the scanner candidates in the context.
-   - Write `{"orders": [...], "note": "..."}` (empty list is fine) and run
-     `python -m sim.claude_cli trade <id> orders.json`. Always run it: it records the equity point.
-3. Commit only `state/traders/claude_*.json` and `state/equity/claude_*.csv`, then
-   `git pull --rebase && git push` (retry on conflict).
-4. Dashboard: `python -m sim.export /tmp/export`, upload the four JSON files to the
-   dashboard artifact, and update each `datasets/<id>` document's `source.url` and `updated`
-   (tools/make_docs.py builds them from the new urls).
+## 1. Get the repo
+Attach and clone `zinola84-blip/nasdaq-trader-sim` (push access) if it is not already in the
+session, then `git pull --rebase origin main`. If the Alpaca variables are missing, stop and say so.
+
+## 2. Trade the two Claude traders
+For each id in `claude_news`, `claude_discretionary`:
+1. `python -m sim.claude_cli context <id> > /tmp/ctx_<id>.json` and read it.
+   If `market_open` is false, skip to step 3.
+2. Decide. Shared rules (also enforced by the code): long only, whole shares, every buy has a
+   stop below the price, at most `limits.max_positions` holdings, `limits.max_position_pct` of
+   equity per position, `limits.max_risk_pct` risk to the stop, `limits.max_buys_per_run` buys.
+   Avoid buying in the last 20 minutes before `close_et`. Prefer doing nothing to a weak idea.
+   - `claude_news` (news + fundamentals analyst, swing): pick from the candidates, but before
+     every buy search the web for that stock's news from the last 48 hours (earnings, guidance,
+     8-K, analyst moves) and buy only on a clear positive catalyst; sell a holding on bad news.
+     Avoid buying the day before earnings.
+   - `claude_discretionary` (judgment on the scanners): choose only among symbols in
+     `candidates`, weighing market regime (`market`), setup quality and risk/reward. No web search.
+   Manage holdings: raise stops on winners (`set_stop`), cut losers whose reason is gone.
+3. Write `/tmp/orders_<id>.json` = `{"orders": [...], "note": "2-4 sentences on why"}` (an empty
+   list is fine) and run `python -m sim.claude_cli trade <id> /tmp/orders_<id>.json`.
+   Always run it, even with no orders: it records the hourly equity point.
+
+## 3. Commit
+`git add state/traders/claude_*.json state/equity/claude_*.csv` (nothing else), commit
+"claude traders <UTC time>", then `git pull --rebase origin main && git push` (retry up to 3x).
+Discard any other local change (`git checkout -- .`).
+
+## 4. Refresh the dashboard (artifact slug 1cf0b081-9dd5-4976-b567-7046a7963cfb)
+1. `python -m sim.export /tmp/export` (writes traders/equity/positions/trades.json).
+2. `upload_asset` the four files to that slug (names traders.json, equity.json, ...).
+3. Write `/tmp/urls.json` = {"traders": url, "equity": url, "positions": url, "trades": url}
+   from the upload result, then `python tools/make_docs.py /tmp/docs /tmp/urls.json`.
+4. `db_get` each `datasets/<id>` for its version, then `db_write_files` with op "set",
+   path `datasets/<id>`, file `/tmp/docs/<id>.json` and that `ifVersion`.
+5. Optionally `delete_asset` the previous file of each dataset (its old `source.url`).
+
+## 5. Report
+End with a 2-3 line summary: what each Claude trader did, and current equity of all traders
+from /tmp/export/traders.json. Do not message anyone else.

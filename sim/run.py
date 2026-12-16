@@ -168,6 +168,7 @@ def build_dashboard(root, cfg, prices, ts, evaluation=None):
     doc = {"updated": ts, "starting_cash": cfg["starting_cash"], "ranking": cfg["ranking"],
            "traders": traders}
     out = os.path.join(root, "state", "dashboard.json")
+    os.makedirs(os.path.dirname(out), exist_ok=True)
     with open(out, "w") as f:
         json.dump(doc, f, ensure_ascii=False, separators=(",", ":"))
     return doc
