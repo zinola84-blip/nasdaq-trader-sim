@@ -10,13 +10,18 @@
   {
    "msg": "BUY 22 ALKS @ 66.44 (Positive Phase 2 alixorexton data (idiopathic hypersomnia); gap held, trading near day high)",
    "t": "2026-12-16T18:41:25Z"
+  },
+  {
+   "msg": "NOTE Holding ALKS: the Phase 2 catalyst is intact and price holds near the high, stop stays at 60.90. Searched TXG (up ~16%) but found no clearly dated catalyst from the last 48 hours, so no new buy this late in the session.",
+   "t": "2026-12-16T19:40:56Z"
   }
  ],
  "meta": {},
  "positions": {
   "ALKS": {
+   "checked_to": "2026-12-16T19:35:00Z",
    "entry": 66.4432,
-   "last": 66.41,
+   "last": 67.47,
    "meta": {},
    "opened": "2026-12-16T18:41:25Z",
    "qty": 22,

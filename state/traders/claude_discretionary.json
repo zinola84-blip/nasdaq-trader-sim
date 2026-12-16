@@ -10,13 +10,18 @@
   {
    "msg": "BUY 22 AXGN @ 65.73 (VCP breakout above 64.87 pivot with strong 63d RS)",
    "t": "2026-12-16T18:41:27Z"
+  },
+  {
+   "msg": "NOTE Holding AXGN, still above its 64.87 breakout pivot; stop stays at 62.50. QQQ remains below its 200-day average and no other momentum candidate is breaking out, so no new positions.",
+   "t": "2026-12-16T19:40:57Z"
   }
  ],
  "meta": {},
  "positions": {
   "AXGN": {
+   "checked_to": "2026-12-16T19:25:00Z",
    "entry": 65.7328,
-   "last": 65.7,
+   "last": 65.83,
    "meta": {},
    "opened": "2026-12-16T18:41:27Z",
    "qty": 22,
