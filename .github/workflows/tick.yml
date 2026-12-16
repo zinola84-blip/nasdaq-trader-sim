@@ -1,0 +1,54 @@
+name: market-tick
+
+on:
+  schedule:
+    # Every 15 minutes, 13:00-21:59 UTC, Mon-Fri. Covers NYSE/NASDAQ hours in both
+    # EST and EDT; the job asks Alpaca's clock and exits at once when the market is closed.
+    # The first closed run after 16:00 ET writes the daily report.
+    - cron: "*/15 13-21 * * 1-5"
+    - cron: "20 22 * * 1-5"
+  workflow_dispatch: {}
+
+concurrency:
+  group: sim-state
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run tick
+        env:
+          ALPACA_API_KEY_ID: ${{ secrets.ALPACA_API_KEY_ID }}
+          ALPACA_API_SECRET_KEY: ${{ secrets.ALPACA_API_SECRET_KEY }}
+        run: python -m sim.run tick
+      - name: Commit state
+        run: |
+          git config user.name "sim-bot"
+          git config user.email "sim-bot@users.noreply.github.com"
+          git add state reports
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git commit -q -m "tick $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3 4; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
+            sleep $((i * 5))
+          done
+          exit 1
+
+  tests:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m unittest discover -s tests -t . -v

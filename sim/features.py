@@ -1,0 +1,71 @@
+"""Daily features for the whole NASDAQ list, built once per trading day before the open.
+
+Uses SIP daily bars (full consolidated volume; Alpaca's free plan serves SIP history
+older than 15 minutes). Output: state/features.json, one compact row per liquid symbol.
+"""
+import datetime as dt
+import json
+import os
+
+from .indicators import sma, pct_return
+
+MIN_PRICE = 5.0
+MIN_AVG_VOLUME = 500_000
+ALWAYS = ["QQQ"]
+
+
+def build_row(bars):
+    closes = [float(b["c"]) for b in bars]
+    highs = [float(b["h"]) for b in bars]
+    lows = [float(b["l"]) for b in bars]
+    vols = [float(b["v"]) for b in bars]
+    if len(closes) < 60:
+        return None
+    s200_now = sma(closes, 200)
+    s200_prev = sma(closes[:-20], 200) if len(closes) >= 220 else None
+    return {
+        "date": bars[-1]["t"][:10],
+        "close": closes[-1],
+        "closes30": [round(c, 4) for c in closes[-30:]],
+        "sma50": sma(closes, 50), "sma150": sma(closes, 150), "sma200": s200_now,
+        "sma200_prev": s200_prev,
+        "high52": max(highs[-252:]), "low52": min(lows[-252:]),
+        "high10": max(highs[-10:]), "low10": min(lows[-10:]),
+        "avgvol10": sma(vols, 10), "avgvol20": sma(vols, 20), "avgvol50": sma(vols, 50),
+        "r63": pct_return(closes, 63), "r126": pct_return(closes, 126),
+        "r189": pct_return(closes, 189), "r252": pct_return(closes, 252),
+    }
+
+
+def liquid(row):
+    return row and row["close"] >= MIN_PRICE and (row["avgvol20"] or 0) >= MIN_AVG_VOLUME
+
+
+def build(api, root, today, save=True):
+    symbols = sorted(set(api.nasdaq_assets()) | set(ALWAYS))
+    start = (today - dt.timedelta(days=380)).isoformat()
+    end = (today - dt.timedelta(days=1)).isoformat()
+    bars = api.bars(symbols, "1Day", start, end, feed="sip")
+    rows = {}
+    for sym, bs in bars.items():
+        row = build_row(bs)
+        if sym in ALWAYS or liquid(row):
+            if row:
+                rows[sym] = row
+    doc = {"built_for": today.isoformat(), "listed": len(symbols), "liquid": len(rows),
+           "rows": rows}
+    if not save:
+        return doc
+    p = os.path.join(root, "state", "features.json")
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    with open(p, "w") as f:
+        json.dump(doc, f, separators=(",", ":"))
+    return doc
+
+
+def load(root):
+    p = os.path.join(root, "state", "features.json")
+    if not os.path.exists(p):
+        return None
+    with open(p) as f:
+        return json.load(f)

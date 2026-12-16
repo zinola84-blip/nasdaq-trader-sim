@@ -1,0 +1,29 @@
+{
+  "starting_cash": 10000,
+  "traders": [
+    {"id": "orb", "name": "פריצת טווח פתיחה", "kind": "rule", "strategy": "orb",
+     "style": "יומי", "source": "day-trader-skill: trader-scanner orb, trader-exit, trader-budget",
+     "summary": "טווח 30 הדקות הראשונות; כניסה בסגירת נר 5 דק' מעל הטווח עד 11:30; סטופ באמצע הטווח, יעד 2R; סגירה עד 15:45 ET. סיכון 1% לעסקה, עד 3 עסקאות ביום."},
+    {"id": "momentum", "name": "מומנטום / VCP", "kind": "rule", "strategy": "momentum",
+     "style": "סווינג", "source": "claude-trading-skills: vcp-screener, position-sizer, exit-manager",
+     "summary": "תבנית מגמה של מינרביני + בסיס צר של 10 ימים בווליום יורד; קנייה בפריצת שיא 10 ימים; סטופ בשפל 10 ימים (מקס' 8%), יעד 25%, יציאה בסגירה מתחת SMA50."},
+    {"id": "oversold", "name": "ריבאונד ממכירת יתר", "kind": "rule", "strategy": "oversold",
+     "style": "סווינג קצר", "source": "day-trader-skill: scanner oversold; Connors RSI(2)",
+     "summary": "מעל SMA200 ו-RSI(2) מתחת ל-10; קנייה בחצי השעה האחרונה; יציאה כשהמחיר מעל SMA5, אחרי 14 יום, או סטופ 10%. עד 10 פוזיציות של 10%."},
+    {"id": "relstrength", "name": "חוזק יחסי", "kind": "rule", "strategy": "relstrength",
+     "style": "פוזיציה", "source": "claude-trading-skills: relative-strength-ranker, market-breadth / exposure-coach",
+     "summary": "10 המניות החזקות ביותר לפי ציון RS משוקלל (3/6/9/12 חודשים), איזון שבועי; מזומן כש-QQQ מתחת ל-SMA200."},
+    {"id": "claude_news", "name": "Claude – אנליסט חדשות ופונדמנטלי", "kind": "claude",
+     "style": "סווינג", "source": "day-trader-skill: trader-news, trader-analyst; Equibles MCP (אופציונלי)",
+     "summary": "Claude מחליט פעם בשעה לפי חדשות, דוחות והקשר פונדמנטלי על מועמדים מהסורקים. חובה סטופ לכל קנייה."},
+    {"id": "claude_discretionary", "name": "Claude – שיקול דעת על הסורקים", "kind": "claude",
+     "style": "גמיש", "source": "כל הסורקים של המערכת",
+     "summary": "Claude מקבל את כל מועמדי הסורקים ואת מצב השוק ובוחר בעצמו פעם בשעה, באותן מגבלות סיכון."},
+    {"id": "qqq", "name": "מדד ייחוס QQQ", "kind": "rule", "strategy": "benchmark",
+     "style": "קנה והחזק", "source": "-", "summary": "קונה QQQ ביום הראשון ומחזיק."}
+  ],
+  "claude_limits": {"max_positions": 8, "max_position_pct": 0.20, "max_risk_pct": 0.015,
+                    "require_stop": true, "max_buys_per_run": 3},
+  "ranking": {"window_days": 20, "metric": "sortino", "dq_max_drawdown": -0.15,
+              "dq_min_trades": 10, "benchmark": "qqq"}
+}
