@@ -15,8 +15,9 @@
  "meta": {},
  "positions": {
   "AXGN": {
+   "checked_to": "2026-12-16T19:45:00Z",
    "entry": 65.7328,
-   "last": 65.7,
+   "last": 65.67,
    "meta": {},
    "opened": "2026-12-16T18:18:51Z",
    "qty": 19,
@@ -25,8 +26,9 @@
    "target": 82.125
   },
   "CBLL": {
+   "checked_to": "2026-12-16T19:45:00Z",
    "entry": 31.2856,
-   "last": 31.27,
+   "last": 31.375,
    "meta": {},
    "opened": "2026-12-16T18:18:51Z",
    "qty": 39,
