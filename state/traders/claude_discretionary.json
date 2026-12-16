@@ -1,0 +1,28 @@
+{
+ "cash": 8553.8784,
+ "closed": [],
+ "id": "claude_discretionary",
+ "log": [
+  {
+   "msg": "NOTE QQQ is still below its 200-day average, so only one position. AXGN is the only momentum candidate actually breaking out above its pivot, with a tight base and strong 3-month relative strength. Stop below the breakout area; other setups are not yet triggered.",
+   "t": "2026-12-16T18:41:27Z"
+  },
+  {
+   "msg": "BUY 22 AXGN @ 65.73 (VCP breakout above 64.87 pivot with strong 63d RS)",
+   "t": "2026-12-16T18:41:27Z"
+  }
+ ],
+ "meta": {},
+ "positions": {
+  "AXGN": {
+   "entry": 65.7328,
+   "last": 65.7,
+   "meta": {},
+   "opened": "2026-12-16T18:41:27Z",
+   "qty": 22,
+   "reason": "VCP breakout above 64.87 pivot with strong 63d RS",
+   "stop": 62.5,
+   "target": 72.0
+  }
+ }
+}

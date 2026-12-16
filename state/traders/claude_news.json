@@ -1,0 +1,28 @@
+{
+ "cash": 8538.2496,
+ "closed": [],
+ "id": "claude_news",
+ "log": [
+  {
+   "msg": "NOTE ALKS up ~24% on positive Phase 2 alixorexton results in idiopathic hypersomnia; price held above the open and sits near the high of day, so the catalyst looks accepted. Stop under the open/day low area. XENE also gapped on news but is fading from its high, so skipped.",
+   "t": "2026-12-16T18:41:25Z"
+  },
+  {
+   "msg": "BUY 22 ALKS @ 66.44 (Positive Phase 2 alixorexton data (idiopathic hypersomnia); gap held, trading near day high)",
+   "t": "2026-12-16T18:41:25Z"
+  }
+ ],
+ "meta": {},
+ "positions": {
+  "ALKS": {
+   "entry": 66.4432,
+   "last": 66.41,
+   "meta": {},
+   "opened": "2026-12-16T18:41:25Z",
+   "qty": 22,
+   "reason": "Positive Phase 2 alixorexton data (idiopathic hypersomnia); gap held, trading near day high",
+   "stop": 60.9,
+   "target": 76.0
+  }
+ }
+}
