@@ -1,0 +1,12 @@
+{
+ "cash": 10000.0,
+ "closed": [],
+ "id": "orb",
+ "log": [],
+ "meta": {
+  "day": "2026-12-16",
+  "traded": [],
+  "trades_today": 0
+ },
+ "positions": {}
+}

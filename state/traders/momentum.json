@@ -1,0 +1,38 @@
+{
+ "cash": 7530.9384,
+ "closed": [],
+ "id": "momentum",
+ "log": [
+  {
+   "msg": "BUY 19 AXGN @ 65.73 (VCP breakout over 64.87)",
+   "t": "2026-12-16T18:18:51Z"
+  },
+  {
+   "msg": "BUY 39 CBLL @ 31.29 (VCP breakout over 30.75)",
+   "t": "2026-12-16T18:18:51Z"
+  }
+ ],
+ "meta": {},
+ "positions": {
+  "AXGN": {
+   "entry": 65.7328,
+   "last": 65.7,
+   "meta": {},
+   "opened": "2026-12-16T18:18:51Z",
+   "qty": 19,
+   "reason": "VCP breakout over 64.87",
+   "stop": 60.444,
+   "target": 82.125
+  },
+  "CBLL": {
+   "entry": 31.2856,
+   "last": 31.27,
+   "meta": {},
+   "opened": "2026-12-16T18:18:51Z",
+   "qty": 39,
+   "reason": "VCP breakout over 30.75",
+   "stop": 28.7684,
+   "target": 39.0875
+  }
+ }
+}

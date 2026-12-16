@@ -1,0 +1,24 @@
+{
+ "cash": 498.001,
+ "closed": [],
+ "id": "qqq",
+ "log": [
+  {
+   "msg": "BUY 15 QQQ @ 633.47 (benchmark)",
+   "t": "2026-12-16T18:18:51Z"
+  }
+ ],
+ "meta": {},
+ "positions": {
+  "QQQ": {
+   "entry": 633.4666,
+   "last": 633.15,
+   "meta": {},
+   "opened": "2026-12-16T18:18:51Z",
+   "qty": 15,
+   "reason": "benchmark",
+   "stop": null,
+   "target": null
+  }
+ }
+}

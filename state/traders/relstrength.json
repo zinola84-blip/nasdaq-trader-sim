@@ -1,0 +1,15 @@
+{
+ "cash": 10000.0,
+ "closed": [],
+ "id": "relstrength",
+ "log": [
+  {
+   "msg": "regime off, in cash",
+   "t": "2026-12-16T18:18:51Z"
+  }
+ ],
+ "meta": {
+  "week": "2026-W51"
+ },
+ "positions": {}
+}
