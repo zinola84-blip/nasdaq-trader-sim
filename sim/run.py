@@ -141,7 +141,7 @@ def report(root=ROOT, api=None, cfg=None, day=None):
 def build_dashboard(root, cfg, prices, ts, evaluation=None):
     if evaluation is None:
         rp = os.path.join(root, "reports")
-        days = sorted(os.listdir(rp)) if os.path.isdir(rp) else []
+        days = sorted(d for d in os.listdir(rp) if d.endswith(".json")) if os.path.isdir(rp) else []
         if days:
             with open(os.path.join(rp, days[-1])) as f:
                 evaluation = json.load(f)

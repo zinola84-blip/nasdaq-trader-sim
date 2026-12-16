@@ -33,7 +33,7 @@ def export(root, out_dir, prices=None):
     cfg = run.load_cfg(root)
     prices = prices or {}
     rp = os.path.join(root, "reports")
-    days = sorted(os.listdir(rp)) if os.path.isdir(rp) else []
+    days = sorted(d for d in os.listdir(rp) if d.endswith(".json")) if os.path.isdir(rp) else []
     ev, ev_day = {}, None
     if days:
         ev_day = days[-1][:-5]
