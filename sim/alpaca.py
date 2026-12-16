@@ -95,12 +95,39 @@ class Alpaca:
         return out
 
 
-def last_price(snap):
-    """Best current price from a snapshot: latest trade, else minute bar close, else daily close."""
+def _age_minutes(t, now):
+    """Minutes between an Alpaca RFC 3339 timestamp (nanoseconds allowed) and now (aware UTC)."""
+    import datetime as dt
+    import re
+    m = re.match(r"(\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d)(\.\d+)?(Z|[+-]\d\d:\d\d)?$", t or "")
+    if not m:
+        return None
+    frac = (m.group(2) or ".0")[:7]
+    tz = m.group(3) or "Z"
+    ts = dt.datetime.fromisoformat(m.group(1) + frac + ("+00:00" if tz == "Z" else tz))
+    return (now - ts).total_seconds() / 60
+
+
+def last_price(snap, now=None, max_age_min=None):
+    """Best current price from a snapshot: latest trade, else minute bar close, else daily close.
+
+    With now and max_age_min, only a trade or minute bar newer than max_age_min counts: the free
+    IEX feed can leave thin stocks without a trade for a long time, and a stale print must not
+    be used as a fill price.
+    """
     if not snap:
         return None
-    for key, field in (("latestTrade", "p"), ("minuteBar", "c"), ("dailyBar", "c")):
-        v = (snap.get(key) or {}).get(field)
-        if v:
-            return float(v)
+    keys = (("latestTrade", "p"), ("minuteBar", "c"), ("dailyBar", "c"))
+    if now is not None and max_age_min is not None:
+        keys = keys[:2]
+    for key, field in keys:
+        part = snap.get(key) or {}
+        v = part.get(field)
+        if not v:
+            continue
+        if now is not None and max_age_min is not None:
+            age = _age_minutes(part.get("t", ""), now)
+            if age is None or age > max_age_min:
+                continue
+        return float(v)
     return None

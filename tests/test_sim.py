@@ -183,6 +183,19 @@ class EndToEndTest(unittest.TestCase):
             self.assertLessEqual(pos["qty"] * pos["entry"], 10000 * 0.20 + 1)
 
 
+class PriceTest(unittest.TestCase):
+    def test_stale_prints_are_ignored(self):
+        from sim.alpaca import last_price
+        now = dt.datetime(2026, 12, 16, 18, 41, tzinfo=UTC)
+        snap = {"latestTrade": {"p": 65.7, "t": "2026-12-16T17:05:01.123456789Z"},
+                "minuteBar": {"c": 66.1, "t": "2026-12-16T18:35:00Z"},
+                "dailyBar": {"c": 64.0, "t": "2026-12-16T05:00:00Z"}}
+        self.assertEqual(last_price(snap, now, 20), 66.1)
+        snap["minuteBar"]["t"] = "2026-12-16T17:00:00Z"
+        self.assertIsNone(last_price(snap, now, 20))
+        self.assertEqual(last_price(snap), 65.7)
+
+
 class MetricsTest(unittest.TestCase):
     def test_disqualification_and_ranking(self):
         with Root() as root:

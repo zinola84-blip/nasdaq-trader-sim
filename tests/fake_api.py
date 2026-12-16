@@ -62,5 +62,5 @@ class FakeApi:
         for s in symbols:
             px = self.price_override.get(s) or (self.daily[s][-1]["c"] if s in self.daily else None)
             if px:
-                out[s] = {"latestTrade": {"p": px}, "dailyBar": {"t": self.today.isoformat(), "c": px}}
+                out[s] = {"latestTrade": {"p": px, "t": "2099-01-01T00:00:00.123456789Z"}, "dailyBar": {"t": self.today.isoformat(), "c": px}}
         return out

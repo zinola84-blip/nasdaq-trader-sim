@@ -17,6 +17,7 @@ from .strategies import STRATEGIES
 
 NY = ZoneInfo("America/New_York")
 ROOT = os.environ.get("SIM_ROOT", os.getcwd())
+MAX_PRICE_AGE_MIN = 20  # ignore IEX prints older than this when trading
 
 
 def load_cfg(root=ROOT):
@@ -59,7 +60,11 @@ def market_context(api, root, now_utc, include_orb_universe=True, extra_symbols=
     rows = feats["rows"]
     want = set(rows) | set(extra_symbols)
     snaps = api.snapshots(sorted(want))
-    prices = {s: last_price(v) for s, v in snaps.items() if last_price(v)}
+    prices = {}
+    for s, v in snaps.items():
+        px = last_price(v, now_utc, MAX_PRICE_AGE_MIN)
+        if px:
+            prices[s] = px
     held = set(extra_symbols)
     bar_syms = held | (set(rows) if include_orb_universe else set())
     bars5 = {}

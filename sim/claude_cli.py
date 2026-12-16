@@ -101,7 +101,11 @@ def trade(trader_id, orders_doc, root=run.ROOT, api=None):
     if missing:
         from .alpaca import last_price
         extra = api.snapshots(sorted(missing))
-        ctx["prices"].update({s: last_price(v) for s, v in extra.items() if last_price(v)})
+        now_utc = dt.datetime.now(dt.timezone.utc)
+        for s, v in extra.items():
+            px = last_price(v, now_utc, run.MAX_PRICE_AGE_MIN)
+            if px:
+                ctx["prices"][s] = px
     ts, prices = ctx["ts"], ctx["prices"]
     pf.check_exits(ctx["bars5"], ts)
     results, buys = [], 0
