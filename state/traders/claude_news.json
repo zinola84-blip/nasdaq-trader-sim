@@ -14,14 +14,18 @@
   {
    "msg": "NOTE Holding ALKS: the Phase 2 catalyst is intact and price holds near the high, stop stays at 60.90. Searched TXG (up ~16%) but found no clearly dated catalyst from the last 48 hours, so no new buy this late in the session.",
    "t": "2026-12-16T19:40:56Z"
+  },
+  {
+   "msg": "NOTE Last 20 minutes before the close, so no new buys. Holding ALKS overnight: the Phase 2 catalyst is intact and it trades above entry near the day high; stop stays at 60.90.",
+   "t": "2026-12-16T20:40:53Z"
   }
  ],
  "meta": {},
  "positions": {
   "ALKS": {
-   "checked_to": "2026-12-16T19:35:00Z",
+   "checked_to": "2026-12-16T20:35:00Z",
    "entry": 66.4432,
-   "last": 67.47,
+   "last": 68.395,
    "meta": {},
    "opened": "2026-12-16T18:41:25Z",
    "qty": 22,
