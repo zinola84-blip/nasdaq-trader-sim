@@ -1,8 +1,150 @@
 {
- "cash": 10000.0,
+ "cash": 519.3748,
  "closed": [],
  "id": "oversold",
- "log": [],
+ "log": [
+  {
+   "msg": "BUY 96 STGW @ 10.34 (RSI2 0.1)",
+   "t": "2026-12-17T20:40:51Z"
+  },
+  {
+   "msg": "BUY 26 BSY @ 38.29 (RSI2 0.4)",
+   "t": "2026-12-17T20:40:51Z"
+  },
+  {
+   "msg": "BUY 6 LAMR @ 148.53 (RSI2 1.2)",
+   "t": "2026-12-17T20:40:51Z"
+  },
+  {
+   "msg": "BUY 5 POOL @ 198.70 (RSI2 1.3)",
+   "t": "2026-12-17T20:40:51Z"
+  },
+  {
+   "msg": "BUY 4 MANH @ 232.90 (RSI2 1.4)",
+   "t": "2026-12-17T20:40:51Z"
+  },
+  {
+   "msg": "BUY 16 FOX @ 60.90 (RSI2 1.5)",
+   "t": "2026-12-17T20:40:51Z"
+  },
+  {
+   "msg": "BUY 6 SAIC @ 146.15 (RSI2 2.0)",
+   "t": "2026-12-17T20:40:51Z"
+  },
+  {
+   "msg": "BUY 14 FOXA @ 68.56 (RSI2 2.0)",
+   "t": "2026-12-17T20:40:51Z"
+  },
+  {
+   "msg": "BUY 10 CWST @ 94.36 (RSI2 2.1)",
+   "t": "2026-12-17T20:40:51Z"
+  },
+  {
+   "msg": "BUY 3 CME @ 307.13 (RSI2 2.2)",
+   "t": "2026-12-17T20:40:51Z"
+  }
+ ],
  "meta": {},
- "positions": {}
+ "positions": {
+  "BSY": {
+   "entry": 38.2941,
+   "last": 38.275,
+   "meta": {},
+   "opened": "2026-12-17T20:40:51Z",
+   "qty": 26,
+   "reason": "RSI2 0.4",
+   "stop": 34.4475,
+   "target": null
+  },
+  "CME": {
+   "entry": 307.1285,
+   "last": 306.975,
+   "meta": {},
+   "opened": "2026-12-17T20:40:51Z",
+   "qty": 3,
+   "reason": "RSI2 2.2",
+   "stop": 276.2775,
+   "target": null
+  },
+  "CWST": {
+   "entry": 94.3572,
+   "last": 94.31,
+   "meta": {},
+   "opened": "2026-12-17T20:40:51Z",
+   "qty": 10,
+   "reason": "RSI2 2.1",
+   "stop": 84.879,
+   "target": null
+  },
+  "FOX": {
+   "entry": 60.8954,
+   "last": 60.865,
+   "meta": {},
+   "opened": "2026-12-17T20:40:51Z",
+   "qty": 16,
+   "reason": "RSI2 1.5",
+   "stop": 54.7785,
+   "target": null
+  },
+  "FOXA": {
+   "entry": 68.5593,
+   "last": 68.525,
+   "meta": {},
+   "opened": "2026-12-17T20:40:51Z",
+   "qty": 14,
+   "reason": "RSI2 2.0",
+   "stop": 61.6725,
+   "target": null
+  },
+  "LAMR": {
+   "entry": 148.5342,
+   "last": 148.46,
+   "meta": {},
+   "opened": "2026-12-17T20:40:51Z",
+   "qty": 6,
+   "reason": "RSI2 1.2",
+   "stop": 133.614,
+   "target": null
+  },
+  "MANH": {
+   "entry": 232.8964,
+   "last": 232.78,
+   "meta": {},
+   "opened": "2026-12-17T20:40:51Z",
+   "qty": 4,
+   "reason": "RSI2 1.4",
+   "stop": 209.502,
+   "target": null
+  },
+  "POOL": {
+   "entry": 198.6993,
+   "last": 198.6,
+   "meta": {},
+   "opened": "2026-12-17T20:40:51Z",
+   "qty": 5,
+   "reason": "RSI2 1.3",
+   "stop": 178.74,
+   "target": null
+  },
+  "SAIC": {
+   "entry": 146.153,
+   "last": 146.08,
+   "meta": {},
+   "opened": "2026-12-17T20:40:51Z",
+   "qty": 6,
+   "reason": "RSI2 2.0",
+   "stop": 131.472,
+   "target": null
+  },
+  "STGW": {
+   "entry": 10.3402,
+   "last": 10.335,
+   "meta": {},
+   "opened": "2026-12-17T20:40:51Z",
+   "qty": 96,
+   "reason": "RSI2 0.1",
+   "stop": 9.3015,
+   "target": null
+  }
+ }
 }

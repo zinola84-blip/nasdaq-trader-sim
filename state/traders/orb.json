@@ -44,9 +44,9 @@
  },
  "positions": {
   "GLWG": {
-   "checked_to": "2026-12-17T19:35:00Z",
+   "checked_to": "2026-12-17T20:35:00Z",
    "entry": 5.7829,
-   "last": 5.76,
+   "last": 5.78,
    "meta": {
     "range_high": 5.76,
     "range_low": 5.64
@@ -58,9 +58,9 @@
    "target": 5.94
   },
   "GLXY": {
-   "checked_to": "2026-12-17T19:35:00Z",
+   "checked_to": "2026-12-17T20:35:00Z",
    "entry": 10.1251,
-   "last": 10.35,
+   "last": 10.31,
    "meta": {
     "range_high": 10.06,
     "range_low": 9.7
