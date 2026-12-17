@@ -18,14 +18,18 @@
   {
    "msg": "NOTE Last 20 minutes before the close, so no new buys. Holding ALKS overnight: the Phase 2 catalyst is intact and it trades above entry near the day high; stop stays at 60.90.",
    "t": "2026-12-16T20:40:53Z"
+  },
+  {
+   "msg": "NOTE Holding ALKS: the Phase 2 alixorexton catalyst is intact and the stock trades above entry; stop stays at 60.90. MRNA leads today's gainers (+24%) but the search found no clearly dated catalyst from the last 48 hours and the stock is already far extended after a huge run, so no buy.",
+   "t": "2026-12-17T15:41:14Z"
   }
  ],
  "meta": {},
  "positions": {
   "ALKS": {
-   "checked_to": "2026-12-16T20:35:00Z",
+   "checked_to": "2026-12-17T15:35:00Z",
    "entry": 66.4432,
-   "last": 68.395,
+   "last": 67.705,
    "meta": {},
    "opened": "2026-12-16T18:41:25Z",
    "qty": 22,

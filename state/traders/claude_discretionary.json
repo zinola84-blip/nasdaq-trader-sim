@@ -18,14 +18,18 @@
   {
    "msg": "NOTE Last 20 minutes before the close, so no new buys. Holding AXGN, still above its 64.87 breakout pivot; stop stays at 62.50. QQQ remains below its 200-day average.",
    "t": "2026-12-16T20:40:54Z"
+  },
+  {
+   "msg": "NOTE Holding AXGN, still just above its 64.87 breakout pivot; stop stays at 62.50. QQQ is up about 3% today but still below its 200-day average, and no momentum candidate is breaking out yet (BRZE sits right under its pivot), so no new positions.",
+   "t": "2026-12-17T15:41:15Z"
   }
  ],
  "meta": {},
  "positions": {
   "AXGN": {
-   "checked_to": "2026-12-16T20:35:00Z",
+   "checked_to": "2026-12-17T15:35:00Z",
    "entry": 65.7328,
-   "last": 65.72,
+   "last": 65.01,
    "meta": {},
    "opened": "2026-12-16T18:41:27Z",
    "qty": 22,
