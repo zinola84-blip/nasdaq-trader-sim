@@ -30,14 +30,18 @@
   {
    "msg": "ALKS stop -> 64.00 (Raise stop toward breakeven; position up ~3.6%)",
    "t": "2026-12-17T16:41:36Z"
+  },
+  {
+   "msg": "NOTE Holding ALKS: the Phase 2 alixorexton catalyst is intact and it trades above entry; stop stays at 64.00. KOD tops relative strength after a Phase 3 Keyzelody win, but the search could not confirm the news is from the last 48 hours and the stock is already far extended, so no buy.",
+   "t": "2026-12-17T17:41:08Z"
   }
  ],
  "meta": {},
  "positions": {
   "ALKS": {
-   "checked_to": "2026-12-17T16:40:00Z",
+   "checked_to": "2026-12-17T17:40:00Z",
    "entry": 66.4432,
-   "last": 68.835,
+   "last": 68.67,
    "meta": {},
    "opened": "2026-12-16T18:41:25Z",
    "qty": 22,
