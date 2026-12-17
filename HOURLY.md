@@ -8,6 +8,12 @@ paper-api.alpaca.markets and data.alpaca.markets. Everything is paper: no broker
 Attach and clone `zinola84-blip/nasdaq-trader-sim` (push access) if it is not already in the
 session, then `git pull --rebase origin main`. If the Alpaca variables are missing, stop and say so.
 
+## 1b. Run the rule traders once (fallback for GitHub's unreliable schedule)
+`python -m sim.run tick` (it exits quietly when the market is closed, and writes the daily
+report after the close). Then `git add state reports`, commit "tick <UTC time> (hourly)",
+`git pull --rebase origin main && git push` (retry up to 3x; on a conflict in state files keep
+the remote version with `git checkout --theirs` and re-run the tick).
+
 ## 2. Trade the two Claude traders
 For each id in `claude_news`, `claude_discretionary`:
 1. `python -m sim.claude_cli context <id> > /tmp/ctx_<id>.json` and read it.
