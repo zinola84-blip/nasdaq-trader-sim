@@ -1,6 +1,19 @@
 {
- "cash": 1102.0369,
- "closed": [],
+ "cash": 4113.2707,
+ "closed": [
+  {
+   "closed": "2026-12-17T18:10:00Z",
+   "entry": 170.5652,
+   "entry_reason": "ORB 164.22-170.00",
+   "exit": 177.1314,
+   "opened": "2026-12-17T15:16:02Z",
+   "pnl": 111.63,
+   "qty": 17,
+   "reason": "target",
+   "ret": 0.0385,
+   "sym": "SITM"
+  }
+ ],
  "id": "orb",
  "log": [
   {
@@ -14,6 +27,10 @@
   {
    "msg": "BUY 17 SITM @ 170.57 (ORB 164.22-170.00)",
    "t": "2026-12-17T15:16:02Z"
+  },
+  {
+   "msg": "SELL 17 SITM @ 177.13 pnl 111.63 (target)",
+   "t": "2026-12-17T18:10:00Z"
   }
  ],
  "meta": {
@@ -27,9 +44,9 @@
  },
  "positions": {
   "GLWG": {
-   "checked_to": "2026-12-17T18:05:00Z",
+   "checked_to": "2026-12-17T18:35:00Z",
    "entry": 5.7829,
-   "last": 5.79,
+   "last": 5.77,
    "meta": {
     "range_high": 5.76,
     "range_low": 5.64
@@ -41,9 +58,9 @@
    "target": 5.94
   },
   "GLXY": {
-   "checked_to": "2026-12-17T18:05:00Z",
+   "checked_to": "2026-12-17T18:35:00Z",
    "entry": 10.1251,
-   "last": 10.015,
+   "last": 9.99,
    "meta": {
     "range_high": 10.06,
     "range_low": 9.7
@@ -53,20 +70,6 @@
    "reason": "ORB 9.70-10.06",
    "stop": 9.88,
    "target": 10.6
-  },
-  "SITM": {
-   "checked_to": "2026-12-17T18:05:00Z",
-   "entry": 170.5652,
-   "last": 176.645,
-   "meta": {
-    "range_high": 170,
-    "range_low": 164.22
-   },
-   "opened": "2026-12-17T15:16:02Z",
-   "qty": 17,
-   "reason": "ORB 164.22-170.00",
-   "stop": 167.11,
-   "target": 177.22
   }
  }
 }
