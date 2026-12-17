@@ -42,19 +42,27 @@
   {
    "msg": "ALKS stop -> 66.00 (Lock in breakeven; position up ~3.7%)",
    "t": "2026-12-17T18:41:10Z"
+  },
+  {
+   "msg": "NOTE Holding ALKS: the Phase 2 alixorexton catalyst is intact and it trades near 69.1, so the stop moves up from 66.00 to 67.00 to lock in a small gain. With about 80 minutes to the close and no candidate showing a clearly dated fresh catalyst, no new buy.",
+   "t": "2026-12-17T19:41:05Z"
+  },
+  {
+   "msg": "ALKS stop -> 67.00 (Trail stop above breakeven; position up ~4%)",
+   "t": "2026-12-17T19:41:05Z"
   }
  ],
  "meta": {},
  "positions": {
   "ALKS": {
-   "checked_to": "2026-12-17T18:40:00Z",
+   "checked_to": "2026-12-17T19:40:00Z",
    "entry": 66.4432,
-   "last": 68.885,
+   "last": 69.11,
    "meta": {},
    "opened": "2026-12-16T18:41:25Z",
    "qty": 22,
    "reason": "Positive Phase 2 alixorexton data (idiopathic hypersomnia); gap held, trading near day high",
-   "stop": 66.0,
+   "stop": 67.0,
    "target": 76.0
   }
  }
