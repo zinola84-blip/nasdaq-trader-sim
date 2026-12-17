@@ -50,14 +50,18 @@
   {
    "msg": "ALKS stop -> 67.00 (Trail stop above breakeven; position up ~4%)",
    "t": "2026-12-17T19:41:05Z"
+  },
+  {
+   "msg": "NOTE Last 20 minutes before the close, so no new buys. Holding ALKS overnight near 69.3: the Phase 2 alixorexton catalyst is intact and the 67.00 stop already sits above entry, so it stays.",
+   "t": "2026-12-17T20:41:10Z"
   }
  ],
  "meta": {},
  "positions": {
   "ALKS": {
-   "checked_to": "2026-12-17T19:40:00Z",
+   "checked_to": "2026-12-17T20:40:00Z",
    "entry": 66.4432,
-   "last": 69.11,
+   "last": 69.305,
    "meta": {},
    "opened": "2026-12-16T18:41:25Z",
    "qty": 22,
