@@ -27,9 +27,9 @@
  },
  "positions": {
   "GLWG": {
-   "checked_to": "2026-12-17T16:25:00Z",
+   "checked_to": "2026-12-17T17:30:00Z",
    "entry": 5.7829,
-   "last": 5.8,
+   "last": 5.77,
    "meta": {
     "range_high": 5.76,
     "range_low": 5.64
@@ -41,9 +41,9 @@
    "target": 5.94
   },
   "GLXY": {
-   "checked_to": "2026-12-17T16:35:00Z",
+   "checked_to": "2026-12-17T17:35:00Z",
    "entry": 10.1251,
-   "last": 10.29,
+   "last": 10.06,
    "meta": {
     "range_high": 10.06,
     "range_low": 9.7
@@ -55,9 +55,9 @@
    "target": 10.6
   },
   "SITM": {
-   "checked_to": "2026-12-17T16:40:00Z",
+   "checked_to": "2026-12-17T17:35:00Z",
    "entry": 170.5652,
-   "last": 174.21,
+   "last": 175.75,
    "meta": {
     "range_high": 170,
     "range_low": 164.22
