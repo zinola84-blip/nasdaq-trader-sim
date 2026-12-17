@@ -30,14 +30,18 @@
   {
    "msg": "NOTE Holding AXGN, just at its 64.87 breakout pivot; stop stays at 62.50. QQQ is up about 3.9% today but still below its 200-day average, and no momentum candidate is breaking out (BRZE and PTC sit just under their pivots), so no new positions.",
    "t": "2026-12-17T17:41:09Z"
+  },
+  {
+   "msg": "NOTE Holding AXGN, slipping just under its 64.87 breakout pivot but well above the 62.50 stop, which stays. QQQ is up about 4% today yet still below its 200-day average, and no momentum candidate is breaking out (BMBL, BRZE and PTC sit just under their pivots), so no new positions.",
+   "t": "2026-12-17T18:41:11Z"
   }
  ],
  "meta": {},
  "positions": {
   "AXGN": {
-   "checked_to": "2026-12-17T17:35:00Z",
+   "checked_to": "2026-12-17T18:35:00Z",
    "entry": 65.7328,
-   "last": 64.88,
+   "last": 64.72,
    "meta": {},
    "opened": "2026-12-16T18:41:27Z",
    "qty": 22,

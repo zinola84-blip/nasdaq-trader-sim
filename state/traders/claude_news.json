@@ -34,19 +34,27 @@
   {
    "msg": "NOTE Holding ALKS: the Phase 2 alixorexton catalyst is intact and it trades above entry; stop stays at 64.00. KOD tops relative strength after a Phase 3 Keyzelody win, but the search could not confirm the news is from the last 48 hours and the stock is already far extended, so no buy.",
    "t": "2026-12-17T17:41:08Z"
+  },
+  {
+   "msg": "NOTE Holding ALKS: the Phase 2 alixorexton catalyst is intact and it trades near 68.9, so the stop moves up from 64.00 to 66.00, about breakeven. ALAB is up ~14% today on the chip rally, but the search found no dated company catalyst from the last 48 hours, so no buy.",
+   "t": "2026-12-17T18:41:10Z"
+  },
+  {
+   "msg": "ALKS stop -> 66.00 (Lock in breakeven; position up ~3.7%)",
+   "t": "2026-12-17T18:41:10Z"
   }
  ],
  "meta": {},
  "positions": {
   "ALKS": {
-   "checked_to": "2026-12-17T17:40:00Z",
+   "checked_to": "2026-12-17T18:40:00Z",
    "entry": 66.4432,
-   "last": 68.67,
+   "last": 68.885,
    "meta": {},
    "opened": "2026-12-16T18:41:25Z",
    "qty": 22,
    "reason": "Positive Phase 2 alixorexton data (idiopathic hypersomnia); gap held, trading near day high",
-   "stop": 64.0,
+   "stop": 66.0,
    "target": 76.0
   }
  }
