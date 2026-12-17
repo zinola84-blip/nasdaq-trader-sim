@@ -1,5 +1,5 @@
 {
- "cash": 7530.9384,
+ "cash": 5682.2144,
  "closed": [],
  "id": "momentum",
  "log": [
@@ -10,14 +10,18 @@
   {
    "msg": "BUY 39 CBLL @ 31.29 (VCP breakout over 30.75)",
    "t": "2026-12-16T18:18:51Z"
+  },
+  {
+   "msg": "BUY 20 BBIO @ 92.44 (VCP breakout over 92.37)",
+   "t": "2026-12-17T15:16:02Z"
   }
  ],
  "meta": {},
  "positions": {
   "AXGN": {
-   "checked_to": "2026-12-16T19:45:00Z",
+   "checked_to": "2026-12-17T15:10:00Z",
    "entry": 65.7328,
-   "last": 65.67,
+   "last": 65.23,
    "meta": {},
    "opened": "2026-12-16T18:18:51Z",
    "qty": 19,
@@ -25,10 +29,20 @@
    "stop": 60.444,
    "target": 82.125
   },
+  "BBIO": {
+   "entry": 92.4362,
+   "last": 92.39,
+   "meta": {},
+   "opened": "2026-12-17T15:16:02Z",
+   "qty": 20,
+   "reason": "VCP breakout over 92.37",
+   "stop": 87.445,
+   "target": 115.4875
+  },
   "CBLL": {
-   "checked_to": "2026-12-16T19:45:00Z",
+   "checked_to": "2026-12-17T15:10:00Z",
    "entry": 31.2856,
-   "last": 31.375,
+   "last": 31.58,
    "meta": {},
    "opened": "2026-12-16T18:18:51Z",
    "qty": 39,
