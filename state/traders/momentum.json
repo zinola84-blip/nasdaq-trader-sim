@@ -1,5 +1,5 @@
 {
- "cash": 5682.2144,
+ "cash": 4440.794,
  "closed": [],
  "id": "momentum",
  "log": [
@@ -14,14 +14,28 @@
   {
    "msg": "BUY 20 BBIO @ 92.44 (VCP breakout over 92.37)",
    "t": "2026-12-17T15:16:02Z"
+  },
+  {
+   "msg": "BUY 94 AVAH @ 13.21 (VCP breakout over 13.00)",
+   "t": "2026-12-17T16:41:04Z"
   }
  ],
  "meta": {},
  "positions": {
+  "AVAH": {
+   "entry": 13.2066,
+   "last": 13.2,
+   "meta": {},
+   "opened": "2026-12-17T16:41:04Z",
+   "qty": 94,
+   "reason": "VCP breakout over 13.00",
+   "stop": 12.144,
+   "target": 16.5
+  },
   "AXGN": {
-   "checked_to": "2026-12-17T15:35:00Z",
+   "checked_to": "2026-12-17T16:40:00Z",
    "entry": 65.7328,
-   "last": 65.01,
+   "last": 65.31,
    "meta": {},
    "opened": "2026-12-16T18:18:51Z",
    "qty": 19,
@@ -30,9 +44,9 @@
    "target": 82.125
   },
   "BBIO": {
-   "checked_to": "2026-12-17T15:35:00Z",
+   "checked_to": "2026-12-17T16:40:00Z",
    "entry": 92.4362,
-   "last": 92.025,
+   "last": 92.18,
    "meta": {},
    "opened": "2026-12-17T15:16:02Z",
    "qty": 20,
@@ -41,9 +55,9 @@
    "target": 115.4875
   },
   "CBLL": {
-   "checked_to": "2026-12-17T15:25:00Z",
+   "checked_to": "2026-12-17T16:30:00Z",
    "entry": 31.2856,
-   "last": 31.68,
+   "last": 31.725,
    "meta": {},
    "opened": "2026-12-16T18:18:51Z",
    "qty": 39,
