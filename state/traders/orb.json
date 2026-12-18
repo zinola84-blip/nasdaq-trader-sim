@@ -88,8 +88,9 @@
  },
  "positions": {
   "COCO": {
+   "checked_to": "2026-12-18T16:40:00Z",
    "entry": 62.9715,
-   "last": 62.94,
+   "last": 64.53,
    "meta": {
     "range_high": 62.57,
     "range_low": 60.19
@@ -101,8 +102,9 @@
    "target": 66.06
   },
   "MAMA": {
+   "checked_to": "2026-12-18T16:20:00Z",
    "entry": 10.2151,
-   "last": 10.21,
+   "last": 10.135,
    "meta": {
     "range_high": 10.195,
     "range_low": 9.87
@@ -114,8 +116,9 @@
    "target": 10.565
   },
   "SGRY": {
+   "checked_to": "2026-12-18T16:35:00Z",
    "entry": 27.1936,
-   "last": 27.18,
+   "last": 27.08,
    "meta": {
     "range_high": 27.1,
     "range_low": 26.435
