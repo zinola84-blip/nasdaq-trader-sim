@@ -104,9 +104,9 @@
  },
  "positions": {
   "COCO": {
-   "checked_to": "2026-12-18T19:35:00Z",
+   "checked_to": "2026-12-18T20:35:00Z",
    "entry": 62.9715,
-   "last": 63.18,
+   "last": 63.36,
    "meta": {
     "range_high": 62.57,
     "range_low": 60.19
@@ -118,9 +118,9 @@
    "target": 66.06
   },
   "SGRY": {
-   "checked_to": "2026-12-18T19:35:00Z",
+   "checked_to": "2026-12-18T20:35:00Z",
    "entry": 27.1936,
-   "last": 27.075,
+   "last": 27.12,
    "meta": {
     "range_high": 27.1,
     "range_low": 26.435

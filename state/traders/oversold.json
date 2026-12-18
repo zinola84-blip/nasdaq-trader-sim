@@ -1,6 +1,79 @@
 {
- "cash": 519.3748,
- "closed": [],
+ "cash": 1212.3283,
+ "closed": [
+  {
+   "closed": "2026-12-18T20:40:56Z",
+   "entry": 307.1285,
+   "entry_reason": "RSI2 2.2",
+   "exit": 311.9739,
+   "opened": "2026-12-17T20:40:51Z",
+   "pnl": 14.54,
+   "qty": 3,
+   "reason": "close above SMA5",
+   "ret": 0.01578,
+   "sym": "CME"
+  },
+  {
+   "closed": "2026-12-18T20:40:56Z",
+   "entry": 94.3572,
+   "entry_reason": "RSI2 2.1",
+   "exit": 95.882,
+   "opened": "2026-12-17T20:40:51Z",
+   "pnl": 15.25,
+   "qty": 10,
+   "reason": "close above SMA5",
+   "ret": 0.01616,
+   "sym": "CWST"
+  },
+  {
+   "closed": "2026-12-18T20:40:56Z",
+   "entry": 148.5342,
+   "entry_reason": "RSI2 1.2",
+   "exit": 150.9145,
+   "opened": "2026-12-17T20:40:51Z",
+   "pnl": 14.28,
+   "qty": 6,
+   "reason": "close above SMA5",
+   "ret": 0.01603,
+   "sym": "LAMR"
+  },
+  {
+   "closed": "2026-12-18T20:40:56Z",
+   "entry": 232.8964,
+   "entry_reason": "RSI2 1.4",
+   "exit": 241.4292,
+   "opened": "2026-12-17T20:40:51Z",
+   "pnl": 34.13,
+   "qty": 4,
+   "reason": "close above SMA5",
+   "ret": 0.03664,
+   "sym": "MANH"
+  },
+  {
+   "closed": "2026-12-18T20:40:56Z",
+   "entry": 146.153,
+   "entry_reason": "RSI2 2.0",
+   "exit": 152.6836,
+   "opened": "2026-12-17T20:40:51Z",
+   "pnl": 39.18,
+   "qty": 6,
+   "reason": "close above SMA5",
+   "ret": 0.04468,
+   "sym": "SAIC"
+  },
+  {
+   "closed": "2026-12-18T20:40:56Z",
+   "entry": 10.3402,
+   "entry_reason": "RSI2 0.1",
+   "exit": 10.6697,
+   "opened": "2026-12-17T20:40:51Z",
+   "pnl": 31.63,
+   "qty": 96,
+   "reason": "close above SMA5",
+   "ret": 0.03187,
+   "sym": "STGW"
+  }
+ ],
  "id": "oversold",
  "log": [
   {
@@ -42,14 +115,58 @@
   {
    "msg": "BUY 3 CME @ 307.13 (RSI2 2.2)",
    "t": "2026-12-17T20:40:51Z"
+  },
+  {
+   "msg": "SELL 3 CME @ 311.97 pnl 14.54 (close above SMA5)",
+   "t": "2026-12-18T20:40:56Z"
+  },
+  {
+   "msg": "SELL 10 CWST @ 95.88 pnl 15.25 (close above SMA5)",
+   "t": "2026-12-18T20:40:56Z"
+  },
+  {
+   "msg": "SELL 6 LAMR @ 150.91 pnl 14.28 (close above SMA5)",
+   "t": "2026-12-18T20:40:56Z"
+  },
+  {
+   "msg": "SELL 4 MANH @ 241.43 pnl 34.13 (close above SMA5)",
+   "t": "2026-12-18T20:40:56Z"
+  },
+  {
+   "msg": "SELL 6 SAIC @ 152.68 pnl 39.18 (close above SMA5)",
+   "t": "2026-12-18T20:40:56Z"
+  },
+  {
+   "msg": "SELL 96 STGW @ 10.67 pnl 31.63 (close above SMA5)",
+   "t": "2026-12-18T20:40:56Z"
+  },
+  {
+   "msg": "BUY 24 ROIV @ 41.77 (RSI2 3.2)",
+   "t": "2026-12-18T20:40:56Z"
+  },
+  {
+   "msg": "BUY 30 STOK @ 33.58 (RSI2 4.6)",
+   "t": "2026-12-18T20:40:56Z"
+  },
+  {
+   "msg": "BUY 28 DBX @ 35.25 (RSI2 5.5)",
+   "t": "2026-12-18T20:40:56Z"
+  },
+  {
+   "msg": "BUY 32 OPCH @ 31.46 (RSI2 8.2)",
+   "t": "2026-12-18T20:40:56Z"
+  },
+  {
+   "msg": "BUY 40 NVDS @ 25.25 (RSI2 8.2)",
+   "t": "2026-12-18T20:40:56Z"
   }
  ],
  "meta": {},
  "positions": {
   "BSY": {
-   "checked_to": "2026-12-18T19:40:00Z",
+   "checked_to": "2026-12-18T20:35:00Z",
    "entry": 38.2941,
-   "last": 38.29,
+   "last": 38.735,
    "meta": {},
    "opened": "2026-12-17T20:40:51Z",
    "qty": 26,
@@ -57,32 +174,20 @@
    "stop": 34.4475,
    "target": null
   },
-  "CME": {
-   "checked_to": "2026-12-18T19:40:00Z",
-   "entry": 307.1285,
-   "last": 311.8,
+  "DBX": {
+   "entry": 35.2476,
+   "last": 35.23,
    "meta": {},
-   "opened": "2026-12-17T20:40:51Z",
-   "qty": 3,
-   "reason": "RSI2 2.2",
-   "stop": 276.2775,
-   "target": null
-  },
-  "CWST": {
-   "checked_to": "2026-12-18T19:30:00Z",
-   "entry": 94.3572,
-   "last": 95.665,
-   "meta": {},
-   "opened": "2026-12-17T20:40:51Z",
-   "qty": 10,
-   "reason": "RSI2 2.1",
-   "stop": 84.879,
+   "opened": "2026-12-18T20:40:56Z",
+   "qty": 28,
+   "reason": "RSI2 5.5",
+   "stop": 31.707,
    "target": null
   },
   "FOX": {
-   "checked_to": "2026-12-18T19:40:00Z",
+   "checked_to": "2026-12-18T20:35:00Z",
    "entry": 60.8954,
-   "last": 61.4,
+   "last": 61.365,
    "meta": {},
    "opened": "2026-12-17T20:40:51Z",
    "qty": 16,
@@ -91,9 +196,9 @@
    "target": null
   },
   "FOXA": {
-   "checked_to": "2026-12-18T19:40:00Z",
+   "checked_to": "2026-12-18T20:35:00Z",
    "entry": 68.5593,
-   "last": 68.74,
+   "last": 68.705,
    "meta": {},
    "opened": "2026-12-17T20:40:51Z",
    "qty": 14,
@@ -101,32 +206,30 @@
    "stop": 61.6725,
    "target": null
   },
-  "LAMR": {
-   "checked_to": "2026-12-18T19:30:00Z",
-   "entry": 148.5342,
-   "last": 150.13,
+  "NVDS": {
+   "entry": 25.2476,
+   "last": 25.235,
    "meta": {},
-   "opened": "2026-12-17T20:40:51Z",
-   "qty": 6,
-   "reason": "RSI2 1.2",
-   "stop": 133.614,
+   "opened": "2026-12-18T20:40:56Z",
+   "qty": 40,
+   "reason": "RSI2 8.2",
+   "stop": 22.7115,
    "target": null
   },
-  "MANH": {
-   "checked_to": "2026-12-18T19:35:00Z",
-   "entry": 232.8964,
-   "last": 240.61,
+  "OPCH": {
+   "entry": 31.4607,
+   "last": 31.445,
    "meta": {},
-   "opened": "2026-12-17T20:40:51Z",
-   "qty": 4,
-   "reason": "RSI2 1.4",
-   "stop": 209.502,
+   "opened": "2026-12-18T20:40:56Z",
+   "qty": 32,
+   "reason": "RSI2 8.2",
+   "stop": 28.3005,
    "target": null
   },
   "POOL": {
-   "checked_to": "2026-12-18T19:30:00Z",
+   "checked_to": "2026-12-18T20:35:00Z",
    "entry": 198.6993,
-   "last": 200.36,
+   "last": 201.595,
    "meta": {},
    "opened": "2026-12-17T20:40:51Z",
    "qty": 5,
@@ -134,26 +237,24 @@
    "stop": 178.74,
    "target": null
   },
-  "SAIC": {
-   "checked_to": "2026-12-18T19:40:00Z",
-   "entry": 146.153,
-   "last": 152.31,
+  "ROIV": {
+   "entry": 41.7709,
+   "last": 41.75,
    "meta": {},
-   "opened": "2026-12-17T20:40:51Z",
-   "qty": 6,
-   "reason": "RSI2 2.0",
-   "stop": 131.472,
+   "opened": "2026-12-18T20:40:56Z",
+   "qty": 24,
+   "reason": "RSI2 3.2",
+   "stop": 37.575,
    "target": null
   },
-  "STGW": {
-   "checked_to": "2026-12-18T19:40:00Z",
-   "entry": 10.3402,
-   "last": 10.56,
+  "STOK": {
+   "entry": 33.5768,
+   "last": 33.56,
    "meta": {},
-   "opened": "2026-12-17T20:40:51Z",
-   "qty": 96,
-   "reason": "RSI2 0.1",
-   "stop": 9.3015,
+   "opened": "2026-12-18T20:40:56Z",
+   "qty": 30,
+   "reason": "RSI2 4.6",
+   "stop": 30.204,
    "target": null
   }
  }
