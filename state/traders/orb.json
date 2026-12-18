@@ -1,5 +1,5 @@
 {
- "cash": 1057.4037,
+ "cash": 4045.5987,
  "closed": [
   {
    "closed": "2026-12-17T18:10:00Z",
@@ -36,6 +36,18 @@
    "reason": "target",
    "ret": 0.04638,
    "sym": "GLXY"
+  },
+  {
+   "closed": "2026-12-18T18:50:00Z",
+   "entry": 10.2151,
+   "entry_reason": "ORB 9.87-10.20",
+   "exit": 10.0275,
+   "opened": "2026-12-18T15:40:54Z",
+   "pnl": -55.9,
+   "qty": 298,
+   "reason": "stop",
+   "ret": -0.01836,
+   "sym": "MAMA"
   }
  ],
  "id": "orb",
@@ -75,6 +87,10 @@
   {
    "msg": "BUY 298 MAMA @ 10.22 (ORB 9.87-10.20)",
    "t": "2026-12-18T15:40:54Z"
+  },
+  {
+   "msg": "SELL 298 MAMA @ 10.03 pnl -55.90 (stop)",
+   "t": "2026-12-18T18:50:00Z"
   }
  ],
  "meta": {
@@ -88,9 +104,9 @@
  },
  "positions": {
   "COCO": {
-   "checked_to": "2026-12-18T18:35:00Z",
+   "checked_to": "2026-12-18T19:35:00Z",
    "entry": 62.9715,
-   "last": 63.16,
+   "last": 63.18,
    "meta": {
     "range_high": 62.57,
     "range_low": 60.19
@@ -101,24 +117,10 @@
    "stop": 61.38,
    "target": 66.06
   },
-  "MAMA": {
-   "checked_to": "2026-12-18T18:35:00Z",
-   "entry": 10.2151,
-   "last": 10.055,
-   "meta": {
-    "range_high": 10.195,
-    "range_low": 9.87
-   },
-   "opened": "2026-12-18T15:40:54Z",
-   "qty": 298,
-   "reason": "ORB 9.87-10.20",
-   "stop": 10.0325,
-   "target": 10.565
-  },
   "SGRY": {
-   "checked_to": "2026-12-18T18:35:00Z",
+   "checked_to": "2026-12-18T19:35:00Z",
    "entry": 27.1936,
-   "last": 26.97,
+   "last": 27.075,
    "meta": {
     "range_high": 27.1,
     "range_low": 26.435
