@@ -1,5 +1,5 @@
 {
- "cash": 4113.2707,
+ "cash": 1057.4037,
  "closed": [
   {
    "closed": "2026-12-17T18:10:00Z",
@@ -12,6 +12,30 @@
    "reason": "target",
    "ret": 0.0385,
    "sym": "SITM"
+  },
+  {
+   "closed": "2026-12-18T14:55:00Z",
+   "entry": 5.7829,
+   "entry_reason": "ORB 5.64-5.76",
+   "exit": 5.6272,
+   "opened": "2026-12-17T15:16:02Z",
+   "pnl": -80.81,
+   "qty": 519,
+   "reason": "stop (gap)",
+   "ret": -0.02692,
+   "sym": "GLWG"
+  },
+  {
+   "closed": "2026-12-18T14:30:00Z",
+   "entry": 10.1251,
+   "entry_reason": "ORB 9.70-10.06",
+   "exit": 10.5947,
+   "opened": "2026-12-17T15:16:02Z",
+   "pnl": 139.0,
+   "qty": 296,
+   "reason": "target",
+   "ret": 0.04638,
+   "sym": "GLXY"
   }
  ],
  "id": "orb",
@@ -31,45 +55,76 @@
   {
    "msg": "SELL 17 SITM @ 177.13 pnl 111.63 (target)",
    "t": "2026-12-17T18:10:00Z"
+  },
+  {
+   "msg": "SELL 519 GLWG @ 5.63 pnl -80.81 (stop (gap))",
+   "t": "2026-12-18T14:55:00Z"
+  },
+  {
+   "msg": "SELL 296 GLXY @ 10.59 pnl 139.00 (target)",
+   "t": "2026-12-18T14:30:00Z"
+  },
+  {
+   "msg": "BUY 48 COCO @ 62.97 (ORB 60.19-62.57)",
+   "t": "2026-12-18T15:40:54Z"
+  },
+  {
+   "msg": "BUY 112 SGRY @ 27.19 (ORB 26.43-27.10)",
+   "t": "2026-12-18T15:40:54Z"
+  },
+  {
+   "msg": "BUY 298 MAMA @ 10.22 (ORB 9.87-10.20)",
+   "t": "2026-12-18T15:40:54Z"
   }
  ],
  "meta": {
-  "day": "2026-12-17",
+  "day": "2026-12-18",
   "traded": [
-   "GLXY",
-   "GLWG",
-   "SITM"
+   "COCO",
+   "SGRY",
+   "MAMA"
   ],
   "trades_today": 3
  },
  "positions": {
-  "GLWG": {
-   "checked_to": "2026-12-17T20:35:00Z",
-   "entry": 5.7829,
-   "last": 5.78,
+  "COCO": {
+   "entry": 62.9715,
+   "last": 62.94,
    "meta": {
-    "range_high": 5.76,
-    "range_low": 5.64
+    "range_high": 62.57,
+    "range_low": 60.19
    },
-   "opened": "2026-12-17T15:16:02Z",
-   "qty": 519,
-   "reason": "ORB 5.64-5.76",
-   "stop": 5.7,
-   "target": 5.94
+   "opened": "2026-12-18T15:40:54Z",
+   "qty": 48,
+   "reason": "ORB 60.19-62.57",
+   "stop": 61.38,
+   "target": 66.06
   },
-  "GLXY": {
-   "checked_to": "2026-12-17T20:35:00Z",
-   "entry": 10.1251,
-   "last": 10.31,
+  "MAMA": {
+   "entry": 10.2151,
+   "last": 10.21,
    "meta": {
-    "range_high": 10.06,
-    "range_low": 9.7
+    "range_high": 10.195,
+    "range_low": 9.87
    },
-   "opened": "2026-12-17T15:16:02Z",
-   "qty": 296,
-   "reason": "ORB 9.70-10.06",
-   "stop": 9.88,
-   "target": 10.6
+   "opened": "2026-12-18T15:40:54Z",
+   "qty": 298,
+   "reason": "ORB 9.87-10.20",
+   "stop": 10.0325,
+   "target": 10.565
+  },
+  "SGRY": {
+   "entry": 27.1936,
+   "last": 27.18,
+   "meta": {
+    "range_high": 27.1,
+    "range_low": 26.435
+   },
+   "opened": "2026-12-18T15:40:54Z",
+   "qty": 112,
+   "reason": "ORB 26.43-27.10",
+   "stop": 26.7675,
+   "target": 28.005
   }
  }
 }

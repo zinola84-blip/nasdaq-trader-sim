@@ -47,8 +47,9 @@
  "meta": {},
  "positions": {
   "BSY": {
+   "checked_to": "2026-12-18T15:35:00Z",
    "entry": 38.2941,
-   "last": 38.275,
+   "last": 38.555,
    "meta": {},
    "opened": "2026-12-17T20:40:51Z",
    "qty": 26,
@@ -57,8 +58,9 @@
    "target": null
   },
   "CME": {
+   "checked_to": "2026-12-18T15:35:00Z",
    "entry": 307.1285,
-   "last": 306.975,
+   "last": 310.53,
    "meta": {},
    "opened": "2026-12-17T20:40:51Z",
    "qty": 3,
@@ -67,8 +69,9 @@
    "target": null
   },
   "CWST": {
+   "checked_to": "2026-12-18T15:30:00Z",
    "entry": 94.3572,
-   "last": 94.31,
+   "last": 96.34,
    "meta": {},
    "opened": "2026-12-17T20:40:51Z",
    "qty": 10,
@@ -77,8 +80,9 @@
    "target": null
   },
   "FOX": {
+   "checked_to": "2026-12-18T15:35:00Z",
    "entry": 60.8954,
-   "last": 60.865,
+   "last": 61.22,
    "meta": {},
    "opened": "2026-12-17T20:40:51Z",
    "qty": 16,
@@ -87,8 +91,9 @@
    "target": null
   },
   "FOXA": {
+   "checked_to": "2026-12-18T15:40:00Z",
    "entry": 68.5593,
-   "last": 68.525,
+   "last": 68.795,
    "meta": {},
    "opened": "2026-12-17T20:40:51Z",
    "qty": 14,
@@ -97,8 +102,9 @@
    "target": null
   },
   "LAMR": {
+   "checked_to": "2026-12-18T15:35:00Z",
    "entry": 148.5342,
-   "last": 148.46,
+   "last": 149.61,
    "meta": {},
    "opened": "2026-12-17T20:40:51Z",
    "qty": 6,
@@ -107,8 +113,9 @@
    "target": null
   },
   "MANH": {
+   "checked_to": "2026-12-18T15:35:00Z",
    "entry": 232.8964,
-   "last": 232.78,
+   "last": 235.84,
    "meta": {},
    "opened": "2026-12-17T20:40:51Z",
    "qty": 4,
@@ -117,8 +124,9 @@
    "target": null
   },
   "POOL": {
+   "checked_to": "2026-12-18T15:25:00Z",
    "entry": 198.6993,
-   "last": 198.6,
+   "last": 202.61,
    "meta": {},
    "opened": "2026-12-17T20:40:51Z",
    "qty": 5,
@@ -127,8 +135,9 @@
    "target": null
   },
   "SAIC": {
+   "checked_to": "2026-12-18T15:35:00Z",
    "entry": 146.153,
-   "last": 146.08,
+   "last": 150.58,
    "meta": {},
    "opened": "2026-12-17T20:40:51Z",
    "qty": 6,
@@ -137,8 +146,9 @@
    "target": null
   },
   "STGW": {
+   "checked_to": "2026-12-18T15:35:00Z",
    "entry": 10.3402,
-   "last": 10.335,
+   "last": 10.525,
    "meta": {},
    "opened": "2026-12-17T20:40:51Z",
    "qty": 96,
