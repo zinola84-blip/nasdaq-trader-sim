@@ -47,9 +47,9 @@
  "meta": {},
  "positions": {
   "BSY": {
-   "checked_to": "2026-12-18T17:55:00Z",
+   "checked_to": "2026-12-18T18:35:00Z",
    "entry": 38.2941,
-   "last": 38.14,
+   "last": 38.23,
    "meta": {},
    "opened": "2026-12-17T20:40:51Z",
    "qty": 26,
@@ -58,9 +58,9 @@
    "target": null
   },
   "CME": {
-   "checked_to": "2026-12-18T17:55:00Z",
+   "checked_to": "2026-12-18T18:35:00Z",
    "entry": 307.1285,
-   "last": 312.9,
+   "last": 312.43,
    "meta": {},
    "opened": "2026-12-17T20:40:51Z",
    "qty": 3,
@@ -69,7 +69,7 @@
    "target": null
   },
   "CWST": {
-   "checked_to": "2026-12-18T17:50:00Z",
+   "checked_to": "2026-12-18T17:55:00Z",
    "entry": 94.3572,
    "last": 95.58,
    "meta": {},
@@ -80,9 +80,9 @@
    "target": null
   },
   "FOX": {
-   "checked_to": "2026-12-18T17:50:00Z",
+   "checked_to": "2026-12-18T18:25:00Z",
    "entry": 60.8954,
-   "last": 61.455,
+   "last": 61.37,
    "meta": {},
    "opened": "2026-12-17T20:40:51Z",
    "qty": 16,
@@ -91,9 +91,9 @@
    "target": null
   },
   "FOXA": {
-   "checked_to": "2026-12-18T17:55:00Z",
+   "checked_to": "2026-12-18T18:35:00Z",
    "entry": 68.5593,
-   "last": 68.72,
+   "last": 68.92,
    "meta": {},
    "opened": "2026-12-17T20:40:51Z",
    "qty": 14,
@@ -102,9 +102,9 @@
    "target": null
   },
   "LAMR": {
-   "checked_to": "2026-12-18T17:50:00Z",
+   "checked_to": "2026-12-18T18:25:00Z",
    "entry": 148.5342,
-   "last": 150.13,
+   "last": 149.71,
    "meta": {},
    "opened": "2026-12-17T20:40:51Z",
    "qty": 6,
@@ -113,9 +113,9 @@
    "target": null
   },
   "MANH": {
-   "checked_to": "2026-12-18T17:50:00Z",
+   "checked_to": "2026-12-18T18:30:00Z",
    "entry": 232.8964,
-   "last": 239.62,
+   "last": 239.87,
    "meta": {},
    "opened": "2026-12-17T20:40:51Z",
    "qty": 4,
@@ -124,9 +124,9 @@
    "target": null
   },
   "POOL": {
-   "checked_to": "2026-12-18T17:50:00Z",
+   "checked_to": "2026-12-18T18:35:00Z",
    "entry": 198.6993,
-   "last": 202.04,
+   "last": 200.68,
    "meta": {},
    "opened": "2026-12-17T20:40:51Z",
    "qty": 5,
@@ -135,9 +135,9 @@
    "target": null
   },
   "SAIC": {
-   "checked_to": "2026-12-18T17:50:00Z",
+   "checked_to": "2026-12-18T18:35:00Z",
    "entry": 146.153,
-   "last": 151.82,
+   "last": 152.25,
    "meta": {},
    "opened": "2026-12-17T20:40:51Z",
    "qty": 6,
@@ -146,7 +146,7 @@
    "target": null
   },
   "STGW": {
-   "checked_to": "2026-12-18T17:50:00Z",
+   "checked_to": "2026-12-18T18:35:00Z",
    "entry": 10.3402,
    "last": 10.425,
    "meta": {},
