@@ -74,14 +74,22 @@
   {
    "msg": "AXGN stop -> 64.50 (Tighten stop to just under the 64.87 breakout pivot)",
    "t": "2026-12-18T18:41:20Z"
+  },
+  {
+   "msg": "NOTE SGRY holds above its 26.61 breakout pivot, so its stop rises from 25.50 to 26.00, just under the pivot. AXGN (66.1) and GDYN (15.46, at its entry) keep their stops. QQQ is up about 1.3% but still below its 200-day average, and no other candidate is breaking out, so no new positions with about 75 minutes to the close.",
+   "t": "2026-12-18T19:42:24Z"
+  },
+  {
+   "msg": "SGRY stop -> 26.00 (Tighten to just under the 26.61 pivot; breakout still holding)",
+   "t": "2026-12-18T19:42:24Z"
   }
  ],
  "meta": {},
  "positions": {
   "AXGN": {
-   "checked_to": "2026-12-18T18:20:00Z",
+   "checked_to": "2026-12-18T19:30:00Z",
    "entry": 65.7328,
-   "last": 66.38,
+   "last": 66.06,
    "meta": {},
    "opened": "2026-12-16T18:41:27Z",
    "qty": 22,
@@ -90,9 +98,9 @@
    "target": 72.0
   },
   "GDYN": {
-   "checked_to": "2026-12-18T18:20:00Z",
+   "checked_to": "2026-12-18T19:40:00Z",
    "entry": 15.4677,
-   "last": 15.35,
+   "last": 15.455,
    "meta": {},
    "opened": "2026-12-18T16:41:47Z",
    "qty": 51,
@@ -101,14 +109,14 @@
    "target": 18.0
   },
   "SGRY": {
-   "checked_to": "2026-12-18T18:35:00Z",
+   "checked_to": "2026-12-18T19:40:00Z",
    "entry": 27.1936,
-   "last": 26.97,
+   "last": 27.075,
    "meta": {},
    "opened": "2026-12-18T15:41:48Z",
    "qty": 36,
    "reason": "VCP breakout above 26.61 pivot with strong 63d RS; half-size because QQQ is below its 200-day",
-   "stop": 25.5,
+   "stop": 26.0,
    "target": 31.0
   }
  }

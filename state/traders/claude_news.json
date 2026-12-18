@@ -74,14 +74,18 @@
   {
    "msg": "ALKS stop -> 67.50 (Lock in more of the gain; position up ~4%)",
    "t": "2026-12-18T18:41:19Z"
+  },
+  {
+   "msg": "NOTE Holding ALKS near 68.7: the Phase 2 alixorexton catalyst (Dec 16) is intact, no new negative news was found, and the 67.50 stop already locks in a gain, so it stays. PSQL (+19%) leads the gainers, but its move is part of a quantum-sector rally on a government cryptography advisory, not a company catalyst, so no buy.",
+   "t": "2026-12-18T19:42:23Z"
   }
  ],
  "meta": {},
  "positions": {
   "ALKS": {
-   "checked_to": "2026-12-18T18:35:00Z",
+   "checked_to": "2026-12-18T19:35:00Z",
    "entry": 66.4432,
-   "last": 69.1,
+   "last": 68.705,
    "meta": {},
    "opened": "2026-12-16T18:41:25Z",
    "qty": 22,
