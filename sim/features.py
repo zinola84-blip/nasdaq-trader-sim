@@ -9,8 +9,9 @@ import os
 
 from .indicators import sma, pct_return
 
-MIN_PRICE = 5.0
-MIN_AVG_VOLUME = 500_000
+MIN_PRICE = 0.50              # penny stocks allowed (owner's choice, 2026-12-18)
+MIN_AVG_VOLUME = 300_000      # shares/day, 20-day average
+MIN_AVG_DOLLAR_VOLUME = 1_000_000  # $/day, 20-day average: keeps simulated fills realistic
 ALWAYS = ["QQQ"]
 
 
@@ -38,7 +39,11 @@ def build_row(bars):
 
 
 def liquid(row):
-    return row and row["close"] >= MIN_PRICE and (row["avgvol20"] or 0) >= MIN_AVG_VOLUME
+    if not row:
+        return False
+    vol = row["avgvol20"] or 0
+    return (row["close"] >= MIN_PRICE and vol >= MIN_AVG_VOLUME
+            and vol * row["close"] >= MIN_AVG_DOLLAR_VOLUME)
 
 
 def build(api, root, today, save=True):

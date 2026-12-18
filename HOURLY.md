@@ -21,13 +21,16 @@ For each id in `claude_news`, `claude_discretionary`:
 2. Decide. Shared rules (also enforced by the code): long only, whole shares, every buy has a
    stop below the price, at most `limits.max_positions` holdings, `limits.max_position_pct` of
    equity per position, `limits.max_risk_pct` risk to the stop, `limits.max_buys_per_run` buys.
-   Avoid buying in the last 20 minutes before `close_et`. Prefer doing nothing to a weak idea.
+   Avoid buying in the last 20 minutes before `close_et`. The owner wants return and accepts risk
+   (2026-12-18): act on good opportunities, penny stocks and big movers included; there is no
+   market-regime gate, so do not shrink positions only because QQQ is below its 200-day average.
    - `claude_news` (news + fundamentals analyst, swing): pick from the candidates, but before
      every buy search the web for that stock's news from the last 48 hours (earnings, guidance,
-     8-K, analyst moves) and buy only on a clear positive catalyst; sell a holding on bad news.
+     8-K, analyst moves) and buy on a clear positive catalyst for the company OR a strong
+     sector/theme move it belongs to (peers rallying on the same story), and check `top_gainers`; sell a holding on bad news.
      Avoid buying the day before earnings.
    - `claude_discretionary` (judgment on the scanners): choose only among symbols in
-     `candidates`, weighing market regime (`market`), setup quality and risk/reward. No web search.
+     `candidates`, weighing setup quality, momentum and risk/reward, including `top_gainers`. No web search.
    Manage holdings: raise stops on winners (`set_stop`), cut losers whose reason is gone.
 3. Write `/tmp/orders_<id>.json` = `{"orders": [...], "note": "2-4 sentences on why"}` (an empty
    list is fine) and run `python -m sim.claude_cli trade <id> /tmp/orders_<id>.json`.

@@ -147,6 +147,35 @@ class StrategyTest(unittest.TestCase):
             self.assertGreater(b.positions["QQQ"]["qty"], 0)
 
 
+class ChaserTest(unittest.TestCase):
+    def test_buys_big_gainer_near_high_and_trails(self):
+        with Root() as root:
+            api = FakeApi(TODAY)
+            ctx = ctx_for(api, root, et(11, 0))
+            prev = ctx["rows"]["BBB"]["close"]
+            px = prev * 1.12
+            ctx["prices"]["BBB"] = px
+            ctx["snaps"]["BBB"] = {"dailyBar": {"h": px * 1.01, "v": 10_000_000}}
+            pf = Portfolio("chaser")
+            strategies.chaser(pf, ctx)
+            self.assertIn("BBB", pf.positions)
+            self.assertAlmostEqual(pf.positions["BBB"]["stop"], round(px * 0.9, 4))
+            ctx["prices"]["BBB"] = px * 1.2
+            strategies.chaser(pf, ctx)
+            self.assertGreater(pf.positions["BBB"]["stop"], px)
+
+    def test_skips_gainer_fading_off_high(self):
+        with Root() as root:
+            api = FakeApi(TODAY)
+            ctx = ctx_for(api, root, et(11, 0))
+            px = ctx["rows"]["BBB"]["close"] * 1.12
+            ctx["prices"]["BBB"] = px
+            ctx["snaps"]["BBB"] = {"dailyBar": {"h": px * 1.2, "v": 10_000_000}}
+            pf = Portfolio("chaser")
+            strategies.chaser(pf, ctx)
+            self.assertNotIn("BBB", pf.positions)
+
+
 class EndToEndTest(unittest.TestCase):
     def test_tick_report_dashboard(self):
         with Root() as root:
@@ -159,10 +188,10 @@ class EndToEndTest(unittest.TestCase):
             with open(os.path.join(root, "reports", TODAY.isoformat() + ".json")) as f:
                 rep = json.load(f)
             self.assertEqual(set(rep), {t["id"] for t in run.load_cfg(root)["traders"]})
-            self.assertEqual(sorted(v["rank"] for v in rep.values()), list(range(1, 8)))
+            self.assertEqual(sorted(v["rank"] for v in rep.values()), list(range(1, 9)))
             with open(os.path.join(root, "state", "dashboard.json")) as f:
                 dash = json.load(f)
-            self.assertEqual(len(dash["traders"]), 7)
+            self.assertEqual(len(dash["traders"]), 8)
 
     def test_claude_trade_limits(self):
         with Root() as root:

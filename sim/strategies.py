@@ -193,7 +193,7 @@ def oversold(pf, ctx):
 
 
 # ======================================================================
-# 4. Relative strength leaders, rebalanced weekly, cash when QQQ < SMA200
+# 4. Relative strength leaders, rebalanced weekly (no market-regime gate since 2026-12-18)
 # ======================================================================
 RS = {"hold": 10, "buffer": 15}
 
@@ -210,15 +210,6 @@ def relstrength(pf, ctx):
     week = "%d-W%02d" % now.isocalendar()[:2]
     if pf.meta.get("week") == week or now < _at(ctx, 10, 0):
         return
-    q, qr = prices.get("QQQ"), ctx["rows"].get("QQQ")
-    if q and qr and qr.get("sma200") and q < qr["sma200"]:
-        for sym in list(pf.positions):
-            if prices.get(sym):
-                pf.sell(sym, prices[sym], ts, "regime: QQQ below SMA200")
-        pf.meta["week"] = week
-        pf.note(ts, "regime off, in cash")
-        return
-
     ranked = []
     for sym, r in ctx["rows"].items():
         px = prices.get(sym)
@@ -243,6 +234,61 @@ def relstrength(pf, ctx):
 
 
 # ======================================================================
+# 6. Momentum chaser (aggressive): buys the day's strongest movers on volume
+# ======================================================================
+CHASE = {"max_open": 5, "cap": 0.20, "min_gain": 0.08, "near_high": 0.97, "rel_vol": 1.0,
+         "stop": 0.90, "trail": 0.90, "max_days": 5, "max_buys_tick": 2}
+
+
+def chaser(pf, ctx):
+    ts, prices, now, snaps = ctx["ts"], ctx["prices"], ctx["now"], ctx.get("snaps", {})
+    pf.check_exits(ctx["bars5"], ts)
+    # trail stops up behind the day's high, time stop
+    for sym in list(pf.positions):
+        p, px = pf.positions[sym], prices.get(sym)
+        if not px:
+            continue
+        hi = max(p.get("meta", {}).get("high", p["entry"]), px)
+        p.setdefault("meta", {})["high"] = hi
+        new_stop = round(hi * CHASE["trail"], 4)
+        if new_stop > (p.get("stop") or 0):
+            p["stop"] = new_stop
+        held = (now.date() - _parse(p["opened"]).date()).days
+        if held >= CHASE["max_days"] and _near_close(ctx, 20):
+            pf.sell(sym, px, ts, "time stop")
+    if not (_at(ctx, 9, 45) <= now < ctx["close_et"] - dt.timedelta(minutes=30)):
+        return
+    if len(pf.positions) >= CHASE["max_open"]:
+        return
+    elapsed = max((now - ctx["open_et"]).total_seconds() / 23400, 0.05)  # share of the session gone
+    cands = []
+    for sym, r in ctx["rows"].items():
+        px = prices.get(sym)
+        if sym in pf.positions or sym == "QQQ" or not px or not r.get("close"):
+            continue
+        gain = px / r["close"] - 1
+        if gain < CHASE["min_gain"]:
+            continue
+        day = (snaps.get(sym) or {}).get("dailyBar") or {}
+        hi, vol = day.get("h"), day.get("v") or 0
+        if hi and px < hi * CHASE["near_high"]:
+            continue                       # already fading off the high
+        # IEX volume is a small slice of the tape: compare pace against the IEX-free baseline loosely
+        if r.get("avgvol20") and vol / (r["avgvol20"] * elapsed) < CHASE["rel_vol"] * 0.03:
+            continue
+        cands.append((gain, sym, px))
+    equity = pf.equity(prices)
+    buys = 0
+    for gain, sym, px in sorted(cands, reverse=True):
+        if len(pf.positions) >= CHASE["max_open"] or buys >= CHASE["max_buys_tick"]:
+            break
+        qty = shares_for_risk(equity, pf.cash, px, None, 0, CHASE["cap"])
+        if pf.buy(sym, px, qty, ts, round(px * CHASE["stop"], 4), None,
+                  "chase +%.1f%% today" % (gain * 100), high=px):
+            buys += 1
+
+
+# ======================================================================
 # 5. Benchmark: buy QQQ once, hold
 # ======================================================================
 def benchmark(pf, ctx):
@@ -252,4 +298,4 @@ def benchmark(pf, ctx):
 
 
 STRATEGIES = {"orb": orb, "momentum": momentum, "oversold": oversold,
-              "relstrength": relstrength, "benchmark": benchmark}
+              "relstrength": relstrength, "benchmark": benchmark, "chaser": chaser}
