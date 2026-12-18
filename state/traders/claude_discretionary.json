@@ -1,5 +1,5 @@
 {
- "cash": 8553.8784,
+ "cash": 7574.9088,
  "closed": [],
  "id": "claude_discretionary",
  "log": [
@@ -42,20 +42,42 @@
   {
    "msg": "NOTE Last 20 minutes before the close, so no new buys. Holding AXGN at 64.4, just under its 64.87 breakout pivot but above the 62.50 stop, which stays and will close the trade if the breakout fails. QQQ is up about 4% today but still below its 200-day average.",
    "t": "2026-12-17T20:41:11Z"
+  },
+  {
+   "msg": "NOTE AXGN reclaimed its 64.87 breakout pivot (66.4), so its stop rises from 62.50 to 63.50. SGRY breaks out above its 26.61 pivot with top-tier relative strength; bought at reduced size with a stop under the 10-day low because QQQ is still below its 200-day average. GDYN is barely over its pivot, so skipped.",
+   "t": "2026-12-18T15:41:48Z"
+  },
+  {
+   "msg": "AXGN stop -> 63.50 (Back above the 64.87 pivot; tighten stop to cut risk)",
+   "t": "2026-12-18T15:41:48Z"
+  },
+  {
+   "msg": "BUY 36 SGRY @ 27.19 (VCP breakout above 26.61 pivot with strong 63d RS; half-size because QQQ is below its 200-day)",
+   "t": "2026-12-18T15:41:48Z"
   }
  ],
  "meta": {},
  "positions": {
   "AXGN": {
-   "checked_to": "2026-12-17T20:40:00Z",
+   "checked_to": "2026-12-18T15:30:00Z",
    "entry": 65.7328,
-   "last": 64.385,
+   "last": 66.45,
    "meta": {},
    "opened": "2026-12-16T18:41:27Z",
    "qty": 22,
    "reason": "VCP breakout above 64.87 pivot with strong 63d RS",
-   "stop": 62.5,
+   "stop": 63.5,
    "target": 72.0
+  },
+  "SGRY": {
+   "entry": 27.1936,
+   "last": 27.18,
+   "meta": {},
+   "opened": "2026-12-18T15:41:48Z",
+   "qty": 36,
+   "reason": "VCP breakout above 26.61 pivot with strong 63d RS; half-size because QQQ is below its 200-day",
+   "stop": 25.5,
+   "target": 31.0
   }
  }
 }
