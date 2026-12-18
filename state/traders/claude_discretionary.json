@@ -82,14 +82,18 @@
   {
    "msg": "SGRY stop -> 26.00 (Tighten to just under the 26.61 pivot; breakout still holding)",
    "t": "2026-12-18T19:42:24Z"
+  },
+  {
+   "msg": "NOTE Last 20 minutes before the Friday close, so no new buys. Holding AXGN (66.4, stop 64.50), SGRY (27.1, above its 26.61 pivot) and GDYN (15.7, above its 15.23 pivot, stop 14.85) into the weekend; all still hold their breakouts, so stops stay where they are.",
+   "t": "2026-12-18T20:41:18Z"
   }
  ],
  "meta": {},
  "positions": {
   "AXGN": {
-   "checked_to": "2026-12-18T19:30:00Z",
+   "checked_to": "2026-12-18T20:35:00Z",
    "entry": 65.7328,
-   "last": 66.06,
+   "last": 66.36,
    "meta": {},
    "opened": "2026-12-16T18:41:27Z",
    "qty": 22,
@@ -98,9 +102,9 @@
    "target": 72.0
   },
   "GDYN": {
-   "checked_to": "2026-12-18T19:40:00Z",
+   "checked_to": "2026-12-18T20:40:00Z",
    "entry": 15.4677,
-   "last": 15.455,
+   "last": 15.7,
    "meta": {},
    "opened": "2026-12-18T16:41:47Z",
    "qty": 51,
@@ -109,9 +113,9 @@
    "target": 18.0
   },
   "SGRY": {
-   "checked_to": "2026-12-18T19:40:00Z",
+   "checked_to": "2026-12-18T20:35:00Z",
    "entry": 27.1936,
-   "last": 27.075,
+   "last": 27.115,
    "meta": {},
    "opened": "2026-12-18T15:41:48Z",
    "qty": 36,
