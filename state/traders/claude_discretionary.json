@@ -66,25 +66,33 @@
   {
    "msg": "NOTE Holding AXGN (66.4, above its 64.87 pivot, stop 63.50), SGRY (27.0, still above its 26.61 pivot, stop 25.50) and GDYN (15.3, just above its 15.23 pivot, stop 14.85). No other momentum candidate is breaking out, and QQQ is still below its 200-day average, so ROIV's oversold reading is not enough for a new long; no new positions.",
    "t": "2026-12-18T17:41:07Z"
+  },
+  {
+   "msg": "NOTE Holding AXGN (66.4, stop raised from 63.50 to 64.50 just under its 64.87 pivot), SGRY (27.0, above its 26.61 pivot, stop 25.50) and GDYN (15.35, above its 15.23 pivot, stop 14.85). No new momentum candidate is breaking out (BMBL, BRZE and PTC sit just under their pivots) and QQQ is still below its 200-day average, so no new positions.",
+   "t": "2026-12-18T18:41:20Z"
+  },
+  {
+   "msg": "AXGN stop -> 64.50 (Tighten stop to just under the 64.87 breakout pivot)",
+   "t": "2026-12-18T18:41:20Z"
   }
  ],
  "meta": {},
  "positions": {
   "AXGN": {
-   "checked_to": "2026-12-18T17:40:00Z",
+   "checked_to": "2026-12-18T18:20:00Z",
    "entry": 65.7328,
-   "last": 66.375,
+   "last": 66.38,
    "meta": {},
    "opened": "2026-12-16T18:41:27Z",
    "qty": 22,
    "reason": "VCP breakout above 64.87 pivot with strong 63d RS",
-   "stop": 63.5,
+   "stop": 64.5,
    "target": 72.0
   },
   "GDYN": {
-   "checked_to": "2026-12-18T17:35:00Z",
+   "checked_to": "2026-12-18T18:20:00Z",
    "entry": 15.4677,
-   "last": 15.34,
+   "last": 15.35,
    "meta": {},
    "opened": "2026-12-18T16:41:47Z",
    "qty": 51,
@@ -93,9 +101,9 @@
    "target": 18.0
   },
   "SGRY": {
-   "checked_to": "2026-12-18T17:40:00Z",
+   "checked_to": "2026-12-18T18:35:00Z",
    "entry": 27.1936,
-   "last": 27.04,
+   "last": 26.97,
    "meta": {},
    "opened": "2026-12-18T15:41:48Z",
    "qty": 36,
