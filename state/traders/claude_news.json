@@ -62,14 +62,18 @@
   {
    "msg": "NOTE Holding ALKS near 68.7: the Phase 2 alixorexton catalyst (Dec 16) is intact and the 67.00 stop already sits above entry, so it stays. LEGN (+13%) and JACK (+15%) lead the gainers, but the only LEGN news found is ASH data from Dec 14, outside the 48-hour window, and no dated JACK catalyst was confirmed, so no buy.",
    "t": "2026-12-18T16:41:46Z"
+  },
+  {
+   "msg": "NOTE Holding ALKS near 68.75: the Phase 2 alixorexton catalyst (Dec 16) is intact and the 67.00 stop already sits above entry, so it stays. PLAY (+15%) leads the gainers, but the search found no dated company catalyst from the last 48 hours, and the other leaders (quantum names) are a sector move, so no buy.",
+   "t": "2026-12-18T17:41:06Z"
   }
  ],
  "meta": {},
  "positions": {
   "ALKS": {
-   "checked_to": "2026-12-18T16:40:00Z",
+   "checked_to": "2026-12-18T17:40:00Z",
    "entry": 66.4432,
-   "last": 68.695,
+   "last": 68.75,
    "meta": {},
    "opened": "2026-12-16T18:41:25Z",
    "qty": 22,
