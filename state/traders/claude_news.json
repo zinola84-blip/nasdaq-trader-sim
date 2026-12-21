@@ -1,5 +1,5 @@
 {
- "cash": 6385.7007,
+ "cash": 4421.4533,
  "closed": [
   {
    "closed": "2026-12-21T18:00:00Z",
@@ -123,14 +123,22 @@
   {
    "msg": "BUY 654 SANA @ 3.02 (FDA cleared the SC451 Phase 1/2 type 1 diabetes trial; stock +33% on heavy volume, trading near the day high)",
    "t": "2026-12-21T18:41:22Z"
+  },
+  {
+   "msg": "NOTE Buying NAVI: a newly reported extra $100M buyback is large relative to the company's value, and the stock is pinned at its high. Risks are weak analyst ratings and high debt, so the stop is 5.95. Holding SANA near 2.99 (stop 2.70) and ALKS near 68.0 (stop 67.50): no new negative news found. ANNX (rebound after a Dec 15 trial miss), VUZI, XRX, JAGX and BYND had no confirmed fresh company catalyst, so no buy.",
+   "t": "2026-12-21T19:41:23Z"
+  },
+  {
+   "msg": "BUY 307 NAVI @ 6.40 (Board added $100M to the buyback (reported Dec 21, on top of ~$64M left at Sep 30), large for a company this size; stock +17% at the day high)",
+   "t": "2026-12-21T19:41:23Z"
   }
  ],
  "meta": {},
  "positions": {
   "ALKS": {
-   "checked_to": "2026-12-21T18:40:00Z",
+   "checked_to": "2026-12-21T19:35:00Z",
    "entry": 66.4432,
-   "last": 68.35,
+   "last": 68.025,
    "meta": {},
    "opened": "2026-12-16T18:41:25Z",
    "qty": 22,
@@ -138,9 +146,20 @@
    "stop": 67.5,
    "target": 76.0
   },
+  "NAVI": {
+   "entry": 6.3982,
+   "last": 6.395,
+   "meta": {},
+   "opened": "2026-12-21T19:41:23Z",
+   "qty": 307,
+   "reason": "Board added $100M to the buyback (reported Dec 21, on top of ~$64M left at Sep 30), large for a company this size; stock +17% at the day high",
+   "stop": 5.95,
+   "target": 7.4
+  },
   "SANA": {
+   "checked_to": "2026-12-21T19:40:00Z",
    "entry": 3.0165,
-   "last": 3.015,
+   "last": 2.985,
    "meta": {},
    "opened": "2026-12-21T18:41:22Z",
    "qty": 654,
