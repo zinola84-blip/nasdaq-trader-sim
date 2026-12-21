@@ -1,5 +1,5 @@
 {
- "cash": 8538.2496,
+ "cash": 6349.7934,
  "closed": [],
  "id": "claude_news",
  "log": [
@@ -82,20 +82,38 @@
   {
    "msg": "NOTE Last 20 minutes before the Friday close, so no new buys. Holding ALKS near 69.1 over the weekend: the Phase 2 alixorexton catalyst (Dec 16) is intact and the 67.50 stop already locks in a gain, so it stays.",
    "t": "2026-12-18T20:41:17Z"
+  },
+  {
+   "msg": "NOTE Buying ASTS on a clear fresh catalyst: today the AT&T, Verizon and T-Mobile carrier joint venture chose AST SpaceMobile as its first satellite partner, and the stock is up about 23% near its high on heavy volume. Stop under the day's low at 31.90. Holding ALKS near 68.7: the Phase 2 alixorexton catalyst is intact, no new negative news, and the 67.50 stop stays above entry.",
+   "t": "2026-12-21T15:42:16Z"
+  },
+  {
+   "msg": "BUY 63 ASTS @ 34.74 (Carrier joint venture of AT&T, Verizon and T-Mobile picked ASTS as its first satellite partner (Dec 21); stock +23% on heavy volume, holding near the high)",
+   "t": "2026-12-21T15:42:16Z"
   }
  ],
  "meta": {},
  "positions": {
   "ALKS": {
-   "checked_to": "2026-12-18T20:40:00Z",
+   "checked_to": "2026-12-21T15:40:00Z",
    "entry": 66.4432,
-   "last": 69.12,
+   "last": 68.715,
    "meta": {},
    "opened": "2026-12-16T18:41:25Z",
    "qty": 22,
    "reason": "Positive Phase 2 alixorexton data (idiopathic hypersomnia); gap held, trading near day high",
    "stop": 67.5,
    "target": 76.0
+  },
+  "ASTS": {
+   "entry": 34.7374,
+   "last": 34.72,
+   "meta": {},
+   "opened": "2026-12-21T15:42:16Z",
+   "qty": 63,
+   "reason": "Carrier joint venture of AT&T, Verizon and T-Mobile picked ASTS as its first satellite partner (Dec 21); stock +23% on heavy volume, holding near the high",
+   "stop": 31.9,
+   "target": 42.0
   }
  }
 }
