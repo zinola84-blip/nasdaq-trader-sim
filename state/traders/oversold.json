@@ -1,5 +1,5 @@
 {
- "cash": 1212.3283,
+ "cash": 371.6388,
  "closed": [
   {
    "closed": "2026-12-18T20:40:56Z",
@@ -72,6 +72,42 @@
    "reason": "close above SMA5",
    "ret": 0.03187,
    "sym": "STGW"
+  },
+  {
+   "closed": "2026-12-21T20:40:50Z",
+   "entry": 60.8954,
+   "entry_reason": "RSI2 1.5",
+   "exit": 64.2379,
+   "opened": "2026-12-17T20:40:51Z",
+   "pnl": 53.48,
+   "qty": 16,
+   "reason": "close above SMA5",
+   "ret": 0.05489,
+   "sym": "FOX"
+  },
+  {
+   "closed": "2026-12-21T20:40:50Z",
+   "entry": 68.5593,
+   "entry_reason": "RSI2 2.0",
+   "exit": 71.954,
+   "opened": "2026-12-17T20:40:51Z",
+   "pnl": 47.53,
+   "qty": 14,
+   "reason": "close above SMA5",
+   "ret": 0.04951,
+   "sym": "FOXA"
+  },
+  {
+   "closed": "2026-12-21T20:40:50Z",
+   "entry": 31.4607,
+   "entry_reason": "RSI2 8.2",
+   "exit": 31.4793,
+   "opened": "2026-12-18T20:40:56Z",
+   "pnl": 0.6,
+   "qty": 32,
+   "reason": "close above SMA5",
+   "ret": 0.00059,
+   "sym": "OPCH"
   }
  ],
  "id": "oversold",
@@ -159,14 +195,42 @@
   {
    "msg": "BUY 40 NVDS @ 25.25 (RSI2 8.2)",
    "t": "2026-12-18T20:40:56Z"
+  },
+  {
+   "msg": "SELL 16 FOX @ 64.24 pnl 53.48 (close above SMA5)",
+   "t": "2026-12-21T20:40:50Z"
+  },
+  {
+   "msg": "SELL 14 FOXA @ 71.95 pnl 47.53 (close above SMA5)",
+   "t": "2026-12-21T20:40:50Z"
+  },
+  {
+   "msg": "SELL 32 OPCH @ 31.48 pnl 0.60 (close above SMA5)",
+   "t": "2026-12-21T20:40:50Z"
+  },
+  {
+   "msg": "BUY 8 CCEP @ 114.44 (RSI2 1.8)",
+   "t": "2026-12-21T20:40:50Z"
+  },
+  {
+   "msg": "BUY 9 HAS @ 104.57 (RSI2 2.6)",
+   "t": "2026-12-21T20:40:50Z"
+  },
+  {
+   "msg": "BUY 14 MBX @ 71.59 (RSI2 4.5)",
+   "t": "2026-12-21T20:40:50Z"
+  },
+  {
+   "msg": "BUY 325 ENTX @ 3.15 (RSI2 4.7)",
+   "t": "2026-12-21T20:40:50Z"
   }
  ],
  "meta": {},
  "positions": {
   "BSY": {
-   "checked_to": "2026-12-21T19:35:00Z",
+   "checked_to": "2026-12-21T20:35:00Z",
    "entry": 38.2941,
-   "last": 37.99,
+   "last": 37.665,
    "meta": {},
    "opened": "2026-12-17T20:40:51Z",
    "qty": 26,
@@ -174,10 +238,20 @@
    "stop": 34.4475,
    "target": null
   },
+  "CCEP": {
+   "entry": 114.4372,
+   "last": 114.38,
+   "meta": {},
+   "opened": "2026-12-21T20:40:50Z",
+   "qty": 8,
+   "reason": "RSI2 1.8",
+   "stop": 102.942,
+   "target": null
+  },
   "DBX": {
-   "checked_to": "2026-12-21T19:35:00Z",
+   "checked_to": "2026-12-21T20:35:00Z",
    "entry": 35.2476,
-   "last": 35.4,
+   "last": 35.54,
    "meta": {},
    "opened": "2026-12-18T20:40:56Z",
    "qty": 28,
@@ -185,32 +259,40 @@
    "stop": 31.707,
    "target": null
   },
-  "FOX": {
-   "checked_to": "2026-12-21T19:30:00Z",
-   "entry": 60.8954,
-   "last": 64.13,
+  "ENTX": {
+   "entry": 3.1516,
+   "last": 3.15,
    "meta": {},
-   "opened": "2026-12-17T20:40:51Z",
-   "qty": 16,
-   "reason": "RSI2 1.5",
-   "stop": 54.7785,
+   "opened": "2026-12-21T20:40:50Z",
+   "qty": 325,
+   "reason": "RSI2 4.7",
+   "stop": 2.835,
    "target": null
   },
-  "FOXA": {
-   "checked_to": "2026-12-21T19:35:00Z",
-   "entry": 68.5593,
-   "last": 71.865,
+  "HAS": {
+   "entry": 104.5723,
+   "last": 104.52,
    "meta": {},
-   "opened": "2026-12-17T20:40:51Z",
+   "opened": "2026-12-21T20:40:50Z",
+   "qty": 9,
+   "reason": "RSI2 2.6",
+   "stop": 94.068,
+   "target": null
+  },
+  "MBX": {
+   "entry": 71.5908,
+   "last": 71.555,
+   "meta": {},
+   "opened": "2026-12-21T20:40:50Z",
    "qty": 14,
-   "reason": "RSI2 2.0",
-   "stop": 61.6725,
+   "reason": "RSI2 4.5",
+   "stop": 64.3995,
    "target": null
   },
   "NVDS": {
-   "checked_to": "2026-12-21T19:20:00Z",
+   "checked_to": "2026-12-21T20:30:00Z",
    "entry": 25.2476,
-   "last": 24.75,
+   "last": 25.03,
    "meta": {},
    "opened": "2026-12-18T20:40:56Z",
    "qty": 40,
@@ -218,21 +300,10 @@
    "stop": 22.7115,
    "target": null
   },
-  "OPCH": {
-   "checked_to": "2026-12-21T19:35:00Z",
-   "entry": 31.4607,
-   "last": 31.475,
-   "meta": {},
-   "opened": "2026-12-18T20:40:56Z",
-   "qty": 32,
-   "reason": "RSI2 8.2",
-   "stop": 28.3005,
-   "target": null
-  },
   "POOL": {
-   "checked_to": "2026-12-21T19:35:00Z",
+   "checked_to": "2026-12-21T20:35:00Z",
    "entry": 198.6993,
-   "last": 199.95,
+   "last": 199.45,
    "meta": {},
    "opened": "2026-12-17T20:40:51Z",
    "qty": 5,
@@ -241,9 +312,9 @@
    "target": null
   },
   "ROIV": {
-   "checked_to": "2026-12-21T19:35:00Z",
+   "checked_to": "2026-12-21T20:35:00Z",
    "entry": 41.7709,
-   "last": 41.96,
+   "last": 42.195,
    "meta": {},
    "opened": "2026-12-18T20:40:56Z",
    "qty": 24,
@@ -252,9 +323,9 @@
    "target": null
   },
   "STOK": {
-   "checked_to": "2026-12-21T19:35:00Z",
+   "checked_to": "2026-12-21T20:35:00Z",
    "entry": 33.5768,
-   "last": 33.905,
+   "last": 33.605,
    "meta": {},
    "opened": "2026-12-18T20:40:56Z",
    "qty": 30,
