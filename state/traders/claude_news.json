@@ -90,14 +90,18 @@
   {
    "msg": "BUY 63 ASTS @ 34.74 (Carrier joint venture of AT&T, Verizon and T-Mobile picked ASTS as its first satellite partner (Dec 21); stock +23% on heavy volume, holding near the high)",
    "t": "2026-12-21T15:42:16Z"
+  },
+  {
+   "msg": "NOTE No trades this hour. ASTS faded from the 35.45 high to about 32.8 but the carrier joint-venture catalyst is intact and the 31.90 stop sits under the day's low, so it stays. ALKS holds near 68.9 with its stop above entry. Searched today's penny gainers (ATPC, NRXP): no dated company catalyst from the last 48 hours, so no buy.",
+   "t": "2026-12-21T16:41:33Z"
   }
  ],
  "meta": {},
  "positions": {
   "ALKS": {
-   "checked_to": "2026-12-21T15:40:00Z",
+   "checked_to": "2026-12-21T16:35:00Z",
    "entry": 66.4432,
-   "last": 68.715,
+   "last": 68.9,
    "meta": {},
    "opened": "2026-12-16T18:41:25Z",
    "qty": 22,
@@ -106,8 +110,9 @@
    "target": 76.0
   },
   "ASTS": {
+   "checked_to": "2026-12-21T16:40:00Z",
    "entry": 34.7374,
-   "last": 34.72,
+   "last": 32.93,
    "meta": {},
    "opened": "2026-12-21T15:42:16Z",
    "qty": 63,

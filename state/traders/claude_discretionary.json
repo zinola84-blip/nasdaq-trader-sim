@@ -1,6 +1,19 @@
 {
- "cash": 3060.3213,
- "closed": [],
+ "cash": 3494.0461,
+ "closed": [
+  {
+   "closed": "2026-12-21T16:41:34Z",
+   "entry": 65.7328,
+   "entry_reason": "VCP breakout above 64.87 pivot with strong 63d RS",
+   "exit": 64.6876,
+   "opened": "2026-12-16T18:41:27Z",
+   "pnl": -22.99,
+   "qty": 22,
+   "reason": "VCP breakout failed: back below the 64.87 pivot and down 1.8% today, sitting on the stop",
+   "ret": -0.0159,
+   "sym": "AXGN"
+  }
+ ],
  "id": "claude_discretionary",
  "log": [
   {
@@ -102,13 +115,30 @@
   {
    "msg": "SGRY stop -> 26.60 (Breakout extending above the new 27.27 pivot; lift stop to the old 26.61 pivot)",
    "t": "2026-12-21T15:42:19Z"
+  },
+  {
+   "msg": "NOTE Cut AXGN after its breakout failed back under the pivot, lifted the GDYN stop to its pivot, and took a small position in ATPC, the strongest top gainer still holding near its high. ASTS and ICLR are held with stops under the day lows.",
+   "t": "2026-12-21T16:41:34Z"
+  },
+  {
+   "msg": "SELL 22 AXGN @ 64.69 pnl -22.99 (VCP breakout failed: back below the 64.87 pivot and down 1.8% today, sitting on the stop)",
+   "t": "2026-12-21T16:41:34Z"
+  },
+  {
+   "msg": "GDYN stop -> 15.20 (Holding above the 15.23 pivot; lift stop to just under the pivot)",
+   "t": "2026-12-21T16:41:34Z"
+  },
+  {
+   "msg": "BUY 536 ATPC @ 1.85 (Top gainer (+42%) trading near the day high on the best volume among the penny movers; stop under the mid-day range)",
+   "t": "2026-12-21T16:41:34Z"
   }
  ],
  "meta": {},
  "positions": {
   "ASTS": {
+   "checked_to": "2026-12-21T16:40:00Z",
    "entry": 34.7174,
-   "last": 34.7,
+   "last": 32.93,
    "meta": {},
    "opened": "2026-12-21T15:42:19Z",
    "qty": 51,
@@ -116,31 +146,31 @@
    "stop": 31.9,
    "target": 42.0
   },
-  "AXGN": {
-   "checked_to": "2026-12-21T15:35:00Z",
-   "entry": 65.7328,
-   "last": 65.66,
+  "ATPC": {
+   "entry": 1.8459,
+   "last": 1.845,
    "meta": {},
-   "opened": "2026-12-16T18:41:27Z",
-   "qty": 22,
-   "reason": "VCP breakout above 64.87 pivot with strong 63d RS",
-   "stop": 64.5,
-   "target": 72.0
+   "opened": "2026-12-21T16:41:34Z",
+   "qty": 536,
+   "reason": "Top gainer (+42%) trading near the day high on the best volume among the penny movers; stop under the mid-day range",
+   "stop": 1.64,
+   "target": 2.3
   },
   "GDYN": {
-   "checked_to": "2026-12-21T15:40:00Z",
+   "checked_to": "2026-12-21T16:30:00Z",
    "entry": 15.4677,
-   "last": 15.69,
+   "last": 15.86,
    "meta": {},
    "opened": "2026-12-18T16:41:47Z",
    "qty": 51,
    "reason": "VCP breakout now holding ~1.5% above its 15.23 pivot with strong 63d RS; half-size because QQQ is below its 200-day",
-   "stop": 14.85,
+   "stop": 15.2,
    "target": 18.0
   },
   "ICLR": {
+   "checked_to": "2026-12-21T16:40:00Z",
    "entry": 217.2386,
-   "last": 217.13,
+   "last": 214.94,
    "meta": {},
    "opened": "2026-12-21T15:42:19Z",
    "qty": 9,
@@ -149,9 +179,9 @@
    "target": 235.0
   },
   "SGRY": {
-   "checked_to": "2026-12-21T15:40:00Z",
+   "checked_to": "2026-12-21T16:35:00Z",
    "entry": 27.1936,
-   "last": 27.36,
+   "last": 27.335,
    "meta": {},
    "opened": "2026-12-18T15:41:48Z",
    "qty": 36,
