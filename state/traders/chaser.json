@@ -1,5 +1,5 @@
 {
- "cash": 6019.7124,
+ "cash": 2056.2,
  "closed": [],
  "id": "chaser",
  "log": [
@@ -10,13 +10,22 @@
   {
    "msg": "BUY 766 NRXP @ 2.61 (chase +20.3% today)",
    "t": "2026-12-21T15:40:55Z"
+  },
+  {
+   "msg": "BUY 1083 ATPC @ 1.83 (chase +51.2% today)",
+   "t": "2026-12-21T16:40:56Z"
+  },
+  {
+   "msg": "BUY 317 NAVI @ 6.25 (chase +14.4% today)",
+   "t": "2026-12-21T16:40:56Z"
   }
  ],
  "meta": {},
  "positions": {
   "ASTS": {
+   "checked_to": "2026-12-21T16:35:00Z",
    "entry": 34.7374,
-   "last": 34.72,
+   "last": 32.87,
    "meta": {
     "high": 34.72
    },
@@ -26,16 +35,41 @@
    "stop": 31.248,
    "target": null
   },
-  "NRXP": {
-   "entry": 2.6113,
-   "last": 2.61,
+  "ATPC": {
+   "entry": 1.8309,
+   "last": 1.83,
    "meta": {
-    "high": 2.61
+    "high": 1.83
+   },
+   "opened": "2026-12-21T16:40:56Z",
+   "qty": 1083,
+   "reason": "chase +51.2% today",
+   "stop": 1.647,
+   "target": null
+  },
+  "NAVI": {
+   "entry": 6.2481,
+   "last": 6.245,
+   "meta": {
+    "high": 6.245
+   },
+   "opened": "2026-12-21T16:40:56Z",
+   "qty": 317,
+   "reason": "chase +14.4% today",
+   "stop": 5.6205,
+   "target": null
+  },
+  "NRXP": {
+   "checked_to": "2026-12-21T16:35:00Z",
+   "entry": 2.6113,
+   "last": 2.64,
+   "meta": {
+    "high": 2.64
    },
    "opened": "2026-12-21T15:40:55Z",
    "qty": 766,
    "reason": "chase +20.3% today",
-   "stop": 2.349,
+   "stop": 2.376,
    "target": null
   }
  }

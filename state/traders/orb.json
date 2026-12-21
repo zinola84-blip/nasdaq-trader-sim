@@ -127,8 +127,9 @@
  },
  "positions": {
   "MSFU": {
+   "checked_to": "2026-12-21T16:35:00Z",
    "entry": 29.0545,
-   "last": 29.04,
+   "last": 29.01,
    "meta": {
     "range_high": 29.01,
     "range_low": 28.46
@@ -140,8 +141,9 @@
    "target": 29.65
   },
   "QTRX": {
+   "checked_to": "2026-12-21T16:30:00Z",
    "entry": 2.9165,
-   "last": 2.915,
+   "last": 2.875,
    "meta": {
     "range_high": 2.9,
     "range_low": 2.79
@@ -153,9 +155,9 @@
    "target": 3.055
   },
   "SGRY": {
-   "checked_to": "2026-12-21T15:35:00Z",
+   "checked_to": "2026-12-21T16:35:00Z",
    "entry": 27.1936,
-   "last": 27.375,
+   "last": 27.335,
    "meta": {
     "range_high": 27.1,
     "range_low": 26.435
