@@ -1,5 +1,5 @@
 {
- "cash": 4372.6573,
+ "cash": 6476.747,
  "closed": [
   {
    "closed": "2026-12-21T16:41:34Z",
@@ -24,6 +24,30 @@
    "reason": "stop",
    "ret": -0.11198,
    "sym": "ATPC"
+  },
+  {
+   "closed": "2026-12-21T18:00:00Z",
+   "entry": 34.7174,
+   "entry_reason": "Top gainer (+23%) on heavy volume, holding near the high of day; stop under the day's low",
+   "exit": 31.8841,
+   "opened": "2026-12-21T15:42:19Z",
+   "pnl": -144.5,
+   "qty": 51,
+   "reason": "stop",
+   "ret": -0.08161,
+   "sym": "ASTS"
+  },
+  {
+   "closed": "2026-12-21T18:41:23Z",
+   "entry": 217.2386,
+   "entry_reason": "VCP breakout above the 216.72 pivot, trading at the day high with solid 63d RS",
+   "exit": 214.6376,
+   "opened": "2026-12-21T15:42:19Z",
+   "pnl": -23.41,
+   "qty": 9,
+   "reason": "Breakout failed: back below the 216.72 pivot and under entry",
+   "ret": -0.01197,
+   "sym": "ICLR"
   }
  ],
  "id": "claude_discretionary",
@@ -151,47 +175,55 @@
   {
    "msg": "NOTE No new buys after the ATPC stop-out: the penny movers are fading from their highs. ASTS (32.7, stop 31.90) and ICLR (215.3, stop 213.90) are slightly under entry but above their stops, so they stay. SGRY is holding above its 27.27 pivot and GDYN above its 15.23 pivot; stops unchanged.",
    "t": "2026-12-21T17:41:07Z"
+  },
+  {
+   "msg": "SELL 51 ASTS @ 31.88 pnl -144.50 (stop)",
+   "t": "2026-12-21T18:00:00Z"
+  },
+  {
+   "msg": "NOTE Cut ICLR after its breakout slipped back under the pivot, and lifted the GDYN stop to about breakeven as it trades at the day high. Took a modest NAVI position, a top gainer pinned near its high, with a tight stop after two top-gainer stop-outs earlier today. SGRY stays above its 26.60 stop.",
+   "t": "2026-12-21T18:41:23Z"
+  },
+  {
+   "msg": "SELL 9 ICLR @ 214.64 pnl -23.41 (Breakout failed: back below the 216.72 pivot and under entry)",
+   "t": "2026-12-21T18:41:23Z"
+  },
+  {
+   "msg": "GDYN stop -> 15.45 (Trading at the day high; lift stop to about breakeven)",
+   "t": "2026-12-21T18:41:23Z"
+  },
+  {
+   "msg": "BUY 229 NAVI @ 6.35 (Top gainer (+16%) trading at the high of day; stop under the mid-day range)",
+   "t": "2026-12-21T18:41:23Z"
   }
  ],
  "meta": {},
  "positions": {
-  "ASTS": {
-   "checked_to": "2026-12-21T17:40:00Z",
-   "entry": 34.7174,
-   "last": 32.615,
-   "meta": {},
-   "opened": "2026-12-21T15:42:19Z",
-   "qty": 51,
-   "reason": "Top gainer (+23%) on heavy volume, holding near the high of day; stop under the day's low",
-   "stop": 31.9,
-   "target": 42.0
-  },
   "GDYN": {
-   "checked_to": "2026-12-21T17:40:00Z",
+   "checked_to": "2026-12-21T18:35:00Z",
    "entry": 15.4677,
-   "last": 15.88,
+   "last": 15.89,
    "meta": {},
    "opened": "2026-12-18T16:41:47Z",
    "qty": 51,
    "reason": "VCP breakout now holding ~1.5% above its 15.23 pivot with strong 63d RS; half-size because QQQ is below its 200-day",
-   "stop": 15.2,
+   "stop": 15.45,
    "target": 18.0
   },
-  "ICLR": {
-   "checked_to": "2026-12-21T17:35:00Z",
-   "entry": 217.2386,
-   "last": 215.28,
+  "NAVI": {
+   "entry": 6.3482,
+   "last": 6.345,
    "meta": {},
-   "opened": "2026-12-21T15:42:19Z",
-   "qty": 9,
-   "reason": "VCP breakout above the 216.72 pivot, trading at the day high with solid 63d RS",
-   "stop": 213.9,
-   "target": 235.0
+   "opened": "2026-12-21T18:41:23Z",
+   "qty": 229,
+   "reason": "Top gainer (+16%) trading at the high of day; stop under the mid-day range",
+   "stop": 5.95,
+   "target": 7.2
   },
   "SGRY": {
-   "checked_to": "2026-12-21T17:35:00Z",
+   "checked_to": "2026-12-21T18:30:00Z",
    "entry": 27.1936,
-   "last": 27.29,
+   "last": 27.19,
    "meta": {},
    "opened": "2026-12-18T15:41:48Z",
    "qty": 36,

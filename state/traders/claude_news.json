@@ -1,6 +1,19 @@
 {
- "cash": 6349.7934,
- "closed": [],
+ "cash": 6385.7007,
+ "closed": [
+  {
+   "closed": "2026-12-21T18:00:00Z",
+   "entry": 34.7374,
+   "entry_reason": "Carrier joint venture of AT&T, Verizon and T-Mobile picked ASTS as its first satellite partner (Dec 21); stock +23% on heavy volume, holding near the high",
+   "exit": 31.8841,
+   "opened": "2026-12-21T15:42:16Z",
+   "pnl": -179.76,
+   "qty": 63,
+   "reason": "stop",
+   "ret": -0.08214,
+   "sym": "ASTS"
+  }
+ ],
  "id": "claude_news",
  "log": [
   {
@@ -98,14 +111,26 @@
   {
    "msg": "NOTE Holding ALKS near 68.7: the Phase 2 alixorexton catalyst is intact and the 67.50 stop locks in a gain. Holding ASTS near 32.7: it gave back part of today's jump but the carrier joint-venture news is intact and the 31.90 stop stays. Searches on today's leaders SANA and XRX found no clearly dated catalyst from the last 48 hours, so no buy.",
    "t": "2026-12-21T17:41:06Z"
+  },
+  {
+   "msg": "SELL 63 ASTS @ 31.88 pnl -179.76 (stop)",
+   "t": "2026-12-21T18:00:00Z"
+  },
+  {
+   "msg": "NOTE Buying SANA on a fresh company catalyst: the FDA cleared its SC451 type 1 diabetes cell-therapy trial and the stock gapped up and is holding near its high. Stop at 2.70, in the middle of today's range. Holding ALKS near 68.35: the Phase 2 catalyst is intact and the 67.50 stop sits above entry. XRX (+33%) had no dated catalyst found, so no buy.",
+   "t": "2026-12-21T18:41:22Z"
+  },
+  {
+   "msg": "BUY 654 SANA @ 3.02 (FDA cleared the SC451 Phase 1/2 type 1 diabetes trial; stock +33% on heavy volume, trading near the day high)",
+   "t": "2026-12-21T18:41:22Z"
   }
  ],
  "meta": {},
  "positions": {
   "ALKS": {
-   "checked_to": "2026-12-21T17:40:00Z",
+   "checked_to": "2026-12-21T18:40:00Z",
    "entry": 66.4432,
-   "last": 68.715,
+   "last": 68.35,
    "meta": {},
    "opened": "2026-12-16T18:41:25Z",
    "qty": 22,
@@ -113,16 +138,15 @@
    "stop": 67.5,
    "target": 76.0
   },
-  "ASTS": {
-   "checked_to": "2026-12-21T17:40:00Z",
-   "entry": 34.7374,
-   "last": 32.615,
+  "SANA": {
+   "entry": 3.0165,
+   "last": 3.015,
    "meta": {},
-   "opened": "2026-12-21T15:42:16Z",
-   "qty": 63,
-   "reason": "Carrier joint venture of AT&T, Verizon and T-Mobile picked ASTS as its first satellite partner (Dec 21); stock +23% on heavy volume, holding near the high",
-   "stop": 31.9,
-   "target": 42.0
+   "opened": "2026-12-21T18:41:22Z",
+   "qty": 654,
+   "reason": "FDA cleared the SC451 Phase 1/2 type 1 diabetes trial; stock +33% on heavy volume, trading near the day high",
+   "stop": 2.7,
+   "target": 3.8
   }
  }
 }
