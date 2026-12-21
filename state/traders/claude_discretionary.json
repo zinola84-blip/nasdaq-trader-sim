@@ -211,24 +211,37 @@
   {
    "msg": "GDYN stop -> 15.55 (Near the day high; lock in a small gain just under today's open)",
    "t": "2026-12-21T19:41:25Z"
+  },
+  {
+   "msg": "NOTE No buys: under 20 minutes to the close. Raised stops on the two winning top gainers, NAVI and AGLT. GDYN is above its entry-level stop, SGRY sits just under its 27.27 pivot but above 26.60, and VUZI is flat, so all three stay unchanged.",
+   "t": "2026-12-21T20:41:11Z"
+  },
+  {
+   "msg": "NAVI stop -> 6.20 (Trading at the day high; cut the open risk before the overnight hold)",
+   "t": "2026-12-21T20:41:11Z"
+  },
+  {
+   "msg": "AGLT stop -> 14.80 (Above entry and extending; tighten the stop)",
+   "t": "2026-12-21T20:41:11Z"
   }
  ],
  "meta": {},
  "positions": {
   "AGLT": {
+   "checked_to": "2026-12-21T20:40:00Z",
    "entry": 15.4227,
-   "last": 15.415,
+   "last": 15.73,
    "meta": {},
    "opened": "2026-12-21T19:41:25Z",
    "qty": 126,
    "reason": "Top gainer (+13%) holding near the day high with solid volume; stop below the day's VWAP",
-   "stop": 14.5,
+   "stop": 14.8,
    "target": 17.5
   },
   "GDYN": {
-   "checked_to": "2026-12-21T19:35:00Z",
+   "checked_to": "2026-12-21T20:35:00Z",
    "entry": 15.4677,
-   "last": 15.94,
+   "last": 15.86,
    "meta": {},
    "opened": "2026-12-18T16:41:47Z",
    "qty": 51,
@@ -237,20 +250,20 @@
    "target": 18.0
   },
   "NAVI": {
-   "checked_to": "2026-12-21T19:35:00Z",
+   "checked_to": "2026-12-21T20:40:00Z",
    "entry": 6.3482,
-   "last": 6.395,
+   "last": 6.535,
    "meta": {},
    "opened": "2026-12-21T18:41:23Z",
    "qty": 229,
    "reason": "Top gainer (+16%) trading at the high of day; stop under the mid-day range",
-   "stop": 5.95,
+   "stop": 6.2,
    "target": 7.2
   },
   "SGRY": {
-   "checked_to": "2026-12-21T19:40:00Z",
+   "checked_to": "2026-12-21T20:40:00Z",
    "entry": 27.1936,
-   "last": 27.16,
+   "last": 27.14,
    "meta": {},
    "opened": "2026-12-18T15:41:48Z",
    "qty": 36,
@@ -259,8 +272,9 @@
    "target": 31.0
   },
   "VUZI": {
+   "checked_to": "2026-12-21T20:40:00Z",
    "entry": 1.3407,
-   "last": 1.34,
+   "last": 1.335,
    "meta": {},
    "opened": "2026-12-21T19:41:25Z",
    "qty": 726,

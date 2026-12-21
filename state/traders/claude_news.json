@@ -1,5 +1,5 @@
 {
- "cash": 4421.4533,
+ "cash": 5905.7119,
  "closed": [
   {
    "closed": "2026-12-21T18:00:00Z",
@@ -12,6 +12,18 @@
    "reason": "stop",
    "ret": -0.08214,
    "sym": "ASTS"
+  },
+  {
+   "closed": "2026-12-21T20:30:00Z",
+   "entry": 66.4432,
+   "entry_reason": "Positive Phase 2 alixorexton data (idiopathic hypersomnia); gap held, trading near day high",
+   "exit": 67.4663,
+   "opened": "2026-12-16T18:41:25Z",
+   "pnl": 22.51,
+   "qty": 22,
+   "reason": "stop",
+   "ret": 0.0154,
+   "sym": "ALKS"
   }
  ],
  "id": "claude_news",
@@ -131,35 +143,37 @@
   {
    "msg": "BUY 307 NAVI @ 6.40 (Board added $100M to the buyback (reported Dec 21, on top of ~$64M left at Sep 30), large for a company this size; stock +17% at the day high)",
    "t": "2026-12-21T19:41:23Z"
+  },
+  {
+   "msg": "SELL 22 ALKS @ 67.47 pnl 22.51 (stop)",
+   "t": "2026-12-21T20:30:00Z"
+  },
+  {
+   "msg": "NOTE No buys: under 20 minutes to the close. ALKS was stopped out at 67.47 with a small gain. NAVI is near its high, so its stop goes up to 6.15. SANA stays with its 2.70 stop: a search found no new negative news, though a share sale after a jump like this is a real overnight risk.",
+   "t": "2026-12-21T20:41:10Z"
+  },
+  {
+   "msg": "NAVI stop -> 6.15 (Trading at the day high; cut the open risk before the overnight hold)",
+   "t": "2026-12-21T20:41:10Z"
   }
  ],
  "meta": {},
  "positions": {
-  "ALKS": {
-   "checked_to": "2026-12-21T19:35:00Z",
-   "entry": 66.4432,
-   "last": 68.025,
-   "meta": {},
-   "opened": "2026-12-16T18:41:25Z",
-   "qty": 22,
-   "reason": "Positive Phase 2 alixorexton data (idiopathic hypersomnia); gap held, trading near day high",
-   "stop": 67.5,
-   "target": 76.0
-  },
   "NAVI": {
+   "checked_to": "2026-12-21T20:40:00Z",
    "entry": 6.3982,
-   "last": 6.395,
+   "last": 6.535,
    "meta": {},
    "opened": "2026-12-21T19:41:23Z",
    "qty": 307,
    "reason": "Board added $100M to the buyback (reported Dec 21, on top of ~$64M left at Sep 30), large for a company this size; stock +17% at the day high",
-   "stop": 5.95,
+   "stop": 6.15,
    "target": 7.4
   },
   "SANA": {
-   "checked_to": "2026-12-21T19:40:00Z",
+   "checked_to": "2026-12-21T20:40:00Z",
    "entry": 3.0165,
-   "last": 2.985,
+   "last": 2.945,
    "meta": {},
    "opened": "2026-12-21T18:41:22Z",
    "qty": 654,
