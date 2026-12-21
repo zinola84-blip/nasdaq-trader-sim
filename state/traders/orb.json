@@ -1,5 +1,5 @@
 {
- "cash": 959.1745,
+ "cash": 6841.4332,
  "closed": [
   {
    "closed": "2026-12-17T18:10:00Z",
@@ -60,6 +60,30 @@
    "reason": "stop (gap)",
    "ret": -0.03624,
    "sym": "COCO"
+  },
+  {
+   "closed": "2026-12-21T17:00:00Z",
+   "entry": 29.0545,
+   "entry_reason": "ORB 28.46-29.01",
+   "exit": 28.6457,
+   "opened": "2026-12-21T15:40:55Z",
+   "pnl": -42.11,
+   "qty": 103,
+   "reason": "stop (gap)",
+   "ret": -0.01407,
+   "sym": "MSFU"
+  },
+  {
+   "closed": "2026-12-21T17:05:00Z",
+   "entry": 2.9165,
+   "entry_reason": "ORB 2.79-2.90",
+   "exit": 2.8436,
+   "opened": "2026-12-21T15:40:55Z",
+   "pnl": -75.16,
+   "qty": 1031,
+   "reason": "stop (gap)",
+   "ret": -0.025,
+   "sym": "QTRX"
   }
  ],
  "id": "orb",
@@ -115,6 +139,14 @@
   {
    "msg": "BUY 103 MSFU @ 29.05 (ORB 28.46-29.01)",
    "t": "2026-12-21T15:40:55Z"
+  },
+  {
+   "msg": "SELL 103 MSFU @ 28.65 pnl -42.11 (stop (gap))",
+   "t": "2026-12-21T17:00:00Z"
+  },
+  {
+   "msg": "SELL 1031 QTRX @ 2.84 pnl -75.16 (stop (gap))",
+   "t": "2026-12-21T17:05:00Z"
   }
  ],
  "meta": {
@@ -126,38 +158,10 @@
   "trades_today": 2
  },
  "positions": {
-  "MSFU": {
-   "checked_to": "2026-12-21T16:35:00Z",
-   "entry": 29.0545,
-   "last": 29.01,
-   "meta": {
-    "range_high": 29.01,
-    "range_low": 28.46
-   },
-   "opened": "2026-12-21T15:40:55Z",
-   "qty": 103,
-   "reason": "ORB 28.46-29.01",
-   "stop": 28.735,
-   "target": 29.65
-  },
-  "QTRX": {
-   "checked_to": "2026-12-21T16:30:00Z",
-   "entry": 2.9165,
-   "last": 2.875,
-   "meta": {
-    "range_high": 2.9,
-    "range_low": 2.79
-   },
-   "opened": "2026-12-21T15:40:55Z",
-   "qty": 1031,
-   "reason": "ORB 2.79-2.90",
-   "stop": 2.845,
-   "target": 3.055
-  },
   "SGRY": {
-   "checked_to": "2026-12-21T16:35:00Z",
+   "checked_to": "2026-12-21T17:35:00Z",
    "entry": 27.1936,
-   "last": 27.335,
+   "last": 27.29,
    "meta": {
     "range_high": 27.1,
     "range_low": 26.435

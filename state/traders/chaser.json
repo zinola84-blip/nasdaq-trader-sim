@@ -1,6 +1,19 @@
 {
- "cash": 2056.2,
- "closed": [],
+ "cash": 1.0717,
+ "closed": [
+  {
+   "closed": "2026-12-21T17:30:00Z",
+   "entry": 1.8309,
+   "entry_reason": "chase +51.2% today",
+   "exit": 1.6462,
+   "opened": "2026-12-21T16:40:56Z",
+   "pnl": -200.03,
+   "qty": 1083,
+   "reason": "stop",
+   "ret": -0.10088,
+   "sym": "ATPC"
+  }
+ ],
  "id": "chaser",
  "log": [
   {
@@ -18,14 +31,26 @@
   {
    "msg": "BUY 317 NAVI @ 6.25 (chase +14.4% today)",
    "t": "2026-12-21T16:40:56Z"
+  },
+  {
+   "msg": "SELL 1083 ATPC @ 1.65 pnl -200.03 (stop)",
+   "t": "2026-12-21T17:30:00Z"
+  },
+  {
+   "msg": "BUY 664 SANA @ 2.89 (chase +27.9% today)",
+   "t": "2026-12-21T17:40:39Z"
+  },
+  {
+   "msg": "BUY 1469 VUZI @ 1.31 (chase +17.6% today)",
+   "t": "2026-12-21T17:40:39Z"
   }
  ],
  "meta": {},
  "positions": {
   "ASTS": {
-   "checked_to": "2026-12-21T16:35:00Z",
+   "checked_to": "2026-12-21T17:35:00Z",
    "entry": 34.7374,
-   "last": 32.87,
+   "last": 32.695,
    "meta": {
     "high": 34.72
    },
@@ -35,34 +60,23 @@
    "stop": 31.248,
    "target": null
   },
-  "ATPC": {
-   "entry": 1.8309,
-   "last": 1.83,
-   "meta": {
-    "high": 1.83
-   },
-   "opened": "2026-12-21T16:40:56Z",
-   "qty": 1083,
-   "reason": "chase +51.2% today",
-   "stop": 1.647,
-   "target": null
-  },
   "NAVI": {
+   "checked_to": "2026-12-21T17:35:00Z",
    "entry": 6.2481,
-   "last": 6.245,
+   "last": 6.275,
    "meta": {
-    "high": 6.245
+    "high": 6.275
    },
    "opened": "2026-12-21T16:40:56Z",
    "qty": 317,
    "reason": "chase +14.4% today",
-   "stop": 5.6205,
+   "stop": 5.6475,
    "target": null
   },
   "NRXP": {
-   "checked_to": "2026-12-21T16:35:00Z",
+   "checked_to": "2026-12-21T17:30:00Z",
    "entry": 2.6113,
-   "last": 2.64,
+   "last": 2.5,
    "meta": {
     "high": 2.64
    },
@@ -70,6 +84,30 @@
    "qty": 766,
    "reason": "chase +20.3% today",
    "stop": 2.376,
+   "target": null
+  },
+  "SANA": {
+   "entry": 2.8914,
+   "last": 2.89,
+   "meta": {
+    "high": 2.89
+   },
+   "opened": "2026-12-21T17:40:39Z",
+   "qty": 664,
+   "reason": "chase +27.9% today",
+   "stop": 2.601,
+   "target": null
+  },
+  "VUZI": {
+   "entry": 1.3057,
+   "last": 1.305,
+   "meta": {
+    "high": 1.305
+   },
+   "opened": "2026-12-21T17:40:39Z",
+   "qty": 1469,
+   "reason": "chase +17.6% today",
+   "stop": 1.1745,
    "target": null
   }
  }
