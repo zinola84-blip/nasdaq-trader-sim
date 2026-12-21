@@ -48,9 +48,9 @@
  "meta": {},
  "positions": {
   "ASTS": {
-   "checked_to": "2026-12-21T18:35:00Z",
+   "checked_to": "2026-12-21T19:35:00Z",
    "entry": 34.7374,
-   "last": 32.89,
+   "last": 32.88,
    "meta": {
     "high": 34.72
    },
@@ -61,22 +61,22 @@
    "target": null
   },
   "NAVI": {
-   "checked_to": "2026-12-21T18:35:00Z",
+   "checked_to": "2026-12-21T19:35:00Z",
    "entry": 6.2481,
-   "last": 6.345,
+   "last": 6.395,
    "meta": {
-    "high": 6.345
+    "high": 6.395
    },
    "opened": "2026-12-21T16:40:56Z",
    "qty": 317,
    "reason": "chase +14.4% today",
-   "stop": 5.7105,
+   "stop": 5.7555,
    "target": null
   },
   "NRXP": {
-   "checked_to": "2026-12-21T18:35:00Z",
+   "checked_to": "2026-12-21T19:15:00Z",
    "entry": 2.6113,
-   "last": 2.57,
+   "last": 2.58,
    "meta": {
     "high": 2.64
    },
@@ -87,9 +87,9 @@
    "target": null
   },
   "SANA": {
-   "checked_to": "2026-12-21T18:35:00Z",
+   "checked_to": "2026-12-21T19:35:00Z",
    "entry": 2.8914,
-   "last": 3.015,
+   "last": 2.985,
    "meta": {
     "high": 3.015
    },
@@ -100,16 +100,16 @@
    "target": null
   },
   "VUZI": {
-   "checked_to": "2026-12-21T18:35:00Z",
+   "checked_to": "2026-12-21T19:35:00Z",
    "entry": 1.3057,
-   "last": 1.295,
+   "last": 1.34,
    "meta": {
-    "high": 1.305
+    "high": 1.34
    },
    "opened": "2026-12-21T17:40:39Z",
    "qty": 1469,
    "reason": "chase +17.6% today",
-   "stop": 1.1745,
+   "stop": 1.206,
    "target": null
   }
  }
