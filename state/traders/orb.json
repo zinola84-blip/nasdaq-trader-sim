@@ -1,5 +1,5 @@
 {
- "cash": 4045.5987,
+ "cash": 959.1745,
  "closed": [
   {
    "closed": "2026-12-17T18:10:00Z",
@@ -48,6 +48,18 @@
    "reason": "stop",
    "ret": -0.01836,
    "sym": "MAMA"
+  },
+  {
+   "closed": "2026-12-21T14:30:00Z",
+   "entry": 62.9715,
+   "entry_reason": "ORB 60.19-62.57",
+   "exit": 60.6896,
+   "opened": "2026-12-18T15:40:54Z",
+   "pnl": -109.53,
+   "qty": 48,
+   "reason": "stop (gap)",
+   "ret": -0.03624,
+   "sym": "COCO"
   }
  ],
  "id": "orb",
@@ -91,36 +103,59 @@
   {
    "msg": "SELL 298 MAMA @ 10.03 pnl -55.90 (stop)",
    "t": "2026-12-18T18:50:00Z"
+  },
+  {
+   "msg": "SELL 48 COCO @ 60.69 pnl -109.53 (stop (gap))",
+   "t": "2026-12-21T14:30:00Z"
+  },
+  {
+   "msg": "BUY 1031 QTRX @ 2.92 (ORB 2.79-2.90)",
+   "t": "2026-12-21T15:40:55Z"
+  },
+  {
+   "msg": "BUY 103 MSFU @ 29.05 (ORB 28.46-29.01)",
+   "t": "2026-12-21T15:40:55Z"
   }
  ],
  "meta": {
-  "day": "2026-12-18",
+  "day": "2026-12-21",
   "traded": [
-   "COCO",
-   "SGRY",
-   "MAMA"
+   "QTRX",
+   "MSFU"
   ],
-  "trades_today": 3
+  "trades_today": 2
  },
  "positions": {
-  "COCO": {
-   "checked_to": "2026-12-18T20:35:00Z",
-   "entry": 62.9715,
-   "last": 63.36,
+  "MSFU": {
+   "entry": 29.0545,
+   "last": 29.04,
    "meta": {
-    "range_high": 62.57,
-    "range_low": 60.19
+    "range_high": 29.01,
+    "range_low": 28.46
    },
-   "opened": "2026-12-18T15:40:54Z",
-   "qty": 48,
-   "reason": "ORB 60.19-62.57",
-   "stop": 61.38,
-   "target": 66.06
+   "opened": "2026-12-21T15:40:55Z",
+   "qty": 103,
+   "reason": "ORB 28.46-29.01",
+   "stop": 28.735,
+   "target": 29.65
+  },
+  "QTRX": {
+   "entry": 2.9165,
+   "last": 2.915,
+   "meta": {
+    "range_high": 2.9,
+    "range_low": 2.79
+   },
+   "opened": "2026-12-21T15:40:55Z",
+   "qty": 1031,
+   "reason": "ORB 2.79-2.90",
+   "stop": 2.845,
+   "target": 3.055
   },
   "SGRY": {
-   "checked_to": "2026-12-18T20:35:00Z",
+   "checked_to": "2026-12-21T15:35:00Z",
    "entry": 27.1936,
-   "last": 27.12,
+   "last": 27.375,
    "meta": {
     "range_high": 27.1,
     "range_low": 26.435

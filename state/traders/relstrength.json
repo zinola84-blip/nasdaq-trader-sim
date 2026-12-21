@@ -1,15 +1,156 @@
 {
- "cash": 10000.0,
+ "cash": 225.7147,
  "closed": [],
  "id": "relstrength",
  "log": [
   {
    "msg": "regime off, in cash",
    "t": "2026-12-16T18:18:51Z"
+  },
+  {
+   "msg": "BUY 62 OPI @ 16.00 (RS score 31.33)",
+   "t": "2026-12-21T15:40:55Z"
+  },
+  {
+   "msg": "BUY 327 ATER @ 3.05 (RS score 3.27)",
+   "t": "2026-12-21T15:40:55Z"
+  },
+  {
+   "msg": "BUY 8 KOD @ 119.43 (RS score 3.14)",
+   "t": "2026-12-21T15:40:55Z"
+  },
+  {
+   "msg": "BUY 4 MRNA @ 239.71 (RS score 2.88)",
+   "t": "2026-12-21T15:40:55Z"
+  },
+  {
+   "msg": "BUY 52 RCEL @ 18.89 (RS score 2.71)",
+   "t": "2026-12-21T15:40:55Z"
+  },
+  {
+   "msg": "BUY 360 ELOG @ 2.78 (RS score 2.61)",
+   "t": "2026-12-21T15:40:55Z"
+  },
+  {
+   "msg": "BUY 10 CDNA @ 92.13 (RS score 2.28)",
+   "t": "2026-12-21T15:40:55Z"
+  },
+  {
+   "msg": "BUY 158 BGIN @ 6.31 (RS score 2.16)",
+   "t": "2026-12-21T15:40:55Z"
+  },
+  {
+   "msg": "BUY 26 NTSK @ 38.03 (RS score 1.98)",
+   "t": "2026-12-21T15:40:55Z"
+  },
+  {
+   "msg": "BUY 48 XERS @ 20.43 (RS score 1.88)",
+   "t": "2026-12-21T15:40:55Z"
   }
  ],
  "meta": {
-  "week": "2026-W51"
+  "week": "2026-W52"
  },
- "positions": {}
+ "positions": {
+  "ATER": {
+   "entry": 3.0515,
+   "last": 3.05,
+   "meta": {},
+   "opened": "2026-12-21T15:40:55Z",
+   "qty": 327,
+   "reason": "RS score 3.27",
+   "stop": null,
+   "target": null
+  },
+  "BGIN": {
+   "entry": 6.3132,
+   "last": 6.31,
+   "meta": {},
+   "opened": "2026-12-21T15:40:55Z",
+   "qty": 158,
+   "reason": "RS score 2.16",
+   "stop": null,
+   "target": null
+  },
+  "CDNA": {
+   "entry": 92.126,
+   "last": 92.08,
+   "meta": {},
+   "opened": "2026-12-21T15:40:55Z",
+   "qty": 10,
+   "reason": "RS score 2.28",
+   "stop": null,
+   "target": null
+  },
+  "ELOG": {
+   "entry": 2.7764,
+   "last": 2.775,
+   "meta": {},
+   "opened": "2026-12-21T15:40:55Z",
+   "qty": 360,
+   "reason": "RS score 2.61",
+   "stop": null,
+   "target": null
+  },
+  "KOD": {
+   "entry": 119.4297,
+   "last": 119.37,
+   "meta": {},
+   "opened": "2026-12-21T15:40:55Z",
+   "qty": 8,
+   "reason": "RS score 3.14",
+   "stop": null,
+   "target": null
+  },
+  "MRNA": {
+   "entry": 239.7098,
+   "last": 239.59,
+   "meta": {},
+   "opened": "2026-12-21T15:40:55Z",
+   "qty": 4,
+   "reason": "RS score 2.88",
+   "stop": null,
+   "target": null
+  },
+  "NTSK": {
+   "entry": 38.034,
+   "last": 38.015,
+   "meta": {},
+   "opened": "2026-12-21T15:40:55Z",
+   "qty": 26,
+   "reason": "RS score 1.98",
+   "stop": null,
+   "target": null
+  },
+  "OPI": {
+   "entry": 15.998,
+   "last": 15.99,
+   "meta": {},
+   "opened": "2026-12-21T15:40:55Z",
+   "qty": 62,
+   "reason": "RS score 31.33",
+   "stop": null,
+   "target": null
+  },
+  "RCEL": {
+   "entry": 18.8944,
+   "last": 18.885,
+   "meta": {},
+   "opened": "2026-12-21T15:40:55Z",
+   "qty": 52,
+   "reason": "RS score 2.71",
+   "stop": null,
+   "target": null
+  },
+  "XERS": {
+   "entry": 20.4302,
+   "last": 20.42,
+   "meta": {},
+   "opened": "2026-12-21T15:40:55Z",
+   "qty": 48,
+   "reason": "RS score 1.88",
+   "stop": null,
+   "target": null
+  }
+ }
 }

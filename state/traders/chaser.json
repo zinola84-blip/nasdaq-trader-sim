@@ -1,0 +1,42 @@
+{
+ "cash": 6019.7124,
+ "closed": [],
+ "id": "chaser",
+ "log": [
+  {
+   "msg": "BUY 57 ASTS @ 34.74 (chase +23.5% today)",
+   "t": "2026-12-21T15:40:55Z"
+  },
+  {
+   "msg": "BUY 766 NRXP @ 2.61 (chase +20.3% today)",
+   "t": "2026-12-21T15:40:55Z"
+  }
+ ],
+ "meta": {},
+ "positions": {
+  "ASTS": {
+   "entry": 34.7374,
+   "last": 34.72,
+   "meta": {
+    "high": 34.72
+   },
+   "opened": "2026-12-21T15:40:55Z",
+   "qty": 57,
+   "reason": "chase +23.5% today",
+   "stop": 31.248,
+   "target": null
+  },
+  "NRXP": {
+   "entry": 2.6113,
+   "last": 2.61,
+   "meta": {
+    "high": 2.61
+   },
+   "opened": "2026-12-21T15:40:55Z",
+   "qty": 766,
+   "reason": "chase +20.3% today",
+   "stop": 2.349,
+   "target": null
+  }
+ }
+}
