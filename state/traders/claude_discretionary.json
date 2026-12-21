@@ -1,5 +1,5 @@
 {
- "cash": 3494.0461,
+ "cash": 4372.6573,
  "closed": [
   {
    "closed": "2026-12-21T16:41:34Z",
@@ -12,6 +12,18 @@
    "reason": "VCP breakout failed: back below the 64.87 pivot and down 1.8% today, sitting on the stop",
    "ret": -0.0159,
    "sym": "AXGN"
+  },
+  {
+   "closed": "2026-12-21T17:30:00Z",
+   "entry": 1.8459,
+   "entry_reason": "Top gainer (+42%) trading near the day high on the best volume among the penny movers; stop under the mid-day range",
+   "exit": 1.6392,
+   "opened": "2026-12-21T16:41:34Z",
+   "pnl": -110.79,
+   "qty": 536,
+   "reason": "stop",
+   "ret": -0.11198,
+   "sym": "ATPC"
   }
  ],
  "id": "claude_discretionary",
@@ -131,14 +143,22 @@
   {
    "msg": "BUY 536 ATPC @ 1.85 (Top gainer (+42%) trading near the day high on the best volume among the penny movers; stop under the mid-day range)",
    "t": "2026-12-21T16:41:34Z"
+  },
+  {
+   "msg": "SELL 536 ATPC @ 1.64 pnl -110.79 (stop)",
+   "t": "2026-12-21T17:30:00Z"
+  },
+  {
+   "msg": "NOTE No new buys after the ATPC stop-out: the penny movers are fading from their highs. ASTS (32.7, stop 31.90) and ICLR (215.3, stop 213.90) are slightly under entry but above their stops, so they stay. SGRY is holding above its 27.27 pivot and GDYN above its 15.23 pivot; stops unchanged.",
+   "t": "2026-12-21T17:41:07Z"
   }
  ],
  "meta": {},
  "positions": {
   "ASTS": {
-   "checked_to": "2026-12-21T16:40:00Z",
+   "checked_to": "2026-12-21T17:40:00Z",
    "entry": 34.7174,
-   "last": 32.93,
+   "last": 32.615,
    "meta": {},
    "opened": "2026-12-21T15:42:19Z",
    "qty": 51,
@@ -146,20 +166,10 @@
    "stop": 31.9,
    "target": 42.0
   },
-  "ATPC": {
-   "entry": 1.8459,
-   "last": 1.845,
-   "meta": {},
-   "opened": "2026-12-21T16:41:34Z",
-   "qty": 536,
-   "reason": "Top gainer (+42%) trading near the day high on the best volume among the penny movers; stop under the mid-day range",
-   "stop": 1.64,
-   "target": 2.3
-  },
   "GDYN": {
-   "checked_to": "2026-12-21T16:30:00Z",
+   "checked_to": "2026-12-21T17:40:00Z",
    "entry": 15.4677,
-   "last": 15.86,
+   "last": 15.88,
    "meta": {},
    "opened": "2026-12-18T16:41:47Z",
    "qty": 51,
@@ -168,9 +178,9 @@
    "target": 18.0
   },
   "ICLR": {
-   "checked_to": "2026-12-21T16:40:00Z",
+   "checked_to": "2026-12-21T17:35:00Z",
    "entry": 217.2386,
-   "last": 214.94,
+   "last": 215.28,
    "meta": {},
    "opened": "2026-12-21T15:42:19Z",
    "qty": 9,
@@ -179,9 +189,9 @@
    "target": 235.0
   },
   "SGRY": {
-   "checked_to": "2026-12-21T16:35:00Z",
+   "checked_to": "2026-12-21T17:35:00Z",
    "entry": 27.1936,
-   "last": 27.335,
+   "last": 27.29,
    "meta": {},
    "opened": "2026-12-18T15:41:48Z",
    "qty": 36,
