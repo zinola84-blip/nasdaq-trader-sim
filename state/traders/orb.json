@@ -1,5 +1,5 @@
 {
- "cash": 6841.4332,
+ "cash": 913.5109,
  "closed": [
   {
    "closed": "2026-12-17T18:10:00Z",
@@ -147,21 +147,42 @@
   {
    "msg": "SELL 1031 QTRX @ 2.84 pnl -75.16 (stop (gap))",
    "t": "2026-12-21T17:05:00Z"
+  },
+  {
+   "msg": "BUY 2634 CDXS @ 1.13 (ORB 1.08-1.12)",
+   "t": "2026-12-22T15:40:38Z"
+  },
+  {
+   "msg": "BUY 73 VSNT @ 40.59 (ORB 40.04-40.78)",
+   "t": "2026-12-22T15:40:38Z"
   }
  ],
  "meta": {
-  "day": "2026-12-21",
+  "day": "2026-12-22",
   "traded": [
-   "QTRX",
-   "MSFU"
+   "CDXS",
+   "VSNT"
   ],
   "trades_today": 2
  },
  "positions": {
+  "CDXS": {
+   "entry": 1.1256,
+   "last": 1.125,
+   "meta": {
+    "range_high": 1.125,
+    "range_low": 1.085
+   },
+   "opened": "2026-12-22T15:40:38Z",
+   "qty": 2634,
+   "reason": "ORB 1.08-1.12",
+   "stop": 1.105,
+   "target": 1.165
+  },
   "SGRY": {
-   "checked_to": "2026-12-21T20:35:00Z",
+   "checked_to": "2026-12-22T15:30:00Z",
    "entry": 27.1936,
-   "last": 27.14,
+   "last": 27.125,
    "meta": {
     "range_high": 27.1,
     "range_low": 26.435
@@ -171,6 +192,19 @@
    "reason": "ORB 26.43-27.10",
    "stop": 26.7675,
    "target": 28.005
+  },
+  "VSNT": {
+   "entry": 40.5903,
+   "last": 40.57,
+   "meta": {
+    "range_high": 40.78,
+    "range_low": 40.04
+   },
+   "opened": "2026-12-22T15:40:38Z",
+   "qty": 73,
+   "reason": "ORB 40.04-40.78",
+   "stop": 40.41,
+   "target": 40.89
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "cash": 1.0717,
+ "cash": 0.0853,
  "closed": [
   {
    "closed": "2026-12-21T17:30:00Z",
@@ -12,6 +12,18 @@
    "reason": "stop",
    "ret": -0.10088,
    "sym": "ATPC"
+  },
+  {
+   "closed": "2026-12-22T14:30:00Z",
+   "entry": 34.7374,
+   "entry_reason": "chase +23.5% today",
+   "exit": 31.2324,
+   "opened": "2026-12-21T15:40:55Z",
+   "pnl": -199.79,
+   "qty": 57,
+   "reason": "stop",
+   "ret": -0.1009,
+   "sym": "ASTS"
   }
  ],
  "id": "chaser",
@@ -43,27 +55,34 @@
   {
    "msg": "BUY 1469 VUZI @ 1.31 (chase +17.6% today)",
    "t": "2026-12-21T17:40:39Z"
+  },
+  {
+   "msg": "SELL 57 ASTS @ 31.23 pnl -199.79 (stop)",
+   "t": "2026-12-22T14:30:00Z"
+  },
+  {
+   "msg": "BUY 1179 AREC @ 1.51 (chase +16.2% today)",
+   "t": "2026-12-22T15:40:38Z"
   }
  ],
  "meta": {},
  "positions": {
-  "ASTS": {
-   "checked_to": "2026-12-21T20:35:00Z",
-   "entry": 34.7374,
-   "last": 32.455,
+  "AREC": {
+   "entry": 1.5108,
+   "last": 1.51,
    "meta": {
-    "high": 34.72
+    "high": 1.51
    },
-   "opened": "2026-12-21T15:40:55Z",
-   "qty": 57,
-   "reason": "chase +23.5% today",
-   "stop": 31.248,
+   "opened": "2026-12-22T15:40:38Z",
+   "qty": 1179,
+   "reason": "chase +16.2% today",
+   "stop": 1.359,
    "target": null
   },
   "NAVI": {
-   "checked_to": "2026-12-21T20:35:00Z",
+   "checked_to": "2026-12-22T15:40:00Z",
    "entry": 6.2481,
-   "last": 6.535,
+   "last": 6.37,
    "meta": {
     "high": 6.535
    },
@@ -74,9 +93,9 @@
    "target": null
   },
   "NRXP": {
-   "checked_to": "2026-12-21T20:35:00Z",
+   "checked_to": "2026-12-22T15:35:00Z",
    "entry": 2.6113,
-   "last": 2.645,
+   "last": 2.505,
    "meta": {
     "high": 2.645
    },
@@ -87,9 +106,9 @@
    "target": null
   },
   "SANA": {
-   "checked_to": "2026-12-21T20:35:00Z",
+   "checked_to": "2026-12-22T15:40:00Z",
    "entry": 2.8914,
-   "last": 2.945,
+   "last": 2.78,
    "meta": {
     "high": 3.015
    },
@@ -100,16 +119,16 @@
    "target": null
   },
   "VUZI": {
-   "checked_to": "2026-12-21T20:35:00Z",
+   "checked_to": "2026-12-22T15:25:00Z",
    "entry": 1.3057,
-   "last": 1.335,
+   "last": 1.35,
    "meta": {
-    "high": 1.34
+    "high": 1.35
    },
    "opened": "2026-12-21T17:40:39Z",
    "qty": 1469,
    "reason": "chase +17.6% today",
-   "stop": 1.206,
+   "stop": 1.215,
    "target": null
   }
  }
