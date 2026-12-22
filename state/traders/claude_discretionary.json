@@ -1,5 +1,5 @@
 {
- "cash": 2837.2286,
+ "cash": 4833.3332,
  "closed": [
   {
    "closed": "2026-12-21T16:41:34Z",
@@ -75,6 +75,20 @@
    "reason": "Bought for strength at the high of day; it is now down 3.6% at its day low, below the day's average price and below entry",
    "ret": -0.02147,
    "sym": "NAVI",
+   "trigger": null
+  },
+  {
+   "closed": "2026-12-22T19:45:00Z",
+   "entry": 15.4227,
+   "entry_reason": "Top gainer (+13%) holding near the day high with solid volume; stop below the day's VWAP",
+   "exit": 15.8421,
+   "info": null,
+   "opened": "2026-12-21T19:41:25Z",
+   "pnl": 52.84,
+   "qty": 126,
+   "reason": "stop",
+   "ret": 0.02719,
+   "sym": "AGLT",
    "trigger": null
   }
  ],
@@ -307,25 +321,30 @@
   {
    "msg": "VUZI stop -> 1.26 (Holding yesterday's gain; stop goes just under today's 1.27 low)",
    "t": "2026-12-22T19:41:33Z"
+  },
+  {
+   "msg": "SELL 126 AGLT @ 15.84 pnl 52.84 (stop)",
+   "t": "2026-12-22T19:45:00Z"
+  },
+  {
+   "msg": "NOTE No buys: under 20 minutes to the close. AUTL and VUZI are holding close to their day highs, so both stops go up under their midday bases. NB, GDYN and SGRY stay with their existing stops; GDYN is less than 1% above its 15.55 stop, which locks in roughly the entry price.",
+   "t": "2026-12-22T20:41:12Z"
+  },
+  {
+   "msg": "AUTL stop -> 0.98 (Has held above 1.00 since late morning; stop goes just under that base)",
+   "t": "2026-12-22T20:41:12Z"
+  },
+  {
+   "msg": "VUZI stop -> 1.29 (Holding near the day high; stop goes under the midday 1.305 low)",
+   "t": "2026-12-22T20:41:12Z"
   }
  ],
  "meta": {},
  "positions": {
-  "AGLT": {
-   "checked_to": "2026-12-22T19:40:00Z",
-   "entry": 15.4227,
-   "last": 16.085,
-   "meta": {},
-   "opened": "2026-12-21T19:41:25Z",
-   "qty": 126,
-   "reason": "Top gainer (+13%) holding near the day high with solid volume; stop below the day's VWAP",
-   "stop": 15.85,
-   "target": 17.5
-  },
   "AUTL": {
-   "checked_to": "2026-12-22T19:35:00Z",
+   "checked_to": "2026-12-22T20:40:00Z",
    "entry": 1.0155,
-   "last": 1.025,
+   "last": 1.04,
    "meta": {
     "info": [
      [
@@ -378,13 +397,13 @@
    "opened": "2026-12-22T16:53:22Z",
    "qty": 907,
    "reason": "Top gainer (+9%) making higher lows all morning and trading within 1% of the day high, above the day's average price; most other gainers have faded",
-   "stop": 0.93,
+   "stop": 0.98,
    "target": 1.2
   },
   "GDYN": {
-   "checked_to": "2026-12-22T19:35:00Z",
+   "checked_to": "2026-12-22T20:40:00Z",
    "entry": 15.4677,
-   "last": 15.7,
+   "last": 15.68,
    "meta": {},
    "opened": "2026-12-18T16:41:47Z",
    "qty": 51,
@@ -393,9 +412,9 @@
    "target": 18.0
   },
   "NB": {
-   "checked_to": "2026-12-22T19:25:00Z",
+   "checked_to": "2026-12-22T20:40:00Z",
    "entry": 2.4912,
-   "last": 2.565,
+   "last": 2.53,
    "meta": {},
    "opened": "2026-12-22T15:42:07Z",
    "qty": 469,
@@ -404,9 +423,9 @@
    "target": 3.1
   },
   "SGRY": {
-   "checked_to": "2026-12-22T19:35:00Z",
+   "checked_to": "2026-12-22T20:35:00Z",
    "entry": 27.1936,
-   "last": 27.14,
+   "last": 27.115,
    "meta": {},
    "opened": "2026-12-18T15:41:48Z",
    "qty": 36,
@@ -415,14 +434,14 @@
    "target": 31.0
   },
   "VUZI": {
-   "checked_to": "2026-12-22T19:40:00Z",
+   "checked_to": "2026-12-22T20:40:00Z",
    "entry": 1.3407,
-   "last": 1.35,
+   "last": 1.355,
    "meta": {},
    "opened": "2026-12-21T19:41:25Z",
    "qty": 726,
    "reason": "Top gainer (+21%) trading at the day high; small size because it is a penny stock, stop below the day's VWAP",
-   "stop": 1.26,
+   "stop": 1.29,
    "target": 1.65
   }
  }
