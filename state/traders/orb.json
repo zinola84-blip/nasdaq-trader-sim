@@ -201,9 +201,9 @@
  },
  "positions": {
   "CDXS": {
-   "checked_to": "2026-12-22T18:05:00Z",
+   "checked_to": "2026-12-22T18:25:00Z",
    "entry": 1.1256,
-   "last": 1.125,
+   "last": 1.135,
    "meta": {
     "range_high": 1.125,
     "range_low": 1.085
