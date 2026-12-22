@@ -1,5 +1,5 @@
 {
- "cash": 371.6388,
+ "cash": 363.342,
  "closed": [
   {
    "closed": "2026-12-18T20:40:56Z",
@@ -108,6 +108,20 @@
    "reason": "close above SMA5",
    "ret": 0.00059,
    "sym": "OPCH"
+  },
+  {
+   "closed": "2026-12-22T20:30:20Z",
+   "entry": 41.7709,
+   "entry_reason": "RSI2 3.2",
+   "exit": 42.2089,
+   "info": null,
+   "opened": "2026-12-18T20:40:56Z",
+   "pnl": 10.51,
+   "qty": 24,
+   "reason": "close above SMA5",
+   "ret": 0.01049,
+   "sym": "ROIV",
+   "trigger": null
   }
  ],
  "id": "oversold",
@@ -223,14 +237,68 @@
   {
    "msg": "BUY 325 ENTX @ 3.15 (RSI2 4.7)",
    "t": "2026-12-21T20:40:50Z"
+  },
+  {
+   "msg": "SELL 24 ROIV @ 42.21 pnl 10.51 (close above SMA5)",
+   "t": "2026-12-22T20:30:20Z"
+  },
+  {
+   "msg": "BUY 16 BMRN @ 63.83 (RSI2 2.9)",
+   "t": "2026-12-22T20:30:20Z"
   }
  ],
  "meta": {},
  "positions": {
+  "BMRN": {
+   "entry": 63.8319,
+   "last": 63.8,
+   "meta": {
+    "info": [
+     [
+      "RSI(2)",
+      "2.9 (\u05e1\u05e3: \u05de\u05ea\u05d7\u05ea \u05dc-10)"
+     ],
+     [
+      "\u05de\u05e2\u05dc SMA200",
+      "+8.0% (SMA200 $59.07)"
+     ],
+     [
+      "\u05d9\u05e8\u05d9\u05d3\u05d4 \u05d1-3 \u05d9\u05de\u05d9\u05dd",
+      "-2.4%"
+     ],
+     [
+      "SMA5 \u05e2\u05db\u05e9\u05d9\u05d5",
+      "$64.89 \u00b7 \u05d9\u05d5\u05e6\u05d0\u05d9\u05dd \u05db\u05e9\u05e1\u05d5\u05d2\u05e8\u05d9\u05dd \u05de\u05e2\u05dc\u05d9\u05d5"
+     ],
+     [
+      "\u05db\u05dc\u05dc \u05d9\u05e6\u05d9\u05d0\u05d4",
+      "\u05de\u05e2\u05dc SMA5, \u05d0\u05d5 \u05d0\u05d7\u05e8\u05d9 14 \u05d9\u05d5\u05dd, \u05d0\u05d5 \u05e1\u05d8\u05d5\u05e4 10%"
+     ],
+     [
+      "\u05e1\u05d8\u05d5\u05e4",
+      "$57.42 (-10.0%)"
+     ],
+     [
+      "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
+      "16 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 9.9% \u05de\u05d4\u05ea\u05d9\u05e7"
+     ],
+     [
+      "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
+      "$102 (1.0% \u05de\u05d4\u05ea\u05d9\u05e7)"
+     ]
+    ],
+    "trigger": "\u05d9\u05e8\u05d9\u05d3\u05d4 \u05d7\u05d3\u05d4 (RSI2 2.9) \u05d1\u05ea\u05d5\u05da \u05de\u05d2\u05de\u05d4 \u05e2\u05d5\u05dc\u05d4"
+   },
+   "opened": "2026-12-22T20:30:20Z",
+   "qty": 16,
+   "reason": "RSI2 2.9",
+   "stop": 57.42,
+   "target": null
+  },
   "BSY": {
-   "checked_to": "2026-12-22T20:10:00Z",
+   "checked_to": "2026-12-22T20:25:00Z",
    "entry": 38.2941,
-   "last": 38.12,
+   "last": 38.18,
    "meta": {},
    "opened": "2026-12-17T20:40:51Z",
    "qty": 26,
@@ -239,9 +307,9 @@
    "target": null
   },
   "CCEP": {
-   "checked_to": "2026-12-22T20:10:00Z",
+   "checked_to": "2026-12-22T20:25:00Z",
    "entry": 114.4372,
-   "last": 114.93,
+   "last": 114.88,
    "meta": {},
    "opened": "2026-12-21T20:40:50Z",
    "qty": 8,
@@ -250,9 +318,9 @@
    "target": null
   },
   "DBX": {
-   "checked_to": "2026-12-22T20:10:00Z",
+   "checked_to": "2026-12-22T20:25:00Z",
    "entry": 35.2476,
-   "last": 35.475,
+   "last": 35.485,
    "meta": {},
    "opened": "2026-12-18T20:40:56Z",
    "qty": 28,
@@ -261,7 +329,7 @@
    "target": null
   },
   "ENTX": {
-   "checked_to": "2026-12-22T20:05:00Z",
+   "checked_to": "2026-12-22T20:25:00Z",
    "entry": 3.1516,
    "last": 3.21,
    "meta": {},
@@ -272,9 +340,9 @@
    "target": null
   },
   "HAS": {
-   "checked_to": "2026-12-22T20:05:00Z",
+   "checked_to": "2026-12-22T20:25:00Z",
    "entry": 104.5723,
-   "last": 106.62,
+   "last": 107.12,
    "meta": {},
    "opened": "2026-12-21T20:40:50Z",
    "qty": 9,
@@ -283,9 +351,9 @@
    "target": null
   },
   "MBX": {
-   "checked_to": "2026-12-22T20:10:00Z",
+   "checked_to": "2026-12-22T20:20:00Z",
    "entry": 71.5908,
-   "last": 71.45,
+   "last": 71.21,
    "meta": {},
    "opened": "2026-12-21T20:40:50Z",
    "qty": 14,
@@ -294,9 +362,9 @@
    "target": null
   },
   "NVDS": {
-   "checked_to": "2026-12-22T19:10:00Z",
+   "checked_to": "2026-12-22T20:25:00Z",
    "entry": 25.2476,
-   "last": 26.42,
+   "last": 26.56,
    "meta": {},
    "opened": "2026-12-18T20:40:56Z",
    "qty": 40,
@@ -315,21 +383,10 @@
    "stop": 178.74,
    "target": null
   },
-  "ROIV": {
-   "checked_to": "2026-12-22T20:10:00Z",
-   "entry": 41.7709,
-   "last": 42.13,
-   "meta": {},
-   "opened": "2026-12-18T20:40:56Z",
-   "qty": 24,
-   "reason": "RSI2 3.2",
-   "stop": 37.575,
-   "target": null
-  },
   "STOK": {
-   "checked_to": "2026-12-22T20:10:00Z",
+   "checked_to": "2026-12-22T20:25:00Z",
    "entry": 33.5768,
-   "last": 33.34,
+   "last": 33.29,
    "meta": {},
    "opened": "2026-12-18T20:40:56Z",
    "qty": 30,

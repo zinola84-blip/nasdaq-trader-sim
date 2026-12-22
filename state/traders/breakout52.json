@@ -3,6 +3,10 @@
  "closed": [],
  "id": "breakout52",
  "log": [],
- "meta": {},
+ "meta": {
+  "marked": "2026-12-22",
+  "pending": [],
+  "pending_day": "2026-12-22"
+ },
  "positions": {}
 }
