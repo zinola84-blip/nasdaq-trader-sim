@@ -7,7 +7,9 @@ meta = {
  "equity": ("שווי התיק לפי יום", "שווי סגירה יומי של כל סוחר, ושווי עדכני ליום המסחר הפתוח."),
  "positions": ("פוזיציות פתוחות", "הפוזיציות הפתוחות של כל הסוחרים לפי המחיר האחרון שנרשם."),
  "trades": ("עסקאות שנסגרו", "200 העסקאות האחרונות שנסגרו, מכל הסוחרים."),
+ "roster": ("מפוטרים ומועמדים", "סוחרים שפוטרו עם התוצאה הסופית שלהם, ומאגר המועמדים לגיוס."),
 }
+os.makedirs(out, exist_ok=True)
 for k, (title, desc) in meta.items():
     json.dump({"title": title, "description": desc,
                "source": {"kind": "file", "url": urls[k], "name": k + ".json", "format": "json"},

@@ -7,6 +7,7 @@ Reads state/ and reports/ only; prices default to each position's last mark.
 """
 import json
 import os
+import re
 import sys
 
 from . import metrics, run
@@ -65,13 +66,29 @@ def _fallback_info(p):
     return lines
 
 
+_LEGACY = ((r"^RS score ([\d.]+)$", "ציון חוזק יחסי {0} (מקום בטופ 10 השבועי)"),
+           (r"^RSI2 ([\d.]+)$", "ירידה חדה (RSI2 {0}) בתוך מגמה עולה"),
+           (r"^VCP breakout over ([\d.]+)$", "פריצה מעל בסיס צר של 10 ימים ({0}$) במגמה עולה"),
+           (r"^chase \+([\d.]+)% today$", "עלתה {0}%+ היום ונסחרת ליד השיא היומי"),
+           (r"^ORB ([\d.]+)-([\d.]+)$", "פריצה מעל טווח הפתיחה {0}–{1}$"),
+           (r"^benchmark$", "מדד ייחוס: קנייה חד-פעמית של QQQ והחזקה"))
+
+
+def _legacy_trigger(reason):
+    for pat, he in _LEGACY:
+        m = re.match(pat, reason or "")
+        if m:
+            return he.format(*m.groups())
+    return reason
+
+
 def _info_cols(src, fallback):
     m = src.get("meta") or {}
     trig = src.get("trigger") or m.get("trigger")
     info = src.get("info") or m.get("info")
     if not info:
         info = fallback
-    return {"trigger": trig or src.get("reason") or src.get("entry_reason") or "",
+    return {"trigger": trig or _legacy_trigger(src.get("reason") if "exit" not in src else src.get("entry_reason")) or "",
             "info": json.dumps(info, ensure_ascii=False)}
 
 
