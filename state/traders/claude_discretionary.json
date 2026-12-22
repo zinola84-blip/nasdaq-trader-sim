@@ -295,14 +295,26 @@
   {
    "msg": "SELL 229 NAVI @ 6.21 pnl -31.21 (Bought for strength at the high of day; it is now down 3.6% at its day low, below the day's average price and below entry)",
    "t": "2026-12-22T18:41:39Z"
+  },
+  {
+   "msg": "NOTE No buys. NB recovered to near its day high and VUZI is holding yesterday's jump, so both stops go up. AGLT is slightly down today but above its 15.85 stop, which locks in a gain. APPN is still under its 58.00 pivot on light volume and stays on watch. Most of the strong gainers are already past the 15% limit, and AMTX trades too little volume to trust the move.",
+   "t": "2026-12-22T19:41:33Z"
+  },
+  {
+   "msg": "NB stop -> 2.36 (Back near the day high after basing at 2.37-2.40; stop goes just under that base)",
+   "t": "2026-12-22T19:41:33Z"
+  },
+  {
+   "msg": "VUZI stop -> 1.26 (Holding yesterday's gain; stop goes just under today's 1.27 low)",
+   "t": "2026-12-22T19:41:33Z"
   }
  ],
  "meta": {},
  "positions": {
   "AGLT": {
-   "checked_to": "2026-12-22T18:35:00Z",
+   "checked_to": "2026-12-22T19:40:00Z",
    "entry": 15.4227,
-   "last": 16.1,
+   "last": 16.085,
    "meta": {},
    "opened": "2026-12-21T19:41:25Z",
    "qty": 126,
@@ -311,9 +323,9 @@
    "target": 17.5
   },
   "AUTL": {
-   "checked_to": "2026-12-22T18:40:00Z",
+   "checked_to": "2026-12-22T19:35:00Z",
    "entry": 1.0155,
-   "last": 1.04,
+   "last": 1.025,
    "meta": {
     "info": [
      [
@@ -370,9 +382,9 @@
    "target": 1.2
   },
   "GDYN": {
-   "checked_to": "2026-12-22T18:30:00Z",
+   "checked_to": "2026-12-22T19:35:00Z",
    "entry": 15.4677,
-   "last": 15.76,
+   "last": 15.7,
    "meta": {},
    "opened": "2026-12-18T16:41:47Z",
    "qty": 51,
@@ -381,20 +393,20 @@
    "target": 18.0
   },
   "NB": {
-   "checked_to": "2026-12-22T18:40:00Z",
+   "checked_to": "2026-12-22T19:25:00Z",
    "entry": 2.4912,
-   "last": 2.44,
+   "last": 2.565,
    "meta": {},
    "opened": "2026-12-22T15:42:07Z",
    "qty": 469,
    "reason": "Top gainer (+15%) with strong volume, above the day's VWAP; several mining names lead the gainers list together",
-   "stop": 2.27,
+   "stop": 2.36,
    "target": 3.1
   },
   "SGRY": {
-   "checked_to": "2026-12-22T18:35:00Z",
+   "checked_to": "2026-12-22T19:35:00Z",
    "entry": 27.1936,
-   "last": 27.12,
+   "last": 27.14,
    "meta": {},
    "opened": "2026-12-18T15:41:48Z",
    "qty": 36,
@@ -403,14 +415,14 @@
    "target": 31.0
   },
   "VUZI": {
-   "checked_to": "2026-12-22T18:35:00Z",
+   "checked_to": "2026-12-22T19:40:00Z",
    "entry": 1.3407,
-   "last": 1.355,
+   "last": 1.35,
    "meta": {},
    "opened": "2026-12-21T19:41:25Z",
    "qty": 726,
    "reason": "Top gainer (+21%) trading at the day high; small size because it is a penny stock, stop below the day's VWAP",
-   "stop": 1.22,
+   "stop": 1.26,
    "target": 1.65
   }
  }
