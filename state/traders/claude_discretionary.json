@@ -1,5 +1,5 @@
 {
- "cash": 1414.7035,
+ "cash": 2837.2286,
  "closed": [
   {
    "closed": "2026-12-21T16:41:34Z",
@@ -61,6 +61,20 @@
    "reason": "Bought for holding above the day's average price; it has been below it for about two hours and the push has faded",
    "ret": -0.03841,
    "sym": "METC",
+   "trigger": null
+  },
+  {
+   "closed": "2026-12-22T18:41:39Z",
+   "entry": 6.3482,
+   "entry_reason": "Top gainer (+16%) trading at the high of day; stop under the mid-day range",
+   "exit": 6.2119,
+   "info": null,
+   "opened": "2026-12-21T18:41:23Z",
+   "pnl": -31.21,
+   "qty": 229,
+   "reason": "Bought for strength at the high of day; it is now down 3.6% at its day low, below the day's average price and below entry",
+   "ret": -0.02147,
+   "sym": "NAVI",
    "trigger": null
   }
  ],
@@ -273,14 +287,22 @@
   {
    "msg": "AGLT stop -> 15.85 (New day high; stop moves up to the day's average price and locks in a gain)",
    "t": "2026-12-22T17:41:51Z"
+  },
+  {
+   "msg": "NOTE Sold NAVI: the strength it was bought for is gone and it broke to a new day low. AGLT pulled back from 16.50 but is above its 15.85 stop, which locks in a gain. APPN held its gains but is still under the 58.00 pivot on light volume, so it stays on watch. The other gainers are penny stocks close to the 15% limit, with too little room for a new entry.",
+   "t": "2026-12-22T18:41:39Z"
+  },
+  {
+   "msg": "SELL 229 NAVI @ 6.21 pnl -31.21 (Bought for strength at the high of day; it is now down 3.6% at its day low, below the day's average price and below entry)",
+   "t": "2026-12-22T18:41:39Z"
   }
  ],
  "meta": {},
  "positions": {
   "AGLT": {
-   "checked_to": "2026-12-22T17:40:00Z",
+   "checked_to": "2026-12-22T18:35:00Z",
    "entry": 15.4227,
-   "last": 16.41,
+   "last": 16.1,
    "meta": {},
    "opened": "2026-12-21T19:41:25Z",
    "qty": 126,
@@ -289,7 +311,7 @@
    "target": 17.5
   },
   "AUTL": {
-   "checked_to": "2026-12-22T17:30:00Z",
+   "checked_to": "2026-12-22T18:40:00Z",
    "entry": 1.0155,
    "last": 1.04,
    "meta": {
@@ -348,9 +370,9 @@
    "target": 1.2
   },
   "GDYN": {
-   "checked_to": "2026-12-22T17:35:00Z",
+   "checked_to": "2026-12-22T18:30:00Z",
    "entry": 15.4677,
-   "last": 15.66,
+   "last": 15.76,
    "meta": {},
    "opened": "2026-12-18T16:41:47Z",
    "qty": 51,
@@ -358,21 +380,10 @@
    "stop": 15.55,
    "target": 18.0
   },
-  "NAVI": {
-   "checked_to": "2026-12-22T17:35:00Z",
-   "entry": 6.3482,
-   "last": 6.37,
-   "meta": {},
-   "opened": "2026-12-21T18:41:23Z",
-   "qty": 229,
-   "reason": "Top gainer (+16%) trading at the high of day; stop under the mid-day range",
-   "stop": 6.2,
-   "target": 7.2
-  },
   "NB": {
-   "checked_to": "2026-12-22T17:35:00Z",
+   "checked_to": "2026-12-22T18:40:00Z",
    "entry": 2.4912,
-   "last": 2.415,
+   "last": 2.44,
    "meta": {},
    "opened": "2026-12-22T15:42:07Z",
    "qty": 469,
@@ -381,9 +392,9 @@
    "target": 3.1
   },
   "SGRY": {
-   "checked_to": "2026-12-22T17:35:00Z",
+   "checked_to": "2026-12-22T18:35:00Z",
    "entry": 27.1936,
-   "last": 27.055,
+   "last": 27.12,
    "meta": {},
    "opened": "2026-12-18T15:41:48Z",
    "qty": 36,
@@ -392,7 +403,7 @@
    "target": 31.0
   },
   "VUZI": {
-   "checked_to": "2026-12-22T17:40:00Z",
+   "checked_to": "2026-12-22T18:35:00Z",
    "entry": 1.3407,
    "last": 1.355,
    "meta": {},
