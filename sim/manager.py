@@ -1,0 +1,145 @@
+"""The desk manager (גדעון שמיר): house rules applied to every buy, before the fill.
+
+He may block a buy, shrink it, or freeze a trader's new buys on his own (config/traders.json
+-> desk.rules, and each trader's "manager" block). Firing, hiring, raising risk or changing a
+strategy is the owner's call only. Every block or cut is logged to state/manager/<day>.jsonl
+for the daily report.
+"""
+import datetime as dt
+import json
+import os
+
+from . import metrics
+
+INDEX_STRATEGIES = {"dipbuy", "trend", "benchmark"}   # QQQ/TQQQ traders: no stock-picker rules
+
+
+def log_path(root, day):
+    return os.path.join(root, "state", "manager", day + ".jsonl")
+
+
+def read_log(root, day):
+    p = log_path(root, day)
+    if not os.path.exists(p):
+        return []
+    with open(p) as f:
+        return [json.loads(l) for l in f if l.strip()]
+
+
+class Manager:
+    def __init__(self, root, cfg, portfolios, rows, prices, now, ts):
+        """portfolios: {trader_id: Portfolio} for every trader on the desk (holdings count)."""
+        self.root, self.cfg, self.pfs = root, cfg, portfolios
+        self.rows, self.prices, self.now, self.ts = rows, prices, now, ts
+        self.rules = cfg.get("desk", {}).get("rules", {})
+        self.traders = {t["id"]: t for t in cfg["traders"]}
+        self.start = float(cfg["starting_cash"])
+        self.day = now.date().isoformat()
+        self.buys = {}
+
+    # ------------------------------------------------------------ helpers
+    def _log(self, tid, sym, action, rule, detail=""):
+        p = log_path(self.root, self.day)
+        os.makedirs(os.path.dirname(p), exist_ok=True)
+        with open(p, "a") as f:
+            f.write(json.dumps({"t": self.ts, "trader": tid, "sym": sym, "action": action,
+                                "rule": rule, "detail": detail}, ensure_ascii=False) + "\n")
+
+    def standing(self, tid, equity):
+        """Day P&L and drawdown from the peak close, from the saved daily series."""
+        series = metrics.read_daily(self.root, tid)
+        before = [e for d, e in series if d < self.day]
+        day_start = before[-1] if before else self.start
+        peak = max([self.start] + before + [equity])
+        return equity / day_start - 1, equity / peak - 1
+
+    def size_factor(self, tid, dd):
+        """1, 0.5 or 0 from the drawdown rules (new hires are measured against their backtest)."""
+        t, r = self.traders.get(tid, {}), self.rules
+        bt = (t.get("manager") or {}).get("bt_max_dd")
+        if bt:
+            half, freeze = bt * r.get("new_half_of_bt", 2 / 3), bt
+        else:
+            half, freeze = r.get("dd_half", 0.10), r.get("dd_freeze", 0.15)
+        if -dd >= freeze:
+            return 0.0, "ירידה של %.1f%% מהשיא (סף הקפאה %.0f%%)" % (-dd * 100, freeze * 100)
+        if -dd >= half:
+            return 0.5, "ירידה של %.1f%% מהשיא: חצי גודל" % (-dd * 100)
+        return 1.0, ""
+
+    # --------------------------------------------------------------- gate
+    def gate(self, pf, sym, price, qty):
+        """Called by Portfolio.buy. Returns the allowed quantity (0 = blocked)."""
+        tid, r = pf.id, self.rules
+        t = self.traders.get(tid, {})
+        m = t.get("manager") or {}
+        strat = t.get("strategy") or t.get("kind")
+        index = strat in INDEX_STRATEGIES
+        row = self.rows.get(sym) or {}
+        equity = pf.equity(self.prices)
+
+        if m.get("freeze"):
+            self._log(tid, sym, "block", "הקפאת קניות", m.get("note", ""))
+            return 0
+        day_ret, dd = self.standing(tid, equity)
+        f, why = self.size_factor(tid, dd)
+        if f == 0:
+            self._log(tid, sym, "block", "ירידה מהשיא", why)
+            return 0
+        if not index:
+            if day_ret <= -r.get("day_loss_freeze", 0.03):
+                self._log(tid, sym, "block", "הפסד יומי", "%.1f%% היום: אין קניות חדשות עד מחר" % (day_ret * 100))
+                return 0
+            prev = row.get("close")
+            if prev and price / prev - 1 >= r.get("max_gain_today", 0.15):
+                self._log(tid, sym, "block", "זינוק שכבר קרה", "%+.1f%% היום" % ((price / prev - 1) * 100))
+                return 0
+            others = [o for o, p in self.pfs.items() if o != tid and sym in p.positions]
+            if len(others) >= r.get("max_traders_per_stock", 2):
+                self._log(tid, sym, "block", "יותר מדי סוחרים באותה מניה", ", ".join(others))
+                return 0
+            if (m.get("no_funds") or r.get("no_funds_for_pickers", True)) and row.get("fund"):
+                self._log(tid, sym, "block", "תעודת סל", "סוחר מניות לא קונה תעודות סל")
+                return 0
+            if m.get("min_dollar_vol") and (row.get("adv20") or 0) < m["min_dollar_vol"]:
+                self._log(tid, sym, "block", "מחזור נמוך", "$%.0fM ליום, נדרש $%.0fM" % ((row.get("adv20") or 0) / 1e6, m["min_dollar_vol"] / 1e6))
+                return 0
+            c = row.get("closes30") or []
+            if m.get("skip_jumps") and any(c[i - 1] and abs(c[i] / c[i - 1] - 1) > 0.5 for i in range(1, len(c))):
+                self._log(tid, sym, "block", "קפיצת מחיר חשודה", "שינוי של מעל 50% ביום אחד בחודש האחרון")
+                return 0
+            if m.get("max_buys_per_run"):
+                n = self.buys.get(tid, 0)
+                if n >= m["max_buys_per_run"]:
+                    self._log(tid, sym, "block", "מכסת קניות", "עד %d קנייה בריצה" % m["max_buys_per_run"])
+                    return 0
+        caps = []
+        if m.get("max_pos_pct"):
+            caps.append((m["max_pos_pct"], "עד %.0f%% לפוזיציה" % (m["max_pos_pct"] * 100)))
+        until = m.get("max_pos_pct_until_wins")
+        if until and sum(1 for c in pf.closed if c["pnl"] > 0) < until[1]:
+            caps.append((until[0], "עד %.0f%% לפוזיציה עד %d עסקאות מרוויחות" % (until[0] * 100, until[1])))
+        if not index and price < r.get("penny_price", 5):
+            caps.append((r.get("penny_max_pct", 0.05), "מניה מתחת ל-$%g: עד %.0f%%" % (r.get("penny_price", 5), r.get("penny_max_pct", 0.05) * 100)))
+        new = int(qty * f)
+        notes = [why] if f < 1 else []
+        for pct, note in caps:
+            cap = int(equity * pct // price)
+            if new > cap:
+                new = cap
+                notes.append(note)
+        if new < qty:
+            self._log(tid, sym, "shrink" if new > 0 else "block", "הקטנת גודל", "%d במקום %d מניות: %s" % (new, qty, "; ".join(notes)))
+        if new > 0:
+            self.buys[tid] = self.buys.get(tid, 0) + 1
+        return new
+
+
+def attach(root, cfg, portfolios, rows, prices, now, ts, extra=None):
+    """Give every portfolio in `portfolios` the manager's gate. `extra` adds holdings to count."""
+    allp = dict(extra or {})
+    allp.update(portfolios)
+    mgr = Manager(root, cfg, allp, rows, prices, now, ts)
+    for pf in portfolios.values():
+        pf.gate = mgr.gate
+    return mgr

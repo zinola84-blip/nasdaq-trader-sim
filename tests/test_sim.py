@@ -314,3 +314,157 @@ class RosterTest(unittest.TestCase):
         with Root() as root:
             bad = dict(self.CAND, strategy="moonshot")
             self.assertIn("not implemented", roster.validate_candidate(bad, run.load_cfg(root)))
+
+
+class NewStrategyTest(unittest.TestCase):
+    def setUp(self):
+        self._saved = {k: dict(v) for k, v in strategies.PARAMS.items()}
+
+    def tearDown(self):
+        for k, v in self._saved.items():
+            strategies.PARAMS[k].clear()
+            strategies.PARAMS[k].update(v)
+
+    def test_funds_are_marked(self):
+        with Root() as root:
+            rows = features.build(FakeApi(TODAY), root, TODAY)["rows"]
+            self.assertTrue(rows["FFF"]["fund"])
+            self.assertTrue(rows["TQQQ"]["fund"])
+            self.assertFalse(rows["AAA"]["fund"])
+            self.assertIsNotNone(rows["AAA"]["sd126"])
+
+    def test_dipbuy_buys_near_close_and_exits_above_sma5(self):
+        with Root() as root:
+            api = FakeApi(TODAY)
+            ctx = ctx_for(api, root, et(15, 40))
+            q = ctx["rows"]["QQQ"]
+            low = q["close"] * 0.98
+            ctx["prices"]["QQQ"] = low
+            ctx["snaps"]["QQQ"] = {"dailyBar": {"h": q["close"] * 1.005, "l": low * 0.999}}
+            strategies.DIP.update(trade="TQQQ", bull_only=False)
+            pf = Portfolio("dip")
+            strategies.dipbuy(pf, ctx)
+            self.assertIn("TQQQ", pf.positions)
+            self.assertLess(pf.cash, 300)
+            self.assertIn("QQQ", pf.positions["TQQQ"]["meta"]["trigger"])
+            strategies.dipbuy(pf, ctx)          # same day: never exits
+            self.assertIn("TQQQ", pf.positions)
+            nxt = ctx_for(api, root, et(15, 40) + dt.timedelta(days=1))
+            nxt["prices"]["QQQ"] = q["close"] * 1.05
+            strategies.dipbuy(pf, nxt)
+            self.assertNotIn("TQQQ", pf.positions)
+
+    def test_dipbuy_bull_only_waits_below_sma200(self):
+        with Root() as root:
+            api = FakeApi(TODAY)
+            ctx = ctx_for(api, root, et(15, 40))
+            ctx["rows"]["QQQ"]["sma200"] = ctx["rows"]["QQQ"]["close"] * 2
+            ctx["prices"]["QQQ"] = ctx["rows"]["QQQ"]["close"] * 0.97
+            strategies.DIP.update(bull_only=True)
+            pf = Portfolio("dip")
+            strategies.dipbuy(pf, ctx)
+            self.assertEqual(pf.positions, {})
+
+    def test_trend_holds_above_sma200_once_a_day(self):
+        with Root() as root:
+            api = FakeApi(TODAY)
+            ctx = ctx_for(api, root, et(10, 0))
+            strategies.TREND.update(trade="QQQ")
+            pf = Portfolio("trend")
+            ctx["rows"]["QQQ"]["sma200"] = ctx["rows"]["QQQ"]["close"] * 0.9
+            strategies.trend(pf, ctx)
+            self.assertIn("QQQ", pf.positions)
+            ctx["rows"]["QQQ"]["sma200"] = ctx["rows"]["QQQ"]["close"] * 1.1
+            strategies.trend(pf, ctx)            # already acted today
+            self.assertIn("QQQ", pf.positions)
+            nxt = ctx_for(api, root, et(10, 0) + dt.timedelta(days=1))
+            nxt["rows"]["QQQ"]["sma200"] = nxt["rows"]["QQQ"]["close"] * 1.1
+            strategies.trend(pf, nxt)
+            self.assertEqual(pf.positions, {})
+
+    def test_leaders_monthly_skips_funds(self):
+        with Root() as root:
+            api = FakeApi(TODAY)
+            ctx = ctx_for(api, root, et(10, 0))
+            pf = Portfolio("leaders")
+            strategies.leaders(pf, ctx)
+            self.assertTrue(pf.positions)
+            self.assertFalse(any(ctx["rows"][s]["fund"] for s in pf.positions))
+            n = len(pf.positions)
+            strategies.leaders(pf, ctx)
+            self.assertEqual(len(pf.positions), n)
+            self.assertEqual(pf.closed, [])
+
+    def test_breakout52_marks_at_close_buys_next_open_and_trails(self):
+        with Root() as root:
+            api = FakeApi(TODAY)
+            ctx = ctx_for(api, root, et(15, 40))
+            r = ctx["rows"]["BBB"]
+            r.update(adv20=50e6, sma50=r["sma200"] * 1.1)
+            ctx["prices"]["BBB"] = r["high52"] * 1.02
+            ctx["prices"]["FFF"] = ctx["rows"]["FFF"]["high52"] * 1.02
+            pf = Portfolio("b52")
+            strategies.breakout52(pf, ctx)
+            self.assertEqual(pf.positions, {})
+            self.assertIn("BBB", [p[1] for p in pf.meta["pending"]])
+            self.assertNotIn("FFF", [p[1] for p in pf.meta["pending"]])
+            nxt = ctx_for(api, root, et(9, 50) + dt.timedelta(days=1))
+            nxt["prices"]["BBB"] = 100.0
+            strategies.breakout52(pf, nxt)
+            p = pf.positions["BBB"]
+            self.assertAlmostEqual(p["stop"], 75.0)
+            self.assertLessEqual(p["qty"] * p["entry"], 10000 * 0.05 + 1)
+            late = ctx_for(api, root, et(15, 45) + dt.timedelta(days=1))
+            late["prices"]["BBB"] = 120.0
+            strategies.breakout52(pf, late)
+            self.assertAlmostEqual(pf.positions["BBB"]["stop"], 90.0)
+
+
+class ManagerTest(unittest.TestCase):
+    def _mgr(self, root, pfs, rows, prices, extra=None):
+        from sim import manager
+        cfg = run.load_cfg(root)
+        return manager.attach(root, cfg, pfs, rows, prices, et(11, 0), "2026-12-15T16:00:00Z", extra), cfg
+
+    def test_house_rules(self):
+        from sim import manager
+        with Root() as root:
+            rows = {"AAA": {"close": 10.0}, "PEN": {"close": 2.0}, "ETF": {"close": 20.0, "fund": True}}
+            prices = {"AAA": 12.0, "PEN": 2.0, "ETF": 20.0}
+            a, b = Portfolio("relstrength"), Portfolio("oversold")
+            a.buy("ZZZ", 10, 1, "t")
+            b.buy("ZZZ", 10, 1, "t")
+            o = Portfolio("orb")
+            self._mgr(root, {"orb": o}, dict(rows, ZZZ={"close": 10.0}), dict(prices, ZZZ=10.0),
+                      {"relstrength": a, "oversold": b})
+            self.assertIsNone(o.buy("AAA", 12.0, 10, "t"))        # +20% today
+            self.assertIsNone(o.buy("ZZZ", 10.0, 10, "t"))        # two traders already hold it
+            self.assertIsNone(o.buy("ETF", 20.0, 10, "t"))        # a fund
+            o.buy("PEN", 2.0, 2000, "t")                          # penny: 5% cap
+            self.assertLessEqual(o.positions["PEN"]["qty"] * 2.0, 10000 * 0.05 + 1)
+            log = manager.read_log(root, TODAY.isoformat())
+            self.assertEqual([l["rule"] for l in log][:3], ["זינוק שכבר קרה", "יותר מדי סוחרים באותה מניה", "תעודת סל"])
+
+    def test_drawdown_halves_then_freezes(self):
+        with Root() as root:
+            metrics.write_daily_point(root, "momentum", "2026-12-14", 8800)  # -12% from the start
+            pf = Portfolio("momentum")
+            pf.cash = 8800
+            self._mgr(root, {"momentum": pf}, {"AAA": {"close": 10.0}}, {"AAA": 10.0})
+            pf.buy("AAA", 10.0, 50, "t")
+            self.assertEqual(pf.positions["AAA"]["qty"], 25)
+            metrics.write_daily_point(root, "chaser", "2026-12-14", 8400)
+            ch = Portfolio("chaser")
+            ch.cash = 8400
+            self._mgr(root, {"chaser": ch}, {"AAA": {"close": 10.0}}, {"AAA": 10.0})
+            self.assertIsNone(ch.buy("AAA", 10.0, 50, "t"))
+
+    def test_index_traders_skip_stock_rules(self):
+        with Root() as root:
+            cfg = run.load_cfg(root)
+            cfg["traders"].append({"id": "dip", "kind": "rule", "strategy": "dipbuy"})
+            from sim import manager
+            pf = Portfolio("dip")
+            manager.attach(root, cfg, {"dip": pf}, {"TQQQ": {"close": 50.0, "fund": True}},
+                           {"TQQQ": 50.0}, et(15, 40), "t")
+            self.assertTrue(pf.buy("TQQQ", 50.0, 190, "t"))

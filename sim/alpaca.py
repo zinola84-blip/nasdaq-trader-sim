@@ -56,11 +56,14 @@ class Alpaca:
     def calendar(self, start, end):
         return self._get(TRADING_URL, "/v2/calendar", {"start": start, "end": end})
 
-    def nasdaq_assets(self):
+    def nasdaq_assets(self, with_names=False):
         rows = self._get(TRADING_URL, "/v2/assets",
                          {"status": "active", "asset_class": "us_equity", "exchange": "NASDAQ"})
-        return [a["symbol"] for a in rows if a.get("tradable") and "." not in a["symbol"]
+        keep = [a for a in rows if a.get("tradable") and "." not in a["symbol"]
                 and "/" not in a["symbol"]]
+        if with_names:
+            return {a["symbol"]: a.get("name") or "" for a in keep}
+        return [a["symbol"] for a in keep]
 
     # ------------------------------------------------------------------ data
     def bars(self, symbols, timeframe, start, end=None, feed="sip", adjustment="all"):

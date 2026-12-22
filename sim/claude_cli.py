@@ -17,7 +17,7 @@ import datetime as dt
 import json
 import sys
 
-from . import run
+from . import manager, run
 from .indicators import rsi
 from .portfolio import Portfolio, shares_for_risk
 from .strategies import _exit_lines, momentum_setup, rs_score
@@ -110,6 +110,8 @@ def trade(trader_id, orders_doc, root=run.ROOT, api=None):
                 ctx["prices"][s] = px
     ts, prices = ctx["ts"], ctx["prices"]
     pf.check_exits(ctx["bars5"], ts)
+    others = {t["id"]: Portfolio.load(root, t["id"]) for t in cfg["traders"] if t["id"] != trader_id}
+    manager.attach(root, cfg, {trader_id: pf}, ctx["rows"], prices, ctx["now"], ts, extra=others)
     results, buys = [], 0
     if orders_doc.get("note"):
         pf.note(ts, "NOTE " + orders_doc["note"][:600])
@@ -160,7 +162,9 @@ def trade(trader_id, orders_doc, root=run.ROOT, api=None):
                           reason or "claude buy", trigger=(o.get("trigger") or reason or "")[:160],
                           info=info)
             buys += 1 if fill else 0
-            results.append({"sym": sym, "ok": bool(fill), "fill": fill, "qty": qty})
+            held = pf.positions.get(sym, {}).get("qty", 0)
+            results.append({"sym": sym, "ok": bool(fill), "fill": fill, "qty": held or qty,
+                            **({} if fill else {"error": "blocked by the desk manager (see state/manager)"})})
         else:
             results.append({"sym": sym, "ok": False, "error": "unknown action %r" % act})
     pf.mark(prices)

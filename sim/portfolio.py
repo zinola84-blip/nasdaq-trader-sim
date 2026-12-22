@@ -19,6 +19,7 @@ class Portfolio:
         self.closed = d.get("closed", [])
         self.log = d.get("log", [])          # recent decisions/notes, capped
         self.meta = d.get("meta", {})        # strategy scratch space (e.g. last rebalance)
+        self.gate = None                     # the desk manager's check on every buy (sim.manager)
 
     # ------------------------------------------------------------ persistence
     @staticmethod
@@ -60,6 +61,11 @@ class Portfolio:
         qty = int(qty)
         if qty <= 0 or sym in self.positions:
             return None
+        if self.gate:
+            qty = int(self.gate(self, sym, price, qty))
+            if qty <= 0:
+                self.note(ts, "BLOCKED %s by the desk manager" % sym)
+                return None
         fill = round(price * (1 + SLIPPAGE), 4)
         cost = fill * qty + COMMISSION
         if cost > self.cash:

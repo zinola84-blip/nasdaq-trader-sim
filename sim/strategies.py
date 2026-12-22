@@ -364,6 +364,209 @@ def chaser(pf, ctx):
 
 
 # ======================================================================
+# 7-10. Strategies from the 2026-12-22 backtest (desk-plan.md). Decisions once a day.
+# ======================================================================
+def _first_tick(ctx, pf, key):
+    """True once per session, at the first tick from 09:45 ET ("the next open")."""
+    day = ctx["now"].date().isoformat()
+    if ctx["now"] < _at(ctx, 9, 45) or pf.meta.get(key) == day:
+        return False
+    pf.meta[key] = day
+    return True
+
+
+def _sessions_held(pf, sym, ctx):
+    """Trading sessions a position has lived through, counted on the first tick of each day."""
+    p = pf.positions[sym]
+    m = p.setdefault("meta", {})
+    day = ctx["now"].date().isoformat()
+    if m.get("seen") != day:
+        m["seen"] = day
+        m["sessions"] = m.get("sessions", 0) + 1
+    return m["sessions"] - 1          # 0 on the day it was bought
+
+
+def simple_rsi(closes, n=2):
+    """RSI with simple averages of the last n changes (as in the backtest)."""
+    if len(closes) < n + 1:
+        return None
+    ch = [closes[i] - closes[i - 1] for i in range(len(closes) - n, len(closes))]
+    up, dn = sum(max(c, 0) for c in ch) / n, sum(max(-c, 0) for c in ch) / n
+    if dn == 0:
+        return 100.0
+    return 100 - 100 / (1 + up / dn)
+
+
+def _all_in(pf, ctx, sym, why, trigger, info):
+    px = ctx["prices"].get(sym)
+    if not px or sym in pf.positions:
+        return None
+    qty = int(pf.cash // (px * 1.001))
+    eq = pf.equity(ctx["prices"])
+    return pf.buy(sym, px, qty, ctx["ts"], None, None, why, trigger=trigger,
+                  info=info + _exit_lines(px, None, None, qty, eq))
+
+
+DIP = {"trade": "TQQQ", "bull_only": True, "range_pos": 0.20, "rsi_max": 10, "max_days": 10}
+
+
+def dipbuy(pf, ctx):
+    """Buy `trade` with all the cash near the close of a sharp QQQ down day; out above SMA5."""
+    q, prices, now = ctx["rows"].get("QQQ"), ctx["prices"], ctx["now"]
+    qpx, sym = prices.get("QQQ"), DIP["trade"]
+    if pf.positions and qpx:
+        for s in list(pf.positions):
+            _sessions_held(pf, s, ctx)
+    if not (q and qpx and _near_close(ctx, 30)):
+        return
+    sma5 = (sum(q["closes30"][-4:]) + qpx) / 5
+    for s in list(pf.positions):
+        held = pf.positions[s]["meta"].get("sessions", 1) - 1
+        if held < 1 or not prices.get(s):
+            continue                                   # no same-day exit
+        if qpx > sma5:
+            pf.sell(s, prices[s], ctx["ts"], "QQQ closed above its SMA5")
+        elif held >= DIP["max_days"]:
+            pf.sell(s, prices[s], ctx["ts"], "time stop (%d sessions)" % DIP["max_days"])
+    if pf.positions:
+        return
+    day = (ctx.get("snaps", {}).get("QQQ") or {}).get("dailyBar") or {}
+    hi, lo = max(day.get("h") or qpx, qpx), min(day.get("l") or qpx, qpx)
+    pos = (qpx - lo) / (hi - lo) if hi > lo else None
+    r2 = simple_rsi(q["closes30"] + [qpx], 2)
+    if DIP["bull_only"] and not (q.get("sma200") and qpx > q["sma200"]):
+        return
+    if not ((pos is not None and pos < DIP["range_pos"]) or (r2 is not None and r2 < DIP["rsi_max"])):
+        return
+    info = [["QQQ עכשיו", "%s · %s מסגירת אתמול" % (_px(qpx), _pct(qpx / q["close"] - 1))],
+            ["מיקום בטווח היום", "%s מהשפל (סף: מתחת ל-20%%)" % (_pct(pos, False) if pos is not None else "—")],
+            ["RSI(2) של QQQ", "%.1f (סף: מתחת ל-%d)" % (r2, DIP["rsi_max"]) if r2 is not None else "—"],
+            ["QQQ מול SMA200", "%s (SMA200 %s)" % (_pct(qpx / q["sma200"] - 1), _px(q["sma200"])) if q.get("sma200") else "—"],
+            ["כלל יציאה", "QQQ סוגר מעל SMA5 (עכשיו %s) או אחרי %d ימי מסחר. בלי סטופ" % (_px(sma5), DIP["max_days"])]]
+    _all_in(pf, ctx, sym, "QQQ dip, buy %s" % sym, "יום ירידה חד ב-QQQ: קנייה של %s בסוף היום" % sym, info)
+
+
+TREND = {"trade": "TQQQ"}
+
+
+def trend(pf, ctx):
+    """Hold `trade` while QQQ closed above its SMA200 yesterday, else cash. Acts at the open."""
+    if not _first_tick(ctx, pf, "acted"):
+        return
+    q, sym = ctx["rows"].get("QQQ"), TREND["trade"]
+    if not (q and q.get("sma200")):
+        return
+    bull = q["close"] > q["sma200"]
+    for s in list(pf.positions):
+        if (not bull or s != sym) and ctx["prices"].get(s):
+            pf.sell(s, ctx["prices"][s], ctx["ts"], "QQQ closed below its SMA200" if not bull else "switch")
+    if bull and sym not in pf.positions:
+        info = [["QQQ בסגירה אחרונה", "%s · SMA200 %s (%s)" % (_px(q["close"]), _px(q["sma200"]), _pct(q["close"] / q["sma200"] - 1))],
+                ["כלל", "מחזיקים %s כל עוד QQQ סוגר מעל SMA200, מזומן כשמתחת" % sym]]
+        _all_in(pf, ctx, sym, "trend on, hold %s" % sym, "QQQ סגר מעל ממוצע 200: מחזיקים %s" % sym, info)
+
+
+def _sharpe126(r):
+    if r.get("r126") is None or not r.get("sd126"):
+        return None
+    return r["r126"] / (r["sd126"] * (126 ** 0.5))
+
+
+LEAD = {"universe": 50, "keep": 20, "hold": 10, "weight": 0.10}
+
+
+def leaders(pf, ctx):
+    """Monthly: the 10 best risk-adjusted 6-month gainers among the 50 most traded stocks."""
+    month = ctx["now"].strftime("%Y-%m")
+    if pf.meta.get("month") == month or ctx["now"] < _at(ctx, 9, 45):
+        return
+    rows, prices = ctx["rows"], ctx["prices"]
+    big = sorted((r.get("adv20") or 0, s) for s, r in rows.items() if not r.get("fund"))[-LEAD["universe"]:]
+    ranked = []
+    for _, s in big:
+        r = rows[s]
+        sc = _sharpe126(r)
+        if sc is not None and r.get("sma200") and r["close"] > r["sma200"]:
+            ranked.append((sc, s))
+    ranked.sort(reverse=True)
+    if not ranked:
+        return
+    keep = {s for _, s in ranked[:LEAD["keep"]]}
+    for s in list(pf.positions):
+        if s not in keep and prices.get(s):
+            pf.sell(s, prices[s], ctx["ts"], "out of the top %d leaders" % LEAD["keep"])
+    eq = pf.equity(prices)
+    for i, (sc, s) in enumerate(ranked):
+        if len(pf.positions) >= LEAD["hold"]:
+            break
+        px = prices.get(s)
+        if s in pf.positions or not px:
+            continue
+        r = rows[s]
+        qty = int(min(eq * LEAD["weight"], pf.cash) // (px * 1.001))
+        info = [["דירוג", "#%d מתוך %d המניות הנסחרות ביותר מעל SMA200" % (i + 1, len(big))],
+                ["ציון (תשואה/תנודתיות, חצי שנה)", "%.2f" % sc],
+                ["תשואה 6 חודשים", _pct(r["r126"])],
+                ["מחזור דולרי יומי", "$%.0fM" % ((r.get("adv20") or 0) / 1e6)],
+                ["כלל יציאה", "נמכרת אם יורדת מטופ %d באיזון החודשי" % LEAD["keep"]]]
+        pf.buy(s, px, qty, ctx["ts"], None, None, "leader #%d" % (i + 1),
+               trigger="מקום %d במובילות החודש" % (i + 1), info=info + _exit_lines(px, None, None, qty, eq))
+    pf.meta["month"] = month
+
+
+B52 = {"min_price": 5.0, "min_adv": 10e6, "weight": 0.05, "max_open": 20, "stop": 0.75, "trail": 0.75}
+
+
+def breakout52(pf, ctx):
+    """Buy liquid stocks that closed at a new 52-week high; 25% trailing stop on closes."""
+    rows, prices, ts = ctx["rows"], ctx["prices"], ctx["ts"]
+    pf.check_exits(ctx["bars5"], ts)
+    if _near_close(ctx, 30):
+        # trail on the close, then mark tomorrow's buys
+        for s, p in pf.positions.items():
+            px = prices.get(s)
+            if px:
+                hc = max(p.setdefault("meta", {}).get("high_close", p["entry"]), px)
+                p["meta"]["high_close"] = hc
+                p["stop"] = max(p.get("stop") or 0, round(hc * B52["trail"], 4))
+        day = ctx["now"].date().isoformat()
+        if pf.meta.get("marked") != day:
+            sig = []
+            for s, r in rows.items():
+                px = prices.get(s)
+                if (s in pf.positions or r.get("fund") or not px or px < B52["min_price"]
+                        or (r.get("adv20") or 0) < B52["min_adv"] or not r.get("sma200")
+                        or not (r.get("sma50") or 0) > r["sma200"] or px <= r["high52"]):
+                    continue
+                sc = _sharpe126(r)
+                if sc is not None:
+                    sig.append([sc, s, px, r["high52"]])
+            sig.sort(reverse=True)
+            pf.meta.update(marked=day, pending=sig[:B52["max_open"]], pending_day=day)
+        return
+    if not pf.meta.get("pending") or pf.meta.get("pending_day") == ctx["now"].date().isoformat():
+        return
+    if not _first_tick(ctx, pf, "bought"):
+        return
+    eq = pf.equity(prices)
+    for sc, s, sig_px, h52 in pf.meta.pop("pending"):
+        if len(pf.positions) >= B52["max_open"]:
+            break
+        px = prices.get(s)
+        if s in pf.positions or not px:
+            continue
+        qty = int(min(eq * B52["weight"], pf.cash) // (px * 1.001))
+        stop = round(px * B52["stop"], 4)
+        info = [["האות", "סגירה של %s מעל שיא 52 שבועות %s" % (_px(sig_px), _px(h52))],
+                ["ציון (תשואה/תנודתיות, חצי שנה)", "%.2f" % sc],
+                ["מגמה", "SMA50 מעל SMA200, מחזור דולרי יומי $%.0fM" % ((rows.get(s, {}).get("adv20") or 0) / 1e6)],
+                ["כלל יציאה", "סטופ נגרר 25% מתחת לסגירה הגבוהה ביותר, בלי יעד"]]
+        pf.buy(s, px, qty, ts, stop, None, "52-week high breakout",
+               trigger="שבירת שיא 52 שבועות אתמול, קנייה בפתיחה", high_close=px,
+               info=info + _exit_lines(px, stop, None, qty, eq))
+
+
+# ======================================================================
 # 5. Benchmark: buy QQQ once, hold
 # ======================================================================
 def benchmark(pf, ctx):
@@ -376,7 +579,8 @@ def benchmark(pf, ctx):
 
 # tunable settings per strategy; a hire can override them with "params" in config/traders.json
 PARAMS = {"orb": ORB, "momentum": MOM, "oversold": OVS, "relstrength": RS, "chaser": CHASE,
-          "benchmark": {}}
+          "benchmark": {}, "dipbuy": DIP, "trend": TREND, "leaders": LEAD, "breakout52": B52}
 
 STRATEGIES = {"orb": orb, "momentum": momentum, "oversold": oversold,
-              "relstrength": relstrength, "benchmark": benchmark, "chaser": chaser}
+              "relstrength": relstrength, "benchmark": benchmark, "chaser": chaser,
+              "dipbuy": dipbuy, "trend": trend, "leaders": leaders, "breakout52": breakout52}

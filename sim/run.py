@@ -10,7 +10,7 @@ import os
 import sys
 from zoneinfo import ZoneInfo
 
-from . import features, metrics
+from . import features, manager, metrics
 from .alpaca import Alpaca, last_price
 from .portfolio import Portfolio
 from .strategies import PARAMS, STRATEGIES
@@ -88,13 +88,15 @@ def tick(root=ROOT, api=None, now_utc=None):
         return
     rule = [t for t in cfg["traders"] if t["kind"] == "rule"]
     pfs = {t["id"]: Portfolio.load(root, t["id"]) for t in rule}
-    held = set().union(*[set(p.positions) for p in pfs.values()]) | {"QQQ"}
+    others = {t["id"]: Portfolio.load(root, t["id"]) for t in cfg["traders"] if t["kind"] != "rule"}
+    held = set().union(*[set(p.positions) for p in pfs.values()]) | {"QQQ", "TQQQ"}
     now = now_utc.astimezone(NY)
     orb_window = now.hour < 12  # 5-minute bars for the whole universe only in the morning
     ctx = market_context(api, root, now_utc, include_orb_universe=orb_window, extra_symbols=held)
     if not ctx:
         print("no session today")
         return
+    manager.attach(root, cfg, pfs, ctx["rows"], ctx["prices"], now, ctx["ts"], extra=others)
     for t in rule:
         pf = pfs[t["id"]]
         knobs = PARAMS.get(t["strategy"], {})

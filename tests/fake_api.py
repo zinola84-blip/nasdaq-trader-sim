@@ -19,7 +19,9 @@ def _days(end, n):
 class FakeApi:
     def __init__(self, today, symbols=None, seed=7, is_open=True):
         self.today = today
-        self.symbols = symbols or ["AAA", "BBB", "CCC", "DDD", "EEE", "QQQ"]
+        self.symbols = symbols or ["AAA", "BBB", "CCC", "DDD", "EEE", "QQQ", "TQQQ", "FFF"]
+        self.names = {"QQQ": "Invesco QQQ Trust", "TQQQ": "ProShares UltraPro QQQ",
+                      "FFF": "Direxion Daily FAKE Bull 2X ETF"}
         self.rng = random.Random(seed)
         self.is_open = is_open
         self.daily = {s: self._daily(s) for s in self.symbols}
@@ -49,8 +51,11 @@ class FakeApi:
     def calendar(self, s, e):
         return [{"date": s, "open": "09:30", "close": "16:00"}]
 
-    def nasdaq_assets(self):
-        return [s for s in self.symbols if s != "QQQ"]
+    def nasdaq_assets(self, with_names=False):
+        syms = [s for s in self.symbols if s != "QQQ"]
+        if with_names:
+            return {s: self.names.get(s, s + " Inc. Common Stock") for s in syms}
+        return syms
 
     def bars(self, symbols, timeframe, start, end=None, feed="sip", adjustment="all"):
         if timeframe == "1Day":

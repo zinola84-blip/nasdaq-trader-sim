@@ -150,23 +150,52 @@ def export(root, out_dir, prices=None):
                        "date": h["fired"], "hired": h.get("hired"), "strategy": h.get("strategy"),
                        "equity": h["final_equity"], "total_return": h["total_return"],
                        "trades": h["trades"], "wins": h["wins"], "reason": h.get("reason"),
-                       "replaced_by": h.get("replaced_by"), "style": None, "summary": None,
+                       "replaced_by": h.get("replaced_by"), "seats": None, "style": None, "summary": None,
                        "pitch": None, "kind": None, **_persona_cols(h)})
-    for c in _json(root, "config/candidates.json", {"pool": []})["pool"]:
-        roster.append({"row": "candidate", "id": c["id"], "name": c["name"], "date": None,
+    cands = _json(root, "config/candidates.json", {"pool": []})
+    seats_of = {}
+    for seat, ids in (cands.get("seats") or {}).items():
+        for cid in ids:
+            seats_of.setdefault(cid, []).append(seat)
+    for c in cands["pool"]:
+        roster.append({"row": "candidate", "seats": ",".join(seats_of.get(c["id"], [])), "id": c["id"], "name": c["name"], "date": None,
                        "hired": None, "strategy": c.get("strategy") or c["kind"], "equity": None,
                        "total_return": None, "trades": None, "wins": None, "reason": None,
                        "replaced_by": None, "style": c.get("style"), "summary": c.get("summary"),
                        "pitch": c.get("pitch"), "kind": "Claude" if c["kind"] == "claude" else "חוקים",
                        **_persona_cols(c)})
+    desk = cfg.get("desk", {})
+    mgr_rows = []
+    mp = desk.get("manager") or {}
+    mgr_rows.append({"row": "manager", "key": "manager", "title": mp.get("name"), "text": mp.get("bio"),
+                     "extra": " · ".join(mp.get("traits") or []), "day": None, "trader": None})
+    for i, r in enumerate(desk.get("rules_text") or []):
+        mgr_rows.append({"row": "rule", "key": "rule%d" % (i + 1), "title": str(i + 1), "text": r,
+                         "extra": None, "day": None, "trader": None})
+    for t in cfg["traders"]:
+        m = t.get("manager") or {}
+        mgr_rows.append({"row": "status", "key": t["id"], "title": m.get("status"), "text": m.get("note"),
+                         "extra": None, "day": None, "trader": t["id"]})
+    dd = os.path.join(root, "reports", "desk")
+    for f in sorted(x for x in os.listdir(dd) if x.endswith(".md"))[-10:] if os.path.isdir(dd) else []:
+        day = f[:-3]
+        with open(os.path.join(dd, f)) as fh:
+            text = fh.read().strip()
+        nums = _json(root, "reports/desk/%s.json" % day, {})
+        mgr_rows.append({"row": "report", "key": day, "title": day, "text": text,
+                         "extra": json.dumps({"pnl": (nums.get("room") or {}).get("pnl"),
+                                              "ret": (nums.get("room") or {}).get("return"),
+                                              "qqq": (nums.get("qqq") or {}).get("day_return"),
+                                              "blocks": nums.get("manager_actions_count")}),
+                         "day": day, "trader": None})
     os.makedirs(out_dir, exist_ok=True)
     meta = [{"label": "Source", "value": "nasdaq-trader-sim repo: state/ and reports/"}]
     for name, rows in (("traders", traders), ("equity", equity), ("positions", positions),
-                       ("trades", trades[:200]), ("roster", roster)):
+                       ("trades", trades[:200]), ("roster", roster), ("manager", mgr_rows)):
         with open(os.path.join(out_dir, name + ".json"), "w") as f:
             json.dump({"rows": rows, "meta": meta}, f, ensure_ascii=False)
     return {k: len(v) for k, v in (("traders", traders), ("equity", equity),
-                                   ("positions", positions), ("trades", trades), ("roster", roster))}
+                                   ("positions", positions), ("trades", trades), ("roster", roster), ("manager", mgr_rows))}
 
 
 if __name__ == "__main__":

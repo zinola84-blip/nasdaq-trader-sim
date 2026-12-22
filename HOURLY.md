@@ -32,7 +32,11 @@ For each trader in config/traders.json with `"kind": "claude"` (today `claude_ne
 2. Decide. Shared rules (also enforced by the code): long only, whole shares, every buy has a
    stop below the price, at most `limits.max_positions` holdings, `limits.max_position_pct` of
    equity per position, `limits.max_risk_pct` risk to the stop, `limits.max_buys_per_run` buys.
-   Avoid buying in the last 20 minutes before `close_et`. The owner wants return and accepts risk
+   Avoid buying in the last 20 minutes before `close_et`. The desk manager's rules (config/
+   traders.json -> desk and your `manager` block) are enforced in code and a blocked buy comes
+   back with an error: do not retry it. Before every buy check the stock's dated news on Alpaca
+   (`/v1beta1/news?symbols=<SYM>` on data.alpaca.markets) for offerings, warrants or dilution,
+   and do not buy a stock already up 15% or more today. The owner wants return and accepts risk
    (2026-12-18): act on good opportunities, penny stocks and big movers included; there is no
    market-regime gate, so do not shrink positions only because QQQ is below its 200-day average.
    - `claude_news` (news + fundamentals analyst, swing): pick from the candidates, but before
@@ -57,10 +61,10 @@ Discard any other local change (`git checkout -- .`).
 
 ## 4. Refresh the dashboard (artifact slug 1cf0b081-9dd5-4976-b567-7046a7963cfb)
 Keep these files under /home/user/dash (upload_asset and db_write_files refuse /tmp).
-1. `python -m sim.export /home/user/dash/export` (writes traders/equity/positions/trades/roster.json).
-2. `upload_asset` the five files to that slug (names traders.json, equity.json, ...).
+1. `python -m sim.export /home/user/dash/export` (writes traders/equity/positions/trades/roster/manager.json).
+2. `upload_asset` the six files to that slug (names traders.json, equity.json, ..., manager.json).
 3. Write `/home/user/dash/urls.json` = {"traders": url, "equity": url, "positions": url,
-   "trades": url, "roster": url} from the upload result, then
+   "trades": url, "roster": url, "manager": url} from the upload result, then
    `python tools/make_docs.py /home/user/dash/docs /home/user/dash/urls.json`.
 4. `db_get` each `datasets/<id>` for its version, then `db_write_files` with op "set",
    path `datasets/<id>`, file `/home/user/dash/docs/<id>.json` and that `ifVersion`.

@@ -1,0 +1,177 @@
+{
+ "day": "2026-12-21",
+ "room": {
+  "pnl": -701.05,
+  "return": -0.00996,
+  "equity": 69710.57,
+  "vs_qqq": -0.0102
+ },
+ "qqq": {
+  "day_return": 0.00024,
+  "total_return": 0.06675
+ },
+ "best": [
+  {
+   "trader": "oversold",
+   "persona": "יוסי ברק",
+   "sym": "FOX",
+   "pnl": 53.48,
+   "ret": 0.05489,
+   "trigger": "RSI2 1.5",
+   "exit": "close above SMA5",
+   "opened": "2026-12-17T20:40:51Z"
+  },
+  {
+   "trader": "oversold",
+   "persona": "יוסי ברק",
+   "sym": "FOXA",
+   "pnl": 47.53,
+   "ret": 0.04951,
+   "trigger": "RSI2 2.0",
+   "exit": "close above SMA5",
+   "opened": "2026-12-17T20:40:51Z"
+  }
+ ],
+ "worst": [
+  {
+   "trader": "chaser",
+   "persona": "תומר אדלר",
+   "sym": "ATPC",
+   "pnl": -200.03,
+   "ret": -0.10088,
+   "trigger": "chase +51.2% today",
+   "exit": "stop",
+   "opened": "2026-12-21T16:40:56Z"
+  },
+  {
+   "trader": "claude_news",
+   "persona": "Claude – אנליסט חדשות ופונדמנטלי",
+   "sym": "ASTS",
+   "pnl": -179.76,
+   "ret": -0.08214,
+   "trigger": "Carrier joint venture of AT&T, Verizon and T-Mobile picked ASTS as its first satellite partner (Dec 21); stock +23% on heavy volume, holding near the high",
+   "exit": "stop",
+   "opened": "2026-12-21T15:42:16Z"
+  }
+ ],
+ "closed_trades": 13,
+ "manager_actions": [],
+ "manager_actions_count": {
+  "block": 0,
+  "shrink": 0
+ },
+ "traders": [
+  {
+   "id": "orb",
+   "name": "פריצת טווח פתיחה",
+   "persona": "אבי כץ",
+   "day_pnl": -210.09,
+   "day_return": -0.0208,
+   "equity": 9891.75,
+   "total_return": -0.01082,
+   "drawdown": -0.03397,
+   "status": "על תנאי",
+   "manager_note": "הבעלים השאיר אותו (22.12). ממשיך תחת כללי החדר; סוגר הכול עד 15:35.",
+   "buys_today": 2,
+   "closed_today": 3
+  },
+  {
+   "id": "momentum",
+   "name": "מומנטום / VCP",
+   "persona": "מיכל רוזן",
+   "day_pnl": -67.61,
+   "day_return": -0.0067,
+   "equity": 10021.2,
+   "total_return": 0.00212,
+   "drawdown": -0.0067,
+   "status": "על תנאי",
+   "manager_note": "עד 10% לפוזיציה במקום 20%.",
+   "buys_today": 0,
+   "closed_today": 0
+  },
+  {
+   "id": "oversold",
+   "name": "ריבאונד ממכירת יתר",
+   "persona": "יוסי ברק",
+   "day_pnl": 79.14,
+   "day_return": 0.0078,
+   "equity": 10226.48,
+   "total_return": 0.02265,
+   "drawdown": 0.0,
+   "status": "בטוח",
+   "manager_note": "9 מ-9 בזמן אמת, אבל מפסיד בבדיקת העבר. לא מגדילים, ובלי תעודות סל ממונפות או הפוכות.",
+   "buys_today": 4,
+   "closed_today": 3
+  },
+  {
+   "id": "relstrength",
+   "name": "חוזק יחסי",
+   "persona": "רונית שגיא",
+   "day_pnl": 190.24,
+   "day_return": 0.01902,
+   "equity": 10190.24,
+   "total_return": 0.01902,
+   "drawdown": 0.0,
+   "status": "על תנאי",
+   "manager_note": "רק מניות עם מחזור יומי של 50 מיליון דולר ומעלה, בלי קפיצות מחיר חשודות.",
+   "buys_today": 10,
+   "closed_today": 0
+  },
+  {
+   "id": "claude_news",
+   "name": "Claude – אנליסט חדשות ופונדמנטלי",
+   "persona": null,
+   "day_pnl": -235.76,
+   "day_return": -0.02341,
+   "equity": 9833.25,
+   "total_return": -0.01667,
+   "drawdown": -0.02341,
+   "status": "על תנאי",
+   "manager_note": "לא קונים זינוק שכבר קרה. חובת בדיקת הנפקות לפני כל קנייה.",
+   "buys_today": 3,
+   "closed_today": 2
+  },
+  {
+   "id": "claude_discretionary",
+   "name": "Claude – שיקול דעת על הסורקים",
+   "persona": null,
+   "day_pnl": -198.82,
+   "day_return": -0.01987,
+   "equity": 9805.8,
+   "total_return": -0.01942,
+   "drawdown": -0.01987,
+   "status": "על תנאי",
+   "manager_note": "0 מ-4. קנייה חדשה אחת בריצה, ועד 10% לפוזיציה עד שיש 3 עסקאות מרוויחות.",
+   "buys_today": 6,
+   "closed_today": 4
+  },
+  {
+   "id": "chaser",
+   "name": "רודף מומנטום",
+   "persona": "תומר אדלר",
+   "day_pnl": -258.15,
+   "day_return": -0.02581,
+   "equity": 9741.85,
+   "total_return": -0.02581,
+   "drawdown": -0.02581,
+   "status": "על תנאי",
+   "manager_note": "הבעלים השאיר אותו (22.12). ממשיך תחת כללי החדר; בהקפאה ב-15% ירידה מהשיא חוזרת שאלת הפיטורים.",
+   "buys_today": 6,
+   "closed_today": 1
+  },
+  {
+   "id": "qqq",
+   "name": "מדד ייחוס QQQ",
+   "persona": null,
+   "day_pnl": 2.55,
+   "day_return": 0.00024,
+   "equity": 10667.55,
+   "total_return": 0.06675,
+   "drawdown": 0.0,
+   "status": "מדד ייחוס",
+   "manager_note": "לא נמדד ולא מפוטר.",
+   "buys_today": 0,
+   "closed_today": 0
+  }
+ ]
+}

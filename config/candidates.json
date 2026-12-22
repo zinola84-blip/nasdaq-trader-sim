@@ -1,4 +1,225 @@
 {
- "pool": [],
- "note": "Hiring pool. Each entry: id, name, kind (rule|claude), strategy (rule), params (optional overrides of sim.strategies.PARAMS[strategy]), style, summary, source, persona {name, nickname, traits[], bio, dials{סיכון,סבלנות,משמעת,קצב: 1-5}}, pitch (why hire). The dashboard offers three of them when a trader is fired."
+ "note": "Hiring pool. Each entry: id, name, kind (rule|claude), strategy (rule), params (optional overrides of sim.strategies.PARAMS[strategy]), style, summary, source, persona {name, nickname, traits[], bio, dials{סיכון,סבלנות,משמעת,קצב: 1-5}}, pitch (why hire). The dashboard offers three of them when a trader is fired. seats: {trader_id: [candidate ids]} picks the three offered for that seat; others get the first three.",
+ "seats": {
+  "chaser": [
+   "sniper_tqqq",
+   "leaders50",
+   "trend_tqqq"
+  ],
+  "orb": [
+   "breakout52",
+   "dip_qqq",
+   "captain_qqq"
+  ]
+ },
+ "pool": [
+  {
+   "id": "sniper_tqqq",
+   "name": "קניית ירידות ב-TQQQ",
+   "kind": "rule",
+   "strategy": "dipbuy",
+   "params": {
+    "trade": "TQQQ",
+    "bull_only": true
+   },
+   "style": "סווינג קצר",
+   "summary": "רק כש-QQQ מעל ממוצע 200: קונה TQQQ ביום ירידה חד, ומוכר כש-QQQ חוזר מעל ממוצע 5 ימים או אחרי 10 ימי מסחר.",
+   "source": "בדיקה היסטורית 2021-2026, נתוני Alpaca",
+   "persona": {
+    "name": "נועה שחר",
+    "nickname": "הצלפית",
+    "traits": [
+     "סבלנית",
+     "קרת רוח",
+     "יורה מעט",
+     "לא נכנסת בשוק יורד"
+    ],
+    "bio": "יושבת במזומן רוב הזמן. יורה פעם אחת חזק כשהשוק נבהל בתוך מגמה עולה, ויוצאת אחרי כמה ימים.",
+    "dials": {
+     "סיכון": 4,
+     "סבלנות": 5,
+     "משמעת": 5,
+     "קצב": 2
+    }
+   },
+   "pitch": "18.2% בשנה, 67% עסקאות מרוויחות, ירידה מרבית 30%. כרגע תמתין: QQQ מתחת לממוצע 200.",
+   "manager": {
+    "status": "חדש",
+    "note": "נמדד מול הירידה המרבית בבדיקה שלו (30%).",
+    "bt_max_dd": 0.3
+   }
+  },
+  {
+   "id": "leaders50",
+   "name": "מובילות גדולות",
+   "kind": "rule",
+   "strategy": "leaders",
+   "params": {},
+   "style": "פוזיציה",
+   "summary": "מתוך 50 המניות הנסחרות ביותר: 10 בעלות העלייה החצי-שנתית הטובה ביותר ביחס לתנודתיות. החלפה פעם בחודש.",
+   "source": "בדיקה היסטורית 2021-2026, נתוני Alpaca",
+   "persona": {
+    "name": "רועי אלמוג",
+    "nickname": "רוכב המובילות",
+    "traits": [
+     "בטוח בעצמו",
+     "נאמן למנצחות",
+     "סובל ירידות",
+     "מתעלם מרעש"
+    ],
+    "bio": "קונה רק את החברות הגדולות שכבר מנצחות, ונותן להן לרוץ חודשים.",
+    "dials": {
+     "סיכון": 5,
+     "סבלנות": 4,
+     "משמעת": 3,
+     "קצב": 1
+    }
+   },
+   "pitch": "19.2% בשנה, אבל ירידה מרבית 52%, ורוב הרווח הגיע מ-2026. בלעדיה כ-6% בשנה.",
+   "manager": {
+    "status": "חדש",
+    "note": "נמדד מול הירידה המרבית בבדיקה שלו (52%).",
+    "bt_max_dd": 0.52
+   }
+  },
+  {
+   "id": "trend_tqqq",
+   "name": "מגמה ממונפת",
+   "kind": "rule",
+   "strategy": "trend",
+   "params": {
+    "trade": "TQQQ"
+   },
+   "style": "פוזיציה",
+   "summary": "מחזיקה TQQQ כש-QQQ סוגר מעל ממוצע 200, ועוברת למזומן כשהוא סוגר מתחתיו.",
+   "source": "בדיקה היסטורית 2021-2026, נתוני Alpaca",
+   "persona": {
+    "name": "דנה לוי",
+    "nickname": "בעלת המינוף",
+    "traits": [
+     "אמיצה",
+     "החלטית",
+     "שונאת לשבת בצד",
+     "חיה עם תנודות"
+    ],
+    "bio": "מהמרת עם המגמה הגדולה במינוף פי 3, ובורחת כשהיא נשברת.",
+    "dials": {
+     "סיכון": 5,
+     "סבלנות": 4,
+     "משמעת": 4,
+     "קצב": 1
+    }
+   },
+   "pitch": "25.4% בשנה, אבל ירידה מרבית 54%. כרגע תמתין: QQQ מתחת לממוצע 200.",
+   "manager": {
+    "status": "חדש",
+    "note": "נמדד מול הירידה המרבית בבדיקה שלו (54%).",
+    "bt_max_dd": 0.54
+   }
+  },
+  {
+   "id": "breakout52",
+   "name": "שיאי שנה",
+   "kind": "rule",
+   "strategy": "breakout52",
+   "params": {},
+   "style": "פוזיציה",
+   "summary": "קונה מניות נזילות ששברו שיא 52 שבועות. סטופ נגרר של 25%. עד 20 פוזיציות של 5%.",
+   "source": "בדיקה היסטורית 2021-2026, נתוני Alpaca",
+   "persona": {
+    "name": "איתן גל",
+    "nickname": "צייד השיאים",
+    "traits": [
+     "אופטימי",
+     "נותן לרווח לרוץ",
+     "מפזר סיכון",
+     "מקבל הפסדים קטנים"
+    ],
+    "bio": "טועה ב-6 מתוך 10 עסקאות, אבל הזוכות שלו גדולות בהרבה מהמפסידות.",
+    "dials": {
+     "סיכון": 3,
+     "סבלנות": 5,
+     "משמעת": 4,
+     "קצב": 2
+    }
+   },
+   "pitch": "12.7% בשנה, רווח ממוצע 8.8% לעסקה, ירידה מרבית 34%. פעיל כבר עכשיו.",
+   "manager": {
+    "status": "חדש",
+    "note": "נמדד מול הירידה המרבית בבדיקה שלו (34%).",
+    "bt_max_dd": 0.34
+   }
+  },
+  {
+   "id": "dip_qqq",
+   "name": "קניית ירידות ב-QQQ",
+   "kind": "rule",
+   "strategy": "dipbuy",
+   "params": {
+    "trade": "QQQ",
+    "bull_only": false
+   },
+   "style": "סווינג קצר",
+   "summary": "קונה QQQ ביום ירידה חד בכל מצב שוק, ומוכרת כשהוא חוזר מעל ממוצע 5 ימים או אחרי 10 ימי מסחר.",
+   "source": "בדיקה היסטורית 2021-2026, נתוני Alpaca",
+   "persona": {
+    "name": "יעל דרור",
+    "nickname": "היציבה",
+    "traits": [
+     "רגועה",
+     "עקבית",
+     "מסתפקת במועט",
+     "לא נבהלת"
+    ],
+    "bio": "עסקאות קטנות וקצרות על המדד כולו, בלי סיכון של מניה בודדת.",
+    "dials": {
+     "סיכון": 2,
+     "סבלנות": 4,
+     "משמעת": 5,
+     "קצב": 3
+    }
+   },
+   "pitch": "9.7% בשנה, 67% עסקאות מרוויחות, ירידה מרבית 17%, הנמוכה מכולם. פעילה כבר עכשיו.",
+   "manager": {
+    "status": "חדש",
+    "note": "נמדד מול הירידה המרבית בבדיקה שלו (17%).",
+    "bt_max_dd": 0.17
+   }
+  },
+  {
+   "id": "captain_qqq",
+   "name": "מגמת השוק",
+   "kind": "rule",
+   "strategy": "trend",
+   "params": {
+    "trade": "QQQ"
+   },
+   "style": "פוזיציה",
+   "summary": "מחזיק QQQ כשהוא סוגר מעל ממוצע 200, ועובר למזומן כשהוא סוגר מתחתיו.",
+   "source": "בדיקה היסטורית 2021-2026, נתוני Alpaca",
+   "persona": {
+    "name": "אורי נבון",
+    "nickname": "הקפטן",
+    "traits": [
+     "שקול",
+     "ממושמע",
+     "לא מתווכח עם השוק",
+     "שונא הפסדים גדולים"
+    ],
+    "bio": "כשהים רגוע הוא בהפלגה מלאה. כשיש סערה הוא נשאר בנמל.",
+    "dials": {
+     "סיכון": 2,
+     "סבלנות": 5,
+     "משמעת": 5,
+     "קצב": 1
+    }
+   },
+   "pitch": "13.2% בשנה, ירידה מרבית 21%. כרגע ימתין: QQQ מתחת לממוצע 200.",
+   "manager": {
+    "status": "חדש",
+    "note": "נמדד מול הירידה המרבית בבדיקה שלו (21%).",
+    "bt_max_dd": 0.21
+   }
+  }
+ ]
 }
