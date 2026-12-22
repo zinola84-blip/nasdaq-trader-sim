@@ -1,0 +1,221 @@
+{
+ "day": "2026-12-22",
+ "room": {
+  "pnl": -435.29,
+  "return": -0.00485,
+  "equity": 89275.28,
+  "vs_qqq": 0.00754
+ },
+ "qqq": {
+  "day_return": -0.01239,
+  "total_return": 0.05353
+ },
+ "best": [
+  {
+   "trader": "orb",
+   "persona": "אבי כץ",
+   "sym": "CDXS",
+   "pnl": 102.2,
+   "ret": 0.03447,
+   "trigger": "ORB 1.08-1.12",
+   "exit": "target",
+   "opened": "2026-12-22T15:40:38Z"
+  },
+  {
+   "trader": "claude_discretionary",
+   "persona": "Claude – שיקול דעת על הסורקים",
+   "sym": "AGLT",
+   "pnl": 52.84,
+   "ret": 0.02719,
+   "trigger": "Top gainer (+13%) holding near the day high with solid volume; stop below the day's VWAP",
+   "exit": "stop",
+   "opened": "2026-12-21T19:41:25Z"
+  }
+ ],
+ "worst": [
+  {
+   "trader": "chaser",
+   "persona": "תומר אדלר",
+   "sym": "ASTS",
+   "pnl": -199.79,
+   "ret": -0.1009,
+   "trigger": "chase +23.5% today",
+   "exit": "stop",
+   "opened": "2026-12-21T15:40:55Z"
+  },
+  {
+   "trader": "claude_news",
+   "persona": "Claude – אנליסט חדשות ופונדמנטלי",
+   "sym": "SANA",
+   "pnl": -155.59,
+   "ret": -0.07887,
+   "trigger": "FDA cleared the SC451 Phase 1/2 type 1 diabetes trial; stock +33% on heavy volume, trading near the day high",
+   "exit": "Company sold $100M of stock and pre-funded warrants at $2.26 (Dec 21), well below the market; dilution, and the stock is fading below today's average price",
+   "opened": "2026-12-21T18:41:22Z"
+  }
+ ],
+ "closed_trades": 11,
+ "manager_actions": [],
+ "manager_actions_count": {
+  "block": 0,
+  "shrink": 0
+ },
+ "traders": [
+  {
+   "id": "orb",
+   "name": "פריצת טווח פתיחה",
+   "persona": "אבי כץ",
+   "day_pnl": 65.89,
+   "day_return": 0.00666,
+   "equity": 9957.64,
+   "total_return": -0.00424,
+   "drawdown": -0.02754,
+   "status": "על תנאי",
+   "manager_note": "הבעלים השאיר אותו (22.12). ממשיך תחת כללי החדר; סוגר הכול עד 15:35. בניסיון של 20 ימי מסחר מול הסוחרים החדשים.",
+   "buys_today": 2,
+   "closed_today": 3
+  },
+  {
+   "id": "momentum",
+   "name": "מומנטום / VCP",
+   "persona": "מיכל רוזן",
+   "day_pnl": 2.41,
+   "day_return": 0.00024,
+   "equity": 10023.61,
+   "total_return": 0.00236,
+   "drawdown": -0.00646,
+   "status": "על תנאי",
+   "manager_note": "עד 10% לפוזיציה במקום 20%.",
+   "buys_today": 0,
+   "closed_today": 0
+  },
+  {
+   "id": "oversold",
+   "name": "ריבאונד ממכירת יתר",
+   "persona": "יוסי ברק",
+   "day_pnl": 100.45,
+   "day_return": 0.00982,
+   "equity": 10326.93,
+   "total_return": 0.03269,
+   "drawdown": 0.0,
+   "status": "בטוח",
+   "manager_note": "10 מ-10 בזמן אמת, אבל מפסיד בבדיקת העבר. לא מגדילים, ובלי תעודות סל ממונפות או הפוכות.",
+   "buys_today": 1,
+   "closed_today": 1
+  },
+  {
+   "id": "relstrength",
+   "name": "חוזק יחסי",
+   "persona": "רונית שגיא",
+   "day_pnl": -105.66,
+   "day_return": -0.01037,
+   "equity": 10084.58,
+   "total_return": 0.00846,
+   "drawdown": -0.01037,
+   "status": "על תנאי",
+   "manager_note": "רק מניות עם מחזור יומי של 50 מיליון דולר ומעלה, בלי קפיצות מחיר חשודות.",
+   "buys_today": 0,
+   "closed_today": 0
+  },
+  {
+   "id": "claude_news",
+   "name": "Claude – אנליסט חדשות ופונדמנטלי",
+   "persona": null,
+   "day_pnl": -217.52,
+   "day_return": -0.02212,
+   "equity": 9615.73,
+   "total_return": -0.03843,
+   "drawdown": -0.04502,
+   "status": "על תנאי",
+   "manager_note": "1 מ-4. עד 10% לפוזיציה עד שיש 3 עסקאות מרוויחות. לא קונים זינוק שכבר קרה. חובת בדיקת הנפקות לפני כל קנייה.",
+   "buys_today": 3,
+   "closed_today": 2
+  },
+  {
+   "id": "claude_discretionary",
+   "name": "Claude – שיקול דעת על הסורקים",
+   "persona": null,
+   "day_pnl": -90.58,
+   "day_return": -0.00924,
+   "equity": 9715.22,
+   "total_return": -0.02848,
+   "drawdown": -0.02893,
+   "status": "על תנאי",
+   "manager_note": "1 מ-7. קנייה חדשה אחת בריצה, ועד 10% לפוזיציה עד שיש 3 עסקאות מרוויחות.",
+   "buys_today": 3,
+   "closed_today": 3
+  },
+  {
+   "id": "chaser",
+   "name": "רודף מומנטום",
+   "persona": "תומר אדלר",
+   "day_pnl": -190.28,
+   "day_return": -0.01953,
+   "equity": 9551.57,
+   "total_return": -0.04484,
+   "drawdown": -0.04484,
+   "status": "על תנאי",
+   "manager_note": "הבעלים השאיר אותו (22.12). ממשיך תחת כללי החדר; בהקפאה ב-15% ירידה מהשיא חוזרת שאלת הפיטורים. בניסיון של 20 ימי מסחר מול הסוחרים החדשים.",
+   "buys_today": 2,
+   "closed_today": 2
+  },
+  {
+   "id": "sniper_tqqq",
+   "name": "קניית ירידות ב-TQQQ",
+   "persona": "נועה שחר",
+   "day_pnl": 0.0,
+   "day_return": 0.0,
+   "equity": 10000.0,
+   "total_return": 0.0,
+   "drawdown": 0.0,
+   "status": "חדש",
+   "manager_note": "נמדד מול הירידה המרבית בבדיקה שלו (30%). ממתינה במזומן כל עוד QQQ מתחת לממוצע 200: זה מכוון.",
+   "buys_today": 0,
+   "closed_today": 0
+  },
+  {
+   "id": "breakout52",
+   "name": "שיאי שנה",
+   "persona": "איתן גל",
+   "day_pnl": 0.0,
+   "day_return": 0.0,
+   "equity": 10000.0,
+   "total_return": 0.0,
+   "drawdown": 0.0,
+   "status": "חדש",
+   "manager_note": "נמדד מול הירידה המרבית בבדיקה שלו (34%).",
+   "buys_today": 0,
+   "closed_today": 0
+  },
+  {
+   "id": "qqq",
+   "name": "מדד ייחוס QQQ",
+   "persona": null,
+   "day_pnl": -132.22,
+   "day_return": -0.01239,
+   "equity": 10535.33,
+   "total_return": 0.05353,
+   "drawdown": -0.01239,
+   "status": "מדד ייחוס",
+   "manager_note": "לא נמדד ולא מפוטר.",
+   "buys_today": 0,
+   "closed_today": 0
+  }
+ ],
+ "trial": {
+  "day": 1,
+  "of": 20,
+  "due": false,
+  "return_since_start": {
+   "chaser": -0.01953,
+   "orb": 0.00666,
+   "sniper_tqqq": 0.0,
+   "breakout52": 0.0
+  },
+  "behind": [
+   "chaser"
+  ],
+  "rule": "בסוף 20 ימי מסחר מ-22.12: אם תומר אדלר או אבי כץ מפגרים אחרי שני הסוחרים החדשים בתשואה, המנהל ממליץ לפטר אותם. הבעלים מחליט.",
+  "note": "נועה שחר יושבת במזומן כל עוד QQQ מתחת לממוצע 200. זה מכוון, לא פסיביות."
+ }
+}
