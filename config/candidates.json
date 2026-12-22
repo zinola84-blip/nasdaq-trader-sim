@@ -1,0 +1,4 @@
+{
+ "pool": [],
+ "note": "Hiring pool. Each entry: id, name, kind (rule|claude), strategy (rule), params (optional overrides of sim.strategies.PARAMS[strategy]), style, summary, source, persona {name, nickname, traits[], bio, dials{סיכון,סבלנות,משמעת,קצב: 1-5}}, pitch (why hire). The dashboard offers three of them when a trader is fired."
+}

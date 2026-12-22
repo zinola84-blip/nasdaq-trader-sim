@@ -13,7 +13,7 @@ from zoneinfo import ZoneInfo
 from . import features, metrics
 from .alpaca import Alpaca, last_price
 from .portfolio import Portfolio
-from .strategies import STRATEGIES
+from .strategies import PARAMS, STRATEGIES
 
 NY = ZoneInfo("America/New_York")
 ROOT = os.environ.get("SIM_ROOT", os.getcwd())
@@ -97,11 +97,17 @@ def tick(root=ROOT, api=None, now_utc=None):
         return
     for t in rule:
         pf = pfs[t["id"]]
+        knobs = PARAMS.get(t["strategy"], {})
+        saved = dict(knobs)
         try:
+            knobs.update(t.get("params") or {})     # a hire's own settings, for this call only
             STRATEGIES[t["strategy"]](pf, ctx)
         except Exception as e:  # one trader's bug must not stop the others
             pf.note(ctx["ts"], "ERROR %s: %s" % (type(e).__name__, e))
             print("trader", t["id"], "error:", repr(e), file=sys.stderr)
+        finally:
+            knobs.clear()
+            knobs.update(saved)
         pf.mark(ctx["prices"])
         pf.save(root)
         append_equity(root, t["id"], ctx["ts"], pf.equity(ctx["prices"]))

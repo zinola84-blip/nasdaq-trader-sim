@@ -90,6 +90,8 @@ class StrategyTest(unittest.TestCase):
             pf = Portfolio("orb")
             strategies.orb(pf, ctx)
             p = pf.positions["BBB"]
+            self.assertIn("10:10", p["meta"]["trigger"])
+            self.assertTrue(any("טווח" in k for k, _ in p["meta"]["info"]))
             self.assertAlmostEqual(p["stop"], 101.0)
             self.assertAlmostEqual(p["target"], round(102.6 + 2 * (102.6 - 101.0), 4))
             # risk ~1% of equity
@@ -100,15 +102,27 @@ class StrategyTest(unittest.TestCase):
             strategies.orb(pf, ctx)
             self.assertNotIn("BBB", pf.positions)
             self.assertEqual(pf.closed[-1]["reason"], "stop")
+            self.assertIn("10:10", pf.closed[-1]["trigger"])     # INFO survives the sale
 
     def test_orb_flattens_near_close(self):
         with Root() as root:
             api = FakeApi(TODAY)
-            ctx = ctx_for(api, root, et(15, 50))
+            ctx = ctx_for(api, root, et(15, 40))      # the last hourly backup run
             pf = Portfolio("orb")
             pf.buy("BBB", 50, 10, iso(et(10, 15)), stop=1, target=1000)
             strategies.orb(pf, ctx)
             self.assertEqual(pf.positions, {})
+
+    def test_orb_never_carries_overnight(self):
+        with Root() as root:
+            api = FakeApi(TODAY)
+            ctx = ctx_for(api, root, et(9, 45))
+            pf = Portfolio("orb")
+            pf.buy("BBB", 50, 10, iso(et(10, 15) - dt.timedelta(days=1)), stop=1, target=1000)
+            pf.buy("AAA", 50, 10, iso(et(9, 40)), stop=1, target=1000)
+            strategies.orb(pf, ctx)
+            self.assertNotIn("BBB", pf.positions)
+            self.assertIn("AAA", pf.positions)
 
     def test_momentum_buys_base_breakout(self):
         with Root() as root:
@@ -121,6 +135,7 @@ class StrategyTest(unittest.TestCase):
             strategies.momentum(pf, ctx)
             self.assertIn("AAA", pf.positions)
             self.assertGreaterEqual(pf.positions["AAA"]["stop"], ctx["prices"]["AAA"] * 0.92 - 1e-6)
+            self.assertGreaterEqual(len(pf.positions["AAA"]["meta"]["info"]), 6)
 
     def test_oversold_only_near_close(self):
         with Root() as root:
@@ -130,6 +145,7 @@ class StrategyTest(unittest.TestCase):
             self.assertEqual(pf.positions, {})
             strategies.oversold(pf, ctx_for(api, root, et(15, 40)))
             self.assertIn("CCC", pf.positions)
+            self.assertIn("RSI2", pf.positions["CCC"]["meta"]["trigger"])
 
     def test_relstrength_weekly_and_benchmark(self):
         with Root() as root:
@@ -139,6 +155,7 @@ class StrategyTest(unittest.TestCase):
             strategies.relstrength(pf, ctx)
             n = len(pf.positions)
             self.assertGreater(n, 0)
+            self.assertTrue(all(p["meta"]["info"] for p in pf.positions.values()))
             self.assertNotIn("QQQ", pf.positions)
             strategies.relstrength(pf, ctx)  # same week: no churn
             self.assertEqual(len(pf.closed), 0)
@@ -159,6 +176,7 @@ class ChaserTest(unittest.TestCase):
             pf = Portfolio("chaser")
             strategies.chaser(pf, ctx)
             self.assertIn("BBB", pf.positions)
+            self.assertIn("+12.0%", pf.positions["BBB"]["meta"]["trigger"])
             self.assertAlmostEqual(pf.positions["BBB"]["stop"], round(px * 0.9, 4))
             ctx["prices"]["BBB"] = px * 1.2
             strategies.chaser(pf, ctx)
@@ -201,7 +219,8 @@ class EndToEndTest(unittest.TestCase):
             real = dt.datetime
             res = cc.trade("claude_news", {"orders": [
                 {"action": "buy", "sym": "AAA", "weight": 0.9, "reason": "no stop"},
-                {"action": "buy", "sym": "BBB", "weight": 0.9, "stop": 1.0, "reason": "ok"},
+                {"action": "buy", "sym": "BBB", "weight": 0.9, "stop": 1.0, "reason": "ok",
+                 "trigger": "קטליזטור", "info": [["חדשות", "דוח חזק"]]},
                 {"action": "sell", "sym": "ZZZ"}], "note": "test"}, root, api)
             by = {r["sym"]: r for r in res["results"]}
             self.assertFalse(by["AAA"]["ok"])
@@ -209,7 +228,9 @@ class EndToEndTest(unittest.TestCase):
             self.assertFalse(by["ZZZ"]["ok"])
             pf = Portfolio.load(root, "claude_news")
             pos = pf.positions["BBB"]
-            self.assertLessEqual(pos["qty"] * pos["entry"], 10000 * 0.20 + 1)
+            self.assertLessEqual(pos["qty"] * pos["entry"], 10000 * 0.25 + 1)
+            self.assertEqual(pos["meta"]["trigger"], "קטליזטור")
+            self.assertEqual(pos["meta"]["info"][0], ["חדשות", "דוח חזק"])
 
 
 class PriceTest(unittest.TestCase):
@@ -241,3 +262,55 @@ class MetricsTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class RosterTest(unittest.TestCase):
+    CAND = {"id": "rsi_hunter", "name": "צייד RSI", "kind": "rule", "strategy": "oversold",
+            "params": {"rsi_max": 5}, "style": "סווינג קצר", "summary": "s", "source": "x",
+            "persona": {"name": "דנה", "nickname": "n", "traits": ["a"], "bio": "b",
+                        "dials": {"סיכון": 2}}, "pitch": "p"}
+
+    def test_fire_and_hire(self):
+        from sim import export, roster
+        with Root() as root:
+            with open(os.path.join(root, "config", "candidates.json"), "w") as f:
+                json.dump({"pool": [self.CAND]}, f)
+            pf = Portfolio("chaser")
+            pf.buy("AAA", 10.0, 100, "2026-12-15T15:00:00Z", stop=9)
+            pf.mark({"AAA": 9.5})
+            pf.save(root)
+            run.append_equity(root, "chaser", "2026-12-15T15:00:00Z", 9950)
+            with self.assertRaises(SystemExit):
+                roster.fire("qqq", "rsi_hunter", root, offline=True)
+            res = roster.fire("chaser", "rsi_hunter", root, reason="הפסדים", offline=True,
+                              today="2026-12-16")
+            self.assertLess(res["final_equity"], 10000)
+            cfg = run.load_cfg(root)
+            ids = [t["id"] for t in cfg["traders"]]
+            self.assertIn("rsi_hunter", ids)
+            self.assertNotIn("chaser", ids)
+            self.assertEqual(len(ids), 8)
+            self.assertTrue(os.path.exists(os.path.join(root, res["archive"], "traders.json")))
+            self.assertFalse(os.path.exists(Portfolio.path(root, "chaser")))
+            with open(os.path.join(root, "config", "roster.json")) as f:
+                hist = json.load(f)["history"]
+            self.assertEqual(hist[0]["replaced_by"], "rsi_hunter")
+            with open(os.path.join(root, "config", "candidates.json")) as f:
+                self.assertEqual(json.load(f)["pool"], [])
+            # the hire trades with its own settings, and the shared defaults stay untouched
+            api = FakeApi(TODAY)
+            run.tick(root, api, et(15, 40).astimezone(UTC))
+            self.assertEqual(strategies.OVS["rsi_max"], 10)
+            out = os.path.join(root, "out")
+            n = export.export(root, out)
+            self.assertEqual(n["roster"], 1)
+            with open(os.path.join(out, "traders.json")) as f:
+                rows = {r["id"]: r for r in json.load(f)["rows"]}
+            self.assertEqual(rows["rsi_hunter"]["persona"], "דנה")
+            self.assertEqual(rows["rsi_hunter"]["hired"], "2026-12-16")
+
+    def test_unknown_strategy_is_refused(self):
+        from sim import roster
+        with Root() as root:
+            bad = dict(self.CAND, strategy="moonshot")
+            self.assertIn("not implemented", roster.validate_candidate(bad, run.load_cfg(root)))

@@ -13,6 +13,14 @@ from . import metrics, run
 from .portfolio import Portfolio
 
 
+def _json(root, rel, default):
+    p = os.path.join(root, rel)
+    if not os.path.exists(p):
+        return default
+    with open(p) as f:
+        return json.load(f)
+
+
 def _equity_rows(root, tid):
     rows = [{"trader": tid, "t": d, "equity": e, "kind": "close"} for d, e in metrics.read_daily(root, tid)]
     p = os.path.join(root, "state", "equity", tid + ".csv")
@@ -27,6 +35,44 @@ def _equity_rows(root, tid):
             if day not in closed_days:      # an open day: latest intraday mark
                 rows.append({"trader": tid, "t": ts, "equity": eq, "kind": "intraday"})
     return rows
+
+
+DIALS = (("סיכון", "dial_risk"), ("סבלנות", "dial_patience"), ("משמעת", "dial_discipline"),
+         ("קצב", "dial_pace"))
+
+
+def _persona_cols(t):
+    pr = t.get("persona") or {}
+    out = {"persona": pr.get("name"), "nickname": pr.get("nickname"),
+           "traits": " · ".join(pr.get("traits") or []) or None, "bio": pr.get("bio")}
+    for he, col in DIALS:
+        out[col] = (pr.get("dials") or {}).get(he)
+    return out
+
+
+def _fallback_info(p):
+    """Positions bought before INFO existed: rebuild what we can from the stored fields."""
+    lines = [["סיבת כניסה (מקור)", p.get("reason") or "—"]]
+    m = p.get("meta") or {}
+    if m.get("range_high"):
+        lines.append(["טווח פתיחה", "%.2f – %.2f" % (m["range_low"], m["range_high"])])
+    e = p["entry"]
+    if p.get("stop"):
+        lines.append(["סטופ", "%.2f (%+.1f%%)" % (p["stop"], (p["stop"] / e - 1) * 100)])
+    if p.get("target"):
+        lines.append(["יעד", "%.2f (%+.1f%%)" % (p["target"], (p["target"] / e - 1) * 100)])
+    lines.append(["הערה", "נקנתה לפני שנשמרו נתוני הטריגר המלאים"])
+    return lines
+
+
+def _info_cols(src, fallback):
+    m = src.get("meta") or {}
+    trig = src.get("trigger") or m.get("trigger")
+    info = src.get("info") or m.get("info")
+    if not info:
+        info = fallback
+    return {"trigger": trig or src.get("reason") or src.get("entry_reason") or "",
+            "info": json.dumps(info, ensure_ascii=False)}
 
 
 def export(root, out_dir, prices=None):
@@ -60,6 +106,10 @@ def export(root, out_dir, prices=None):
             "vs_benchmark": e.get("vs_benchmark"), "rank": e.get("rank"),
             "disqualified": "; ".join(e.get("disqualified") or []),
             "open_positions": len(pf.positions), "eval_day": ev_day,
+            "hired": t.get("hired"), "replaced": t.get("replaced"),
+            "params": json.dumps(t.get("params"), ensure_ascii=False) if t.get("params") else None,
+            "fireable": t.get("strategy") != "benchmark",
+            **_persona_cols(t),
         })
         equity += _equity_rows(root, tid)
         for sym, p in pf.positions.items():
@@ -68,20 +118,38 @@ def export(root, out_dir, prices=None):
                               "last": last, "pnl_pct": round(last / p["entry"] - 1, 5),
                               "value": round(last * p["qty"], 2), "stop": p.get("stop"),
                               "target": p.get("target"), "opened": p["opened"],
-                              "reason": p.get("reason", "")})
+                              "reason": p.get("reason", ""),
+                              **_info_cols(p, _fallback_info(p))})
         for c in pf.closed[-100:]:
             trades.append({"trader": tid, **{k: c.get(k) for k in
                            ("sym", "qty", "entry", "exit", "pnl", "ret", "opened", "closed",
-                            "reason", "entry_reason")}})
+                            "reason", "entry_reason")},
+                           **_info_cols(c, [["סיבת כניסה (מקור)", c.get("entry_reason") or "—"],
+                                            ["הערה", "נקנתה לפני שנשמרו נתוני הטריגר המלאים"]])})
     trades.sort(key=lambda r: r["closed"] or "", reverse=True)
+    roster = []
+    for h in _json(root, "config/roster.json", {"history": []})["history"]:
+        roster.append({"row": "fired", "id": h["id"], "name": h["name"],
+                       "date": h["fired"], "hired": h.get("hired"), "strategy": h.get("strategy"),
+                       "equity": h["final_equity"], "total_return": h["total_return"],
+                       "trades": h["trades"], "wins": h["wins"], "reason": h.get("reason"),
+                       "replaced_by": h.get("replaced_by"), "style": None, "summary": None,
+                       "pitch": None, "kind": None, **_persona_cols(h)})
+    for c in _json(root, "config/candidates.json", {"pool": []})["pool"]:
+        roster.append({"row": "candidate", "id": c["id"], "name": c["name"], "date": None,
+                       "hired": None, "strategy": c.get("strategy") or c["kind"], "equity": None,
+                       "total_return": None, "trades": None, "wins": None, "reason": None,
+                       "replaced_by": None, "style": c.get("style"), "summary": c.get("summary"),
+                       "pitch": c.get("pitch"), "kind": "Claude" if c["kind"] == "claude" else "חוקים",
+                       **_persona_cols(c)})
     os.makedirs(out_dir, exist_ok=True)
     meta = [{"label": "Source", "value": "nasdaq-trader-sim repo: state/ and reports/"}]
     for name, rows in (("traders", traders), ("equity", equity), ("positions", positions),
-                       ("trades", trades[:200])):
+                       ("trades", trades[:200]), ("roster", roster)):
         with open(os.path.join(out_dir, name + ".json"), "w") as f:
             json.dump({"rows": rows, "meta": meta}, f, ensure_ascii=False)
     return {k: len(v) for k, v in (("traders", traders), ("equity", equity),
-                                   ("positions", positions), ("trades", trades))}
+                                   ("positions", positions), ("trades", trades), ("roster", roster))}
 
 
 if __name__ == "__main__":

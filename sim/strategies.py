@@ -26,11 +26,34 @@ def _parse(t):
     return dt.datetime.fromisoformat(t.replace("Z", "+00:00"))
 
 
+def _pct(x, signed=True):
+    return ("%+.1f%%" if signed else "%.1f%%") % (x * 100)
+
+
+def _px(x):
+    return "$%.2f" % x if x >= 1 else "$%.4f" % x
+
+
+def _exit_lines(px, stop, target, qty, equity):
+    """INFO lines every buy shares: stop, target, money at risk, position size."""
+    out = []
+    if stop:
+        out.append(["סטופ", "%s (%s)" % (_px(stop), _pct(stop / px - 1))])
+    if target:
+        out.append(["יעד", "%s (%s)" % (_px(target), _pct(target / px - 1))])
+    if qty and equity:
+        out.append(["גודל פוזיציה", "%d מניות · %s מהתיק" % (qty, _pct(qty * px / equity, False))])
+        if stop:
+            out.append(["סיכון בעסקה", "$%.0f (%s מהתיק)" % ((px - stop) * qty, _pct((px - stop) * qty / equity, False))])
+    return out
+
+
 # ======================================================================
 # 1. Opening-range breakout (day trade, flat by the close)
 # ======================================================================
 ORB = {"range_min": 30, "entry_until": (11, 30), "max_trades_day": 3, "max_open": 3,
-       "risk": 0.01, "cap": 0.30, "r_multiple": 2.0}
+       "risk": 0.01, "cap": 0.30, "r_multiple": 2.0,
+       "flat_min": 25}
 
 
 def orb(pf, ctx):
@@ -39,8 +62,14 @@ def orb(pf, ctx):
     if pf.meta.get("day") != day:
         pf.meta.update({"day": day, "trades_today": 0, "traded": []})
 
-    # flatten everything near the close
-    if _near_close(ctx):
+    # a day trader never carries a position overnight: anything from an earlier day goes now
+    for sym in list(pf.positions):
+        if _parse(pf.positions[sym]["opened"]).astimezone(tz).date() < now.date():
+            px = ctx["prices"].get(sym) or pf.positions[sym]["last"]
+            pf.sell(sym, px, ts, "carried overnight: flattened at the next session")
+
+    # flatten everything near the close (the last scheduled backup run is 20 minutes before it)
+    if _near_close(ctx, ORB["flat_min"]):
         for sym in list(pf.positions):
             px = ctx["prices"].get(sym) or pf.positions[sym]["last"]
             pf.sell(sym, px, ts, "flat by close")
@@ -82,16 +111,24 @@ def orb(pf, ctx):
         if not price or price > hi * 1.01 or price <= (hi + lo) / 2:
             continue
         prev = ctx["rows"][sym]["close"]
-        cands.append((price / prev - 1, sym, price, hi, lo))
+        brk = _parse(after[firsts[0]]["t"]).astimezone(tz)
+        cands.append((price / prev - 1, sym, price, hi, lo, brk.strftime("%H:%M"), width))
 
-    for _, sym, price, hi, lo in sorted(cands, reverse=True):
+    for gap, sym, price, hi, lo, brk, width in sorted(cands, reverse=True):
         if pf.meta["trades_today"] >= ORB["max_trades_day"] or len(pf.positions) >= ORB["max_open"]:
             break
         stop = round((hi + lo) / 2, 4)
         target = round(price + ORB["r_multiple"] * (price - stop), 4)
         qty = shares_for_risk(equity, pf.cash, price, stop, ORB["risk"], ORB["cap"])
+        info = [["טווח פתיחה (30 דק')", "%s – %s · רוחב %s" % (_px(lo), _px(hi), _pct(width, False))],
+                ["נר הפריצה", "נר 5 דק' של %s ET נסגר מעל %s" % (brk, _px(hi))],
+                ["מחיר בכניסה", "%s · %s מסגירת אתמול" % (_px(price), _pct(gap))],
+                ["כלל סטופ", "אמצע הטווח"], ["כלל יעד", "פי 2 מהסיכון (2R)"],
+                ["יציאה", "סגירת כל הפוזיציות לפני סוף היום"]]
         if pf.buy(sym, price, qty, ts, stop, target,
-                  "ORB %.2f-%.2f" % (lo, hi), range_high=hi, range_low=lo):
+                  "ORB %.2f-%.2f" % (lo, hi), range_high=hi, range_low=lo,
+                  trigger="פריצה מעל טווח הפתיחה %s ב-%s ET" % (_px(hi), brk),
+                  info=info + _exit_lines(price, stop, target, qty, equity)):
             pf.meta["trades_today"] += 1
             pf.meta.setdefault("traded", []).append(sym)  # one ORB trade per symbol per day
 
@@ -145,9 +182,19 @@ def momentum(pf, ctx):
         if len(pf.positions) >= MOM["max_open"]:
             break
         stop = round(max(r["low10"], px * MOM["stop_floor"]), 4)
+        target = round(px * MOM["target"], 4)
         qty = shares_for_risk(equity, pf.cash, px, stop, MOM["risk"], MOM["cap"])
-        pf.buy(sym, px, qty, ts, stop, round(px * MOM["target"], 4),
-               "VCP breakout over %.2f" % r["high10"])
+        info = [["מגמה", "מחיר > SMA50 %s > SMA150 %s > SMA200 %s (עולה)" % (_px(r["sma50"]), _px(r["sma150"]), _px(r["sma200"]))],
+                ["מול שיא 52 שבועות", _pct(px / r["high52"] - 1)],
+                ["מעל שפל 52 שבועות", _pct(px / r["low52"] - 1)],
+                ["בסיס 10 ימים", "%s – %s · רוחב %s" % (_px(r["low10"]), _px(r["high10"]), _pct((r["high10"] - r["low10"]) / r["high10"], False))],
+                ["ייבוש מחזור", "ממוצע 10 ימים = %s מממוצע 50" % _pct(r["avgvol10"] / r["avgvol50"], False)],
+                ["תשואה 3 חודשים", _pct(r["r63"] or 0)],
+                ["כלל יציאה", "יעד 25%, סטופ לנקודת כניסה ב-10%+, סגירה מתחת SMA50"]]
+        pf.buy(sym, px, qty, ts, stop, target,
+               "VCP breakout over %.2f" % r["high10"],
+               trigger="פריצה מעל בסיס צר של 10 ימים (%s) במגמה עולה" % _px(r["high10"]),
+               info=info + _exit_lines(px, stop, target, qty, equity))
 
 
 # ======================================================================
@@ -184,12 +231,22 @@ def oversold(pf, ctx):
             continue
         v = rsi(r["closes30"] + [px], 2)
         if v is not None and v < OVS["rsi_max"]:
-            cands.append((v, sym, px))
-    for v, sym, px in sorted(cands):
+            cands.append((v, sym, px, r))
+    for v, sym, px, r in sorted(cands, key=lambda c: c[0]):
         if len(pf.positions) >= OVS["max_open"]:
             break
         qty = shares_for_risk(equity, pf.cash, px, None, 0, OVS["cap"])
-        pf.buy(sym, px, qty, ts, round(px * OVS["stop"], 4), None, "RSI2 %.1f" % v)
+        stop = round(px * OVS["stop"], 4)
+        sma5 = (sum(r["closes30"][-4:]) + px) / 5
+        c = r["closes30"]
+        info = [["RSI(2)", "%.1f (סף: מתחת ל-%d)" % (v, OVS["rsi_max"])],
+                ["מעל SMA200", "%s (SMA200 %s)" % (_pct(px / r["sma200"] - 1), _px(r["sma200"]))],
+                ["ירידה ב-3 ימים", _pct(px / c[-3] - 1) if len(c) >= 3 else "—"],
+                ["SMA5 עכשיו", "%s · יוצאים כשסוגרים מעליו" % _px(sma5)],
+                ["כלל יציאה", "מעל SMA5, או אחרי %d יום, או סטופ 10%%" % OVS["max_days"]]]
+        pf.buy(sym, px, qty, ts, stop, None, "RSI2 %.1f" % v,
+               trigger="ירידה חדה (RSI2 %.1f) בתוך מגמה עולה" % v,
+               info=info + _exit_lines(px, stop, None, qty, equity))
 
 
 # ======================================================================
@@ -225,11 +282,20 @@ def relstrength(pf, ctx):
             pf.sell(sym, prices[sym], ts, "dropped out of RS top %d" % RS["buffer"])
     equity = pf.equity(prices)
     slot = equity / RS["hold"]
-    for s, sym, px in ranked[:RS["hold"]]:
+    for i, (s, sym, px) in enumerate(ranked[:RS["hold"]]):
         if len(pf.positions) >= RS["hold"]:
             break
         if sym not in pf.positions:
-            pf.buy(sym, px, int(slot // (px * 1.001)), ts, None, None, "RS score %.2f" % s)
+            r = ctx["rows"][sym]
+            qty = int(slot // (px * 1.001))
+            info = [["דירוג חוזק יחסי", "#%d מתוך %d מניות מעל SMA200" % (i + 1, len(ranked))],
+                    ["ציון משוקלל", "%.2f (40%% 3ח' + 20%% כל אחד 6/9/12ח')" % s],
+                    ["תשואה 3 / 6 / 12 חודשים", " / ".join(_pct(r[k]) for k in ("r63", "r126", "r252"))],
+                    ["מעל SMA200", _pct(px / r["sma200"] - 1)],
+                    ["כלל יציאה", "נמכרת אם יורדת מטופ %d באיזון השבועי" % RS["buffer"]]]
+            pf.buy(sym, px, qty, ts, None, None, "RS score %.2f" % s,
+                   trigger="מקום %d בדירוג החוזק היחסי השבועי" % (i + 1),
+                   info=info + _exit_lines(px, None, None, qty, equity))
     pf.meta["week"] = week
 
 
@@ -276,15 +342,24 @@ def chaser(pf, ctx):
         # IEX volume is a small slice of the tape: compare pace against the IEX-free baseline loosely
         if r.get("avgvol20") and vol / (r["avgvol20"] * elapsed) < CHASE["rel_vol"] * 0.03:
             continue
-        cands.append((gain, sym, px))
+        cands.append((gain, sym, px, hi, vol, r))
     equity = pf.equity(prices)
     buys = 0
-    for gain, sym, px in sorted(cands, reverse=True):
+    cands.sort(key=lambda c: c[0], reverse=True)
+    for rank, (gain, sym, px, hi, vol, r) in enumerate(cands, 1):
         if len(pf.positions) >= CHASE["max_open"] or buys >= CHASE["max_buys_tick"]:
             break
         qty = shares_for_risk(equity, pf.cash, px, None, 0, CHASE["cap"])
-        if pf.buy(sym, px, qty, ts, round(px * CHASE["stop"], 4), None,
-                  "chase +%.1f%% today" % (gain * 100), high=px):
+        stop = round(px * CHASE["stop"], 4)
+        info = [["עלייה היום", "%s מסגירת אתמול %s" % (_pct(gain), _px(r["close"]))],
+                ["מהשיא היומי", _pct(px / hi - 1) if hi else "—"],
+                ["מחזור היום (IEX)", "{:,}".format(int(vol))],
+                ["מקום בין העולים", "#%d מתוך %d מועמדים" % (rank, len(cands))],
+                ["כלל יציאה", "סטופ נגרר 10%% מתחת לשיא, יציאה אחרי %d ימים" % CHASE["max_days"]]]
+        if pf.buy(sym, px, qty, ts, stop, None,
+                  "chase +%.1f%% today" % (gain * 100), high=px,
+                  trigger="עלתה %s היום ונסחרת ליד השיא היומי" % _pct(gain),
+                  info=info + _exit_lines(px, stop, None, qty, equity)):
             buys += 1
 
 
@@ -294,8 +369,14 @@ def chaser(pf, ctx):
 def benchmark(pf, ctx):
     px = ctx["prices"].get("QQQ")
     if "QQQ" not in pf.positions and px:
-        pf.buy("QQQ", px, int(pf.cash // (px * 1.001)), ctx["ts"], None, None, "benchmark")
+        pf.buy("QQQ", px, int(pf.cash // (px * 1.001)), ctx["ts"], None, None, "benchmark",
+               trigger="מדד ייחוס: קנייה חד-פעמית של QQQ והחזקה",
+               info=[["כלל", "קנה והחזק, בלי יציאות"]])
 
+
+# tunable settings per strategy; a hire can override them with "params" in config/traders.json
+PARAMS = {"orb": ORB, "momentum": MOM, "oversold": OVS, "relstrength": RS, "chaser": CHASE,
+          "benchmark": {}}
 
 STRATEGIES = {"orb": orb, "momentum": momentum, "oversold": oversold,
               "relstrength": relstrength, "benchmark": benchmark, "chaser": chaser}

@@ -84,7 +84,9 @@ class Portfolio:
         self.closed.append({"sym": sym, "qty": p["qty"], "entry": p["entry"], "exit": fill,
                             "opened": p["opened"], "closed": ts, "pnl": round(pnl, 2),
                             "ret": round(fill / p["entry"] - 1, 5), "reason": reason,
-                            "entry_reason": p.get("reason", "")})
+                            "entry_reason": p.get("reason", ""),
+                            "trigger": (p.get("meta") or {}).get("trigger"),
+                            "info": (p.get("meta") or {}).get("info")})
         self.note(ts, "SELL %d %s @ %.2f pnl %.2f (%s)" % (p["qty"], sym, fill, pnl, reason))
         return fill
 

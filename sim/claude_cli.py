@@ -4,7 +4,9 @@
   python -m sim.claude_cli trade <trader_id> <orders.json>    # validate + execute at live prices
 
 orders.json: {"orders": [
-   {"action": "buy",  "sym": "NVDA", "weight": 0.15, "stop": 120.5, "target": 150, "reason": "..."},
+   {"action": "buy",  "sym": "NVDA", "weight": 0.15, "stop": 120.5, "target": 150, "reason": "...",
+    "trigger": "one Hebrew line: what made you buy now",
+    "info": [["label", "value"], ...]},     # the facts behind it, shown on the dashboard
    {"action": "sell", "sym": "AAPL", "reason": "..."},
    {"action": "set_stop", "sym": "MSFT", "stop": 410, "reason": "..."}
  ], "note": "one-paragraph summary of this hour's thinking"}
@@ -18,7 +20,7 @@ import sys
 from . import run
 from .indicators import rsi
 from .portfolio import Portfolio, shares_for_risk
-from .strategies import momentum_setup, rs_score
+from .strategies import _exit_lines, momentum_setup, rs_score
 
 
 def _ctx(api, root, pf):
@@ -150,8 +152,13 @@ def trade(trader_id, orders_doc, root=run.ROOT, api=None):
             equity = pf.equity(prices)
             weight = min(float(o.get("weight", lim["max_position_pct"])), lim["max_position_pct"])
             qty = shares_for_risk(equity, pf.cash, px, float(stop), lim["max_risk_pct"], weight)
+            info = [[str(k)[:40], str(v)[:160]] for k, v in (o.get("info") or [])
+                    if isinstance(o.get("info"), list)][:10]
+            info.append(["נימוק", reason or "—"])
+            info += _exit_lines(px, float(stop), float(target) if target else None, qty, equity)
             fill = pf.buy(sym, px, qty, ts, float(stop), float(target) if target else None,
-                          reason or "claude buy")
+                          reason or "claude buy", trigger=(o.get("trigger") or reason or "")[:160],
+                          info=info)
             buys += 1 if fill else 0
             results.append({"sym": sym, "ok": bool(fill), "fill": fill, "qty": qty})
         else:

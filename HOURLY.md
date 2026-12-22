@@ -33,7 +33,10 @@ For each id in `claude_news`, `claude_discretionary`:
      `candidates`, weighing setup quality, momentum and risk/reward, including `top_gainers`. No web search.
    Manage holdings: raise stops on winners (`set_stop`), cut losers whose reason is gone.
 3. Write `/tmp/orders_<id>.json` = `{"orders": [...], "note": "2-4 sentences on why"}` (an empty
-   list is fine) and run `python -m sim.claude_cli trade <id> /tmp/orders_<id>.json`.
+   list is fine). Every buy carries `trigger` (one short Hebrew line: what made you buy now) and
+   `info` (3-6 Hebrew `[label, value]` pairs with the numbers behind it: the catalyst and its time,
+   % move today, relative volume, distance from the high or the pivot, the setup). The owner reads
+   these on the dashboard's INFO view for each purchase, so write them for a trader, not a coder and run `python -m sim.claude_cli trade <id> /tmp/orders_<id>.json`.
    Always run it, even with no orders: it records the hourly equity point.
 
 ## 3. Commit
