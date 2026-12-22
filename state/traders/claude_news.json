@@ -191,13 +191,22 @@
   {
    "msg": "BUY 1865 AUTL @ 1.02 (Company expects 2026 AUCATZYL net product revenue of about $160M, up ~115% and above its already raised guidance (Dec 21); stock is adding a second day of gains near its day high while QQQ falls 1.6%)",
    "t": "2026-12-22T16:53:19Z"
+  },
+  {
+   "msg": "NOTE No buys. PEPG (+13%) rises on a rival's data (Vertex VX-670, Dec 22), but it has slipped below its open and the day's average price, sits just under the $5.00 price of its November share sale, and its trial is still under a partial FDA hold. MRNA's FDA priority review (Dec 22) is being sold: price is below the open. No offering news found for AUTL, NB, CRML or NAVI. CRML confirmed it is buying Velta; it is near its 2.43 stop, which decides.",
+   "t": "2026-12-22T17:41:49Z"
+  },
+  {
+   "msg": "AUTL stop -> 0.95 (Trading at the day high, above entry; stop moves up under the morning base, cutting the open risk)",
+   "t": "2026-12-22T17:41:49Z"
   }
  ],
  "meta": {},
  "positions": {
   "AUTL": {
+   "checked_to": "2026-12-22T17:30:00Z",
    "entry": 1.0155,
-   "last": 1.015,
+   "last": 1.04,
    "meta": {
     "info": [
      [
@@ -250,13 +259,13 @@
    "opened": "2026-12-22T16:53:19Z",
    "qty": 1865,
    "reason": "Company expects 2026 AUCATZYL net product revenue of about $160M, up ~115% and above its already raised guidance (Dec 21); stock is adding a second day of gains near its day high while QQQ falls 1.6%",
-   "stop": 0.91,
+   "stop": 0.95,
    "target": 1.3
   },
   "CRML": {
-   "checked_to": "2026-12-22T16:50:00Z",
+   "checked_to": "2026-12-22T17:40:00Z",
    "entry": 2.7014,
-   "last": 2.435,
+   "last": 2.51,
    "meta": {},
    "opened": "2026-12-22T15:42:05Z",
    "qty": 537,
@@ -265,9 +274,9 @@
    "target": 3.4
   },
   "NAVI": {
-   "checked_to": "2026-12-22T16:50:00Z",
+   "checked_to": "2026-12-22T17:35:00Z",
    "entry": 6.3982,
-   "last": 6.42,
+   "last": 6.37,
    "meta": {},
    "opened": "2026-12-21T19:41:23Z",
    "qty": 307,
@@ -276,9 +285,9 @@
    "target": 7.4
   },
   "NB": {
-   "checked_to": "2026-12-22T16:50:00Z",
+   "checked_to": "2026-12-22T17:35:00Z",
    "entry": 2.4912,
-   "last": 2.385,
+   "last": 2.415,
    "meta": {},
    "opened": "2026-12-22T15:42:05Z",
    "qty": 777,
