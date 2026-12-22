@@ -101,8 +101,9 @@ class Manager:
             if (m.get("no_funds") or r.get("no_funds_for_pickers", True)) and row.get("fund"):
                 self._log(tid, sym, "block", "תעודת סל", "סוחר מניות לא קונה תעודות סל")
                 return 0
-            if m.get("min_dollar_vol") and (row.get("adv20") or 0) < m["min_dollar_vol"]:
-                self._log(tid, sym, "block", "מחזור נמוך", "$%.0fM ליום, נדרש $%.0fM" % ((row.get("adv20") or 0) / 1e6, m["min_dollar_vol"] / 1e6))
+            adv = row.get("adv20") or (row.get("avgvol20") or 0) * (row.get("close") or 0)
+            if m.get("min_dollar_vol") and adv < m["min_dollar_vol"]:
+                self._log(tid, sym, "block", "מחזור נמוך", "$%.0fM ליום, נדרש $%.0fM" % (adv / 1e6, m["min_dollar_vol"] / 1e6))
                 return 0
             c = row.get("closes30") or []
             if m.get("skip_jumps") and any(c[i - 1] and abs(c[i] / c[i - 1] - 1) > 0.5 for i in range(1, len(c))):
