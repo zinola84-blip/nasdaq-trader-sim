@@ -1,5 +1,5 @@
 {
- "cash": 933.6982,
+ "cash": 12.6397,
  "closed": [
   {
    "closed": "2026-12-21T16:41:34Z",
@@ -235,25 +235,95 @@
   {
    "msg": "BUY 469 NB @ 2.49 (Top gainer (+15%) with strong volume, above the day's VWAP; several mining names lead the gainers list together)",
    "t": "2026-12-22T15:42:07Z"
+  },
+  {
+   "msg": "NOTE Used most of the remaining cash on AUTL, the cleanest chart among today's gainers; VBIO, JUNS, BNC and CSAI are well off their highs. AGLT held its morning low, so its stop goes up to 15.10. METC and NB slipped below the day's average price but are above their stops. GDYN, SGRY, NAVI and VUZI are unchanged.",
+   "t": "2026-12-22T16:53:22Z"
+  },
+  {
+   "msg": "AGLT stop -> 15.10 (Held today's 15.23 low and trades above the day's average price; stop goes just under that low)",
+   "t": "2026-12-22T16:53:22Z"
+  },
+  {
+   "msg": "BUY 907 AUTL @ 1.02 (Top gainer (+9%) making higher lows all morning and trading within 1% of the day high, above the day's average price; most other gainers have faded)",
+   "t": "2026-12-22T16:53:22Z"
   }
  ],
  "meta": {},
  "positions": {
   "AGLT": {
-   "checked_to": "2026-12-22T15:40:00Z",
+   "checked_to": "2026-12-22T16:50:00Z",
    "entry": 15.4227,
-   "last": 15.62,
+   "last": 16.14,
    "meta": {},
    "opened": "2026-12-21T19:41:25Z",
    "qty": 126,
    "reason": "Top gainer (+13%) holding near the day high with solid volume; stop below the day's VWAP",
-   "stop": 14.8,
+   "stop": 15.1,
    "target": 17.5
   },
+  "AUTL": {
+   "entry": 1.0155,
+   "last": 1.015,
+   "meta": {
+    "info": [
+     [
+      "\u05e9\u05d9\u05e0\u05d5\u05d9 \u05d4\u05d9\u05d5\u05dd",
+      "+9.0%, \u05db\u05e9-QQQ \u05d9\u05d5\u05e8\u05d3 1.6%"
+     ],
+     [
+      "\u05de\u05e8\u05d7\u05e7 \u05de\u05d4\u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05de\u05d9",
+      "0.5% \u05de\u05ea\u05d7\u05ea \u05dc-1.02"
+     ],
+     [
+      "\u05de\u05d5\u05dc \u05d4\u05de\u05d7\u05d9\u05e8 \u05d4\u05de\u05de\u05d5\u05e6\u05e2 \u05d4\u05d9\u05d5\u05de\u05d9",
+      "1.015 \u05de\u05d5\u05dc VWAP \u05e9\u05dc 0.992, \u05db-2.3% \u05de\u05e2\u05dc"
+     ],
+     [
+      "\u05de\u05d7\u05d6\u05d5\u05e8",
+      "\u05db-47% \u05de\u05de\u05d7\u05d6\u05d5\u05e8 \u05d9\u05d5\u05de\u05d9 \u05de\u05de\u05d5\u05e6\u05e2 (20 \u05d9\u05d5\u05dd, IEX) \u05e2\u05d3 11:52 \u05d1\u05e0\u05d9\u05d5 \u05d9\u05d5\u05e8\u05e7"
+     ],
+     [
+      "\u05ea\u05d1\u05e0\u05d9\u05ea",
+      "\u05e9\u05e4\u05dc\u05d9\u05dd \u05e2\u05d5\u05dc\u05d9\u05dd \u05de\u05d0\u05d6 10:00 \u05d1\u05e0\u05d9\u05d5 \u05d9\u05d5\u05e8\u05e7"
+     ],
+     [
+      "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
+      "\u05e7\u05d8\u05df, \u05dc\u05e4\u05d9 \u05d4\u05de\u05d6\u05d5\u05de\u05df \u05e9\u05e0\u05d5\u05ea\u05e8"
+     ],
+     [
+      "\u05e0\u05d9\u05de\u05d5\u05e7",
+      "Top gainer (+9%) making higher lows all morning and trading within 1% of the day high, above the day's average price; most other gainers have faded"
+     ],
+     [
+      "\u05e1\u05d8\u05d5\u05e4",
+      "$0.9300 (-8.4%)"
+     ],
+     [
+      "\u05d9\u05e2\u05d3",
+      "$1.20 (+18.2%)"
+     ],
+     [
+      "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
+      "907 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 9.5% \u05de\u05d4\u05ea\u05d9\u05e7"
+     ],
+     [
+      "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
+      "$77 (0.8% \u05de\u05d4\u05ea\u05d9\u05e7)"
+     ]
+    ],
+    "trigger": "\u05de\u05d4\u05de\u05e0\u05d9\u05d5\u05ea \u05d4\u05e2\u05d5\u05dc\u05d5\u05ea \u05d4\u05d9\u05d5\u05dd, \u05e6\u05de\u05d5\u05d3\u05d4 \u05dc\u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05de\u05d9 \u05e2\u05dd \u05e9\u05e4\u05dc\u05d9\u05dd \u05e2\u05d5\u05dc\u05d9\u05dd \u05dc\u05d0\u05d5\u05e8\u05da \u05d4\u05d1\u05d5\u05e7\u05e8"
+   },
+   "opened": "2026-12-22T16:53:22Z",
+   "qty": 907,
+   "reason": "Top gainer (+9%) making higher lows all morning and trading within 1% of the day high, above the day's average price; most other gainers have faded",
+   "stop": 0.93,
+   "target": 1.2
+  },
   "GDYN": {
-   "checked_to": "2026-12-22T15:40:00Z",
+   "checked_to": "2026-12-22T16:50:00Z",
    "entry": 15.4677,
-   "last": 15.755,
+   "last": 15.725,
    "meta": {},
    "opened": "2026-12-18T16:41:47Z",
    "qty": 51,
@@ -262,8 +332,9 @@
    "target": 18.0
   },
   "METC": {
+   "checked_to": "2026-12-22T16:50:00Z",
    "entry": 6.8134,
-   "last": 6.81,
+   "last": 6.57,
    "meta": {},
    "opened": "2026-12-22T15:42:07Z",
    "qty": 214,
@@ -272,9 +343,9 @@
    "target": 7.9
   },
   "NAVI": {
-   "checked_to": "2026-12-22T15:40:00Z",
+   "checked_to": "2026-12-22T16:50:00Z",
    "entry": 6.3482,
-   "last": 6.37,
+   "last": 6.42,
    "meta": {},
    "opened": "2026-12-21T18:41:23Z",
    "qty": 229,
@@ -283,8 +354,9 @@
    "target": 7.2
   },
   "NB": {
+   "checked_to": "2026-12-22T16:50:00Z",
    "entry": 2.4912,
-   "last": 2.49,
+   "last": 2.385,
    "meta": {},
    "opened": "2026-12-22T15:42:07Z",
    "qty": 469,
@@ -293,9 +365,9 @@
    "target": 3.1
   },
   "SGRY": {
-   "checked_to": "2026-12-22T15:40:00Z",
+   "checked_to": "2026-12-22T16:50:00Z",
    "entry": 27.1936,
-   "last": 27.125,
+   "last": 27.11,
    "meta": {},
    "opened": "2026-12-18T15:41:48Z",
    "qty": 36,
@@ -304,9 +376,9 @@
    "target": 31.0
   },
   "VUZI": {
-   "checked_to": "2026-12-22T15:40:00Z",
+   "checked_to": "2026-12-22T16:50:00Z",
    "entry": 1.3407,
-   "last": 1.355,
+   "last": 1.32,
    "meta": {},
    "opened": "2026-12-21T19:41:25Z",
    "qty": 726,

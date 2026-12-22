@@ -1,5 +1,5 @@
 {
- "cash": 4336.6021,
+ "cash": 2442.6946,
  "closed": [
   {
    "closed": "2026-12-21T18:00:00Z",
@@ -183,13 +183,80 @@
   {
    "msg": "BUY 537 CRML @ 2.70 (Same rare-earth sector rally (Dec 22); +14% on heavy volume, rebounding from Monday's drop on the Velta deal)",
    "t": "2026-12-22T15:42:05Z"
+  },
+  {
+   "msg": "NOTE Bought AUTL on a dated company catalyst: 2026 AUCATZYL revenue of about $160M, above guidance that had already been raised. The stop at 0.91 sits below today's low. NB and CRML have faded below the day's average price and CRML is just above its 2.43 stop; the rare-earth group (MP, UAMY) is still up, so the existing stops decide. NAVI is flat with no new news and stays. PEPG and BNC had no confirmed catalyst, so no buy.",
+   "t": "2026-12-22T16:53:19Z"
+  },
+  {
+   "msg": "BUY 1865 AUTL @ 1.02 (Company expects 2026 AUCATZYL net product revenue of about $160M, up ~115% and above its already raised guidance (Dec 21); stock is adding a second day of gains near its day high while QQQ falls 1.6%)",
+   "t": "2026-12-22T16:53:19Z"
   }
  ],
  "meta": {},
  "positions": {
+  "AUTL": {
+   "entry": 1.0155,
+   "last": 1.015,
+   "meta": {
+    "info": [
+     [
+      "\u05e7\u05d8\u05dc\u05d9\u05d6\u05d8\u05d5\u05e8",
+      "\u05d4\u05db\u05e0\u05e1\u05d5\u05ea AUCATZYL \u05d1-2026 \u05e6\u05e4\u05d5\u05d9\u05d5\u05ea \u05dc\u05d4\u05d9\u05d5\u05ea \u05db-160 \u05de\u05d9\u05dc\u05d9\u05d5\u05df \u05d3\u05d5\u05dc\u05e8, \u05e6\u05de\u05d9\u05d7\u05d4 \u05e9\u05dc \u05db-115%, \u05de\u05e2\u05dc \u05d4\u05d4\u05e0\u05d7\u05d9\u05d4"
+     ],
+     [
+      "\u05de\u05d5\u05e2\u05d3 \u05d4\u05d9\u05d3\u05d9\u05e2\u05d4",
+      "21.12.2026, \u05d4\u05d5\u05d3\u05e2\u05ea \u05d4\u05d7\u05d1\u05e8\u05d4"
+     ],
+     [
+      "\u05e9\u05d9\u05e0\u05d5\u05d9 \u05d4\u05d9\u05d5\u05dd",
+      "+9.0%, \u05db\u05e9-QQQ \u05d9\u05d5\u05e8\u05d3 1.6%"
+     ],
+     [
+      "\u05de\u05e8\u05d7\u05e7 \u05de\u05d4\u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05de\u05d9",
+      "0.5% \u05de\u05ea\u05d7\u05ea \u05dc-1.02; \u05e9\u05d9\u05d0 \u05d0\u05ea\u05de\u05d5\u05dc 1.05"
+     ],
+     [
+      "\u05de\u05d7\u05d6\u05d5\u05e8",
+      "\u05db-47% \u05de\u05de\u05d7\u05d6\u05d5\u05e8 \u05d9\u05d5\u05de\u05d9 \u05de\u05de\u05d5\u05e6\u05e2 (20 \u05d9\u05d5\u05dd, IEX) \u05e2\u05d3 11:52 \u05d1\u05e0\u05d9\u05d5 \u05d9\u05d5\u05e8\u05e7"
+     ],
+     [
+      "\u05e1\u05d9\u05db\u05d5\u05df \u05e2\u05d9\u05e7\u05e8\u05d9",
+      "\u05de\u05e0\u05d9\u05d4 \u05e1\u05d1\u05d9\u05d1 \u05d3\u05d5\u05dc\u05e8 \u05d0\u05d7\u05d3; \u05d2\u05d9\u05d5\u05e1 \u05d4\u05d5\u05df \u05d0\u05e4\u05e9\u05e8\u05d9 \u05d0\u05d7\u05e8\u05d9 \u05d4\u05e2\u05dc\u05d9\u05d9\u05d4"
+     ],
+     [
+      "\u05e0\u05d9\u05de\u05d5\u05e7",
+      "Company expects 2026 AUCATZYL net product revenue of about $160M, up ~115% and above its already raised guidance (Dec 21); stock is adding a second day of gains near its day high while QQQ falls 1.6%"
+     ],
+     [
+      "\u05e1\u05d8\u05d5\u05e4",
+      "$0.9100 (-10.3%)"
+     ],
+     [
+      "\u05d9\u05e2\u05d3",
+      "$1.30 (+28.1%)"
+     ],
+     [
+      "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
+      "1865 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 20.0% \u05de\u05d4\u05ea\u05d9\u05e7"
+     ],
+     [
+      "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
+      "$196 (2.1% \u05de\u05d4\u05ea\u05d9\u05e7)"
+     ]
+    ],
+    "trigger": "\u05ea\u05d7\u05d6\u05d9\u05ea \u05d4\u05db\u05e0\u05e1\u05d5\u05ea \u05de\u05e2\u05dc \u05d4\u05d4\u05e0\u05d7\u05d9\u05d4 \u05e9\u05db\u05d1\u05e8 \u05d4\u05d5\u05e2\u05dc\u05ea\u05d4, \u05d5\u05d4\u05de\u05e0\u05d9\u05d4 \u05de\u05de\u05e9\u05d9\u05db\u05d4 \u05dc\u05e2\u05dc\u05d5\u05ea \u05d1\u05d9\u05d5\u05dd \u05d4\u05e9\u05e0\u05d9"
+   },
+   "opened": "2026-12-22T16:53:19Z",
+   "qty": 1865,
+   "reason": "Company expects 2026 AUCATZYL net product revenue of about $160M, up ~115% and above its already raised guidance (Dec 21); stock is adding a second day of gains near its day high while QQQ falls 1.6%",
+   "stop": 0.91,
+   "target": 1.3
+  },
   "CRML": {
+   "checked_to": "2026-12-22T16:50:00Z",
    "entry": 2.7014,
-   "last": 2.7,
+   "last": 2.435,
    "meta": {},
    "opened": "2026-12-22T15:42:05Z",
    "qty": 537,
@@ -198,9 +265,9 @@
    "target": 3.4
   },
   "NAVI": {
-   "checked_to": "2026-12-22T15:40:00Z",
+   "checked_to": "2026-12-22T16:50:00Z",
    "entry": 6.3982,
-   "last": 6.37,
+   "last": 6.42,
    "meta": {},
    "opened": "2026-12-21T19:41:23Z",
    "qty": 307,
@@ -209,8 +276,9 @@
    "target": 7.4
   },
   "NB": {
+   "checked_to": "2026-12-22T16:50:00Z",
    "entry": 2.4912,
-   "last": 2.49,
+   "last": 2.385,
    "meta": {},
    "opened": "2026-12-22T15:42:05Z",
    "qty": 777,
