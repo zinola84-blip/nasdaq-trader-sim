@@ -1,5 +1,5 @@
 {
- "cash": 0.0853,
+ "cash": 0.4382,
  "closed": [
   {
    "closed": "2026-12-21T17:30:00Z",
@@ -24,6 +24,18 @@
    "reason": "stop",
    "ret": -0.1009,
    "sym": "ASTS"
+  },
+  {
+   "closed": "2026-12-22T15:50:00Z",
+   "entry": 2.8914,
+   "entry_reason": "chase +27.9% today",
+   "exit": 2.7121,
+   "opened": "2026-12-21T17:40:39Z",
+   "pnl": -119.06,
+   "qty": 664,
+   "reason": "stop",
+   "ret": -0.06201,
+   "sym": "SANA"
   }
  ],
  "id": "chaser",
@@ -63,13 +75,22 @@
   {
    "msg": "BUY 1179 AREC @ 1.51 (chase +16.2% today)",
    "t": "2026-12-22T15:40:38Z"
+  },
+  {
+   "msg": "SELL 664 SANA @ 2.71 pnl -119.06 (stop)",
+   "t": "2026-12-22T15:50:00Z"
+  },
+  {
+   "msg": "BUY 1773 AUTL @ 1.02 (chase +8.8% today)",
+   "t": "2026-12-22T16:52:27Z"
   }
  ],
  "meta": {},
  "positions": {
   "AREC": {
+   "checked_to": "2026-12-22T16:50:00Z",
    "entry": 1.5108,
-   "last": 1.51,
+   "last": 1.475,
    "meta": {
     "high": 1.51
    },
@@ -79,10 +100,22 @@
    "stop": 1.359,
    "target": null
   },
+  "AUTL": {
+   "entry": 1.0155,
+   "last": 1.015,
+   "meta": {
+    "high": 1.015
+   },
+   "opened": "2026-12-22T16:52:27Z",
+   "qty": 1773,
+   "reason": "chase +8.8% today",
+   "stop": 0.9135,
+   "target": null
+  },
   "NAVI": {
-   "checked_to": "2026-12-22T15:40:00Z",
+   "checked_to": "2026-12-22T16:50:00Z",
    "entry": 6.2481,
-   "last": 6.37,
+   "last": 6.405,
    "meta": {
     "high": 6.535
    },
@@ -93,9 +126,9 @@
    "target": null
   },
   "NRXP": {
-   "checked_to": "2026-12-22T15:35:00Z",
+   "checked_to": "2026-12-22T16:40:00Z",
    "entry": 2.6113,
-   "last": 2.505,
+   "last": 2.435,
    "meta": {
     "high": 2.645
    },
@@ -105,23 +138,10 @@
    "stop": 2.3805,
    "target": null
   },
-  "SANA": {
-   "checked_to": "2026-12-22T15:40:00Z",
-   "entry": 2.8914,
-   "last": 2.78,
-   "meta": {
-    "high": 3.015
-   },
-   "opened": "2026-12-21T17:40:39Z",
-   "qty": 664,
-   "reason": "chase +27.9% today",
-   "stop": 2.7135,
-   "target": null
-  },
   "VUZI": {
-   "checked_to": "2026-12-22T15:25:00Z",
+   "checked_to": "2026-12-22T16:45:00Z",
    "entry": 1.3057,
-   "last": 1.35,
+   "last": 1.32,
    "meta": {
     "high": 1.35
    },
