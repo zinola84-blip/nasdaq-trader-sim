@@ -1,5 +1,5 @@
 {
- "cash": 3560.1386,
+ "cash": 933.6982,
  "closed": [
   {
    "closed": "2026-12-21T16:41:34Z",
@@ -223,14 +223,26 @@
   {
    "msg": "AGLT stop -> 14.80 (Above entry and extending; tighten the stop)",
    "t": "2026-12-21T20:41:11Z"
+  },
+  {
+   "msg": "NOTE QQQ is down about 1.5%, but a cluster of mining stocks leads the gainers list. Bought METC and NB, both holding above the day's average price on solid volume. The biggest percentage movers (JUNS, VBIO) are already fading, so skipped. AGLT, NAVI, GDYN, SGRY and VUZI are above their stops and stay unchanged.",
+   "t": "2026-12-22T15:42:07Z"
+  },
+  {
+   "msg": "BUY 214 METC @ 6.81 (Top gainer (+9%) holding above the day's VWAP after a volume push; stop just above the day's low)",
+   "t": "2026-12-22T15:42:07Z"
+  },
+  {
+   "msg": "BUY 469 NB @ 2.49 (Top gainer (+15%) with strong volume, above the day's VWAP; several mining names lead the gainers list together)",
+   "t": "2026-12-22T15:42:07Z"
   }
  ],
  "meta": {},
  "positions": {
   "AGLT": {
-   "checked_to": "2026-12-21T20:40:00Z",
+   "checked_to": "2026-12-22T15:40:00Z",
    "entry": 15.4227,
-   "last": 15.73,
+   "last": 15.62,
    "meta": {},
    "opened": "2026-12-21T19:41:25Z",
    "qty": 126,
@@ -239,9 +251,9 @@
    "target": 17.5
   },
   "GDYN": {
-   "checked_to": "2026-12-21T20:35:00Z",
+   "checked_to": "2026-12-22T15:40:00Z",
    "entry": 15.4677,
-   "last": 15.86,
+   "last": 15.755,
    "meta": {},
    "opened": "2026-12-18T16:41:47Z",
    "qty": 51,
@@ -249,10 +261,20 @@
    "stop": 15.55,
    "target": 18.0
   },
+  "METC": {
+   "entry": 6.8134,
+   "last": 6.81,
+   "meta": {},
+   "opened": "2026-12-22T15:42:07Z",
+   "qty": 214,
+   "reason": "Top gainer (+9%) holding above the day's VWAP after a volume push; stop just above the day's low",
+   "stop": 6.4,
+   "target": 7.9
+  },
   "NAVI": {
-   "checked_to": "2026-12-21T20:40:00Z",
+   "checked_to": "2026-12-22T15:40:00Z",
    "entry": 6.3482,
-   "last": 6.535,
+   "last": 6.37,
    "meta": {},
    "opened": "2026-12-21T18:41:23Z",
    "qty": 229,
@@ -260,10 +282,20 @@
    "stop": 6.2,
    "target": 7.2
   },
+  "NB": {
+   "entry": 2.4912,
+   "last": 2.49,
+   "meta": {},
+   "opened": "2026-12-22T15:42:07Z",
+   "qty": 469,
+   "reason": "Top gainer (+15%) with strong volume, above the day's VWAP; several mining names lead the gainers list together",
+   "stop": 2.27,
+   "target": 3.1
+  },
   "SGRY": {
-   "checked_to": "2026-12-21T20:40:00Z",
+   "checked_to": "2026-12-22T15:40:00Z",
    "entry": 27.1936,
-   "last": 27.14,
+   "last": 27.125,
    "meta": {},
    "opened": "2026-12-18T15:41:48Z",
    "qty": 36,
@@ -272,9 +304,9 @@
    "target": 31.0
   },
   "VUZI": {
-   "checked_to": "2026-12-21T20:40:00Z",
+   "checked_to": "2026-12-22T15:40:00Z",
    "entry": 1.3407,
-   "last": 1.335,
+   "last": 1.355,
    "meta": {},
    "opened": "2026-12-21T19:41:25Z",
    "qty": 726,

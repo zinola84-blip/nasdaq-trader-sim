@@ -1,5 +1,5 @@
 {
- "cash": 5905.7119,
+ "cash": 4336.6021,
  "closed": [
   {
    "closed": "2026-12-21T18:00:00Z",
@@ -24,6 +24,18 @@
    "reason": "stop",
    "ret": 0.0154,
    "sym": "ALKS"
+  },
+  {
+   "closed": "2026-12-22T15:42:05Z",
+   "entry": 3.0165,
+   "entry_reason": "FDA cleared the SC451 Phase 1/2 type 1 diabetes trial; stock +33% on heavy volume, trading near the day high",
+   "exit": 2.7786,
+   "opened": "2026-12-21T18:41:22Z",
+   "pnl": -155.59,
+   "qty": 654,
+   "reason": "Company sold $100M of stock and pre-funded warrants at $2.26 (Dec 21), well below the market; dilution, and the stock is fading below today's average price",
+   "ret": -0.07887,
+   "sym": "SANA"
   }
  ],
  "id": "claude_news",
@@ -155,14 +167,40 @@
   {
    "msg": "NAVI stop -> 6.15 (Trading at the day high; cut the open risk before the overnight hold)",
    "t": "2026-12-21T20:41:10Z"
+  },
+  {
+   "msg": "NOTE Sold SANA: a $100M share sale at $2.26 was announced Dec 21 and missed by yesterday's searches. Bought NB and CRML on a dated sector catalyst: rare-earth names are rallying together on the coming Pentagon ban on Chinese magnets and China's threat to retaliate over the chip bill. Neither has strong company news of its own, so both sizes are below the maximum. Holding NAVI: buyback news intact, stop 6.15.",
+   "t": "2026-12-22T15:42:05Z"
+  },
+  {
+   "msg": "SELL 654 SANA @ 2.78 pnl -155.59 (Company sold $100M of stock and pre-funded warrants at $2.26 (Dec 21), well below the market; dilution, and the stock is fading below today's average price)",
+   "t": "2026-12-22T15:42:05Z"
+  },
+  {
+   "msg": "BUY 777 NB @ 2.49 (Critical-minerals rally: Pentagon ban on Chinese magnets nears and China threatens countermeasures to the US chip bill (Dec 22); NB +15% on volume, peers MP, USAR, UAMY also up)",
+   "t": "2026-12-22T15:42:05Z"
+  },
+  {
+   "msg": "BUY 537 CRML @ 2.70 (Same rare-earth sector rally (Dec 22); +14% on heavy volume, rebounding from Monday's drop on the Velta deal)",
+   "t": "2026-12-22T15:42:05Z"
   }
  ],
  "meta": {},
  "positions": {
+  "CRML": {
+   "entry": 2.7014,
+   "last": 2.7,
+   "meta": {},
+   "opened": "2026-12-22T15:42:05Z",
+   "qty": 537,
+   "reason": "Same rare-earth sector rally (Dec 22); +14% on heavy volume, rebounding from Monday's drop on the Velta deal",
+   "stop": 2.43,
+   "target": 3.4
+  },
   "NAVI": {
-   "checked_to": "2026-12-21T20:40:00Z",
+   "checked_to": "2026-12-22T15:40:00Z",
    "entry": 6.3982,
-   "last": 6.535,
+   "last": 6.37,
    "meta": {},
    "opened": "2026-12-21T19:41:23Z",
    "qty": 307,
@@ -170,16 +208,15 @@
    "stop": 6.15,
    "target": 7.4
   },
-  "SANA": {
-   "checked_to": "2026-12-21T20:40:00Z",
-   "entry": 3.0165,
-   "last": 2.945,
+  "NB": {
+   "entry": 2.4912,
+   "last": 2.49,
    "meta": {},
-   "opened": "2026-12-21T18:41:22Z",
-   "qty": 654,
-   "reason": "FDA cleared the SC451 Phase 1/2 type 1 diabetes trial; stock +33% on heavy volume, trading near the day high",
-   "stop": 2.7,
-   "target": 3.8
+   "opened": "2026-12-22T15:42:05Z",
+   "qty": 777,
+   "reason": "Critical-minerals rally: Pentagon ban on Chinese magnets nears and China threatens countermeasures to the US chip bill (Dec 22); NB +15% on volume, peers MP, USAR, UAMY also up",
+   "stop": 2.27,
+   "target": 3.1
   }
  }
 }
