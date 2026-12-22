@@ -206,10 +206,10 @@ class EndToEndTest(unittest.TestCase):
             with open(os.path.join(root, "reports", TODAY.isoformat() + ".json")) as f:
                 rep = json.load(f)
             self.assertEqual(set(rep), {t["id"] for t in run.load_cfg(root)["traders"]})
-            self.assertEqual(sorted(v["rank"] for v in rep.values()), list(range(1, 9)))
+            self.assertEqual(sorted(v["rank"] for v in rep.values()), list(range(1, len(rep) + 1)))
             with open(os.path.join(root, "state", "dashboard.json")) as f:
                 dash = json.load(f)
-            self.assertEqual(len(dash["traders"]), 8)
+            self.assertEqual(len(dash["traders"]), len(run.load_cfg(root)["traders"]))
 
     def test_claude_trade_limits(self):
         with Root() as root:
@@ -274,7 +274,7 @@ class RosterTest(unittest.TestCase):
         from sim import export, roster
         with Root() as root:
             with open(os.path.join(root, "config", "candidates.json"), "w") as f:
-                json.dump({"pool": [self.CAND]}, f)
+                json.dump({"pool": [self.CAND, dict(self.CAND, id="extra")], "seats": {"chaser": ["rsi_hunter"]}}, f)
             pf = Portfolio("chaser")
             pf.buy("AAA", 10.0, 100, "2026-12-15T15:00:00Z", stop=9)
             pf.mark({"AAA": 9.5})
@@ -289,21 +289,25 @@ class RosterTest(unittest.TestCase):
             ids = [t["id"] for t in cfg["traders"]]
             self.assertIn("rsi_hunter", ids)
             self.assertNotIn("chaser", ids)
-            self.assertEqual(len(ids), 8)
+            self.assertEqual(len(ids), len(run.load_cfg(HERE)["traders"]))
             self.assertTrue(os.path.exists(os.path.join(root, res["archive"], "traders.json")))
             self.assertFalse(os.path.exists(Portfolio.path(root, "chaser")))
             with open(os.path.join(root, "config", "roster.json")) as f:
                 hist = json.load(f)["history"]
             self.assertEqual(hist[0]["replaced_by"], "rsi_hunter")
             with open(os.path.join(root, "config", "candidates.json")) as f:
-                self.assertEqual(json.load(f)["pool"], [])
+                left = json.load(f)
+            self.assertEqual([c["id"] for c in left["pool"]], ["extra"])
+            self.assertEqual(left["seats"], {"chaser": []})
+            roster.hire("extra", root, today="2026-12-16")
+            self.assertEqual(run.load_cfg(root)["traders"][-1]["id"], "qqq")   # benchmark stays last
             # the hire trades with its own settings, and the shared defaults stay untouched
             api = FakeApi(TODAY)
             run.tick(root, api, et(15, 40).astimezone(UTC))
             self.assertEqual(strategies.OVS["rsi_max"], 10)
             out = os.path.join(root, "out")
             n = export.export(root, out)
-            self.assertEqual(n["roster"], 1)
+            self.assertEqual(n["roster"], 1)   # the fired record; the pool is empty
             with open(os.path.join(out, "traders.json")) as f:
                 rows = {r["id"]: r for r in json.load(f)["rows"]}
             self.assertEqual(rows["rsi_hunter"]["persona"], "דנה")

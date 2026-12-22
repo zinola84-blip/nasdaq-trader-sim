@@ -2,6 +2,7 @@
 
   python -m sim.roster candidates                       # the hiring pool (config/candidates.json)
   python -m sim.roster fire <trader_id> <candidate_id> [--reason "..."] [--offline]
+  python -m sim.roster hire <candidate_id>              # add a trader without firing anyone
 
 Firing sells every position at the live price (or the last mark with --offline), moves the
 trader's state, equity and daily files to state/archive/<id>_<date>/, writes the record to
@@ -117,11 +118,36 @@ def fire(trader_id, candidate_id, root=run.ROOT, api=None, reason="", offline=Fa
     cfg["traders"][seat] = new
     _save(root, "traders.json", cfg)
     pool["pool"] = [c for c in pool["pool"] if c["id"] != candidate_id]
+    pool["seats"] = {k: [c for c in v if c != candidate_id] for k, v in (pool.get("seats") or {}).items()}
     _save(root, "candidates.json", pool)
     # the new trader's first daily point is the starting cash, so its series starts clean
     metrics.write_daily_point(root, new["id"], today, start)
     return {"fired": trader_id, "final_equity": round(final, 2), "hired": new["id"],
             "archive": os.path.relpath(arch, root)}
+
+
+def hire(candidate_id, root=run.ROOT, today=None, note=""):
+    """Add a candidate as an extra trader (nobody fired) with a fresh $10,000."""
+    cfg = run.load_cfg(root)
+    pool = _load(root, "candidates.json", {"pool": []})
+    cand = next((c for c in pool["pool"] if c["id"] == candidate_id), None)
+    if not cand:
+        raise SystemExit("no candidate %s in config/candidates.json" % candidate_id)
+    err = validate_candidate(cand, cfg)
+    if err:
+        raise SystemExit(err)
+    today = today or dt.datetime.now(run.NY).date().isoformat()
+    new = {k: v for k, v in cand.items() if k != "pitch"}
+    new["hired"] = today
+    if note:
+        new["hire_note"] = note
+    bench = next((i for i, t in enumerate(cfg["traders"]) if t.get("strategy") == "benchmark"), None)
+    cfg["traders"].insert(bench if bench is not None else len(cfg["traders"]), new)
+    _save(root, "traders.json", cfg)
+    pool["pool"] = [c for c in pool["pool"] if c["id"] != candidate_id]
+    pool["seats"] = {k: [c for c in v if c != candidate_id] for k, v in (pool.get("seats") or {}).items()}
+    _save(root, "candidates.json", pool)
+    return {"hired": new["id"], "date": today}
 
 
 def main(argv):
@@ -134,6 +160,9 @@ def main(argv):
         reason = argv[argv.index("--reason") + 1] if "--reason" in argv else ""
         print(json.dumps(fire(argv[1], argv[2], reason=reason, offline="--offline" in argv),
                          ensure_ascii=False))
+        return
+    if len(argv) >= 2 and argv[0] == "hire":
+        print(json.dumps(hire(argv[1]), ensure_ascii=False))
         return
     print(__doc__)
 

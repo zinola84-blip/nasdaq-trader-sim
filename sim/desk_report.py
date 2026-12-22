@@ -83,6 +83,22 @@ def build(root=run.ROOT, day=None):
     }
     if out["qqq"]["day_return"] is not None and out["room"]["return"] is not None:
         out["room"]["vs_qqq"] = round(out["room"]["return"] - out["qqq"]["day_return"], 5)
+    trial = cfg.get("desk", {}).get("trial")
+    if trial:
+        rp = os.path.join(root, "reports")
+        days = sorted(f[:-5] for f in os.listdir(rp) if f.endswith(".json")) if os.path.isdir(rp) else []
+        n = sum(1 for d in days if trial["start"] <= d <= day)
+        since = {}
+        for tid in trial["on_trial"] + trial["challengers"]:
+            series = metrics.read_daily(root, tid)
+            base = [e for d, e in series if d < trial["start"]]
+            base = base[-1] if base else start
+            now = [e for d, e in series if d <= day]
+            since[tid] = round(now[-1] / base - 1, 5) if now else None
+        bar = min((v for k, v in since.items() if k in trial["challengers"] and v is not None), default=None)
+        out["trial"] = {"day": n, "of": trial["days"], "due": n >= trial["days"], "return_since_start": since,
+                        "behind": [k for k in trial["on_trial"] if bar is not None and since.get(k) is not None and since[k] < bar],
+                        "rule": trial.get("rule"), "note": trial.get("note")}
     p = os.path.join(root, "reports", "desk", day + ".json")
     os.makedirs(os.path.dirname(p), exist_ok=True)
     with open(p, "w") as f:

@@ -26,6 +26,11 @@ Sections, each a bold lead-in:
    (block, shrink, freeze, warn); a proposal that needs the owner (fire, hire, more risk, a new
    strategy) is written as a recommendation to the owner.
 6. **מצב תעסוקה:** safe / probation / recommended for firing, from `traders[].status`.
+   If `trial` is present, add "יום N מתוך 20 בניסיון" and how each trader on trial stands against
+   the two new ones (`return_since_start`). When `trial.due` is true, recommend to the owner to
+   fire each trader in `trial.behind` (the owner decides), then delete `desk.trial` from
+   config/traders.json so it is raised once. A trader holding cash because its rule says so (the
+   TQQQ dip buyer while QQQ is below its SMA200) is not passive: do not flag it.
 
 If an instruction for tomorrow changes a rule he owns (a freeze, a smaller size, a per-trader
 limit), make it in config/traders.json (`desk.rules` or the trader's `manager` block, and its

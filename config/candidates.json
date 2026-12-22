@@ -2,53 +2,15 @@
  "note": "Hiring pool. Each entry: id, name, kind (rule|claude), strategy (rule), params (optional overrides of sim.strategies.PARAMS[strategy]), style, summary, source, persona {name, nickname, traits[], bio, dials{סיכון,סבלנות,משמעת,קצב: 1-5}}, pitch (why hire). The dashboard offers three of them when a trader is fired. seats: {trader_id: [candidate ids]} picks the three offered for that seat; others get the first three.",
  "seats": {
   "chaser": [
-   "sniper_tqqq",
    "leaders50",
    "trend_tqqq"
   ],
   "orb": [
-   "breakout52",
    "dip_qqq",
    "captain_qqq"
   ]
  },
  "pool": [
-  {
-   "id": "sniper_tqqq",
-   "name": "קניית ירידות ב-TQQQ",
-   "kind": "rule",
-   "strategy": "dipbuy",
-   "params": {
-    "trade": "TQQQ",
-    "bull_only": true
-   },
-   "style": "סווינג קצר",
-   "summary": "רק כש-QQQ מעל ממוצע 200: קונה TQQQ ביום ירידה חד, ומוכר כש-QQQ חוזר מעל ממוצע 5 ימים או אחרי 10 ימי מסחר.",
-   "source": "בדיקה היסטורית 2021-2026, נתוני Alpaca",
-   "persona": {
-    "name": "נועה שחר",
-    "nickname": "הצלפית",
-    "traits": [
-     "סבלנית",
-     "קרת רוח",
-     "יורה מעט",
-     "לא נכנסת בשוק יורד"
-    ],
-    "bio": "יושבת במזומן רוב הזמן. יורה פעם אחת חזק כשהשוק נבהל בתוך מגמה עולה, ויוצאת אחרי כמה ימים.",
-    "dials": {
-     "סיכון": 4,
-     "סבלנות": 5,
-     "משמעת": 5,
-     "קצב": 2
-    }
-   },
-   "pitch": "18.2% בשנה, 67% עסקאות מרוויחות, ירידה מרבית 30%. כרגע תמתין: QQQ מתחת לממוצע 200.",
-   "manager": {
-    "status": "חדש",
-    "note": "נמדד מול הירידה המרבית בבדיקה שלו (30%).",
-    "bt_max_dd": 0.3
-   }
-  },
   {
    "id": "leaders50",
    "name": "מובילות גדולות",
@@ -115,39 +77,6 @@
     "status": "חדש",
     "note": "נמדד מול הירידה המרבית בבדיקה שלו (54%).",
     "bt_max_dd": 0.54
-   }
-  },
-  {
-   "id": "breakout52",
-   "name": "שיאי שנה",
-   "kind": "rule",
-   "strategy": "breakout52",
-   "params": {},
-   "style": "פוזיציה",
-   "summary": "קונה מניות נזילות ששברו שיא 52 שבועות. סטופ נגרר של 25%. עד 20 פוזיציות של 5%.",
-   "source": "בדיקה היסטורית 2021-2026, נתוני Alpaca",
-   "persona": {
-    "name": "איתן גל",
-    "nickname": "צייד השיאים",
-    "traits": [
-     "אופטימי",
-     "נותן לרווח לרוץ",
-     "מפזר סיכון",
-     "מקבל הפסדים קטנים"
-    ],
-    "bio": "טועה ב-6 מתוך 10 עסקאות, אבל הזוכות שלו גדולות בהרבה מהמפסידות.",
-    "dials": {
-     "סיכון": 3,
-     "סבלנות": 5,
-     "משמעת": 4,
-     "קצב": 2
-    }
-   },
-   "pitch": "12.7% בשנה, רווח ממוצע 8.8% לעסקה, ירידה מרבית 34%. פעיל כבר עכשיו.",
-   "manager": {
-    "status": "חדש",
-    "note": "נמדד מול הירידה המרבית בבדיקה שלו (34%).",
-    "bt_max_dd": 0.34
    }
   },
   {
