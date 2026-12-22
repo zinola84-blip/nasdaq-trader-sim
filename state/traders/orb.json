@@ -1,5 +1,5 @@
 {
- "cash": 3861.9663,
+ "cash": 6890.6143,
  "closed": [
   {
    "closed": "2026-12-17T18:10:00Z",
@@ -96,6 +96,20 @@
    "reason": "stop",
    "ret": -0.00494,
    "sym": "VSNT"
+  },
+  {
+   "closed": "2026-12-22T17:40:42Z",
+   "entry": 27.1936,
+   "entry_reason": "ORB 26.43-27.10",
+   "exit": 27.0415,
+   "info": null,
+   "opened": "2026-12-18T15:40:54Z",
+   "pnl": -17.04,
+   "qty": 112,
+   "reason": "carried overnight: flattened at the next session",
+   "ret": -0.00559,
+   "sym": "SGRY",
+   "trigger": null
   }
  ],
  "id": "orb",
@@ -171,6 +185,10 @@
   {
    "msg": "SELL 73 VSNT @ 40.39 pnl -14.64 (stop)",
    "t": "2026-12-22T15:50:00Z"
+  },
+  {
+   "msg": "SELL 112 SGRY @ 27.04 pnl -17.04 (carried overnight: flattened at the next session)",
+   "t": "2026-12-22T17:40:42Z"
   }
  ],
  "meta": {
@@ -183,9 +201,9 @@
  },
  "positions": {
   "CDXS": {
-   "checked_to": "2026-12-22T16:50:00Z",
+   "checked_to": "2026-12-22T17:35:00Z",
    "entry": 1.1256,
-   "last": 1.125,
+   "last": 1.135,
    "meta": {
     "range_high": 1.125,
     "range_low": 1.085
@@ -195,20 +213,6 @@
    "reason": "ORB 1.08-1.12",
    "stop": 1.105,
    "target": 1.165
-  },
-  "SGRY": {
-   "checked_to": "2026-12-22T16:50:00Z",
-   "entry": 27.1936,
-   "last": 27.11,
-   "meta": {
-    "range_high": 27.1,
-    "range_low": 26.435
-   },
-   "opened": "2026-12-18T15:40:54Z",
-   "qty": 112,
-   "reason": "ORB 26.43-27.10",
-   "stop": 26.7675,
-   "target": 28.005
   }
  }
 }
