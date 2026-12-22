@@ -228,9 +228,9 @@
  "meta": {},
  "positions": {
   "BSY": {
-   "checked_to": "2026-12-22T19:35:00Z",
+   "checked_to": "2026-12-22T19:40:00Z",
    "entry": 38.2941,
-   "last": 38.12,
+   "last": 38.1,
    "meta": {},
    "opened": "2026-12-17T20:40:51Z",
    "qty": 26,
@@ -239,9 +239,9 @@
    "target": null
   },
   "CCEP": {
-   "checked_to": "2026-12-22T19:35:00Z",
+   "checked_to": "2026-12-22T19:40:00Z",
    "entry": 114.4372,
-   "last": 114.57,
+   "last": 114.65,
    "meta": {},
    "opened": "2026-12-21T20:40:50Z",
    "qty": 8,
@@ -250,9 +250,9 @@
    "target": null
   },
   "DBX": {
-   "checked_to": "2026-12-22T19:35:00Z",
+   "checked_to": "2026-12-22T19:40:00Z",
    "entry": 35.2476,
-   "last": 35.455,
+   "last": 35.47,
    "meta": {},
    "opened": "2026-12-18T20:40:56Z",
    "qty": 28,
@@ -261,7 +261,7 @@
    "target": null
   },
   "ENTX": {
-   "checked_to": "2026-12-22T19:35:00Z",
+   "checked_to": "2026-12-22T19:40:00Z",
    "entry": 3.1516,
    "last": 3.23,
    "meta": {},
@@ -283,9 +283,9 @@
    "target": null
   },
   "MBX": {
-   "checked_to": "2026-12-22T19:35:00Z",
+   "checked_to": "2026-12-22T19:40:00Z",
    "entry": 71.5908,
-   "last": 72.025,
+   "last": 72.105,
    "meta": {},
    "opened": "2026-12-21T20:40:50Z",
    "qty": 14,
@@ -305,9 +305,9 @@
    "target": null
   },
   "POOL": {
-   "checked_to": "2026-12-22T19:20:00Z",
+   "checked_to": "2026-12-22T19:40:00Z",
    "entry": 198.6993,
-   "last": 198.61,
+   "last": 197.62,
    "meta": {},
    "opened": "2026-12-17T20:40:51Z",
    "qty": 5,
@@ -316,9 +316,9 @@
    "target": null
   },
   "ROIV": {
-   "checked_to": "2026-12-22T19:35:00Z",
+   "checked_to": "2026-12-22T19:40:00Z",
    "entry": 41.7709,
-   "last": 41.99,
+   "last": 42.1,
    "meta": {},
    "opened": "2026-12-18T20:40:56Z",
    "qty": 24,
@@ -327,7 +327,7 @@
    "target": null
   },
   "STOK": {
-   "checked_to": "2026-12-22T19:35:00Z",
+   "checked_to": "2026-12-22T19:40:00Z",
    "entry": 33.5768,
    "last": 33.23,
    "meta": {},

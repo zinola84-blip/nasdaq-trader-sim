@@ -88,20 +88,20 @@
  "meta": {},
  "positions": {
   "AREC": {
-   "checked_to": "2026-12-22T19:35:00Z",
+   "checked_to": "2026-12-22T19:40:00Z",
    "entry": 1.5108,
-   "last": 1.58,
+   "last": 1.59,
    "meta": {
-    "high": 1.585
+    "high": 1.59
    },
    "opened": "2026-12-22T15:40:38Z",
    "qty": 1179,
    "reason": "chase +16.2% today",
-   "stop": 1.4265,
+   "stop": 1.431,
    "target": null
   },
   "AUTL": {
-   "checked_to": "2026-12-22T19:35:00Z",
+   "checked_to": "2026-12-22T19:40:00Z",
    "entry": 1.0155,
    "last": 1.025,
    "meta": {
@@ -114,9 +114,9 @@
    "target": null
   },
   "NAVI": {
-   "checked_to": "2026-12-22T19:35:00Z",
+   "checked_to": "2026-12-22T19:40:00Z",
    "entry": 6.2481,
-   "last": 6.195,
+   "last": 6.19,
    "meta": {
     "high": 6.535
    },
@@ -140,9 +140,9 @@
    "target": null
   },
   "VUZI": {
-   "checked_to": "2026-12-22T19:35:00Z",
+   "checked_to": "2026-12-22T19:40:00Z",
    "entry": 1.3057,
-   "last": 1.35,
+   "last": 1.345,
    "meta": {
     "high": 1.365
    },
