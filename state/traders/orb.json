@@ -354,14 +354,14 @@
  },
  "park": {
   "cost": 8735.6204,
-  "last": 671.635,
+  "last": 670.93,
   "qty": 13,
   "realized": 0.0,
   "sym": "QQQ"
  },
  "positions": {
   "UROY": {
-   "checked_to": "2026-12-23T15:40:00Z",
+   "checked_to": "2026-12-23T15:55:00Z",
    "entry": 2.3912,
    "last": 2.37,
    "meta": {
