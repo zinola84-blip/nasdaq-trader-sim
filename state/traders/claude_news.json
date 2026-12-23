@@ -378,21 +378,25 @@
   {
    "msg": "UNPARK -2 QQQ @ 674.44",
    "t": "2026-12-23T18:41:59Z"
+  },
+  {
+   "msg": "NOTE No buys: no candidate under +15% has a fresh company catalyst from the last 48 hours. CRML, USAR, FRMI and EVGO are already past the 15% limit, and AREC still has no dated news of its own. No new offering or bad news found for the holdings. TLS is at its day low despite the target raise and DUOT is below its average price; their stops at 11.25 and 2.78 decide.",
+   "t": "2026-12-23T19:41:48Z"
   }
  ],
  "meta": {},
  "park": {
   "cost": 4036.0872,
-  "last": 674.78,
+  "last": 675.07,
   "qty": 6,
   "realized": 3.522799999999961,
   "sym": "QQQ"
  },
  "positions": {
   "DUOT": {
-   "checked_to": "2026-12-23T18:40:00Z",
+   "checked_to": "2026-12-23T19:35:00Z",
    "entry": 2.9565,
-   "last": 2.88,
+   "last": 2.87,
    "meta": {
     "info": [
      [
@@ -449,8 +453,9 @@
    "target": 3.6
   },
   "MRNA": {
+   "checked_to": "2026-12-23T19:40:00Z",
    "entry": 248.039,
-   "last": 247.915,
+   "last": 249.86,
    "meta": {
     "info": [
      [
@@ -507,9 +512,9 @@
    "target": 275.0
   },
   "NB": {
-   "checked_to": "2026-12-23T18:35:00Z",
+   "checked_to": "2026-12-23T19:35:00Z",
    "entry": 2.4912,
-   "last": 2.64,
+   "last": 2.63,
    "meta": {},
    "opened": "2026-12-22T15:42:05Z",
    "qty": 777,
@@ -518,9 +523,9 @@
    "target": 3.1
   },
   "SIBN": {
-   "checked_to": "2026-12-23T18:40:00Z",
+   "checked_to": "2026-12-23T19:40:00Z",
    "entry": 25.6428,
-   "last": 25.285,
+   "last": 25.39,
    "meta": {
     "info": [
      [
@@ -577,9 +582,9 @@
    "target": 28.5
   },
   "TLS": {
-   "checked_to": "2026-12-23T18:35:00Z",
+   "checked_to": "2026-12-23T19:35:00Z",
    "entry": 11.8959,
-   "last": 11.63,
+   "last": 11.56,
    "meta": {
     "info": [
      [

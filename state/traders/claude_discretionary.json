@@ -1,5 +1,5 @@
 {
- "cash": 285.0823,
+ "cash": 37.274,
  "closed": [
   {
    "closed": "2026-12-21T16:41:34Z",
@@ -510,21 +510,91 @@
   {
    "msg": "SHMD stop -> 2.45 (New day high at 2.72; stop goes just under the 2.46 breakout level and the day's average price)",
    "t": "2026-12-23T18:42:01Z"
+  },
+  {
+   "msg": "NOTE One buy: KOD, a high relative-strength stock turning up after its post-offering drop, with the stop just under today's low. Gainers above 15% are off limits and most of the rest have no setup. NB, SIBN and SHMD keep their stops: SIBN holds its 25.37 breakout, SHMD is still above its average price.",
+   "t": "2026-12-23T19:41:50Z"
+  },
+  {
+   "msg": "BUY 8 KOD @ 115.32 (High relative-strength name turning up after a five-day drop: +4.5%, trading near its day high and above the day's average price. The stock offering behind the drop was already priced on Dec 17)",
+   "t": "2026-12-23T19:41:50Z"
+  },
+  {
+   "msg": "UNPARK -1 QQQ @ 674.73",
+   "t": "2026-12-23T19:41:50Z"
   }
  ],
  "meta": {},
  "park": {
-  "cost": 6728.0419999999995,
-  "last": 674.725,
-  "qty": 10,
-  "realized": 0.0,
+  "cost": 6055.2378,
+  "last": 675.07,
+  "qty": 9,
+  "realized": 1.9283000000000357,
   "sym": "QQQ"
  },
  "positions": {
+  "KOD": {
+   "entry": 115.3176,
+   "last": 115.26,
+   "meta": {
+    "info": [
+     [
+      "\u05e9\u05d9\u05e0\u05d5\u05d9 \u05d4\u05d9\u05d5\u05dd",
+      "\u05db-+4.5%, \u05de\u05d5\u05dc QQQ +0.9%"
+     ],
+     [
+      "\u05de\u05d5\u05dc \u05d4\u05de\u05d7\u05d9\u05e8 \u05d4\u05de\u05de\u05d5\u05e6\u05e2 \u05d4\u05d9\u05d5\u05de\u05d9",
+      "\u05db-3.5% \u05de\u05e2\u05dc"
+     ],
+     [
+      "\u05de\u05e8\u05d7\u05e7 \u05de\u05d4\u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05de\u05d9",
+      "\u05db-0.4% \u05de\u05ea\u05d7\u05ea \u05dc-115.76$ (IEX)"
+     ],
+     [
+      "\u05ea\u05d1\u05e0\u05d9\u05ea",
+      "\u05d9\u05e8\u05d9\u05d3\u05d4 \u05de-146$ \u05dc-109$ \u05de\u05d0\u05d6 17.12, \u05d5\u05d4\u05d9\u05d5\u05dd \u05d4\u05d9\u05e4\u05d5\u05da \u05de\u05d4\u05e9\u05e4\u05dc"
+     ],
+     [
+      "\u05d1\u05d3\u05d9\u05e7\u05ea \u05d3\u05d9\u05dc\u05d5\u05dc",
+      "\u05d4\u05e0\u05e4\u05e7\u05d4 \u05e9\u05dc 438 \u05de\u05d9\u05dc\u05d9\u05d5\u05df \u05d3\u05d5\u05dc\u05e8 \u05db\u05d1\u05e8 \u05ea\u05d5\u05de\u05d7\u05e8\u05d4 \u05d1-17.12; \u05dc\u05d0 \u05e0\u05de\u05e6\u05d0\u05d4 \u05d7\u05d3\u05e9\u05d4 \u05de\u05d0\u05d6"
+     ],
+     [
+      "\u05e1\u05d9\u05db\u05d5\u05df \u05e2\u05d9\u05e7\u05e8\u05d9",
+      "\u05dc\u05d7\u05e5 \u05de\u05db\u05d9\u05e8\u05d5\u05ea \u05e0\u05d5\u05e1\u05e3 \u05d0\u05d7\u05e8\u05d9 \u05d4\u05d4\u05e0\u05e4\u05e7\u05d4; \u05d9\u05e8\u05d9\u05d3\u05d4 \u05de\u05ea\u05d7\u05ea \u05dc\u05e9\u05e4\u05dc 109$"
+     ],
+     [
+      "\u05e0\u05d9\u05de\u05d5\u05e7",
+      "High relative-strength name turning up after a five-day drop: +4.5%, trading near its day high and above the day's average price. The stock offering behind the drop was already priced on Dec 17"
+     ],
+     [
+      "\u05e1\u05d8\u05d5\u05e4",
+      "$108.80 (-5.6%)"
+     ],
+     [
+      "\u05d9\u05e2\u05d3",
+      "$128.00 (+11.1%)"
+     ],
+     [
+      "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
+      "8 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 9.5% \u05de\u05d4\u05ea\u05d9\u05e7"
+     ],
+     [
+      "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
+      "$52 (0.5% \u05de\u05d4\u05ea\u05d9\u05e7)"
+     ]
+    ],
+    "trigger": "\u05d4\u05ea\u05d0\u05d5\u05e9\u05e9\u05d5\u05ea \u05de\u05d4\u05d9\u05e8\u05d9\u05d3\u05d4 \u05e9\u05d0\u05d7\u05e8\u05d9 \u05d4\u05d4\u05e0\u05e4\u05e7\u05d4, \u05e7\u05e8\u05d5\u05d1 \u05dc\u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05de\u05d9 \u05d5\u05de\u05e2\u05dc \u05d4\u05de\u05d7\u05d9\u05e8 \u05d4\u05de\u05de\u05d5\u05e6\u05e2"
+   },
+   "opened": "2026-12-23T19:41:50Z",
+   "qty": 8,
+   "reason": "High relative-strength name turning up after a five-day drop: +4.5%, trading near its day high and above the day's average price. The stock offering behind the drop was already priced on Dec 17",
+   "stop": 108.8,
+   "target": 128.0
+  },
   "NB": {
-   "checked_to": "2026-12-23T18:35:00Z",
+   "checked_to": "2026-12-23T19:35:00Z",
    "entry": 2.4912,
-   "last": 2.64,
+   "last": 2.63,
    "meta": {},
    "opened": "2026-12-22T15:42:07Z",
    "qty": 469,
@@ -533,9 +603,9 @@
    "target": 3.1
   },
   "SHMD": {
-   "checked_to": "2026-12-23T18:40:00Z",
+   "checked_to": "2026-12-23T19:35:00Z",
    "entry": 2.5913,
-   "last": 2.68,
+   "last": 2.55,
    "meta": {
     "info": [
      [
@@ -592,9 +662,9 @@
    "target": 3.1
   },
   "SIBN": {
-   "checked_to": "2026-12-23T18:40:00Z",
+   "checked_to": "2026-12-23T19:40:00Z",
    "entry": 25.6428,
-   "last": 25.285,
+   "last": 25.39,
    "meta": {
     "info": [
      [
