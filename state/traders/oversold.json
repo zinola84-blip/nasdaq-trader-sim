@@ -250,7 +250,7 @@
  "meta": {},
  "park": {
   "cost": 0.0,
-  "last": 673.31,
+  "last": 674.08,
   "qty": 0,
   "realized": 0.0,
   "sym": "QQQ"
@@ -304,7 +304,7 @@
    "target": null
   },
   "BSY": {
-   "checked_to": "2026-12-23T17:35:00Z",
+   "checked_to": "2026-12-23T17:40:00Z",
    "entry": 38.2941,
    "last": 36.9,
    "meta": {},
@@ -315,9 +315,9 @@
    "target": null
   },
   "CCEP": {
-   "checked_to": "2026-12-23T17:35:00Z",
+   "checked_to": "2026-12-23T17:40:00Z",
    "entry": 114.4372,
-   "last": 115.565,
+   "last": 115.57,
    "meta": {},
    "opened": "2026-12-21T20:40:50Z",
    "qty": 8,
@@ -326,9 +326,9 @@
    "target": null
   },
   "DBX": {
-   "checked_to": "2026-12-23T17:35:00Z",
+   "checked_to": "2026-12-23T17:40:00Z",
    "entry": 35.2476,
-   "last": 35.75,
+   "last": 35.73,
    "meta": {},
    "opened": "2026-12-18T20:40:56Z",
    "qty": 28,
@@ -359,9 +359,9 @@
    "target": null
   },
   "MBX": {
-   "checked_to": "2026-12-23T17:35:00Z",
+   "checked_to": "2026-12-23T17:40:00Z",
    "entry": 71.5908,
-   "last": 69.735,
+   "last": 69.54,
    "meta": {},
    "opened": "2026-12-21T20:40:50Z",
    "qty": 14,
@@ -381,9 +381,9 @@
    "target": null
   },
   "POOL": {
-   "checked_to": "2026-12-23T17:20:00Z",
+   "checked_to": "2026-12-23T17:40:00Z",
    "entry": 198.6993,
-   "last": 198.66,
+   "last": 198.33,
    "meta": {},
    "opened": "2026-12-17T20:40:51Z",
    "qty": 5,
