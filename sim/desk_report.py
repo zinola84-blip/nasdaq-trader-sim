@@ -32,6 +32,7 @@ def build(root=run.ROOT, day=None):
         tid = t["id"]
         series = metrics.read_daily(root, tid)
         prev, now = _close_on(series, day)
+        oprev, onow = _close_on(metrics.read_daily_own(root, tid), day)
         prev = prev if prev is not None else start
         if now is None:
             continue
@@ -53,6 +54,8 @@ def build(root=run.ROOT, day=None):
         traders.append({
             "id": tid, "name": t["name"], "persona": (t.get("persona") or {}).get("name"),
             "day_pnl": round(now - prev, 2), "day_return": round(now / prev - 1, 5),
+            "own_day_pnl": round(onow - (oprev if oprev is not None else start), 2) if onow is not None else None,
+            "parked_day_pnl": round((now - prev) - (onow - (oprev if oprev is not None else start)), 2) if onow is not None else None,
             "equity": round(now, 2), "total_return": round(now / start - 1, 5),
             "drawdown": round(dd, 5), "status": status, "manager_note": m.get("note", ""),
             "buys_today": sum(1 for p in pf.positions.values() if p["opened"][:10] == day)

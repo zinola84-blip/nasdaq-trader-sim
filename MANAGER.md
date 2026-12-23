@@ -17,7 +17,9 @@ the backtest (2021-2026, ~14,000 trades) and the trades on this desk. Use only n
 JSON (and the trades' INFO in state/traders when explaining a trigger). One day is never a reason
 to fire anyone: a firing recommendation rests on the 20-day record and the drawdown rule.
 Sections, each a bold lead-in:
-1. **שורה תחתונה:** the room's P&L in dollars and % vs QQQ's day.
+1. **שורה תחתונה:** the room's P&L in dollars and % vs QQQ's day. Since 2026-12-23 idle cash is
+   parked in QQQ: say how much of the day came from the traders' own trades (`own_day_pnl`) and
+   how much from the parked cash (`parked_day_pnl`), and judge traders only on their own trades.
 2. **מה הצליח:** up to 2 trades (`best`), trigger and why it worked.
 3. **מה התפקשש:** up to 2 trades (`worst`), trigger and the mistake: bad rule, bad execution, or
    plain bad luck.
