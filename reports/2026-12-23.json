@@ -1,0 +1,164 @@
+{
+ "orb": {
+  "equity": 9946.41,
+  "day_return": -0.0011277772644923134,
+  "total_return": -0.005359000000000003,
+  "sortino20": -1.2433401474783925,
+  "sharpe20": -0.8025818672235047,
+  "max_drawdown": -0.0339748272400201,
+  "trades": 13,
+  "win_rate": 0.23076923076923078,
+  "avg_trade": -0.005780000000000001,
+  "days": 6,
+  "vs_benchmark": -0.07097399999999998,
+  "disqualified": [],
+  "rank": 2
+ },
+ "momentum": {
+  "equity": 10065.86,
+  "day_return": 0.00421504827103214,
+  "total_return": 0.006585999999999981,
+  "sortino20": 6.366864068077434,
+  "sharpe20": 3.701270756775708,
+  "max_drawdown": -0.006701484119534307,
+  "trades": 0,
+  "win_rate": null,
+  "avg_trade": null,
+  "days": 6,
+  "vs_benchmark": -0.059029,
+  "disqualified": [
+   "פחות מ-10 עסקאות סגורות"
+  ],
+  "rank": 6
+ },
+ "oversold": {
+  "equity": 10144.87,
+  "day_return": -0.017629634363745983,
+  "total_return": 0.014487000000000139,
+  "sortino20": 5.414196676649212,
+  "sharpe20": 3.399591379761705,
+  "max_drawdown": -0.017629634363745983,
+  "trades": 13,
+  "win_rate": 1.0,
+  "avg_trade": 0.02403307692307692,
+  "days": 6,
+  "vs_benchmark": -0.05112799999999984,
+  "disqualified": [],
+  "rank": 1
+ },
+ "relstrength": {
+  "equity": 10096.8,
+  "day_return": 0.001211751009957629,
+  "total_return": 0.009679999999999911,
+  "sortino20": 6.16714052479216,
+  "sharpe20": 2.7376216089582592,
+  "max_drawdown": -0.010368744995211121,
+  "trades": 0,
+  "win_rate": null,
+  "avg_trade": null,
+  "days": 6,
+  "vs_benchmark": -0.05593500000000007,
+  "disqualified": [
+   "פחות מ-10 עסקאות סגורות"
+  ],
+  "rank": 7
+ },
+ "claude_news": {
+  "equity": 9874.74,
+  "day_return": 0.026936072456277493,
+  "total_return": -0.012526000000000037,
+  "sortino20": -2.3566129427657945,
+  "sharpe20": -1.65274969855033,
+  "max_drawdown": -0.04501733536862118,
+  "trades": 6,
+  "win_rate": 0.3333333333333333,
+  "avg_trade": 0.006143333333333331,
+  "days": 6,
+  "vs_benchmark": -0.07814100000000002,
+  "disqualified": [
+   "פחות מ-10 עסקאות סגורות"
+  ],
+  "rank": 8
+ },
+ "claude_discretionary": {
+  "equity": 9619.83,
+  "day_return": -0.009818614503840362,
+  "total_return": -0.03801699999999997,
+  "sortino20": -10.368548044695599,
+  "sharpe20": -12.436083292756733,
+  "max_drawdown": -0.03846123091131903,
+  "trades": 11,
+  "win_rate": 0.2727272727272727,
+  "avg_trade": -0.027856363636363637,
+  "days": 6,
+  "vs_benchmark": -0.10363199999999995,
+  "disqualified": [],
+  "rank": 3
+ },
+ "chaser": {
+  "equity": 9569.85,
+  "day_return": 0.0019138214974083745,
+  "total_return": -0.043014999999999914,
+  "sortino20": -10.649510576118141,
+  "sharpe20": -12.397158272294938,
+  "max_drawdown": -0.04484300000000008,
+  "trades": 3,
+  "win_rate": 0.0,
+  "avg_trade": -0.08793000000000001,
+  "days": 4,
+  "vs_benchmark": -0.1086299999999999,
+  "disqualified": [
+   "פחות מ-10 עסקאות סגורות"
+  ],
+  "rank": 9
+ },
+ "sniper_tqqq": {
+  "equity": 10073.35,
+  "day_return": 0.0073350000000000914,
+  "total_return": 0.0073350000000000914,
+  "sortino20": 99.0,
+  "sharpe20": 11.224972160321824,
+  "max_drawdown": 0.0,
+  "trades": 0,
+  "win_rate": null,
+  "avg_trade": null,
+  "days": 2,
+  "vs_benchmark": -0.05827999999999989,
+  "disqualified": [
+   "פחות מ-10 עסקאות סגורות"
+  ],
+  "rank": 4
+ },
+ "night_rebound": {
+  "equity": 10078.53,
+  "day_return": 0.00785300000000011,
+  "total_return": 0.00785300000000011,
+  "sortino20": null,
+  "sharpe20": null,
+  "max_drawdown": 0.0,
+  "trades": 0,
+  "win_rate": null,
+  "avg_trade": null,
+  "days": 1,
+  "vs_benchmark": -0.05776199999999987,
+  "disqualified": [
+   "פחות מ-10 עסקאות סגורות"
+  ],
+  "rank": 10
+ },
+ "qqq": {
+  "equity": 10656.15,
+  "day_return": 0.011468079310282597,
+  "total_return": 0.06561499999999998,
+  "sortino20": 33.83523217025323,
+  "sharpe20": 9.365134855706017,
+  "max_drawdown": -0.012394598572305626,
+  "trades": 0,
+  "win_rate": null,
+  "avg_trade": null,
+  "days": 6,
+  "vs_benchmark": 0.0,
+  "disqualified": [],
+  "rank": 5
+ }
+}
