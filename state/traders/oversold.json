@@ -1,5 +1,5 @@
 {
- "cash": 363.342,
+ "cash": 287.8843,
  "closed": [
   {
    "closed": "2026-12-18T20:40:56Z",
@@ -121,6 +121,48 @@
    "reason": "close above SMA5",
    "ret": 0.01049,
    "sym": "ROIV",
+   "trigger": null
+  },
+  {
+   "closed": "2026-12-23T20:30:17Z",
+   "entry": 114.4372,
+   "entry_reason": "RSI2 1.8",
+   "exit": 115.5822,
+   "info": null,
+   "opened": "2026-12-21T20:40:50Z",
+   "pnl": 9.16,
+   "qty": 8,
+   "reason": "close above SMA5",
+   "ret": 0.01001,
+   "sym": "CCEP",
+   "trigger": null
+  },
+  {
+   "closed": "2026-12-23T20:30:17Z",
+   "entry": 35.2476,
+   "entry_reason": "RSI2 5.5",
+   "exit": 35.882,
+   "info": null,
+   "opened": "2026-12-18T20:40:56Z",
+   "pnl": 17.76,
+   "qty": 28,
+   "reason": "close above SMA5",
+   "ret": 0.018,
+   "sym": "DBX",
+   "trigger": null
+  },
+  {
+   "closed": "2026-12-23T20:30:17Z",
+   "entry": 33.5768,
+   "entry_reason": "RSI2 4.6",
+   "exit": 33.8381,
+   "info": null,
+   "opened": "2026-12-18T20:40:56Z",
+   "pnl": 7.84,
+   "qty": 30,
+   "reason": "close above SMA5",
+   "ret": 0.00778,
+   "sym": "STOK",
    "trigger": null
   }
  ],
@@ -245,21 +287,49 @@
   {
    "msg": "BUY 16 BMRN @ 63.83 (RSI2 2.9)",
    "t": "2026-12-22T20:30:20Z"
+  },
+  {
+   "msg": "SELL 8 CCEP @ 115.58 pnl 9.16 (close above SMA5)",
+   "t": "2026-12-23T20:30:17Z"
+  },
+  {
+   "msg": "SELL 28 DBX @ 35.88 pnl 17.76 (close above SMA5)",
+   "t": "2026-12-23T20:30:17Z"
+  },
+  {
+   "msg": "SELL 30 STOK @ 33.84 pnl 7.84 (close above SMA5)",
+   "t": "2026-12-23T20:30:17Z"
+  },
+  {
+   "msg": "BLOCKED EVSD by the desk manager",
+   "t": "2026-12-23T20:30:17Z"
+  },
+  {
+   "msg": "BUY 133 FOSL @ 7.58 (RSI2 3.0)",
+   "t": "2026-12-23T20:30:17Z"
+  },
+  {
+   "msg": "BUY 51 VOR @ 19.76 (RSI2 4.0)",
+   "t": "2026-12-23T20:30:17Z"
+  },
+  {
+   "msg": "BUY 90 PERI @ 11.15 (RSI2 4.7)",
+   "t": "2026-12-23T20:30:17Z"
   }
  ],
  "meta": {},
  "park": {
   "cost": 0.0,
-  "last": 675.78,
+  "last": 675.46,
   "qty": 0,
   "realized": 0.0,
   "sym": "QQQ"
  },
  "positions": {
   "BMRN": {
-   "checked_to": "2026-12-23T20:10:00Z",
+   "checked_to": "2026-12-23T20:25:00Z",
    "entry": 63.8319,
-   "last": 63.64,
+   "last": 63.68,
    "meta": {
     "info": [
      [
@@ -304,36 +374,14 @@
    "target": null
   },
   "BSY": {
-   "checked_to": "2026-12-23T20:10:00Z",
+   "checked_to": "2026-12-23T20:25:00Z",
    "entry": 38.2941,
-   "last": 36.685,
+   "last": 36.775,
    "meta": {},
    "opened": "2026-12-17T20:40:51Z",
    "qty": 26,
    "reason": "RSI2 0.4",
    "stop": 34.4475,
-   "target": null
-  },
-  "CCEP": {
-   "checked_to": "2026-12-23T20:10:00Z",
-   "entry": 114.4372,
-   "last": 115.53,
-   "meta": {},
-   "opened": "2026-12-21T20:40:50Z",
-   "qty": 8,
-   "reason": "RSI2 1.8",
-   "stop": 102.942,
-   "target": null
-  },
-  "DBX": {
-   "checked_to": "2026-12-23T20:10:00Z",
-   "entry": 35.2476,
-   "last": 35.94,
-   "meta": {},
-   "opened": "2026-12-18T20:40:56Z",
-   "qty": 28,
-   "reason": "RSI2 5.5",
-   "stop": 31.707,
    "target": null
   },
   "ENTX": {
@@ -347,10 +395,56 @@
    "stop": 2.835,
    "target": null
   },
+  "FOSL": {
+   "entry": 7.5838,
+   "last": 7.58,
+   "meta": {
+    "info": [
+     [
+      "RSI(2)",
+      "3.0 (\u05e1\u05e3: \u05de\u05ea\u05d7\u05ea \u05dc-10)"
+     ],
+     [
+      "\u05de\u05e2\u05dc SMA200",
+      "+34.3% (SMA200 $5.65)"
+     ],
+     [
+      "\u05d9\u05e8\u05d9\u05d3\u05d4 \u05d1-3 \u05d9\u05de\u05d9\u05dd",
+      "-12.9%"
+     ],
+     [
+      "SMA5 \u05e2\u05db\u05e9\u05d9\u05d5",
+      "$8.34 \u00b7 \u05d9\u05d5\u05e6\u05d0\u05d9\u05dd \u05db\u05e9\u05e1\u05d5\u05d2\u05e8\u05d9\u05dd \u05de\u05e2\u05dc\u05d9\u05d5"
+     ],
+     [
+      "\u05db\u05dc\u05dc \u05d9\u05e6\u05d9\u05d0\u05d4",
+      "\u05de\u05e2\u05dc SMA5, \u05d0\u05d5 \u05d0\u05d7\u05e8\u05d9 14 \u05d9\u05d5\u05dd, \u05d0\u05d5 \u05e1\u05d8\u05d5\u05e4 10%"
+     ],
+     [
+      "\u05e1\u05d8\u05d5\u05e4",
+      "$6.82 (-10.0%)"
+     ],
+     [
+      "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
+      "133 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 9.9% \u05de\u05d4\u05ea\u05d9\u05e7"
+     ],
+     [
+      "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
+      "$101 (1.0% \u05de\u05d4\u05ea\u05d9\u05e7)"
+     ]
+    ],
+    "trigger": "\u05d9\u05e8\u05d9\u05d3\u05d4 \u05d7\u05d3\u05d4 (RSI2 3.0) \u05d1\u05ea\u05d5\u05da \u05de\u05d2\u05de\u05d4 \u05e2\u05d5\u05dc\u05d4"
+   },
+   "opened": "2026-12-23T20:30:17Z",
+   "qty": 133,
+   "reason": "RSI2 3.0",
+   "stop": 6.822,
+   "target": null
+  },
   "HAS": {
-   "checked_to": "2026-12-23T20:10:00Z",
+   "checked_to": "2026-12-23T20:25:00Z",
    "entry": 104.5723,
-   "last": 106.77,
+   "last": 107.125,
    "meta": {},
    "opened": "2026-12-21T20:40:50Z",
    "qty": 9,
@@ -359,9 +453,9 @@
    "target": null
   },
   "MBX": {
-   "checked_to": "2026-12-23T20:10:00Z",
+   "checked_to": "2026-12-23T20:25:00Z",
    "entry": 71.5908,
-   "last": 69.62,
+   "last": 69.43,
    "meta": {},
    "opened": "2026-12-21T20:40:50Z",
    "qty": 14,
@@ -380,10 +474,56 @@
    "stop": 22.7115,
    "target": null
   },
+  "PERI": {
+   "entry": 11.1506,
+   "last": 11.145,
+   "meta": {
+    "info": [
+     [
+      "RSI(2)",
+      "4.7 (\u05e1\u05e3: \u05de\u05ea\u05d7\u05ea \u05dc-10)"
+     ],
+     [
+      "\u05de\u05e2\u05dc SMA200",
+      "+14.9% (SMA200 $9.70)"
+     ],
+     [
+      "\u05d9\u05e8\u05d9\u05d3\u05d4 \u05d1-3 \u05d9\u05de\u05d9\u05dd",
+      "-4.3%"
+     ],
+     [
+      "SMA5 \u05e2\u05db\u05e9\u05d9\u05d5",
+      "$11.34 \u00b7 \u05d9\u05d5\u05e6\u05d0\u05d9\u05dd \u05db\u05e9\u05e1\u05d5\u05d2\u05e8\u05d9\u05dd \u05de\u05e2\u05dc\u05d9\u05d5"
+     ],
+     [
+      "\u05db\u05dc\u05dc \u05d9\u05e6\u05d9\u05d0\u05d4",
+      "\u05de\u05e2\u05dc SMA5, \u05d0\u05d5 \u05d0\u05d7\u05e8\u05d9 14 \u05d9\u05d5\u05dd, \u05d0\u05d5 \u05e1\u05d8\u05d5\u05e4 10%"
+     ],
+     [
+      "\u05e1\u05d8\u05d5\u05e4",
+      "$10.03 (-10.0%)"
+     ],
+     [
+      "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
+      "90 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 9.9% \u05de\u05d4\u05ea\u05d9\u05e7"
+     ],
+     [
+      "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
+      "$100 (1.0% \u05de\u05d4\u05ea\u05d9\u05e7)"
+     ]
+    ],
+    "trigger": "\u05d9\u05e8\u05d9\u05d3\u05d4 \u05d7\u05d3\u05d4 (RSI2 4.7) \u05d1\u05ea\u05d5\u05da \u05de\u05d2\u05de\u05d4 \u05e2\u05d5\u05dc\u05d4"
+   },
+   "opened": "2026-12-23T20:30:17Z",
+   "qty": 90,
+   "reason": "RSI2 4.7",
+   "stop": 10.0305,
+   "target": null
+  },
   "POOL": {
-   "checked_to": "2026-12-23T19:35:00Z",
+   "checked_to": "2026-12-23T20:20:00Z",
    "entry": 198.6993,
-   "last": 197.55,
+   "last": 197.84,
    "meta": {},
    "opened": "2026-12-17T20:40:51Z",
    "qty": 5,
@@ -391,15 +531,50 @@
    "stop": 178.74,
    "target": null
   },
-  "STOK": {
-   "checked_to": "2026-12-23T20:10:00Z",
-   "entry": 33.5768,
-   "last": 33.93,
-   "meta": {},
-   "opened": "2026-12-18T20:40:56Z",
-   "qty": 30,
-   "reason": "RSI2 4.6",
-   "stop": 30.204,
+  "VOR": {
+   "entry": 19.7599,
+   "last": 19.75,
+   "meta": {
+    "info": [
+     [
+      "RSI(2)",
+      "4.0 (\u05e1\u05e3: \u05de\u05ea\u05d7\u05ea \u05dc-10)"
+     ],
+     [
+      "\u05de\u05e2\u05dc SMA200",
+      "+6.9% (SMA200 $18.48)"
+     ],
+     [
+      "\u05d9\u05e8\u05d9\u05d3\u05d4 \u05d1-3 \u05d9\u05de\u05d9\u05dd",
+      "-10.6%"
+     ],
+     [
+      "SMA5 \u05e2\u05db\u05e9\u05d9\u05d5",
+      "$21.62 \u00b7 \u05d9\u05d5\u05e6\u05d0\u05d9\u05dd \u05db\u05e9\u05e1\u05d5\u05d2\u05e8\u05d9\u05dd \u05de\u05e2\u05dc\u05d9\u05d5"
+     ],
+     [
+      "\u05db\u05dc\u05dc \u05d9\u05e6\u05d9\u05d0\u05d4",
+      "\u05de\u05e2\u05dc SMA5, \u05d0\u05d5 \u05d0\u05d7\u05e8\u05d9 14 \u05d9\u05d5\u05dd, \u05d0\u05d5 \u05e1\u05d8\u05d5\u05e4 10%"
+     ],
+     [
+      "\u05e1\u05d8\u05d5\u05e4",
+      "$17.77 (-10.0%)"
+     ],
+     [
+      "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
+      "51 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 9.9% \u05de\u05d4\u05ea\u05d9\u05e7"
+     ],
+     [
+      "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
+      "$101 (1.0% \u05de\u05d4\u05ea\u05d9\u05e7)"
+     ]
+    ],
+    "trigger": "\u05d9\u05e8\u05d9\u05d3\u05d4 \u05d7\u05d3\u05d4 (RSI2 4.0) \u05d1\u05ea\u05d5\u05da \u05de\u05d2\u05de\u05d4 \u05e2\u05d5\u05dc\u05d4"
+   },
+   "opened": "2026-12-23T20:30:17Z",
+   "qty": 51,
+   "reason": "RSI2 4.0",
+   "stop": 17.775,
    "target": null
   }
  }
