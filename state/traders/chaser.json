@@ -90,20 +90,20 @@
   "AREC": {
    "checked_to": "2026-12-22T20:40:00Z",
    "entry": 1.5108,
-   "last": 1.595,
+   "last": 1.72,
    "meta": {
-    "high": 1.61
+    "high": 1.72
    },
    "opened": "2026-12-22T15:40:38Z",
    "qty": 1179,
    "reason": "chase +16.2% today",
-   "stop": 1.449,
+   "stop": 1.548,
    "target": null
   },
   "AUTL": {
    "checked_to": "2026-12-22T20:40:00Z",
    "entry": 1.0155,
-   "last": 1.045,
+   "last": 1.05,
    "meta": {
     "high": 1.05
    },
@@ -116,7 +116,7 @@
   "NAVI": {
    "checked_to": "2026-12-22T20:35:00Z",
    "entry": 6.2481,
-   "last": 6.27,
+   "last": 6.255,
    "meta": {
     "high": 6.535
    },
@@ -142,7 +142,7 @@
   "VUZI": {
    "checked_to": "2026-12-22T20:40:00Z",
    "entry": 1.3057,
-   "last": 1.36,
+   "last": 1.31,
    "meta": {
     "high": 1.365
    },
