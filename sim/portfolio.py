@@ -12,6 +12,8 @@ COMMISSION = 0.0       # Alpaca: no commission on US stocks
 
 
 class Portfolio:
+    slip = SLIPPAGE        # per-trader override: config "slippage"
+
     def __init__(self, trader_id, data=None):
         self.id = trader_id
         d = data or {}
@@ -77,7 +79,7 @@ class Portfolio:
         n = pk.get("qty") or 0
         if not n or not px:
             return 0
-        fill = round(px * (1 - SLIPPAGE), 4)
+        fill = round(px * (1 - self.slip), 4)
         self.cash += n * fill
         pk["realized"] = pk.get("realized", 0.0) + n * fill - pk.get("cost", 0.0)
         pk.update(qty=0, cost=0.0, last=px)
@@ -97,7 +99,7 @@ class Portfolio:
             raise ValueError("parked in %s, not %s" % (pk["sym"], sym))
         avg = pk["cost"] / old if old else 0.0
         if self.cash < 0:                              # a buy spent parked money: sell just enough
-            fill = round(px * (1 - SLIPPAGE), 4)
+            fill = round(px * (1 - self.slip), 4)
             n = min(old, math.ceil(-self.cash / fill - 1e-9))
             self.cash += n * fill
             pk["realized"] = pk.get("realized", 0.0) + n * (fill - avg)
@@ -105,7 +107,7 @@ class Portfolio:
             pk["qty"] = old - n
             self.note(ts, "UNPARK -%d %s @ %.2f" % (n, sym, fill))
         else:
-            fill = round(px * (1 + SLIPPAGE), 4)
+            fill = round(px * (1 + self.slip), 4)
             n = int((self.cash - buffer) // fill) if self.cash > buffer else 0
             if n > 0:
                 self.cash -= n * fill
@@ -140,7 +142,7 @@ class Portfolio:
             if qty <= 0:
                 self.note(ts, "BLOCKED %s by the desk manager" % sym)
                 return None
-        fill = round(price * (1 + SLIPPAGE), 4)
+        fill = round(price * (1 + self.slip), 4)
         cost = fill * qty + COMMISSION
         if cost > self.cash:
             qty = int((self.cash - COMMISSION) // fill)
@@ -157,7 +159,7 @@ class Portfolio:
         p = self.positions.pop(sym, None)
         if not p:
             return None
-        fill = round(price * (1 - SLIPPAGE), 4)
+        fill = round(price * (1 - self.slip), 4)
         proceeds = fill * p["qty"] - COMMISSION
         self.cash += proceeds
         pnl = proceeds - p["entry"] * p["qty"]

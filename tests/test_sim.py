@@ -479,6 +479,41 @@ class NewStrategyTest(unittest.TestCase):
             self.assertAlmostEqual(pf.positions["BBB"]["stop"], 90.0)
 
 
+    def test_overnight_rebound_buys_crash_near_close_sells_next_morning(self):
+        with Root() as root:
+            api = FakeApi(TODAY)
+            ctx = ctx_for(api, root, et(15, 30))
+            for s in ("BBB", "CCC", "DDD"):
+                ctx["rows"][s]["adv20"] = 80e6
+            b, c, d = (ctx["rows"][s]["close"] for s in ("BBB", "CCC", "DDD"))
+            ctx["prices"].update(BBB=b * 0.80, CCC=c * 0.70, DDD=d * 0.90)      # -20%, -30%, -10%
+            ctx["snaps"]["BBB"]["dailyBar"].update(h=b, l=b * 0.79)
+            ctx["snaps"]["CCC"]["dailyBar"].update(h=c, l=c * 0.69)
+            ctx["snaps"]["DDD"]["dailyBar"].update(h=d, l=d * 0.89)
+            pf = Portfolio("night")
+            pf.slip = 0.001
+            strategies.overnight_rebound(pf, ctx)                 # 15:30: too early
+            self.assertEqual(pf.positions, {})
+            ctx = dict(ctx, now=et(15, 45), ts="2026-12-15T20:45:00Z")
+            strategies.overnight_rebound(pf, ctx)
+            self.assertEqual(sorted(pf.positions), ["BBB", "CCC"])   # DDD fell only 10%
+            self.assertAlmostEqual(pf.positions["CCC"]["entry"], round(c * 0.70 * 1.001, 4))
+            self.assertLessEqual(pf.positions["CCC"]["qty"] * pf.positions["CCC"]["entry"], 2500.01)
+            self.assertIsNone(pf.positions["CCC"]["stop"])
+            cash = pf.cash
+            strategies.overnight_rebound(pf, dict(ctx, now=et(15, 50)))   # one batch a day
+            self.assertEqual(pf.cash, cash)
+            early = ctx_for(api, root, et(9, 35) + dt.timedelta(days=1))
+            early["prices"].update(BBB=b, CCC=c)
+            strategies.overnight_rebound(pf, early)
+            self.assertEqual(len(pf.positions), 2)                # not before 09:45
+            nxt = ctx_for(api, root, et(9, 45) + dt.timedelta(days=1))
+            nxt["prices"].update(BBB=b, CCC=c)
+            strategies.overnight_rebound(pf, nxt)
+            self.assertEqual(pf.positions, {})
+            self.assertTrue(all(t["pnl"] > 0 for t in pf.closed))
+
+
 class ManagerTest(unittest.TestCase):
     def _mgr(self, root, pfs, rows, prices, extra=None):
         from sim import manager

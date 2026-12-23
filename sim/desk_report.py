@@ -94,14 +94,17 @@ def build(root=run.ROOT, day=None):
         since = {}
         for tid in trial["on_trial"] + trial["challengers"]:
             series = metrics.read_daily_own(root, tid)
-            base = [e for d, e in series if d < trial["start"]]
+            st = (trial.get("starts") or {}).get(tid, trial["start"])   # a later challenger counts from its own start
+            base = [e for d, e in series if d < st]
             base = base[-1] if base else start
             now = [e for d, e in series if d <= day]
             since[tid] = round(now[-1] / base - 1, 5) if now else None
         bar = min((v for k, v in since.items() if k in trial["challengers"] and v is not None), default=None)
         out["trial"] = {"day": n, "of": trial["days"], "due": n >= trial["days"], "return_since_start": since,
                         "behind": [k for k in trial["on_trial"] if bar is not None and since.get(k) is not None and since[k] < bar],
-                        "rule": trial.get("rule"), "note": trial.get("note")}
+                        "rule": trial.get("rule"), "note": trial.get("note"),
+                        "starts": {k: {"start": v, "day": sum(1 for d in days if v <= d <= day)}
+                                   for k, v in (trial.get("starts") or {}).items()}}
     p = os.path.join(root, "reports", "desk", day + ".json")
     os.makedirs(os.path.dirname(p), exist_ok=True)
     with open(p, "w") as f:

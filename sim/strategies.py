@@ -578,6 +578,63 @@ def benchmark(pf, ctx):
                info=[["כלל", "קנה והחזק, בלי יציאות"]])
 
 
+NIGHT = {"min_fall": 0.15, "max_range_pos": 0.25, "min_price": 5.0, "min_dollar_vol": 50e6,
+         "max_open": 4, "cap": 0.25, "entry_from": 20, "entry_until": 5}
+
+
+def overnight_rebound(pf, ctx):
+    """Buy liquid stocks that crashed 15%+ today and sit near the day low, ~15 minutes before the
+    close; sell everything at the first tick from 09:45 ET the next trading day. No stop."""
+    rows, prices, snaps, ts, now = ctx["rows"], ctx["prices"], ctx.get("snaps", {}), ctx["ts"], ctx["now"]
+    day = now.date().isoformat()
+    # exit: anything bought on an earlier day goes at the first tick from 09:45
+    if now >= _at(ctx, 9, 45):
+        for sym in list(pf.positions):
+            p = pf.positions[sym]
+            if ((p.get("meta") or {}).get("day") or p["opened"][:10]) < day:
+                px = prices.get(sym)
+                if px:
+                    pf.sell(sym, px, ts, "overnight: sold after the open")
+    if pf.meta.get("entered") == day or pf.positions:
+        return
+    if not (now >= ctx["close_et"] - dt.timedelta(minutes=NIGHT["entry_from"])
+            and now <= ctx["close_et"] - dt.timedelta(minutes=NIGHT["entry_until"])):
+        return
+    sig = []
+    for sym, r in rows.items():
+        px, prev = prices.get(sym), r.get("close")
+        if r.get("fund") or not px or not prev or px < NIGHT["min_price"]:
+            continue
+        adv = r.get("adv20") or (r.get("avgvol20") or 0) * prev
+        if adv < NIGHT["min_dollar_vol"]:
+            continue
+        fall = px / prev - 1
+        if fall > -NIGHT["min_fall"]:
+            continue
+        bar = (snaps.get(sym) or {}).get("dailyBar") or {}
+        hi, lo = max(bar.get("h") or px, px), min(bar.get("l") or px, px)
+        pos = (px - lo) / (hi - lo) if hi > lo else 0.0
+        if pos >= NIGHT["max_range_pos"]:
+            continue
+        sig.append((fall, sym, px, prev, pos, hi, lo, adv))
+    pf.meta["entered"] = day
+    pf.meta["scan"] = {"day": day, "found": len(sig)}
+    sig.sort()
+    eq = pf.equity(prices)
+    for fall, sym, px, prev, pos, hi, lo, adv in sig[:NIGHT["max_open"]]:
+        qty = int(min(eq * NIGHT["cap"], pf.cash) // (px * 1.002))
+        if qty <= 0:
+            break
+        info = [["האות", "ירידה של %s היום (סגירת אתמול %s)" % (_pct(fall), _px(prev))],
+                ["מיקום בטווח היום", "%s מהשפל (סף: מתחת ל-25%%). טווח %s–%s" % (_pct(pos, False), _px(lo), _px(hi))],
+                ["מחזור דולרי יומי", "$%.0fM (סף: $50M)" % (adv / 1e6)],
+                ["דירוג", "%d מתוך %d מניות שעברו את הסף היום" % (sig.index((fall, sym, px, prev, pos, hi, lo, adv)) + 1, len(sig))],
+                ["כלל יציאה", "מכירה של הכול מחר בפתיחה (09:45 ניו יורק), בלי סטופ ובלי יעד"]]
+        pf.buy(sym, px, qty, ts, None, None, "overnight rebound",
+               trigger="קריסה של %s היום, ליד השפל: קנייה לפני הסגירה ללילה אחד" % _pct(fall), day=day,
+               info=info + _exit_lines(px, None, None, qty, eq))
+
+
 def vacant(pf, ctx):
     """A held seat: no trades. Its cash parks in the index until the new trader starts."""
     return None
@@ -585,8 +642,10 @@ def vacant(pf, ctx):
 
 # tunable settings per strategy; a hire can override them with "params" in config/traders.json
 PARAMS = {"orb": ORB, "momentum": MOM, "oversold": OVS, "relstrength": RS, "chaser": CHASE,
-          "benchmark": {}, "dipbuy": DIP, "trend": TREND, "leaders": LEAD, "breakout52": B52, "vacant": {}}
+          "benchmark": {}, "dipbuy": DIP, "trend": TREND, "leaders": LEAD, "breakout52": B52, "vacant": {},
+          "overnight_rebound": NIGHT}
 
 STRATEGIES = {"orb": orb, "momentum": momentum, "oversold": oversold,
               "relstrength": relstrength, "benchmark": benchmark, "chaser": chaser,
-              "dipbuy": dipbuy, "trend": trend, "leaders": leaders, "breakout52": breakout52, "vacant": vacant}
+              "dipbuy": dipbuy, "trend": trend, "leaders": leaders, "breakout52": breakout52, "vacant": vacant,
+              "overnight_rebound": overnight_rebound}

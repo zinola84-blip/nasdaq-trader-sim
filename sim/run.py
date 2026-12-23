@@ -121,6 +121,8 @@ def tick(root=ROOT, api=None, now_utc=None):
     manager.attach(root, cfg, pfs, ctx["rows"], ctx["prices"], now, ctx["ts"], extra=others)
     for t in rule:
         pf = pfs[t["id"]]
+        if t.get("slippage"):
+            pf.slip = float(t["slippage"])
         knobs = PARAMS.get(t["strategy"], {})
         saved = dict(knobs)
         parked = park_unpark(cfg, pf, ctx["prices"])

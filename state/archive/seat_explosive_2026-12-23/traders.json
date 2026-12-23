@@ -1,0 +1,14 @@
+{
+ "cash": 10000.0,
+ "closed": [],
+ "id": "seat_explosive",
+ "log": [],
+ "meta": {},
+ "park": {
+  "cost": 0.0,
+  "qty": 0,
+  "realized": 0.0,
+  "sym": null
+ },
+ "positions": {}
+}
