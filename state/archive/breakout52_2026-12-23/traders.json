@@ -1,11 +1,15 @@
 {
- "cash": 592.4088,
+ "cash": 9990.5976,
  "closed": [],
  "id": "breakout52",
  "log": [
   {
    "msg": "PARK +14 QQQ @ 671.97",
    "t": "2026-12-23T15:45:28Z"
+  },
+  {
+   "msg": "UNPARK -14 QQQ @ 671.30 (all)",
+   "t": "2026-12-23T15:53:59Z"
   }
  ],
  "meta": {
@@ -14,10 +18,10 @@
   "pending_day": "2026-12-22"
  },
  "park": {
-  "cost": 9407.5912,
+  "cost": 0.0,
   "last": 671.635,
-  "qty": 14,
-  "realized": 0.0,
+  "qty": 0,
+  "realized": -9.402400000000853,
   "sym": "QQQ"
  },
  "positions": {}

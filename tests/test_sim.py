@@ -319,15 +319,15 @@ class RosterTest(unittest.TestCase):
         with Root() as root:
             with open(os.path.join(root, "config", "candidates.json"), "w") as f:
                 json.dump({"pool": [self.CAND], "seats": {}}, f)
-            pf = Portfolio("breakout52")
+            pf = Portfolio("sniper_tqqq")
             pf.repark("QQQ", 500.0, "2026-12-23T15:00:00Z")
             self.assertGreater(pf.park["qty"], 0)
             pf.save(root)
-            res = roster.fire("breakout52", "rsi_hunter", root, offline=True, today="2026-12-23", to_pool=True)
+            res = roster.fire("sniper_tqqq", "rsi_hunter", root, offline=True, today="2026-12-23", to_pool=True)
             self.assertGreater(res["final_equity"], 9980)          # park sold, not lost
             with open(os.path.join(root, "config", "candidates.json")) as f:
                 pool = json.load(f)["pool"]
-            self.assertEqual([c["id"] for c in pool], ["breakout52"])
+            self.assertEqual([c["id"] for c in pool], ["sniper_tqqq"])
             self.assertIn("חוזר מהחדר", pool[0]["pitch"])
             self.assertIsNone(roster.validate_candidate(pool[0], run.load_cfg(root)))
 

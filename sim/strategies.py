@@ -578,10 +578,15 @@ def benchmark(pf, ctx):
                info=[["כלל", "קנה והחזק, בלי יציאות"]])
 
 
+def vacant(pf, ctx):
+    """A held seat: no trades. Its cash parks in the index until the new trader starts."""
+    return None
+
+
 # tunable settings per strategy; a hire can override them with "params" in config/traders.json
 PARAMS = {"orb": ORB, "momentum": MOM, "oversold": OVS, "relstrength": RS, "chaser": CHASE,
-          "benchmark": {}, "dipbuy": DIP, "trend": TREND, "leaders": LEAD, "breakout52": B52}
+          "benchmark": {}, "dipbuy": DIP, "trend": TREND, "leaders": LEAD, "breakout52": B52, "vacant": {}}
 
 STRATEGIES = {"orb": orb, "momentum": momentum, "oversold": oversold,
               "relstrength": relstrength, "benchmark": benchmark, "chaser": chaser,
-              "dipbuy": dipbuy, "trend": trend, "leaders": leaders, "breakout52": breakout52}
+              "dipbuy": dipbuy, "trend": trend, "leaders": leaders, "breakout52": breakout52, "vacant": vacant}

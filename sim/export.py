@@ -128,12 +128,12 @@ def export(root, out_dir, prices=None):
             "invested_own": round(sum((p.get("last") or p["entry"]) * p["qty"] for p in pf.positions.values()), 2),
             "hired": t.get("hired"), "replaced": t.get("replaced"),
             "params": json.dumps(t.get("params"), ensure_ascii=False) if t.get("params") else None,
-            "fireable": t.get("strategy") != "benchmark",
+            "fireable": t.get("strategy") not in ("benchmark", "vacant"),
             **_persona_cols(t),
         })
         row = traders[-1]
         m = t.get("manager") or {}
-        if t.get("strategy") != "benchmark":
+        if t.get("strategy") not in ("benchmark", "vacant"):
             row["mood"], row["mood_label"], row["mood_why"] = case.mood(row, m.get("status"))
             row["case_keep"], row["case_expect"], row["case_view"] = case.trader_case(t, row, m.get("note") or "")
         else:

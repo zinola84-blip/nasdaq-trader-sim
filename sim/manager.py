@@ -11,7 +11,7 @@ import os
 
 from . import metrics
 
-INDEX_STRATEGIES = {"dipbuy", "trend", "benchmark"}   # QQQ/TQQQ traders: no stock-picker rules
+INDEX_STRATEGIES = {"dipbuy", "trend", "benchmark", "vacant"}   # QQQ/TQQQ traders: no stock-picker rules
 
 
 def log_path(root, day):
