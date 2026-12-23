@@ -71,6 +71,19 @@ class Portfolio:
             pk["held"], pk["px"] = pk["qty"], px
             pk["qty"] = 0
 
+    def sell_park(self, px, ts):
+        """Sell every parked share at px (with slippage); used when a trader leaves the desk."""
+        pk = self.park
+        n = pk.get("qty") or 0
+        if not n or not px:
+            return 0
+        fill = round(px * (1 - SLIPPAGE), 4)
+        self.cash += n * fill
+        pk["realized"] = pk.get("realized", 0.0) + n * fill - pk.get("cost", 0.0)
+        pk.update(qty=0, cost=0.0, last=px)
+        self.note(ts, "UNPARK -%d %s @ %.2f (all)" % (n, pk.get("sym"), fill))
+        return n
+
     def repark(self, sym, px, ts, buffer=25.0):
         """Park what cash is left: trade only the difference from what was parked before."""
         pk = self.park

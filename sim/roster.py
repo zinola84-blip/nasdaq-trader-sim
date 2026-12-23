@@ -3,6 +3,9 @@
   python -m sim.roster candidates                       # the hiring pool (config/candidates.json)
   python -m sim.roster fire <trader_id> <candidate_id> [--reason "..."] [--offline]
   python -m sim.roster hire <candidate_id>              # add a trader without firing anyone
+  python -m sim.roster fire manager <candidate_id>      # replace the desk manager (kind "manager")
+
+--to-pool puts the fired trader back in the hiring pool with a note of its live record.
 
 Firing sells every position at the live price (or the last mark with --offline), moves the
 trader's state, equity and daily files to state/archive/<id>_<date>/, writes the record to
@@ -53,6 +56,8 @@ def validate_candidate(c, cfg):
         bad = set(c.get("params") or {}) - set(PARAMS.get(c["strategy"], {}))
         if bad:
             return "unknown params for %s: %s" % (c["strategy"], ", ".join(sorted(bad)))
+    elif c["kind"] == "manager":
+        return "a manager candidate replaces the manager: fire manager <id>"
     elif c["kind"] != "claude":
         return "kind must be rule or claude"
     if any(t["id"] == c["id"] for t in cfg["traders"]):
@@ -60,7 +65,47 @@ def validate_candidate(c, cfg):
     return None
 
 
-def fire(trader_id, candidate_id, root=run.ROOT, api=None, reason="", offline=False, today=None):
+def fire_manager(candidate_id, root=run.ROOT, reason="", today=None):
+    """Replace the desk manager: persona, rules and rules_text come from a kind "manager" candidate."""
+    cfg = run.load_cfg(root)
+    pool = _load(root, "candidates.json", {"pool": []})
+    cand = next((c for c in pool["pool"] if c["id"] == candidate_id), None)
+    if not cand or cand.get("kind") != "manager":
+        raise SystemExit("no manager candidate %s in config/candidates.json" % candidate_id)
+    if not cand.get("persona") or not isinstance(cand.get("rules"), dict):
+        raise SystemExit("manager candidate %s needs persona and rules" % candidate_id)
+    bad = set(cand["rules"]) - set(cfg["desk"]["rules"])
+    if bad:
+        raise SystemExit("unknown manager rules: %s" % ", ".join(sorted(bad)))
+    today = today or dt.datetime.now(run.NY).date().isoformat()
+    desk = cfg["desk"]
+    roster = _load(root, "roster.json", {"history": []})
+    roster["history"].append({
+        "id": "manager", "name": "מנהל החדר", "persona": desk.get("manager"), "strategy": "manager",
+        "hired": desk.get("manager_hired"), "fired": today, "final_equity": None, "total_return": None,
+        "trades": None, "wins": None, "reason": reason, "replaced_by": cand["id"],
+        "rules": desk.get("rules"), "rules_text": desk.get("rules_text")})
+    _save(root, "roster.json", roster)
+    mp = dict(cand["persona"])
+    mp.setdefault("powers_alone", desk["manager"].get("powers_alone"))
+    mp.setdefault("powers_owner", desk["manager"].get("powers_owner"))
+    desk["manager"] = mp
+    desk["manager_hired"] = today
+    desk["manager_id"] = cand["id"]
+    desk["rules"] = {**desk["rules"], **cand["rules"]}
+    if cand.get("rules_text"):
+        desk["rules_text"] = cand["rules_text"]
+    _save(root, "traders.json", cfg)
+    pool["pool"] = [c for c in pool["pool"] if c["id"] != candidate_id]
+    pool["seats"] = {k: [c for c in v if c != candidate_id] for k, v in (pool.get("seats") or {}).items()}
+    _save(root, "candidates.json", pool)
+    return {"fired": "manager", "hired": cand["id"]}
+
+
+def fire(trader_id, candidate_id, root=run.ROOT, api=None, reason="", offline=False, today=None,
+         to_pool=False):
+    if trader_id == "manager":
+        return fire_manager(candidate_id, root=root, reason=reason, today=today)
     cfg = run.load_cfg(root)
     seat = next((i for i, t in enumerate(cfg["traders"]) if t["id"] == trader_id), None)
     if seat is None:
@@ -81,14 +126,18 @@ def fire(trader_id, candidate_id, root=run.ROOT, api=None, reason="", offline=Fa
     today = today or now.astimezone(run.NY).date().isoformat()
     pf = Portfolio.load(root, trader_id)
     prices = {}
-    if pf.positions and not offline:
+    psym = (pf.park or {}).get("sym")
+    want = sorted(set(pf.positions) | ({psym} if psym and (pf.park or {}).get("qty") else set()))
+    if want and not offline:
         api = api or Alpaca()
-        for s, v in api.snapshots(sorted(pf.positions)).items():
+        for s, v in api.snapshots(want).items():
             px = last_price(v)
             if px:
                 prices[s] = px
     for sym in list(pf.positions):
         pf.sell(sym, prices.get(sym) or pf.positions[sym]["last"], ts, "fired: liquidated")
+    if pf.park and pf.park.get("qty"):
+        pf.sell_park(prices.get(psym) or pf.park.get("last"), ts)
     pf.save(root)
     final = pf.cash
     start = float(cfg["starting_cash"])
@@ -111,7 +160,9 @@ def fire(trader_id, candidate_id, root=run.ROOT, api=None, reason="", offline=Fa
         "archive": os.path.relpath(arch, root)})
     _save(root, "roster.json", roster)
 
-    new = {k: v for k, v in cand.items() if k not in ("pitch",)}
+    new = {k: v for k, v in cand.items() if k not in ("pitch", "archive")}
+    if cand.get("pitch"):
+        new["bt_note"] = cand["pitch"]
     new["hired"] = today
     new["replaced"] = trader_id
     new.setdefault("source", "הוצע בגיוס")
@@ -119,6 +170,12 @@ def fire(trader_id, candidate_id, root=run.ROOT, api=None, reason="", offline=Fa
     _save(root, "traders.json", cfg)
     pool["pool"] = [c for c in pool["pool"] if c["id"] != candidate_id]
     pool["seats"] = {k: [c for c in v if c != candidate_id] for k, v in (pool.get("seats") or {}).items()}
+    if to_pool and old.get("kind") == "rule":
+        back = {k: v for k, v in old.items() if k not in ("hired", "replaced", "manager", "hire_note")}
+        back["pitch"] = "חוזר מהחדר (%s עד %s): תשואה %.2f%%, %d עסקאות, %d ברווח. ההיסטוריה בארכיון." % (
+            old.get("hired") or "—", today, (final / start - 1) * 100, len(pf.closed), wins)
+        back["archive"] = os.path.relpath(arch, root)
+        pool["pool"].append(back)
     _save(root, "candidates.json", pool)
     # the new trader's first daily point is the starting cash, so its series starts clean
     metrics.write_daily_point(root, new["id"], today, start)
@@ -158,7 +215,8 @@ def main(argv):
         return
     if len(argv) >= 3 and argv[0] == "fire":
         reason = argv[argv.index("--reason") + 1] if "--reason" in argv else ""
-        print(json.dumps(fire(argv[1], argv[2], reason=reason, offline="--offline" in argv),
+        print(json.dumps(fire(argv[1], argv[2], reason=reason, offline="--offline" in argv,
+                              to_pool="--to-pool" in argv),
                          ensure_ascii=False))
         return
     if len(argv) >= 2 and argv[0] == "hire":

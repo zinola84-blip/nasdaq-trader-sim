@@ -314,6 +314,60 @@ class RosterTest(unittest.TestCase):
             self.assertEqual(rows["rsi_hunter"]["persona"], "דנה")
             self.assertEqual(rows["rsi_hunter"]["hired"], "2026-12-16")
 
+    def test_fire_sells_park_and_returns_to_pool(self):
+        from sim import roster
+        with Root() as root:
+            with open(os.path.join(root, "config", "candidates.json"), "w") as f:
+                json.dump({"pool": [self.CAND], "seats": {}}, f)
+            pf = Portfolio("breakout52")
+            pf.repark("QQQ", 500.0, "2026-12-23T15:00:00Z")
+            self.assertGreater(pf.park["qty"], 0)
+            pf.save(root)
+            res = roster.fire("breakout52", "rsi_hunter", root, offline=True, today="2026-12-23", to_pool=True)
+            self.assertGreater(res["final_equity"], 9980)          # park sold, not lost
+            with open(os.path.join(root, "config", "candidates.json")) as f:
+                pool = json.load(f)["pool"]
+            self.assertEqual([c["id"] for c in pool], ["breakout52"])
+            self.assertIn("חוזר מהחדר", pool[0]["pitch"])
+            self.assertIsNone(roster.validate_candidate(pool[0], run.load_cfg(root)))
+
+    def test_fire_manager(self):
+        from sim import export, roster
+        with Root() as root:
+            mc = {"id": "mgr_strict", "name": "מנהל קשוח", "kind": "manager", "style": "s", "summary": "s",
+                  "persona": {"name": "רות", "traits": ["קשוחה"], "bio": "b"},
+                  "rules": {"dd_freeze": 0.10}, "rules_text": ["כלל"]}
+            with open(os.path.join(root, "config", "candidates.json"), "w") as f:
+                json.dump({"pool": [mc, dict(mc, id="bad", rules={"moon": 1})], "seats": {"manager": ["mgr_strict"]}}, f)
+            with self.assertRaises(SystemExit):
+                roster.fire("manager", "bad", root, today="2026-12-23")
+            roster.fire("manager", "mgr_strict", root, today="2026-12-23")
+            desk = run.load_cfg(root)["desk"]
+            self.assertEqual(desk["manager"]["name"], "רות")
+            self.assertEqual(desk["rules"]["dd_freeze"], 0.10)
+            self.assertIn("max_traders_per_stock", desk["rules"])
+            n = export.export(root, os.path.join(root, "out"))
+            with open(os.path.join(root, "out", "manager.json")) as f:
+                m = [r for r in json.load(f)["rows"] if r["row"] == "manager"][0]
+            self.assertEqual(m["title"], "רות")
+            self.assertTrue(m["mood"])
+
+    def test_mood_and_case(self):
+        from sim import case
+        cfg = run.load_cfg(HERE)
+        t = next(x for x in cfg["traders"] if x["id"] == "chaser")
+        row = {"own_return": -0.03, "day_return": -0.025, "max_drawdown": -0.05, "trades": 3,
+               "win_rate": 0.0, "open_positions": 5, "park_value": 100}
+        e, label, why = case.mood(row)
+        self.assertEqual(label, "בלחץ כבד" if e == "😣" else label)
+        self.assertEqual(e, "😟")
+        self.assertEqual(case.mood({"own_return": 0, "trades": 0, "open_positions": 0})[1], "מחכה לאות")
+        self.assertEqual(case.mood(dict(row, max_drawdown=-0.12))[0], "😣")
+        keep, expect, view = case.trader_case(t, row, "על תנאי")
+        self.assertIn("-3.00%", keep)
+        self.assertIn("אין לי הבטחה לרווח", expect)
+        self.assertIn("-59.5%", view)
+
     def test_unknown_strategy_is_refused(self):
         from sim import roster
         with Root() as root:

@@ -10,7 +10,7 @@ import os
 import re
 import sys
 
-from . import metrics, run
+from . import case, metrics, run
 from .portfolio import Portfolio
 
 
@@ -131,6 +131,13 @@ def export(root, out_dir, prices=None):
             "fireable": t.get("strategy") != "benchmark",
             **_persona_cols(t),
         })
+        row = traders[-1]
+        m = t.get("manager") or {}
+        if t.get("strategy") != "benchmark":
+            row["mood"], row["mood_label"], row["mood_why"] = case.mood(row, m.get("status"))
+            row["case_keep"], row["case_expect"], row["case_view"] = case.trader_case(t, row, m.get("note") or "")
+        else:
+            row.update(mood=None, mood_label=None, mood_why=None, case_keep=None, case_expect=None, case_view=None)
         equity += _equity_rows(root, tid)
         for sym, p in pf.positions.items():
             last = p.get("last") or p["entry"]
@@ -165,13 +172,32 @@ def export(root, out_dir, prices=None):
                        "hired": None, "strategy": c.get("strategy") or c["kind"], "equity": None,
                        "total_return": None, "trades": None, "wins": None, "reason": None,
                        "replaced_by": None, "style": c.get("style"), "summary": c.get("summary"),
-                       "pitch": c.get("pitch"), "kind": "Claude" if c["kind"] == "claude" else "חוקים",
+                       "pitch": c.get("pitch"), "kind": {"claude": "Claude", "manager": "מנהל"}.get(c["kind"], "חוקים"),
                        **_persona_cols(c)})
     desk = cfg.get("desk", {})
     mgr_rows = []
     mp = desk.get("manager") or {}
+    last_desk = {}
+    jd = sorted(x for x in os.listdir(os.path.join(root, "reports", "desk")) if x.endswith(".json")) \
+        if os.path.isdir(os.path.join(root, "reports", "desk")) else []
+    if jd:
+        last_desk = _json(root, "reports/desk/" + jd[-1], {})
+    md = os.path.join(root, "state", "manager")
+    actions = 0
+    for f in os.listdir(md) if os.path.isdir(md) else []:
+        if f.endswith(".jsonl"):
+            with open(os.path.join(md, f)) as fh:
+                actions += sum(1 for l in fh if l.strip())
+    me, ml, mw = case.manager_mood(last_desk.get("room"))
+    mk, mx = case.manager_case(actions, last_desk.get("room"), last_desk.get("trial"))
     mgr_rows.append({"row": "manager", "key": "manager", "title": mp.get("name"), "text": mp.get("bio"),
-                     "extra": " · ".join(mp.get("traits") or []), "day": None, "trader": None})
+                     "extra": " · ".join(mp.get("traits") or []), "day": None, "trader": None,
+                     "mood": me, "mood_label": ml, "mood_why": mw, "case_keep": mk, "case_expect": mx,
+                     "case_view": None})
+    sw = desk.get("swap") or {}
+    if sw.get("replace"):
+        mgr_rows.append({"row": "swap", "key": "swap", "title": sw.get("decided"), "text": sw.get("reason"),
+                         "extra": sw.get("waiting"), "day": None, "trader": sw["replace"]})
     for i, r in enumerate(desk.get("rules_text") or []):
         mgr_rows.append({"row": "rule", "key": "rule%d" % (i + 1), "title": str(i + 1), "text": r,
                          "extra": None, "day": None, "trader": None})
@@ -191,6 +217,8 @@ def export(root, out_dir, prices=None):
                                               "qqq": (nums.get("qqq") or {}).get("day_return"),
                                               "blocks": nums.get("manager_actions_count")}),
                          "day": day, "trader": None})
+    cols = {k for r in mgr_rows for k in r}
+    mgr_rows = [{k: r.get(k) for k in sorted(cols)} for r in mgr_rows]
     os.makedirs(out_dir, exist_ok=True)
     meta = [{"label": "Source", "value": "nasdaq-trader-sim repo: state/ and reports/"}]
     for name, rows in (("traders", traders), ("equity", equity), ("positions", positions),
