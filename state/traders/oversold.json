@@ -250,16 +250,16 @@
  "meta": {},
  "park": {
   "cost": 0.0,
-  "last": 675.03,
+  "last": 674.875,
   "qty": 0,
   "realized": 0.0,
   "sym": "QQQ"
  },
  "positions": {
   "BMRN": {
-   "checked_to": "2026-12-23T19:35:00Z",
+   "checked_to": "2026-12-23T19:40:00Z",
    "entry": 63.8319,
-   "last": 63.74,
+   "last": 63.71,
    "meta": {
     "info": [
      [
@@ -304,9 +304,9 @@
    "target": null
   },
   "BSY": {
-   "checked_to": "2026-12-23T19:35:00Z",
+   "checked_to": "2026-12-23T19:40:00Z",
    "entry": 38.2941,
-   "last": 36.655,
+   "last": 36.65,
    "meta": {},
    "opened": "2026-12-17T20:40:51Z",
    "qty": 26,
@@ -315,9 +315,9 @@
    "target": null
   },
   "CCEP": {
-   "checked_to": "2026-12-23T19:35:00Z",
+   "checked_to": "2026-12-23T19:40:00Z",
    "entry": 114.4372,
-   "last": 115.41,
+   "last": 115.48,
    "meta": {},
    "opened": "2026-12-21T20:40:50Z",
    "qty": 8,
@@ -326,9 +326,9 @@
    "target": null
   },
   "DBX": {
-   "checked_to": "2026-12-23T19:35:00Z",
+   "checked_to": "2026-12-23T19:40:00Z",
    "entry": 35.2476,
-   "last": 35.895,
+   "last": 35.875,
    "meta": {},
    "opened": "2026-12-18T20:40:56Z",
    "qty": 28,
@@ -348,9 +348,9 @@
    "target": null
   },
   "HAS": {
-   "checked_to": "2026-12-23T19:30:00Z",
+   "checked_to": "2026-12-23T19:40:00Z",
    "entry": 104.5723,
-   "last": 106.16,
+   "last": 106.37,
    "meta": {},
    "opened": "2026-12-21T20:40:50Z",
    "qty": 9,
@@ -370,9 +370,9 @@
    "target": null
   },
   "NVDS": {
-   "checked_to": "2026-12-23T15:15:00Z",
+   "checked_to": "2026-12-23T19:40:00Z",
    "entry": 25.2476,
-   "last": 23.87,
+   "last": 23.06,
    "meta": {},
    "opened": "2026-12-18T20:40:56Z",
    "qty": 40,
@@ -392,9 +392,9 @@
    "target": null
   },
   "STOK": {
-   "checked_to": "2026-12-23T19:35:00Z",
+   "checked_to": "2026-12-23T19:40:00Z",
    "entry": 33.5768,
-   "last": 33.845,
+   "last": 33.82,
    "meta": {},
    "opened": "2026-12-18T20:40:56Z",
    "qty": 30,
