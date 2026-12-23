@@ -1,5 +1,5 @@
 {
- "cash": 9385.4077,
+ "cash": 649.7873,
  "closed": [
   {
    "closed": "2026-12-17T18:10:00Z",
@@ -337,6 +337,10 @@
   {
    "msg": "SELL 519 HTZ @ 0.94 pnl -11.00 (stop (gap))",
    "t": "2026-12-23T15:35:00Z"
+  },
+  {
+   "msg": "PARK +13 QQQ @ 671.97",
+   "t": "2026-12-23T15:45:28Z"
   }
  ],
  "meta": {
@@ -348,11 +352,18 @@
   ],
   "trades_today": 3
  },
+ "park": {
+  "cost": 8735.6204,
+  "last": 671.635,
+  "qty": 13,
+  "realized": 0.0,
+  "sym": "QQQ"
+ },
  "positions": {
   "UROY": {
    "checked_to": "2026-12-23T15:40:00Z",
    "entry": 2.3912,
-   "last": 2.36,
+   "last": 2.37,
    "meta": {
     "info": [
      [
