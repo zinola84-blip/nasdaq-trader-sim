@@ -1,5 +1,5 @@
 {
- "cash": 181.6246,
+ "cash": 285.0823,
  "closed": [
   {
    "closed": "2026-12-21T16:41:34Z",
@@ -162,6 +162,34 @@
    "reason": "stop (gap)",
    "ret": 0.00094,
    "sym": "GDYN",
+   "trigger": null
+  },
+  {
+   "closed": "2026-12-23T16:55:00Z",
+   "entry": 1.3407,
+   "entry_reason": "Top gainer (+21%) trading at the day high; small size because it is a penny stock, stop below the day's VWAP",
+   "exit": 1.2894,
+   "info": null,
+   "opened": "2026-12-21T19:41:25Z",
+   "pnl": -37.24,
+   "qty": 726,
+   "reason": "stop",
+   "ret": -0.03826,
+   "sym": "VUZI",
+   "trigger": null
+  },
+  {
+   "closed": "2026-12-23T17:41:44Z",
+   "entry": 27.1936,
+   "entry_reason": "VCP breakout above 26.61 pivot with strong 63d RS; half-size because QQQ is below its 200-day",
+   "exit": 27.7511,
+   "info": null,
+   "opened": "2026-12-18T15:41:48Z",
+   "pnl": 20.07,
+   "qty": 36,
+   "reason": "This is a takeover stock, not a clean breakout: the signed deal is $25 cash (plus a fee of up to $1.61) and the price is above that, so upside is limited and a drop toward the deal price is possible. Taking the gain",
+   "ret": 0.0205,
+   "sym": "SGRY",
    "trigger": null
   }
  ],
@@ -450,43 +478,114 @@
   {
    "msg": "PARK +8 QQQ @ 672.62",
    "t": "2026-12-23T16:41:35Z"
+  },
+  {
+   "msg": "SELL 726 VUZI @ 1.29 pnl -37.24 (stop)",
+   "t": "2026-12-23T16:55:00Z"
+  },
+  {
+   "msg": "NOTE SGRY is sold with a small gain because the price sits above its signed $25 cash takeover, which limits the upside. SHMD is the pick if it is still under +15%: a clean breakout at the day high, though without news. The other strong gainers are past 15%. NB's stop goes up; SIBN holds above its pivot.",
+   "t": "2026-12-23T17:41:44Z"
+  },
+  {
+   "msg": "SELL 36 SGRY @ 27.75 pnl 20.07 (This is a takeover stock, not a clean breakout: the signed deal is $25 cash (plus a fee of up to $1.61) and the price is above that, so upside is limited and a drop toward the deal price is possible. Taking the gain)",
+   "t": "2026-12-23T17:41:44Z"
+  },
+  {
+   "msg": "NB stop -> 2.53 (Back above the day's average price; stop goes just under today's 2.535 low and above entry)",
+   "t": "2026-12-23T17:41:44Z"
+  },
+  {
+   "msg": "BUY 187 SHMD @ 2.59 (Breakout above the 2.46 ten-day high, making higher highs all session and trading at the day high, above the day's average price; no company news behind the move)",
+   "t": "2026-12-23T17:41:44Z"
+  },
+  {
+   "msg": "PARK +2 QQQ @ 673.56",
+   "t": "2026-12-23T17:41:44Z"
   }
  ],
  "meta": {},
  "park": {
-  "cost": 5380.9288,
-  "last": 672.28,
-  "qty": 8,
+  "cost": 6728.0419999999995,
+  "last": 673.22,
+  "qty": 10,
   "realized": 0.0,
   "sym": "QQQ"
  },
  "positions": {
   "NB": {
-   "checked_to": "2026-12-23T16:40:00Z",
+   "checked_to": "2026-12-23T17:40:00Z",
    "entry": 2.4912,
-   "last": 2.6,
+   "last": 2.65,
    "meta": {},
    "opened": "2026-12-22T15:42:07Z",
    "qty": 469,
    "reason": "Top gainer (+15%) with strong volume, above the day's VWAP; several mining names lead the gainers list together",
-   "stop": 2.5,
+   "stop": 2.53,
    "target": 3.1
   },
-  "SGRY": {
-   "checked_to": "2026-12-23T16:35:00Z",
-   "entry": 27.1936,
-   "last": 27.69,
-   "meta": {},
-   "opened": "2026-12-18T15:41:48Z",
-   "qty": 36,
-   "reason": "VCP breakout above 26.61 pivot with strong 63d RS; half-size because QQQ is below its 200-day",
-   "stop": 27.3,
-   "target": 31.0
+  "SHMD": {
+   "entry": 2.5913,
+   "last": 2.59,
+   "meta": {
+    "info": [
+     [
+      "\u05e7\u05d8\u05dc\u05d9\u05d6\u05d8\u05d5\u05e8",
+      "\u05d0\u05d9\u05df \u05d9\u05d3\u05d9\u05e2\u05d4 \u05d4\u05d9\u05d5\u05dd; Cantor Fitzgerald \u05d4\u05ea\u05d7\u05d9\u05dc\u05d5 \u05e1\u05d9\u05e7\u05d5\u05e8 \u05d1-15.12 \u05e2\u05dd \u05d9\u05e2\u05d3 5.70$"
+     ],
+     [
+      "\u05e9\u05d9\u05e0\u05d5\u05d9 \u05d4\u05d9\u05d5\u05dd",
+      "+13.8%, \u05de\u05d5\u05dc QQQ +0.6%"
+     ],
+     [
+      "\u05ea\u05d1\u05e0\u05d9\u05ea",
+      "\u05e4\u05e8\u05d9\u05e6\u05d4 \u05de\u05e2\u05dc \u05e9\u05d9\u05d0 10 \u05d9\u05de\u05d9\u05dd, 2.46$"
+     ],
+     [
+      "\u05de\u05e8\u05d7\u05e7 \u05de\u05d4\u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05de\u05d9",
+      "0.2% \u05de\u05ea\u05d7\u05ea \u05dc-2.595$"
+     ],
+     [
+      "\u05de\u05d7\u05d6\u05d5\u05e8",
+      "\u05db-71% \u05de\u05d4\u05de\u05d7\u05d6\u05d5\u05e8 \u05e9\u05dc \u05db\u05dc \u05d9\u05d5\u05dd \u05d0\u05ea\u05de\u05d5\u05dc \u05e2\u05d3 12:40 \u05d1\u05e0\u05d9\u05d5 \u05d9\u05d5\u05e8\u05e7 (IEX)"
+     ],
+     [
+      "\u05e1\u05d9\u05db\u05d5\u05df \u05e2\u05d9\u05e7\u05e8\u05d9",
+      "\u05e2\u05dc\u05d9\u05d9\u05d4 \u05d7\u05d3\u05d4 \u05d1\u05dc\u05d9 \u05d9\u05d3\u05d9\u05e2\u05d4 \u05d1\u05de\u05e0\u05d9\u05d4 \u05d6\u05d5\u05dc\u05d4; \u05d7\u05d6\u05e8\u05d4 \u05de\u05ea\u05d7\u05ea \u05dc-2.46$ \u05ea\u05d1\u05d8\u05dc \u05d0\u05ea \u05d4\u05e4\u05e8\u05d9\u05e6\u05d4"
+     ],
+     [
+      "\u05e0\u05d9\u05de\u05d5\u05e7",
+      "Breakout above the 2.46 ten-day high, making higher highs all session and trading at the day high, above the day's average price; no company news behind the move"
+     ],
+     [
+      "\u05e1\u05d8\u05d5\u05e4",
+      "$2.37 (-8.5%)"
+     ],
+     [
+      "\u05d9\u05e2\u05d3",
+      "$3.10 (+19.7%)"
+     ],
+     [
+      "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
+      "374 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 10.0% \u05de\u05d4\u05ea\u05d9\u05e7"
+     ],
+     [
+      "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
+      "$82 (0.8% \u05de\u05d4\u05ea\u05d9\u05e7)"
+     ]
+    ],
+    "trigger": "\u05e4\u05e8\u05d9\u05e6\u05d4 \u05de\u05e2\u05dc \u05e9\u05d9\u05d0 10 \u05d9\u05de\u05d9\u05dd, 2.46$, \u05e2\u05dd \u05e9\u05d9\u05d0\u05d9\u05dd \u05e2\u05d5\u05dc\u05d9\u05dd \u05dc\u05d0\u05d5\u05e8\u05da \u05db\u05dc \u05d4\u05d9\u05d5\u05dd"
+   },
+   "opened": "2026-12-23T17:41:44Z",
+   "qty": 187,
+   "reason": "Breakout above the 2.46 ten-day high, making higher highs all session and trading at the day high, above the day's average price; no company news behind the move",
+   "stop": 2.37,
+   "target": 3.1
   },
   "SIBN": {
-   "checked_to": "2026-12-23T16:35:00Z",
+   "checked_to": "2026-12-23T17:40:00Z",
    "entry": 25.6428,
-   "last": 25.46,
+   "last": 25.655,
    "meta": {
     "info": [
      [
@@ -541,17 +640,6 @@
    "reason": "VCP breakout above the 25.37 pivot with early volume already about double yesterday's full day (IEX); small gap, not extended",
    "stop": 24.25,
    "target": 28.5
-  },
-  "VUZI": {
-   "checked_to": "2026-12-23T16:35:00Z",
-   "entry": 1.3407,
-   "last": 1.315,
-   "meta": {},
-   "opened": "2026-12-21T19:41:25Z",
-   "qty": 726,
-   "reason": "Top gainer (+21%) trading at the day high; small size because it is a penny stock, stop below the day's VWAP",
-   "stop": 1.29,
-   "target": 1.65
   }
  }
 }

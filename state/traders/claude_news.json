@@ -358,21 +358,29 @@
   {
    "msg": "PARK +8 QQQ @ 672.68",
    "t": "2026-12-23T16:41:33Z"
+  },
+  {
+   "msg": "NOTE No buys: none of today's gainers under 15% has a fresh company catalyst. AREC has no news today and carries an accounting restatement and a Nasdaq delisting notice; SHMD is rising with no dated news. DUOT has faded below its average price but holds above today's 2.80 low, so its 2.78 stop decides. SIBN and TLS keep their stops. No offering news found for the holdings.",
+   "t": "2026-12-23T17:41:42Z"
+  },
+  {
+   "msg": "NB stop -> 2.53 (Back above the day's average price; stop goes just under today's 2.535 low and above entry)",
+   "t": "2026-12-23T17:41:42Z"
   }
  ],
  "meta": {},
  "park": {
   "cost": 5381.4496,
-  "last": 672.345,
+  "last": 673.22,
   "qty": 8,
   "realized": 0.0,
   "sym": "QQQ"
  },
  "positions": {
   "DUOT": {
-   "checked_to": "2026-12-23T16:40:00Z",
+   "checked_to": "2026-12-23T17:40:00Z",
    "entry": 2.9565,
-   "last": 3.05,
+   "last": 2.895,
    "meta": {
     "info": [
      [
@@ -429,20 +437,20 @@
    "target": 3.6
   },
   "NB": {
-   "checked_to": "2026-12-23T16:40:00Z",
+   "checked_to": "2026-12-23T17:40:00Z",
    "entry": 2.4912,
-   "last": 2.6,
+   "last": 2.65,
    "meta": {},
    "opened": "2026-12-22T15:42:05Z",
    "qty": 777,
    "reason": "Critical-minerals rally: Pentagon ban on Chinese magnets nears and China threatens countermeasures to the US chip bill (Dec 22); NB +15% on volume, peers MP, USAR, UAMY also up",
-   "stop": 2.5,
+   "stop": 2.53,
    "target": 3.1
   },
   "SIBN": {
-   "checked_to": "2026-12-23T16:35:00Z",
+   "checked_to": "2026-12-23T17:40:00Z",
    "entry": 25.6428,
-   "last": 25.46,
+   "last": 25.655,
    "meta": {
     "info": [
      [
@@ -499,8 +507,9 @@
    "target": 28.5
   },
   "TLS": {
+   "checked_to": "2026-12-23T17:35:00Z",
    "entry": 11.8959,
-   "last": 11.89,
+   "last": 11.74,
    "meta": {
     "info": [
      [
