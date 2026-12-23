@@ -522,20 +522,25 @@
   {
    "msg": "UNPARK -1 QQQ @ 674.73",
    "t": "2026-12-23T19:41:50Z"
+  },
+  {
+   "msg": "NOTE \u05d0\u05d9\u05df \u05e7\u05e0\u05d9\u05d5\u05ea \u05d7\u05d3\u05e9\u05d5\u05ea: \u05e0\u05d5\u05ea\u05e8\u05d5 \u05e4\u05d7\u05d5\u05ea \u05de-20 \u05d3\u05e7\u05d5\u05ea \u05dc\u05e1\u05d2\u05d9\u05e8\u05d4. KOD \u05d5-SHMD \u05e0\u05e1\u05d7\u05e8\u05d5\u05ea \u05de\u05e2\u05dc \u05d4\u05de\u05d7\u05d9\u05e8 \u05d4\u05de\u05de\u05d5\u05e6\u05e2 \u05d4\u05d9\u05d5\u05de\u05d9 \u05d5-SIBN \u05e1\u05d1\u05d9\u05d1\u05d5, \u05d5\u05d4\u05e1\u05d8\u05d5\u05e4\u05d9\u05dd \u05e0\u05e9\u05d0\u05e8\u05d9\u05dd. NB \u05e0\u05d7\u05dc\u05e9\u05ea \u05dc\u05e7\u05e8\u05d0\u05ea \u05d4\u05e1\u05d2\u05d9\u05e8\u05d4, \u05d5\u05d4\u05e1\u05d8\u05d5\u05e4 \u05d1-2.53$ \u05e0\u05d5\u05e2\u05dc \u05e8\u05d5\u05d5\u05d7 \u05e7\u05d8\u05df.",
+   "t": "2026-12-23T20:41:19Z"
   }
  ],
  "meta": {},
  "park": {
   "cost": 6055.2378,
-  "last": 675.07,
+  "last": 675.73,
   "qty": 9,
   "realized": 1.9283000000000357,
   "sym": "QQQ"
  },
  "positions": {
   "KOD": {
+   "checked_to": "2026-12-23T20:40:00Z",
    "entry": 115.3176,
-   "last": 115.26,
+   "last": 113.33,
    "meta": {
     "info": [
      [
@@ -592,9 +597,9 @@
    "target": 128.0
   },
   "NB": {
-   "checked_to": "2026-12-23T19:35:00Z",
+   "checked_to": "2026-12-23T20:40:00Z",
    "entry": 2.4912,
-   "last": 2.63,
+   "last": 2.555,
    "meta": {},
    "opened": "2026-12-22T15:42:07Z",
    "qty": 469,
@@ -603,9 +608,9 @@
    "target": 3.1
   },
   "SHMD": {
-   "checked_to": "2026-12-23T19:35:00Z",
+   "checked_to": "2026-12-23T20:35:00Z",
    "entry": 2.5913,
-   "last": 2.55,
+   "last": 2.59,
    "meta": {
     "info": [
      [
@@ -662,9 +667,9 @@
    "target": 3.1
   },
   "SIBN": {
-   "checked_to": "2026-12-23T19:40:00Z",
+   "checked_to": "2026-12-23T20:40:00Z",
    "entry": 25.6428,
-   "last": 25.39,
+   "last": 25.41,
    "meta": {
     "info": [
      [
