@@ -1,5 +1,5 @@
 {
- "cash": 4328.2579,
+ "cash": 4689.82,
  "closed": [
   {
    "closed": "2026-12-21T18:00:00Z",
@@ -50,6 +50,65 @@
    "ret": -0.04006,
    "sym": "NAVI",
    "trigger": null
+  },
+  {
+   "closed": "2026-12-23T15:10:00Z",
+   "entry": 1.0155,
+   "entry_reason": "Company expects 2026 AUCATZYL net product revenue of about $160M, up ~115% and above its already raised guidance (Dec 21); stock is adding a second day of gains near its day high while QQQ falls 1.6%",
+   "exit": 0.9795,
+   "info": [
+    [
+     "\u05e7\u05d8\u05dc\u05d9\u05d6\u05d8\u05d5\u05e8",
+     "\u05d4\u05db\u05e0\u05e1\u05d5\u05ea AUCATZYL \u05d1-2026 \u05e6\u05e4\u05d5\u05d9\u05d5\u05ea \u05dc\u05d4\u05d9\u05d5\u05ea \u05db-160 \u05de\u05d9\u05dc\u05d9\u05d5\u05df \u05d3\u05d5\u05dc\u05e8, \u05e6\u05de\u05d9\u05d7\u05d4 \u05e9\u05dc \u05db-115%, \u05de\u05e2\u05dc \u05d4\u05d4\u05e0\u05d7\u05d9\u05d4"
+    ],
+    [
+     "\u05de\u05d5\u05e2\u05d3 \u05d4\u05d9\u05d3\u05d9\u05e2\u05d4",
+     "21.12.2026, \u05d4\u05d5\u05d3\u05e2\u05ea \u05d4\u05d7\u05d1\u05e8\u05d4"
+    ],
+    [
+     "\u05e9\u05d9\u05e0\u05d5\u05d9 \u05d4\u05d9\u05d5\u05dd",
+     "+9.0%, \u05db\u05e9-QQQ \u05d9\u05d5\u05e8\u05d3 1.6%"
+    ],
+    [
+     "\u05de\u05e8\u05d7\u05e7 \u05de\u05d4\u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05de\u05d9",
+     "0.5% \u05de\u05ea\u05d7\u05ea \u05dc-1.02; \u05e9\u05d9\u05d0 \u05d0\u05ea\u05de\u05d5\u05dc 1.05"
+    ],
+    [
+     "\u05de\u05d7\u05d6\u05d5\u05e8",
+     "\u05db-47% \u05de\u05de\u05d7\u05d6\u05d5\u05e8 \u05d9\u05d5\u05de\u05d9 \u05de\u05de\u05d5\u05e6\u05e2 (20 \u05d9\u05d5\u05dd, IEX) \u05e2\u05d3 11:52 \u05d1\u05e0\u05d9\u05d5 \u05d9\u05d5\u05e8\u05e7"
+    ],
+    [
+     "\u05e1\u05d9\u05db\u05d5\u05df \u05e2\u05d9\u05e7\u05e8\u05d9",
+     "\u05de\u05e0\u05d9\u05d4 \u05e1\u05d1\u05d9\u05d1 \u05d3\u05d5\u05dc\u05e8 \u05d0\u05d7\u05d3; \u05d2\u05d9\u05d5\u05e1 \u05d4\u05d5\u05df \u05d0\u05e4\u05e9\u05e8\u05d9 \u05d0\u05d7\u05e8\u05d9 \u05d4\u05e2\u05dc\u05d9\u05d9\u05d4"
+    ],
+    [
+     "\u05e0\u05d9\u05de\u05d5\u05e7",
+     "Company expects 2026 AUCATZYL net product revenue of about $160M, up ~115% and above its already raised guidance (Dec 21); stock is adding a second day of gains near its day high while QQQ falls 1.6%"
+    ],
+    [
+     "\u05e1\u05d8\u05d5\u05e4",
+     "$0.9100 (-10.3%)"
+    ],
+    [
+     "\u05d9\u05e2\u05d3",
+     "$1.30 (+28.1%)"
+    ],
+    [
+     "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
+     "1865 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 20.0% \u05de\u05d4\u05ea\u05d9\u05e7"
+    ],
+    [
+     "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
+     "$196 (2.1% \u05de\u05d4\u05ea\u05d9\u05e7)"
+    ]
+   ],
+   "opened": "2026-12-22T16:53:19Z",
+   "pnl": -67.14,
+   "qty": 1865,
+   "reason": "stop",
+   "ret": -0.03545,
+   "sym": "AUTL",
+   "trigger": "\u05ea\u05d7\u05d6\u05d9\u05ea \u05d4\u05db\u05e0\u05e1\u05d5\u05ea \u05de\u05e2\u05dc \u05d4\u05d4\u05e0\u05d7\u05d9\u05d4 \u05e9\u05db\u05d1\u05e8 \u05d4\u05d5\u05e2\u05dc\u05ea\u05d4, \u05d5\u05d4\u05de\u05e0\u05d9\u05d4 \u05de\u05de\u05e9\u05d9\u05db\u05d4 \u05dc\u05e2\u05dc\u05d5\u05ea \u05d1\u05d9\u05d5\u05dd \u05d4\u05e9\u05e0\u05d9"
   }
  ],
  "id": "claude_news",
@@ -237,90 +296,171 @@
   {
    "msg": "AUTL stop -> 0.98 (Has held above 1.00 since late morning; stop goes just under that base and cuts the open risk)",
    "t": "2026-12-22T20:41:10Z"
+  },
+  {
+   "msg": "SELL 1865 AUTL @ 0.98 pnl -67.14 (stop)",
+   "t": "2026-12-23T15:10:00Z"
+  },
+  {
+   "msg": "NOTE Two buys on dated catalysts: DUOT (new $127M contract, mostly prefunded) and SIBN (second target raise in a week, breaking out). No offering news found on Alpaca for either. CRML stop now locks in a gain. NB lags its group, so its stop is tighter. USAR passed over: a third holding on the same rare-earth story.",
+   "t": "2026-12-23T15:42:00Z"
+  },
+  {
+   "msg": "BUY 166 DUOT @ 2.96 (Signed a five-year $127M data-center contract with Axe Compute today, with $65M cash upfront so the build needs no new equity or debt; +12%, holding most of the move)",
+   "t": "2026-12-23T15:42:00Z"
+  },
+  {
+   "msg": "BUY 38 SIBN @ 25.64 (Piper Sandler raised its target to $30 today after Truist went to $32 on Dec 18; stock breaks above its 10-day high on heavy early volume)",
+   "t": "2026-12-23T15:42:00Z"
+  },
+  {
+   "msg": "CRML stop -> 2.80 (Up about 25% today on the rare-earth rally; stop goes just under today's 2.83 low and locks in a gain)",
+   "t": "2026-12-23T15:42:00Z"
+  },
+  {
+   "msg": "NB stop -> 2.45 (Fading to its day low while rare-earth peers rise; tighter stop limits the loss to under 2%)",
+   "t": "2026-12-23T15:42:00Z"
   }
  ],
  "meta": {},
  "positions": {
-  "AUTL": {
-   "checked_to": "2026-12-22T20:40:00Z",
-   "entry": 1.0155,
-   "last": 1.04,
-   "meta": {
-    "info": [
-     [
-      "\u05e7\u05d8\u05dc\u05d9\u05d6\u05d8\u05d5\u05e8",
-      "\u05d4\u05db\u05e0\u05e1\u05d5\u05ea AUCATZYL \u05d1-2026 \u05e6\u05e4\u05d5\u05d9\u05d5\u05ea \u05dc\u05d4\u05d9\u05d5\u05ea \u05db-160 \u05de\u05d9\u05dc\u05d9\u05d5\u05df \u05d3\u05d5\u05dc\u05e8, \u05e6\u05de\u05d9\u05d7\u05d4 \u05e9\u05dc \u05db-115%, \u05de\u05e2\u05dc \u05d4\u05d4\u05e0\u05d7\u05d9\u05d4"
-     ],
-     [
-      "\u05de\u05d5\u05e2\u05d3 \u05d4\u05d9\u05d3\u05d9\u05e2\u05d4",
-      "21.12.2026, \u05d4\u05d5\u05d3\u05e2\u05ea \u05d4\u05d7\u05d1\u05e8\u05d4"
-     ],
-     [
-      "\u05e9\u05d9\u05e0\u05d5\u05d9 \u05d4\u05d9\u05d5\u05dd",
-      "+9.0%, \u05db\u05e9-QQQ \u05d9\u05d5\u05e8\u05d3 1.6%"
-     ],
-     [
-      "\u05de\u05e8\u05d7\u05e7 \u05de\u05d4\u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05de\u05d9",
-      "0.5% \u05de\u05ea\u05d7\u05ea \u05dc-1.02; \u05e9\u05d9\u05d0 \u05d0\u05ea\u05de\u05d5\u05dc 1.05"
-     ],
-     [
-      "\u05de\u05d7\u05d6\u05d5\u05e8",
-      "\u05db-47% \u05de\u05de\u05d7\u05d6\u05d5\u05e8 \u05d9\u05d5\u05de\u05d9 \u05de\u05de\u05d5\u05e6\u05e2 (20 \u05d9\u05d5\u05dd, IEX) \u05e2\u05d3 11:52 \u05d1\u05e0\u05d9\u05d5 \u05d9\u05d5\u05e8\u05e7"
-     ],
-     [
-      "\u05e1\u05d9\u05db\u05d5\u05df \u05e2\u05d9\u05e7\u05e8\u05d9",
-      "\u05de\u05e0\u05d9\u05d4 \u05e1\u05d1\u05d9\u05d1 \u05d3\u05d5\u05dc\u05e8 \u05d0\u05d7\u05d3; \u05d2\u05d9\u05d5\u05e1 \u05d4\u05d5\u05df \u05d0\u05e4\u05e9\u05e8\u05d9 \u05d0\u05d7\u05e8\u05d9 \u05d4\u05e2\u05dc\u05d9\u05d9\u05d4"
-     ],
-     [
-      "\u05e0\u05d9\u05de\u05d5\u05e7",
-      "Company expects 2026 AUCATZYL net product revenue of about $160M, up ~115% and above its already raised guidance (Dec 21); stock is adding a second day of gains near its day high while QQQ falls 1.6%"
-     ],
-     [
-      "\u05e1\u05d8\u05d5\u05e4",
-      "$0.9100 (-10.3%)"
-     ],
-     [
-      "\u05d9\u05e2\u05d3",
-      "$1.30 (+28.1%)"
-     ],
-     [
-      "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
-      "1865 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 20.0% \u05de\u05d4\u05ea\u05d9\u05e7"
-     ],
-     [
-      "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
-      "$196 (2.1% \u05de\u05d4\u05ea\u05d9\u05e7)"
-     ]
-    ],
-    "trigger": "\u05ea\u05d7\u05d6\u05d9\u05ea \u05d4\u05db\u05e0\u05e1\u05d5\u05ea \u05de\u05e2\u05dc \u05d4\u05d4\u05e0\u05d7\u05d9\u05d4 \u05e9\u05db\u05d1\u05e8 \u05d4\u05d5\u05e2\u05dc\u05ea\u05d4, \u05d5\u05d4\u05de\u05e0\u05d9\u05d4 \u05de\u05de\u05e9\u05d9\u05db\u05d4 \u05dc\u05e2\u05dc\u05d5\u05ea \u05d1\u05d9\u05d5\u05dd \u05d4\u05e9\u05e0\u05d9"
-   },
-   "opened": "2026-12-22T16:53:19Z",
-   "qty": 1865,
-   "reason": "Company expects 2026 AUCATZYL net product revenue of about $160M, up ~115% and above its already raised guidance (Dec 21); stock is adding a second day of gains near its day high while QQQ falls 1.6%",
-   "stop": 0.98,
-   "target": 1.3
-  },
   "CRML": {
-   "checked_to": "2026-12-22T20:35:00Z",
+   "checked_to": "2026-12-23T15:40:00Z",
    "entry": 2.7014,
-   "last": 2.515,
+   "last": 3.12,
    "meta": {},
    "opened": "2026-12-22T15:42:05Z",
    "qty": 537,
    "reason": "Same rare-earth sector rally (Dec 22); +14% on heavy volume, rebounding from Monday's drop on the Velta deal",
-   "stop": 2.43,
+   "stop": 2.8,
    "target": 3.4
   },
+  "DUOT": {
+   "entry": 2.9565,
+   "last": 2.955,
+   "meta": {
+    "info": [
+     [
+      "\u05e7\u05d8\u05dc\u05d9\u05d6\u05d8\u05d5\u05e8",
+      "\u05d7\u05d5\u05d6\u05d4 \u05dc-5 \u05e9\u05e0\u05d9\u05dd, 127 \u05de\u05d9\u05dc\u05d9\u05d5\u05df \u05d3\u05d5\u05dc\u05e8; 65 \u05de\u05d9\u05dc\u05d9\u05d5\u05df \u05de\u05e8\u05d0\u05e9, \u05d1\u05dc\u05d9 \u05d4\u05e0\u05e4\u05e7\u05d4 \u05dc\u05d1\u05e0\u05d9\u05d9\u05ea \u05d4\u05d0\u05ea\u05e8"
+     ],
+     [
+      "\u05de\u05d5\u05e2\u05d3 \u05d4\u05d9\u05d3\u05d9\u05e2\u05d4",
+      "23.12.2026, \u05dc\u05e4\u05e0\u05d9 \u05d4\u05e4\u05ea\u05d9\u05d7\u05d4"
+     ],
+     [
+      "\u05e9\u05d9\u05e0\u05d5\u05d9 \u05d4\u05d9\u05d5\u05dd",
+      "\u05db-+12%"
+     ],
+     [
+      "\u05de\u05e8\u05d7\u05e7 \u05de\u05d4\u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05de\u05d9",
+      "\u05db-3% \u05de\u05ea\u05d7\u05ea \u05dc-3.055$"
+     ],
+     [
+      "\u05d1\u05d3\u05d9\u05e7\u05ea \u05d3\u05d9\u05dc\u05d5\u05dc",
+      "\u05d0\u05d9\u05df \u05d4\u05e0\u05e4\u05e7\u05d4 \u05d1\u05d7\u05d3\u05e9\u05d5\u05ea; \u05d1-22.12 \u05e0\u05dc\u05e7\u05d7\u05d4 \u05d4\u05dc\u05d5\u05d5\u05d0\u05ea \u05d2\u05d9\u05e9\u05d5\u05e8 \u05e9\u05dc 50 \u05de\u05d9\u05dc\u05d9\u05d5\u05df \u05d3\u05d5\u05dc\u05e8"
+     ],
+     [
+      "\u05e1\u05d9\u05db\u05d5\u05df \u05e2\u05d9\u05e7\u05e8\u05d9",
+      "\u05d7\u05d5\u05d1 \u05d2\u05d9\u05e9\u05d5\u05e8, \u05d5\u05d4\u05db\u05e0\u05e1\u05d5\u05ea \u05d7\u05d5\u05d6\u05e8\u05d5\u05ea \u05e8\u05e7 \u05de\u05e8\u05d1\u05e2\u05d5\u05df 3 \u05e9\u05dc 2027"
+     ],
+     [
+      "\u05e0\u05d9\u05de\u05d5\u05e7",
+      "Signed a five-year $127M data-center contract with Axe Compute today, with $65M cash upfront so the build needs no new equity or debt; +12%, holding most of the move"
+     ],
+     [
+      "\u05e1\u05d8\u05d5\u05e4",
+      "$2.72 (-8.0%)"
+     ],
+     [
+      "\u05d9\u05e2\u05d3",
+      "$3.60 (+21.8%)"
+     ],
+     [
+      "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
+      "166 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 5.0% \u05de\u05d4\u05ea\u05d9\u05e7"
+     ],
+     [
+      "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
+      "$39 (0.4% \u05de\u05d4\u05ea\u05d9\u05e7)"
+     ]
+    ],
+    "trigger": "\u05d7\u05d5\u05d6\u05d4 \u05d7\u05d3\u05e9 \u05e9\u05dc 127 \u05de\u05d9\u05dc\u05d9\u05d5\u05df \u05d3\u05d5\u05dc\u05e8 \u05de\u05d5\u05dc Axe Compute, \u05e2\u05dd 65 \u05de\u05d9\u05dc\u05d9\u05d5\u05df \u05d3\u05d5\u05dc\u05e8 \u05de\u05d6\u05d5\u05de\u05df \u05de\u05e8\u05d0\u05e9"
+   },
+   "opened": "2026-12-23T15:42:00Z",
+   "qty": 166,
+   "reason": "Signed a five-year $127M data-center contract with Axe Compute today, with $65M cash upfront so the build needs no new equity or debt; +12%, holding most of the move",
+   "stop": 2.72,
+   "target": 3.6
+  },
   "NB": {
-   "checked_to": "2026-12-22T20:40:00Z",
+   "checked_to": "2026-12-23T15:40:00Z",
    "entry": 2.4912,
-   "last": 2.53,
+   "last": 2.58,
    "meta": {},
    "opened": "2026-12-22T15:42:05Z",
    "qty": 777,
    "reason": "Critical-minerals rally: Pentagon ban on Chinese magnets nears and China threatens countermeasures to the US chip bill (Dec 22); NB +15% on volume, peers MP, USAR, UAMY also up",
-   "stop": 2.36,
+   "stop": 2.45,
    "target": 3.1
+  },
+  "SIBN": {
+   "entry": 25.6428,
+   "last": 25.63,
+   "meta": {
+    "info": [
+     [
+      "\u05e7\u05d8\u05dc\u05d9\u05d6\u05d8\u05d5\u05e8",
+      "Piper Sandler \u05d4\u05e2\u05dc\u05d5 \u05de\u05d7\u05d9\u05e8 \u05d9\u05e2\u05d3 \u05dc-30$ \u05de-25$ (Overweight)"
+     ],
+     [
+      "\u05de\u05d5\u05e2\u05d3 \u05d4\u05d9\u05d3\u05d9\u05e2\u05d4",
+      "23.12.2026 \u05d1\u05d1\u05d5\u05e7\u05e8; Truist \u05d4\u05e2\u05dc\u05d5 \u05dc-32$ \u05d1-18.12"
+     ],
+     [
+      "\u05e9\u05d9\u05e0\u05d5\u05d9 \u05d4\u05d9\u05d5\u05dd",
+      "\u05db-+3.5%, \u05de\u05d5\u05dc QQQ +0.3%"
+     ],
+     [
+      "\u05de\u05d7\u05d6\u05d5\u05e8",
+      "\u05e2\u05d3 10:40 \u05d1\u05e0\u05d9\u05d5 \u05d9\u05d5\u05e8\u05e7 \u05db\u05d1\u05e8 \u05db\u05e4\u05dc\u05d9\u05d9\u05dd \u05de\u05db\u05dc \u05d9\u05d5\u05dd \u05d4\u05d0\u05ea\u05de\u05d5\u05dc (IEX)"
+     ],
+     [
+      "\u05ea\u05d1\u05e0\u05d9\u05ea",
+      "\u05e4\u05e8\u05d9\u05e6\u05d4 \u05de\u05e2\u05dc \u05e9\u05d9\u05d0 10 \u05d9\u05de\u05d9\u05dd, 25.37$"
+     ],
+     [
+      "\u05e1\u05d9\u05db\u05d5\u05df \u05e2\u05d9\u05e7\u05e8\u05d9",
+      "\u05e4\u05e8\u05d9\u05e6\u05d4 \u05db\u05d5\u05e9\u05dc\u05ea: \u05d7\u05d6\u05e8\u05d4 \u05de\u05ea\u05d7\u05ea \u05dc-25$"
+     ],
+     [
+      "\u05e0\u05d9\u05de\u05d5\u05e7",
+      "Piper Sandler raised its target to $30 today after Truist went to $32 on Dec 18; stock breaks above its 10-day high on heavy early volume"
+     ],
+     [
+      "\u05e1\u05d8\u05d5\u05e4",
+      "$24.25 (-5.4%)"
+     ],
+     [
+      "\u05d9\u05e2\u05d3",
+      "$28.50 (+11.2%)"
+     ],
+     [
+      "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
+      "38 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 9.9% \u05de\u05d4\u05ea\u05d9\u05e7"
+     ],
+     [
+      "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
+      "$52 (0.5% \u05de\u05d4\u05ea\u05d9\u05e7)"
+     ]
+    ],
+    "trigger": "\u05d4\u05e2\u05dc\u05d0\u05ea \u05de\u05d7\u05d9\u05e8 \u05d9\u05e2\u05d3 \u05e9\u05e0\u05d9\u05d9\u05d4 \u05ea\u05d5\u05da \u05e9\u05d1\u05d5\u05e2, \u05d9\u05d7\u05d3 \u05e2\u05dd \u05e4\u05e8\u05d9\u05e6\u05d4 \u05de\u05e2\u05dc \u05e9\u05d9\u05d0 10 \u05d9\u05de\u05d9\u05dd"
+   },
+   "opened": "2026-12-23T15:42:00Z",
+   "qty": 38,
+   "reason": "Piper Sandler raised its target to $30 today after Truist went to $32 on Dec 18; stock breaks above its 10-day high on heavy early volume",
+   "stop": 24.25,
+   "target": 28.5
   }
  }
 }

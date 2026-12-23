@@ -1,5 +1,5 @@
 {
- "cash": 4833.3332,
+ "cash": 5562.5534,
  "closed": [
   {
    "closed": "2026-12-21T16:41:34Z",
@@ -89,6 +89,79 @@
    "reason": "stop",
    "ret": 0.02719,
    "sym": "AGLT",
+   "trigger": null
+  },
+  {
+   "closed": "2026-12-23T15:10:00Z",
+   "entry": 1.0155,
+   "entry_reason": "Top gainer (+9%) making higher lows all morning and trading within 1% of the day high, above the day's average price; most other gainers have faded",
+   "exit": 0.9795,
+   "info": [
+    [
+     "\u05e9\u05d9\u05e0\u05d5\u05d9 \u05d4\u05d9\u05d5\u05dd",
+     "+9.0%, \u05db\u05e9-QQQ \u05d9\u05d5\u05e8\u05d3 1.6%"
+    ],
+    [
+     "\u05de\u05e8\u05d7\u05e7 \u05de\u05d4\u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05de\u05d9",
+     "0.5% \u05de\u05ea\u05d7\u05ea \u05dc-1.02"
+    ],
+    [
+     "\u05de\u05d5\u05dc \u05d4\u05de\u05d7\u05d9\u05e8 \u05d4\u05de\u05de\u05d5\u05e6\u05e2 \u05d4\u05d9\u05d5\u05de\u05d9",
+     "1.015 \u05de\u05d5\u05dc VWAP \u05e9\u05dc 0.992, \u05db-2.3% \u05de\u05e2\u05dc"
+    ],
+    [
+     "\u05de\u05d7\u05d6\u05d5\u05e8",
+     "\u05db-47% \u05de\u05de\u05d7\u05d6\u05d5\u05e8 \u05d9\u05d5\u05de\u05d9 \u05de\u05de\u05d5\u05e6\u05e2 (20 \u05d9\u05d5\u05dd, IEX) \u05e2\u05d3 11:52 \u05d1\u05e0\u05d9\u05d5 \u05d9\u05d5\u05e8\u05e7"
+    ],
+    [
+     "\u05ea\u05d1\u05e0\u05d9\u05ea",
+     "\u05e9\u05e4\u05dc\u05d9\u05dd \u05e2\u05d5\u05dc\u05d9\u05dd \u05de\u05d0\u05d6 10:00 \u05d1\u05e0\u05d9\u05d5 \u05d9\u05d5\u05e8\u05e7"
+    ],
+    [
+     "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
+     "\u05e7\u05d8\u05df, \u05dc\u05e4\u05d9 \u05d4\u05de\u05d6\u05d5\u05de\u05df \u05e9\u05e0\u05d5\u05ea\u05e8"
+    ],
+    [
+     "\u05e0\u05d9\u05de\u05d5\u05e7",
+     "Top gainer (+9%) making higher lows all morning and trading within 1% of the day high, above the day's average price; most other gainers have faded"
+    ],
+    [
+     "\u05e1\u05d8\u05d5\u05e4",
+     "$0.9300 (-8.4%)"
+    ],
+    [
+     "\u05d9\u05e2\u05d3",
+     "$1.20 (+18.2%)"
+    ],
+    [
+     "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
+     "907 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 9.5% \u05de\u05d4\u05ea\u05d9\u05e7"
+    ],
+    [
+     "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
+     "$77 (0.8% \u05de\u05d4\u05ea\u05d9\u05e7)"
+    ]
+   ],
+   "opened": "2026-12-22T16:53:22Z",
+   "pnl": -32.65,
+   "qty": 907,
+   "reason": "stop",
+   "ret": -0.03545,
+   "sym": "AUTL",
+   "trigger": "\u05de\u05d4\u05de\u05e0\u05d9\u05d5\u05ea \u05d4\u05e2\u05d5\u05dc\u05d5\u05ea \u05d4\u05d9\u05d5\u05dd, \u05e6\u05de\u05d5\u05d3\u05d4 \u05dc\u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05de\u05d9 \u05e2\u05dd \u05e9\u05e4\u05dc\u05d9\u05dd \u05e2\u05d5\u05dc\u05d9\u05dd \u05dc\u05d0\u05d5\u05e8\u05da \u05d4\u05d1\u05d5\u05e7\u05e8"
+  },
+  {
+   "closed": "2026-12-23T15:00:00Z",
+   "entry": 15.4677,
+   "entry_reason": "VCP breakout now holding ~1.5% above its 15.23 pivot with strong 63d RS; half-size because QQQ is below its 200-day",
+   "exit": 15.4823,
+   "info": null,
+   "opened": "2026-12-18T16:41:47Z",
+   "pnl": 0.74,
+   "qty": 51,
+   "reason": "stop (gap)",
+   "ret": 0.00094,
+   "sym": "GDYN",
    "trigger": null
   }
  ],
@@ -337,106 +410,118 @@
   {
    "msg": "VUZI stop -> 1.29 (Holding near the day high; stop goes under the midday 1.305 low)",
    "t": "2026-12-22T20:41:12Z"
+  },
+  {
+   "msg": "SELL 907 AUTL @ 0.98 pnl -32.65 (stop)",
+   "t": "2026-12-23T15:10:00Z"
+  },
+  {
+   "msg": "SELL 51 GDYN @ 15.48 pnl 0.74 (stop (gap))",
+   "t": "2026-12-23T15:00:00Z"
+  },
+  {
+   "msg": "NOTE One buy: SIBN, the cleanest breakout on the scanners with real volume. SGRY is at its day high, so its stop goes up to about entry. NB is fading and gets a tighter stop. VUZI keeps its 1.29 stop, just below the price.",
+   "t": "2026-12-23T15:42:03Z"
+  },
+  {
+   "msg": "BUY 37 SIBN @ 25.64 (VCP breakout above the 25.37 pivot with early volume already about double yesterday's full day (IEX); small gap, not extended)",
+   "t": "2026-12-23T15:42:03Z"
+  },
+  {
+   "msg": "SGRY stop -> 27.20 (At its day high above the pivot; stop goes under today's 27.33 low, at about the entry price)",
+   "t": "2026-12-23T15:42:03Z"
+  },
+  {
+   "msg": "NB stop -> 2.45 (Fading to its day low, below the day's average price; tighter stop limits the loss to under 2%)",
+   "t": "2026-12-23T15:42:03Z"
   }
  ],
  "meta": {},
  "positions": {
-  "AUTL": {
-   "checked_to": "2026-12-22T20:40:00Z",
-   "entry": 1.0155,
-   "last": 1.04,
-   "meta": {
-    "info": [
-     [
-      "\u05e9\u05d9\u05e0\u05d5\u05d9 \u05d4\u05d9\u05d5\u05dd",
-      "+9.0%, \u05db\u05e9-QQQ \u05d9\u05d5\u05e8\u05d3 1.6%"
-     ],
-     [
-      "\u05de\u05e8\u05d7\u05e7 \u05de\u05d4\u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05de\u05d9",
-      "0.5% \u05de\u05ea\u05d7\u05ea \u05dc-1.02"
-     ],
-     [
-      "\u05de\u05d5\u05dc \u05d4\u05de\u05d7\u05d9\u05e8 \u05d4\u05de\u05de\u05d5\u05e6\u05e2 \u05d4\u05d9\u05d5\u05de\u05d9",
-      "1.015 \u05de\u05d5\u05dc VWAP \u05e9\u05dc 0.992, \u05db-2.3% \u05de\u05e2\u05dc"
-     ],
-     [
-      "\u05de\u05d7\u05d6\u05d5\u05e8",
-      "\u05db-47% \u05de\u05de\u05d7\u05d6\u05d5\u05e8 \u05d9\u05d5\u05de\u05d9 \u05de\u05de\u05d5\u05e6\u05e2 (20 \u05d9\u05d5\u05dd, IEX) \u05e2\u05d3 11:52 \u05d1\u05e0\u05d9\u05d5 \u05d9\u05d5\u05e8\u05e7"
-     ],
-     [
-      "\u05ea\u05d1\u05e0\u05d9\u05ea",
-      "\u05e9\u05e4\u05dc\u05d9\u05dd \u05e2\u05d5\u05dc\u05d9\u05dd \u05de\u05d0\u05d6 10:00 \u05d1\u05e0\u05d9\u05d5 \u05d9\u05d5\u05e8\u05e7"
-     ],
-     [
-      "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
-      "\u05e7\u05d8\u05df, \u05dc\u05e4\u05d9 \u05d4\u05de\u05d6\u05d5\u05de\u05df \u05e9\u05e0\u05d5\u05ea\u05e8"
-     ],
-     [
-      "\u05e0\u05d9\u05de\u05d5\u05e7",
-      "Top gainer (+9%) making higher lows all morning and trading within 1% of the day high, above the day's average price; most other gainers have faded"
-     ],
-     [
-      "\u05e1\u05d8\u05d5\u05e4",
-      "$0.9300 (-8.4%)"
-     ],
-     [
-      "\u05d9\u05e2\u05d3",
-      "$1.20 (+18.2%)"
-     ],
-     [
-      "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
-      "907 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 9.5% \u05de\u05d4\u05ea\u05d9\u05e7"
-     ],
-     [
-      "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
-      "$77 (0.8% \u05de\u05d4\u05ea\u05d9\u05e7)"
-     ]
-    ],
-    "trigger": "\u05de\u05d4\u05de\u05e0\u05d9\u05d5\u05ea \u05d4\u05e2\u05d5\u05dc\u05d5\u05ea \u05d4\u05d9\u05d5\u05dd, \u05e6\u05de\u05d5\u05d3\u05d4 \u05dc\u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05de\u05d9 \u05e2\u05dd \u05e9\u05e4\u05dc\u05d9\u05dd \u05e2\u05d5\u05dc\u05d9\u05dd \u05dc\u05d0\u05d5\u05e8\u05da \u05d4\u05d1\u05d5\u05e7\u05e8"
-   },
-   "opened": "2026-12-22T16:53:22Z",
-   "qty": 907,
-   "reason": "Top gainer (+9%) making higher lows all morning and trading within 1% of the day high, above the day's average price; most other gainers have faded",
-   "stop": 0.98,
-   "target": 1.2
-  },
-  "GDYN": {
-   "checked_to": "2026-12-22T20:40:00Z",
-   "entry": 15.4677,
-   "last": 15.68,
-   "meta": {},
-   "opened": "2026-12-18T16:41:47Z",
-   "qty": 51,
-   "reason": "VCP breakout now holding ~1.5% above its 15.23 pivot with strong 63d RS; half-size because QQQ is below its 200-day",
-   "stop": 15.55,
-   "target": 18.0
-  },
   "NB": {
-   "checked_to": "2026-12-22T20:40:00Z",
+   "checked_to": "2026-12-23T15:40:00Z",
    "entry": 2.4912,
-   "last": 2.53,
+   "last": 2.58,
    "meta": {},
    "opened": "2026-12-22T15:42:07Z",
    "qty": 469,
    "reason": "Top gainer (+15%) with strong volume, above the day's VWAP; several mining names lead the gainers list together",
-   "stop": 2.36,
+   "stop": 2.45,
    "target": 3.1
   },
   "SGRY": {
-   "checked_to": "2026-12-22T20:35:00Z",
+   "checked_to": "2026-12-23T15:40:00Z",
    "entry": 27.1936,
-   "last": 27.115,
+   "last": 27.66,
    "meta": {},
    "opened": "2026-12-18T15:41:48Z",
    "qty": 36,
    "reason": "VCP breakout above 26.61 pivot with strong 63d RS; half-size because QQQ is below its 200-day",
-   "stop": 26.6,
+   "stop": 27.2,
    "target": 31.0
   },
+  "SIBN": {
+   "entry": 25.6428,
+   "last": 25.63,
+   "meta": {
+    "info": [
+     [
+      "\u05ea\u05d1\u05e0\u05d9\u05ea",
+      "\u05d4\u05ea\u05db\u05d5\u05d5\u05e6\u05d5\u05ea \u05ea\u05e0\u05d5\u05d3\u05ea\u05d9\u05d5\u05ea \u05d5\u05e4\u05e8\u05d9\u05e6\u05d4 \u05de\u05e2\u05dc \u05e9\u05d9\u05d0 10 \u05d9\u05de\u05d9\u05dd, 25.37$"
+     ],
+     [
+      "\u05e9\u05d9\u05e0\u05d5\u05d9 \u05d4\u05d9\u05d5\u05dd",
+      "\u05db-+3.5%, \u05de\u05d5\u05dc QQQ +0.3%"
+     ],
+     [
+      "\u05de\u05d7\u05d6\u05d5\u05e8",
+      "\u05e2\u05d3 10:40 \u05d1\u05e0\u05d9\u05d5 \u05d9\u05d5\u05e8\u05e7 \u05db\u05d1\u05e8 \u05db\u05e4\u05dc\u05d9\u05d9\u05dd \u05de\u05db\u05dc \u05d9\u05d5\u05dd \u05d4\u05d0\u05ea\u05de\u05d5\u05dc (IEX)"
+     ],
+     [
+      "\u05d7\u05d5\u05d6\u05e7 \u05d1-63 \u05d9\u05de\u05d9\u05dd",
+      "+32%"
+     ],
+     [
+      "\u05de\u05e8\u05d7\u05e7 \u05de\u05d4\u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05de\u05d9",
+      "\u05db-0.6% \u05de\u05ea\u05d7\u05ea \u05dc-25.65$"
+     ],
+     [
+      "\u05e1\u05d9\u05db\u05d5\u05df \u05e2\u05d9\u05e7\u05e8\u05d9",
+      "\u05e4\u05e8\u05d9\u05e6\u05d4 \u05db\u05d5\u05e9\u05dc\u05ea: \u05d7\u05d6\u05e8\u05d4 \u05de\u05ea\u05d7\u05ea \u05dc-25$"
+     ],
+     [
+      "\u05e0\u05d9\u05de\u05d5\u05e7",
+      "VCP breakout above the 25.37 pivot with early volume already about double yesterday's full day (IEX); small gap, not extended"
+     ],
+     [
+      "\u05e1\u05d8\u05d5\u05e4",
+      "$24.25 (-5.4%)"
+     ],
+     [
+      "\u05d9\u05e2\u05d3",
+      "$28.50 (+11.2%)"
+     ],
+     [
+      "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
+      "37 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 9.8% \u05de\u05d4\u05ea\u05d9\u05e7"
+     ],
+     [
+      "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
+      "$51 (0.5% \u05de\u05d4\u05ea\u05d9\u05e7)"
+     ]
+    ],
+    "trigger": "\u05e4\u05e8\u05d9\u05e6\u05d4 \u05de\u05e2\u05dc 25.37$ \u05d1\u05de\u05d7\u05d6\u05d5\u05e8 \u05d7\u05d6\u05e7, \u05d1\u05dc\u05d9 \u05e9\u05d4\u05de\u05e0\u05d9\u05d4 \u05de\u05ea\u05d5\u05d7\u05d4"
+   },
+   "opened": "2026-12-23T15:42:03Z",
+   "qty": 37,
+   "reason": "VCP breakout above the 25.37 pivot with early volume already about double yesterday's full day (IEX); small gap, not extended",
+   "stop": 24.25,
+   "target": 28.5
+  },
   "VUZI": {
-   "checked_to": "2026-12-22T20:40:00Z",
+   "checked_to": "2026-12-23T15:40:00Z",
    "entry": 1.3407,
-   "last": 1.355,
+   "last": 1.31,
    "meta": {},
    "opened": "2026-12-21T19:41:25Z",
    "qty": 726,
