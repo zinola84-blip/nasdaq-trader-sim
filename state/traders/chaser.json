@@ -88,7 +88,7 @@
  "meta": {},
  "park": {
   "cost": 0.0,
-  "last": 672.3,
+  "last": 672.48,
   "qty": 0,
   "realized": 0.0,
   "sym": "QQQ"
@@ -108,9 +108,9 @@
    "target": null
   },
   "AUTL": {
-   "checked_to": "2026-12-23T16:35:00Z",
+   "checked_to": "2026-12-23T16:40:00Z",
    "entry": 1.0155,
-   "last": 0.9663,
+   "last": 0.9727,
    "meta": {
     "high": 1.06
    },
@@ -121,9 +121,9 @@
    "target": null
   },
   "NAVI": {
-   "checked_to": "2026-12-23T16:35:00Z",
+   "checked_to": "2026-12-23T16:40:00Z",
    "entry": 6.2481,
-   "last": 6.2,
+   "last": 6.195,
    "meta": {
     "high": 6.535
    },
@@ -134,7 +134,7 @@
    "target": null
   },
   "NRXP": {
-   "checked_to": "2026-12-23T16:35:00Z",
+   "checked_to": "2026-12-23T16:40:00Z",
    "entry": 2.6113,
    "last": 2.61,
    "meta": {
@@ -147,7 +147,7 @@
    "target": null
   },
   "VUZI": {
-   "checked_to": "2026-12-23T16:35:00Z",
+   "checked_to": "2026-12-23T16:40:00Z",
    "entry": 1.3057,
    "last": 1.315,
    "meta": {
