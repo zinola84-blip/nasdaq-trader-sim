@@ -250,16 +250,16 @@
  "meta": {},
  "park": {
   "cost": 0.0,
-  "last": 674.745,
+  "last": 674.935,
   "qty": 0,
   "realized": 0.0,
   "sym": "QQQ"
  },
  "positions": {
   "BMRN": {
-   "checked_to": "2026-12-23T18:40:00Z",
+   "checked_to": "2026-12-23T18:55:00Z",
    "entry": 63.8319,
-   "last": 63.75,
+   "last": 63.73,
    "meta": {
     "info": [
      [
@@ -304,9 +304,9 @@
    "target": null
   },
   "BSY": {
-   "checked_to": "2026-12-23T18:40:00Z",
+   "checked_to": "2026-12-23T18:55:00Z",
    "entry": 38.2941,
-   "last": 36.9,
+   "last": 36.75,
    "meta": {},
    "opened": "2026-12-17T20:40:51Z",
    "qty": 26,
@@ -315,9 +315,9 @@
    "target": null
   },
   "CCEP": {
-   "checked_to": "2026-12-23T18:40:00Z",
+   "checked_to": "2026-12-23T18:50:00Z",
    "entry": 114.4372,
-   "last": 115.845,
+   "last": 115.73,
    "meta": {},
    "opened": "2026-12-21T20:40:50Z",
    "qty": 8,
@@ -326,9 +326,9 @@
    "target": null
   },
   "DBX": {
-   "checked_to": "2026-12-23T18:40:00Z",
+   "checked_to": "2026-12-23T18:55:00Z",
    "entry": 35.2476,
-   "last": 35.83,
+   "last": 35.875,
    "meta": {},
    "opened": "2026-12-18T20:40:56Z",
    "qty": 28,
@@ -337,9 +337,9 @@
    "target": null
   },
   "ENTX": {
-   "checked_to": "2026-12-23T17:20:00Z",
+   "checked_to": "2026-12-23T18:55:00Z",
    "entry": 3.1516,
-   "last": 3.16,
+   "last": 3.165,
    "meta": {},
    "opened": "2026-12-21T20:40:50Z",
    "qty": 325,
@@ -348,9 +348,9 @@
    "target": null
   },
   "HAS": {
-   "checked_to": "2026-12-23T18:35:00Z",
+   "checked_to": "2026-12-23T18:55:00Z",
    "entry": 104.5723,
-   "last": 107.29,
+   "last": 107.14,
    "meta": {},
    "opened": "2026-12-21T20:40:50Z",
    "qty": 9,
@@ -359,9 +359,9 @@
    "target": null
   },
   "MBX": {
-   "checked_to": "2026-12-23T18:40:00Z",
+   "checked_to": "2026-12-23T18:50:00Z",
    "entry": 71.5908,
-   "last": 69.36,
+   "last": 69.23,
    "meta": {},
    "opened": "2026-12-21T20:40:50Z",
    "qty": 14,
@@ -381,9 +381,9 @@
    "target": null
   },
   "POOL": {
-   "checked_to": "2026-12-23T18:15:00Z",
+   "checked_to": "2026-12-23T18:55:00Z",
    "entry": 198.6993,
-   "last": 198.1,
+   "last": 198.34,
    "meta": {},
    "opened": "2026-12-17T20:40:51Z",
    "qty": 5,

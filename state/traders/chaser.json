@@ -88,16 +88,16 @@
  "meta": {},
  "park": {
   "cost": 0.0,
-  "last": 674.745,
+  "last": 674.935,
   "qty": 0,
   "realized": 0.0,
   "sym": "QQQ"
  },
  "positions": {
   "AREC": {
-   "checked_to": "2026-12-23T18:35:00Z",
+   "checked_to": "2026-12-23T18:55:00Z",
    "entry": 1.5108,
-   "last": 1.775,
+   "last": 1.76,
    "meta": {
     "high": 1.8
    },
@@ -108,9 +108,9 @@
    "target": null
   },
   "AUTL": {
-   "checked_to": "2026-12-23T18:40:00Z",
+   "checked_to": "2026-12-23T18:55:00Z",
    "entry": 1.0155,
-   "last": 1.005,
+   "last": 1.01,
    "meta": {
     "high": 1.06
    },
@@ -121,9 +121,9 @@
    "target": null
   },
   "NAVI": {
-   "checked_to": "2026-12-23T18:40:00Z",
+   "checked_to": "2026-12-23T18:55:00Z",
    "entry": 6.2481,
-   "last": 6.215,
+   "last": 6.25,
    "meta": {
     "high": 6.535
    },
@@ -134,7 +134,7 @@
    "target": null
   },
   "NRXP": {
-   "checked_to": "2026-12-23T18:35:00Z",
+   "checked_to": "2026-12-23T18:55:00Z",
    "entry": 2.6113,
    "last": 2.6,
    "meta": {
@@ -147,9 +147,9 @@
    "target": null
   },
   "VUZI": {
-   "checked_to": "2026-12-23T18:40:00Z",
+   "checked_to": "2026-12-23T18:50:00Z",
    "entry": 1.3057,
-   "last": 1.305,
+   "last": 1.31,
    "meta": {
     "high": 1.365
    },
