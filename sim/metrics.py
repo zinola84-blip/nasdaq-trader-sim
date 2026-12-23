@@ -10,21 +10,32 @@ def daily_path(root, tid):
     return os.path.join(root, "state", "daily", tid + ".csv")
 
 
-def read_daily(root, tid):
+def read_daily_full(root, tid):
+    """[(day, equity, park_pnl)]: park_pnl is the parked cash's gain so far (0 before 2026-12-23)."""
     p = daily_path(root, tid)
     if not os.path.exists(p):
         return []
     with open(p) as f:
-        return [(r[0], float(r[1])) for r in csv.reader(f) if r]
+        return [(r[0], float(r[1]), float(r[2]) if len(r) > 2 and r[2] else 0.0)
+                for r in csv.reader(f) if r]
 
 
-def write_daily_point(root, tid, day, equity):
-    rows = [r for r in read_daily(root, tid) if r[0] != day] + [(day, equity)]
+def read_daily(root, tid):
+    return [(d, e) for d, e, _ in read_daily_full(root, tid)]
+
+
+def read_daily_own(root, tid):
+    """Equity from the trader's own trades only: total minus the parked cash's result."""
+    return [(d, e - pk) for d, e, pk in read_daily_full(root, tid)]
+
+
+def write_daily_point(root, tid, day, equity, park_pnl=0.0):
+    rows = [r for r in read_daily_full(root, tid) if r[0] != day] + [(day, equity, park_pnl)]
     rows.sort()
     p = daily_path(root, tid)
     os.makedirs(os.path.dirname(p), exist_ok=True)
     with open(p, "w", newline="") as f:
-        csv.writer(f).writerows([(d, "%.2f" % e) for d, e in rows])
+        csv.writer(f).writerows([(d, "%.2f" % e, "%.2f" % pk) for d, e, pk in rows])
 
 
 def evaluate(root, cfg, portfolios):

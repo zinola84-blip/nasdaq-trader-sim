@@ -1,4 +1,5 @@
 import datetime as dt
+import math
 import json
 import os
 import shutil
@@ -472,3 +473,50 @@ class ManagerTest(unittest.TestCase):
             manager.attach(root, cfg, {"dip": pf}, {"TQQQ": {"close": 50.0, "fund": True}},
                            {"TQQQ": 50.0}, et(15, 40), "t")
             self.assertTrue(pf.buy("TQQQ", 50.0, 190, "t"))
+
+
+class ParkTest(unittest.TestCase):
+    def test_idle_cash_parks_and_funds_buys(self):
+        pf = Portfolio("x")
+        pf.unpark(400.0)
+        pf.repark("QQQ", 400.0, "t1")
+        self.assertEqual(pf.park["qty"], 24)                 # 24 * 400.2 = 9604.8
+        self.assertLess(pf.cash, 400)
+        eq0 = pf.equity({"QQQ": 400.0})
+        # a strategy sees all of it as cash and spends 5,000
+        pf.unpark(410.0)
+        self.assertGreater(pf.cash, 9800)
+        pf.buy("AAA", 50.0, 100, "t2")
+        pf.repark("QQQ", 410.0, "t2")
+        self.assertGreaterEqual(pf.cash, 0)
+        self.assertEqual(pf.park["qty"], 24 - math.ceil((5002.5 - (eq0 - 24 * 400.0)) / 409.795))
+        self.assertLess(pf.cash, 410)
+        # the parked gain is tracked apart from trading
+        self.assertGreater(pf.park_pnl({"QQQ": 410.0}), 200)
+        total = pf.equity({"QQQ": 410.0, "AAA": 50.0})
+        self.assertAlmostEqual(total, 10000 + pf.park_pnl({"QQQ": 410.0}) - 100 * 50 * 0.0005, delta=3)
+
+    def test_tick_parks_every_trader_but_the_benchmark(self):
+        with Root() as root:
+            api = FakeApi(TODAY)
+            run.tick(root, api, et(11, 0).astimezone(UTC))
+            for t in run.load_cfg(root)["traders"]:
+                if t["kind"] != "rule":
+                    continue
+                pf = Portfolio.load(root, t["id"])
+                if t["id"] == "qqq":
+                    self.assertFalse(pf.park.get("qty"))
+                else:
+                    self.assertGreater(pf.park["qty"], 0, t["id"])
+                    self.assertLess(pf.cash, 25 + 1000)
+                    self.assertNotIn("QQQ", pf.positions)
+
+    def test_manager_ignores_the_parked_loss(self):
+        from sim import manager
+        with Root() as root:
+            metrics.write_daily_point(root, "momentum", "2026-12-14", 8000, -2000)   # all from the park
+            pf = Portfolio("momentum")
+            manager.attach(root, run.load_cfg(root), {"momentum": pf}, {"AAA": {"close": 10.0}},
+                           {"AAA": 10.0}, et(11, 0), "t")
+            pf.buy("AAA", 10.0, 50, "t")
+            self.assertEqual(pf.positions["AAA"]["qty"], 50)

@@ -77,6 +77,28 @@ def market_context(api, root, now_utc, include_orb_universe=True, extra_symbols=
             "open_et": open_et, "close_et": close_et, "snaps": snaps}
 
 
+def park_cfg(cfg, tid):
+    pk = cfg.get("desk", {}).get("park") or {}
+    if not pk.get("symbol") or tid in pk.get("skip", []):
+        return None
+    return pk
+
+
+def park_unpark(cfg, pf, prices):
+    """Before a trader decides: its parked index shares count as cash it can spend."""
+    pk = park_cfg(cfg, pf.id)
+    if not pk:
+        return False
+    pf.unpark(prices.get(pk["symbol"]) or pf.park.get("last"))
+    return True
+
+
+def park_repark(cfg, pf, prices, ts):
+    """After it decides: whatever cash is left goes (back) into the index fund."""
+    pk = park_cfg(cfg, pf.id)
+    pf.repark(pk["symbol"], prices.get(pk["symbol"]), ts, pk.get("buffer", 25.0))
+
+
 def tick(root=ROOT, api=None, now_utc=None):
     api = api or Alpaca()
     cfg = load_cfg(root)
@@ -101,6 +123,7 @@ def tick(root=ROOT, api=None, now_utc=None):
         pf = pfs[t["id"]]
         knobs = PARAMS.get(t["strategy"], {})
         saved = dict(knobs)
+        parked = park_unpark(cfg, pf, ctx["prices"])
         try:
             knobs.update(t.get("params") or {})     # a hire's own settings, for this call only
             STRATEGIES[t["strategy"]](pf, ctx)
@@ -110,6 +133,8 @@ def tick(root=ROOT, api=None, now_utc=None):
         finally:
             knobs.clear()
             knobs.update(saved)
+        if parked:
+            park_repark(cfg, pf, ctx["prices"], ctx["ts"])
         pf.mark(ctx["prices"])
         pf.save(root)
         append_equity(root, t["id"], ctx["ts"], pf.equity(ctx["prices"]))
@@ -144,7 +169,7 @@ def report(root=ROOT, api=None, cfg=None, day=None):
         elif last_price(v):
             prices[s] = last_price(v)
     for tid, pf in pfs.items():
-        metrics.write_daily_point(root, tid, day, pf.equity(prices))
+        metrics.write_daily_point(root, tid, day, pf.equity(prices), pf.park_pnl(prices))
     m = metrics.evaluate(root, cfg, pfs)
     metrics.save_report(root, day, m)
     build_dashboard(root, cfg, prices, day + "T21:00:00Z", m)

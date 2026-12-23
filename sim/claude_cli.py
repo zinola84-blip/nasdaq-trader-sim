@@ -80,7 +80,10 @@ def context(trader_id, root=run.ROOT, api=None):
         "close_et": ctx["close_et"].isoformat(),
         "trader": next(t for t in cfg["traders"] if t["id"] == trader_id),
         "limits": cfg["claude_limits"],
-        "portfolio": {"cash": round(pf.cash, 2), "equity": round(pf.equity(ctx["prices"]), 2),
+        "portfolio": {"cash": round(pf.cash + pf.park_value(ctx["prices"]), 2),
+                      "cash_note": "spendable: idle cash sits in %s and is sold as needed for your buys"
+                                   % (pf.park.get("sym") or "the index fund"),
+                      "equity": round(pf.equity(ctx["prices"]), 2),
                       "positions": pf.positions, "recent_closed": pf.closed[-10:],
                       "recent_log": pf.log[-10:]},
         "market": {"QQQ": q, "QQQ_change": (q / qr["close"] - 1) if q and qr.get("close") else None,
@@ -112,6 +115,7 @@ def trade(trader_id, orders_doc, root=run.ROOT, api=None):
     pf.check_exits(ctx["bars5"], ts)
     others = {t["id"]: Portfolio.load(root, t["id"]) for t in cfg["traders"] if t["id"] != trader_id}
     manager.attach(root, cfg, {trader_id: pf}, ctx["rows"], prices, ctx["now"], ts, extra=others)
+    parked = run.park_unpark(cfg, pf, prices)
     results, buys = [], 0
     if orders_doc.get("note"):
         pf.note(ts, "NOTE " + orders_doc["note"][:600])
@@ -167,6 +171,8 @@ def trade(trader_id, orders_doc, root=run.ROOT, api=None):
                             **({} if fill else {"error": "blocked by the desk manager (see state/manager)"})})
         else:
             results.append({"sym": sym, "ok": False, "error": "unknown action %r" % act})
+    if parked:
+        run.park_repark(cfg, pf, prices, ts)
     pf.mark(prices)
     pf.save(root)
     run.append_equity(root, trader_id, ts, pf.equity(prices))

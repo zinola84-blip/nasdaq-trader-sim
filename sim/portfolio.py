@@ -3,6 +3,7 @@
 Long only, no margin, whole shares. Every trader starts with STARTING_CASH.
 """
 import json
+import math
 import os
 
 STARTING_CASH = 10_000.0
@@ -19,6 +20,8 @@ class Portfolio:
         self.closed = d.get("closed", [])
         self.log = d.get("log", [])          # recent decisions/notes, capped
         self.meta = d.get("meta", {})        # strategy scratch space (e.g. last rebalance)
+        # idle cash parked in an index fund (owner, 2026-12-23): {sym, qty, cost, realized}
+        self.park = d.get("park") or {"sym": None, "qty": 0, "cost": 0.0, "realized": 0.0}
         self.gate = None                     # the desk manager's check on every buy (sim.manager)
 
     # ------------------------------------------------------------ persistence
@@ -40,12 +43,68 @@ class Portfolio:
         self.log = self.log[-200:]
         with open(p, "w") as f:
             json.dump({"id": self.id, "cash": round(self.cash, 4), "positions": self.positions,
-                       "closed": self.closed, "log": self.log, "meta": self.meta},
+                       "closed": self.closed, "log": self.log, "meta": self.meta,
+                       "park": self.park},
                       f, indent=1, sort_keys=True)
 
     # -------------------------------------------------------------- valuation
+    def park_value(self, prices):
+        pk = self.park
+        if not pk.get("qty"):
+            return 0.0
+        return pk["qty"] * (prices.get(pk["sym"]) or pk.get("last") or pk["cost"] / pk["qty"])
+
+    def park_pnl(self, prices):
+        """Gain or loss of the parked cash since parking began (realized + open)."""
+        pk = self.park
+        n = pk.get("qty") or pk.get("held") or 0      # "held": counted as cash during a decision
+        if not n:
+            return pk.get("realized", 0.0)
+        px = prices.get(pk["sym"]) or pk.get("px") or pk.get("last")
+        return pk.get("realized", 0.0) + n * px - pk.get("cost", 0.0)
+
+    def unpark(self, px):
+        """Count the parked shares as cash (at px, no fill yet) so a strategy can spend it."""
+        pk = self.park
+        if pk.get("qty") and px:
+            self.cash += pk["qty"] * px
+            pk["held"], pk["px"] = pk["qty"], px
+            pk["qty"] = 0
+
+    def repark(self, sym, px, ts, buffer=25.0):
+        """Park what cash is left: trade only the difference from what was parked before."""
+        pk = self.park
+        old = pk.pop("held", 0)
+        upx = pk.pop("px", px)
+        self.cash -= old * upx                         # hold the old shares again, as they were
+        pk["qty"] = old
+        if not px:
+            return
+        if pk.get("sym") not in (None, sym) and old:
+            raise ValueError("parked in %s, not %s" % (pk["sym"], sym))
+        avg = pk["cost"] / old if old else 0.0
+        if self.cash < 0:                              # a buy spent parked money: sell just enough
+            fill = round(px * (1 - SLIPPAGE), 4)
+            n = min(old, math.ceil(-self.cash / fill - 1e-9))
+            self.cash += n * fill
+            pk["realized"] = pk.get("realized", 0.0) + n * (fill - avg)
+            pk["cost"] -= n * avg
+            pk["qty"] = old - n
+            self.note(ts, "UNPARK -%d %s @ %.2f" % (n, sym, fill))
+        else:
+            fill = round(px * (1 + SLIPPAGE), 4)
+            n = int((self.cash - buffer) // fill) if self.cash > buffer else 0
+            if n > 0:
+                self.cash -= n * fill
+                pk["cost"] += n * fill
+                pk["qty"] = old + n
+                self.note(ts, "PARK +%d %s @ %.2f" % (n, sym, fill))
+        if not pk["qty"]:
+            pk["cost"] = 0.0
+        pk.update(sym=sym, last=px)
+
     def equity(self, prices):
-        total = self.cash
+        total = self.cash + self.park_value(prices)
         for sym, p in self.positions.items():
             px = prices.get(sym) or p.get("last") or p["entry"]
             total += p["qty"] * px
@@ -55,6 +114,8 @@ class Portfolio:
         for sym, p in self.positions.items():
             if prices.get(sym):
                 p["last"] = prices[sym]
+        if self.park.get("qty") and prices.get(self.park["sym"]):
+            self.park["last"] = prices[self.park["sym"]]
 
     # ------------------------------------------------------------------ fills
     def buy(self, sym, price, qty, ts, stop=None, target=None, reason="", **meta):

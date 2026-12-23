@@ -530,19 +530,20 @@ def breakout52(pf, ctx):
                 p["meta"]["high_close"] = hc
                 p["stop"] = max(p.get("stop") or 0, round(hc * B52["trail"], 4))
         day = ctx["now"].date().isoformat()
-        if pf.meta.get("marked") != day:
-            sig = []
-            for s, r in rows.items():
-                px = prices.get(s)
-                if (s in pf.positions or r.get("fund") or not px or px < B52["min_price"]
-                        or (r.get("adv20") or 0) < B52["min_adv"] or not r.get("sma200")
-                        or not (r.get("sma50") or 0) > r["sma200"] or px <= r["high52"]):
-                    continue
-                sc = _sharpe126(r)
-                if sc is not None:
-                    sig.append([sc, s, px, r["high52"]])
-            sig.sort(reverse=True)
-            pf.meta.update(marked=day, pending=sig[:B52["max_open"]], pending_day=day)
+        # rescan at every tick of the last half hour: the scan nearest the close decides
+        sig = []
+        for s, r in rows.items():
+            px = prices.get(s)
+            if (s in pf.positions or r.get("fund") or not px or px < B52["min_price"]
+                    or (r.get("adv20") or 0) < B52["min_adv"] or not r.get("sma200")
+                    or not (r.get("sma50") or 0) > r["sma200"] or px <= r["high52"]):
+                continue
+            sc = _sharpe126(r)
+            if sc is not None:
+                sig.append([sc, s, px, r["high52"]])
+        sig.sort(reverse=True)
+        pf.meta.update(marked=day, scans=(pf.meta.get("scans", 0) + 1 if pf.meta.get("marked") == day else 1),
+                       pending=sig[:B52["max_open"]], pending_day=day)
         return
     if not pf.meta.get("pending") or pf.meta.get("pending_day") == ctx["now"].date().isoformat():
         return

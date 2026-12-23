@@ -90,7 +90,7 @@ def build(root=run.ROOT, day=None):
         n = sum(1 for d in days if trial["start"] <= d <= day)
         since = {}
         for tid in trial["on_trial"] + trial["challengers"]:
-            series = metrics.read_daily(root, tid)
+            series = metrics.read_daily_own(root, tid)
             base = [e for d, e in series if d < trial["start"]]
             base = base[-1] if base else start
             now = [e for d, e in series if d <= day]

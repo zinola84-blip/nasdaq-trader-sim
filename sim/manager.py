@@ -46,8 +46,8 @@ class Manager:
                                 "rule": rule, "detail": detail}, ensure_ascii=False) + "\n")
 
     def standing(self, tid, equity):
-        """Day P&L and drawdown from the peak close, from the saved daily series."""
-        series = metrics.read_daily(self.root, tid)
+        """Day P&L and drawdown from the peak close of the trader's OWN trading (parked cash out)."""
+        series = metrics.read_daily_own(self.root, tid)
         before = [e for d, e in series if d < self.day]
         day_start = before[-1] if before else self.start
         peak = max([self.start] + before + [equity])
@@ -77,11 +77,12 @@ class Manager:
         index = strat in INDEX_STRATEGIES
         row = self.rows.get(sym) or {}
         equity = pf.equity(self.prices)
+        own = equity - pf.park_pnl(self.prices)
 
         if m.get("freeze"):
             self._log(tid, sym, "block", "הקפאת קניות", m.get("note", ""))
             return 0
-        day_ret, dd = self.standing(tid, equity)
+        day_ret, dd = self.standing(tid, own)
         f, why = self.size_factor(tid, dd)
         if f == 0:
             self._log(tid, sym, "block", "ירידה מהשיא", why)
