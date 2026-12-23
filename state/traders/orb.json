@@ -1,5 +1,5 @@
 {
- "cash": 5981.4782,
+ "cash": 8899.1566,
  "closed": [
   {
    "closed": "2026-12-17T18:10:00Z",
@@ -124,6 +124,61 @@
    "ret": 0.03447,
    "sym": "CDXS",
    "trigger": null
+  },
+  {
+   "closed": "2026-12-23T15:20:00Z",
+   "entry": 7.3437,
+   "entry_reason": "ORB 7.11-7.31",
+   "exit": 7.1864,
+   "info": [
+    [
+     "\u05d8\u05d5\u05d5\u05d7 \u05e4\u05ea\u05d9\u05d7\u05d4 (30 \u05d3\u05e7')",
+     "$7.11 \u2013 $7.31 \u00b7 \u05e8\u05d5\u05d7\u05d1 2.7%"
+    ],
+    [
+     "\u05e0\u05e8 \u05d4\u05e4\u05e8\u05d9\u05e6\u05d4",
+     "\u05e0\u05e8 5 \u05d3\u05e7' \u05e9\u05dc 10:00 ET \u05e0\u05e1\u05d2\u05e8 \u05de\u05e2\u05dc $7.31"
+    ],
+    [
+     "\u05de\u05d7\u05d9\u05e8 \u05d1\u05db\u05e0\u05d9\u05e1\u05d4",
+     "$7.34 \u00b7 +9.6% \u05de\u05e1\u05d2\u05d9\u05e8\u05ea \u05d0\u05ea\u05de\u05d5\u05dc"
+    ],
+    [
+     "\u05db\u05dc\u05dc \u05e1\u05d8\u05d5\u05e4",
+     "\u05d0\u05de\u05e6\u05e2 \u05d4\u05d8\u05d5\u05d5\u05d7"
+    ],
+    [
+     "\u05db\u05dc\u05dc \u05d9\u05e2\u05d3",
+     "\u05e4\u05d9 2 \u05de\u05d4\u05e1\u05d9\u05db\u05d5\u05df (2R)"
+    ],
+    [
+     "\u05d9\u05e6\u05d9\u05d0\u05d4",
+     "\u05e1\u05d2\u05d9\u05e8\u05ea \u05db\u05dc \u05d4\u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d5\u05ea \u05dc\u05e4\u05e0\u05d9 \u05e1\u05d5\u05e3 \u05d4\u05d9\u05d5\u05dd"
+    ],
+    [
+     "\u05e1\u05d8\u05d5\u05e4",
+     "$7.21 (-1.8%)"
+    ],
+    [
+     "\u05d9\u05e2\u05d3",
+     "$7.60 (+3.5%)"
+    ],
+    [
+     "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
+     "406 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 29.9% \u05de\u05d4\u05ea\u05d9\u05e7"
+    ],
+    [
+     "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
+     "$53 (0.5% \u05de\u05d4\u05ea\u05d9\u05e7)"
+    ]
+   ],
+   "opened": "2026-12-23T15:15:28Z",
+   "pnl": -63.86,
+   "qty": 406,
+   "reason": "stop (gap)",
+   "ret": -0.02142,
+   "sym": "METC",
+   "trigger": "\u05e4\u05e8\u05d9\u05e6\u05d4 \u05de\u05e2\u05dc \u05d8\u05d5\u05d5\u05d7 \u05d4\u05e4\u05ea\u05d9\u05d7\u05d4 $7.31 \u05d1-10:00 ET"
   }
  ],
  "id": "orb",
@@ -219,6 +274,10 @@
   {
    "msg": "BUY 208 UROY @ 2.39 (ORB 2.30-2.39)",
    "t": "2026-12-23T15:15:28Z"
+  },
+  {
+   "msg": "SELL 406 METC @ 7.19 pnl -63.86 (stop (gap))",
+   "t": "2026-12-23T15:20:00Z"
   }
  ],
  "meta": {
@@ -232,8 +291,9 @@
  },
  "positions": {
   "HTZ": {
+   "checked_to": "2026-12-23T15:25:00Z",
    "entry": 0.9581,
-   "last": 0.9576,
+   "last": 0.9437,
    "meta": {
     "info": [
      [
@@ -287,65 +347,10 @@
    "stop": 0.9387,
    "target": 0.9954
   },
-  "METC": {
-   "entry": 7.3437,
-   "last": 7.34,
-   "meta": {
-    "info": [
-     [
-      "\u05d8\u05d5\u05d5\u05d7 \u05e4\u05ea\u05d9\u05d7\u05d4 (30 \u05d3\u05e7')",
-      "$7.11 \u2013 $7.31 \u00b7 \u05e8\u05d5\u05d7\u05d1 2.7%"
-     ],
-     [
-      "\u05e0\u05e8 \u05d4\u05e4\u05e8\u05d9\u05e6\u05d4",
-      "\u05e0\u05e8 5 \u05d3\u05e7' \u05e9\u05dc 10:00 ET \u05e0\u05e1\u05d2\u05e8 \u05de\u05e2\u05dc $7.31"
-     ],
-     [
-      "\u05de\u05d7\u05d9\u05e8 \u05d1\u05db\u05e0\u05d9\u05e1\u05d4",
-      "$7.34 \u00b7 +9.6% \u05de\u05e1\u05d2\u05d9\u05e8\u05ea \u05d0\u05ea\u05de\u05d5\u05dc"
-     ],
-     [
-      "\u05db\u05dc\u05dc \u05e1\u05d8\u05d5\u05e4",
-      "\u05d0\u05de\u05e6\u05e2 \u05d4\u05d8\u05d5\u05d5\u05d7"
-     ],
-     [
-      "\u05db\u05dc\u05dc \u05d9\u05e2\u05d3",
-      "\u05e4\u05d9 2 \u05de\u05d4\u05e1\u05d9\u05db\u05d5\u05df (2R)"
-     ],
-     [
-      "\u05d9\u05e6\u05d9\u05d0\u05d4",
-      "\u05e1\u05d2\u05d9\u05e8\u05ea \u05db\u05dc \u05d4\u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d5\u05ea \u05dc\u05e4\u05e0\u05d9 \u05e1\u05d5\u05e3 \u05d4\u05d9\u05d5\u05dd"
-     ],
-     [
-      "\u05e1\u05d8\u05d5\u05e4",
-      "$7.21 (-1.8%)"
-     ],
-     [
-      "\u05d9\u05e2\u05d3",
-      "$7.60 (+3.5%)"
-     ],
-     [
-      "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
-      "406 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 29.9% \u05de\u05d4\u05ea\u05d9\u05e7"
-     ],
-     [
-      "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
-      "$53 (0.5% \u05de\u05d4\u05ea\u05d9\u05e7)"
-     ]
-    ],
-    "range_high": 7.31,
-    "range_low": 7.11,
-    "trigger": "\u05e4\u05e8\u05d9\u05e6\u05d4 \u05de\u05e2\u05dc \u05d8\u05d5\u05d5\u05d7 \u05d4\u05e4\u05ea\u05d9\u05d7\u05d4 $7.31 \u05d1-10:00 ET"
-   },
-   "opened": "2026-12-23T15:15:28Z",
-   "qty": 406,
-   "reason": "ORB 7.11-7.31",
-   "stop": 7.21,
-   "target": 7.6
-  },
   "UROY": {
+   "checked_to": "2026-12-23T15:25:00Z",
    "entry": 2.3912,
-   "last": 2.39,
+   "last": 2.37,
    "meta": {
     "info": [
      [
