@@ -88,7 +88,7 @@
  "meta": {},
  "park": {
   "cost": 0.0,
-  "last": 674.63,
+  "last": 674.745,
   "qty": 0,
   "realized": 0.0,
   "sym": "QQQ"
@@ -110,7 +110,7 @@
   "AUTL": {
    "checked_to": "2026-12-23T18:40:00Z",
    "entry": 1.0155,
-   "last": 1.0,
+   "last": 1.005,
    "meta": {
     "high": 1.06
    },
@@ -123,7 +123,7 @@
   "NAVI": {
    "checked_to": "2026-12-23T18:40:00Z",
    "entry": 6.2481,
-   "last": 6.23,
+   "last": 6.215,
    "meta": {
     "high": 6.535
    },
@@ -149,7 +149,7 @@
   "VUZI": {
    "checked_to": "2026-12-23T18:40:00Z",
    "entry": 1.3057,
-   "last": 1.31,
+   "last": 1.305,
    "meta": {
     "high": 1.365
    },
