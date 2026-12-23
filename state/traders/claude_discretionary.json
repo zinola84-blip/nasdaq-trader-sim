@@ -502,21 +502,29 @@
   {
    "msg": "PARK +2 QQQ @ 673.56",
    "t": "2026-12-23T17:41:44Z"
+  },
+  {
+   "msg": "NOTE No buys. The strongest gainers are already up 15% or more, SGRY is a takeover stock, and VCEL, VRDN and EXLS are still under their pivots. SHMD keeps rising, so its stop goes up. SIBN slipped just under its 25.37 pivot but holds above 25, so its stop stays; NB is flat above its stop.",
+   "t": "2026-12-23T18:42:01Z"
+  },
+  {
+   "msg": "SHMD stop -> 2.45 (New day high at 2.72; stop goes just under the 2.46 breakout level and the day's average price)",
+   "t": "2026-12-23T18:42:01Z"
   }
  ],
  "meta": {},
  "park": {
   "cost": 6728.0419999999995,
-  "last": 673.22,
+  "last": 674.725,
   "qty": 10,
   "realized": 0.0,
   "sym": "QQQ"
  },
  "positions": {
   "NB": {
-   "checked_to": "2026-12-23T17:40:00Z",
+   "checked_to": "2026-12-23T18:35:00Z",
    "entry": 2.4912,
-   "last": 2.65,
+   "last": 2.64,
    "meta": {},
    "opened": "2026-12-22T15:42:07Z",
    "qty": 469,
@@ -525,8 +533,9 @@
    "target": 3.1
   },
   "SHMD": {
+   "checked_to": "2026-12-23T18:40:00Z",
    "entry": 2.5913,
-   "last": 2.59,
+   "last": 2.68,
    "meta": {
     "info": [
      [
@@ -579,13 +588,13 @@
    "opened": "2026-12-23T17:41:44Z",
    "qty": 187,
    "reason": "Breakout above the 2.46 ten-day high, making higher highs all session and trading at the day high, above the day's average price; no company news behind the move",
-   "stop": 2.37,
+   "stop": 2.45,
    "target": 3.1
   },
   "SIBN": {
-   "checked_to": "2026-12-23T17:40:00Z",
+   "checked_to": "2026-12-23T18:40:00Z",
    "entry": 25.6428,
-   "last": 25.655,
+   "last": 25.285,
    "meta": {
     "info": [
      [

@@ -1,5 +1,5 @@
 {
- "cash": 145.8978,
+ "cash": 502.627,
  "closed": [
   {
    "closed": "2026-12-21T18:00:00Z",
@@ -366,21 +366,33 @@
   {
    "msg": "NB stop -> 2.53 (Back above the day's average price; stop goes just under today's 2.535 low and above entry)",
    "t": "2026-12-23T17:41:42Z"
+  },
+  {
+   "msg": "NOTE One buy: MRNA, on the FDA priority review and a recovery from the morning dip; small size because the stock is up over 700% this year. MP has the stronger theme move but trades on NYSE, outside this simulator's NASDAQ universe. TLS and DUOT are weak, below their average prices, but no bad news was found, so their stops decide.",
+   "t": "2026-12-23T18:41:59Z"
+  },
+  {
+   "msg": "BUY 4 MRNA @ 248.04 (FDA granted priority review to the Moderna/Merck cancer vaccine (Dec 22), after positive Phase 2 bladder data on Dec 20; today's dip to 239 was bought and the stock is back well above the day's average price)",
+   "t": "2026-12-23T18:41:59Z"
+  },
+  {
+   "msg": "UNPARK -2 QQQ @ 674.44",
+   "t": "2026-12-23T18:41:59Z"
   }
  ],
  "meta": {},
  "park": {
-  "cost": 5381.4496,
-  "last": 673.22,
-  "qty": 8,
-  "realized": 0.0,
+  "cost": 4036.0872,
+  "last": 674.78,
+  "qty": 6,
+  "realized": 3.522799999999961,
   "sym": "QQQ"
  },
  "positions": {
   "DUOT": {
-   "checked_to": "2026-12-23T17:40:00Z",
+   "checked_to": "2026-12-23T18:40:00Z",
    "entry": 2.9565,
-   "last": 2.895,
+   "last": 2.88,
    "meta": {
     "info": [
      [
@@ -436,10 +448,68 @@
    "stop": 2.78,
    "target": 3.6
   },
+  "MRNA": {
+   "entry": 248.039,
+   "last": 247.915,
+   "meta": {
+    "info": [
+     [
+      "\u05e7\u05d8\u05dc\u05d9\u05d6\u05d8\u05d5\u05e8",
+      "\u05d1\u05d3\u05d9\u05e7\u05d4 \u05de\u05d6\u05d5\u05e8\u05d6\u05ea \u05e9\u05dc \u05d4-FDA \u05dc\u05d7\u05d9\u05e1\u05d5\u05df \u05d4\u05e1\u05e8\u05d8\u05df \u05e9\u05dc Moderna \u05d5-Merck"
+     ],
+     [
+      "\u05de\u05d5\u05e2\u05d3 \u05d4\u05d9\u05d3\u05d9\u05e2\u05d4",
+      "22.12.2026 \u05dc\u05e4\u05e0\u05d9 \u05d4\u05e4\u05ea\u05d9\u05d7\u05d4; \u05d1-20.12 \u05e4\u05d5\u05e8\u05e1\u05de\u05d5 \u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05e9\u05dc\u05d1 2 \u05d7\u05d9\u05d5\u05d1\u05d9\u05d5\u05ea \u05d1\u05e1\u05e8\u05d8\u05df \u05e9\u05dc\u05e4\u05d5\u05d7\u05d9\u05ea \u05d4\u05e9\u05ea\u05df"
+     ],
+     [
+      "\u05e9\u05d9\u05e0\u05d5\u05d9 \u05d4\u05d9\u05d5\u05dd",
+      "\u05db-0.6%- \u05de\u05d5\u05dc \u05d0\u05ea\u05de\u05d5\u05dc, \u05d0\u05d7\u05e8\u05d9 \u05d4\u05ea\u05d0\u05d5\u05e9\u05e9\u05d5\u05ea \u05e9\u05dc \u05db-3.5% \u05de\u05d4\u05e9\u05e4\u05dc, 239.25$"
+     ],
+     [
+      "\u05de\u05d5\u05dc \u05d4\u05de\u05d7\u05d9\u05e8 \u05d4\u05de\u05de\u05d5\u05e6\u05e2 \u05d4\u05d9\u05d5\u05de\u05d9",
+      "\u05db-248$ \u05de\u05d5\u05dc 244.2$"
+     ],
+     [
+      "\u05d1\u05d3\u05d9\u05e7\u05ea \u05d3\u05d9\u05dc\u05d5\u05dc",
+      "\u05dc\u05d0 \u05e0\u05de\u05e6\u05d0\u05d4 \u05d9\u05d3\u05d9\u05e2\u05d4 \u05e2\u05dc \u05d4\u05e0\u05e4\u05e7\u05d4 \u05d1-Alpaca \u05d1-8 \u05d4\u05d9\u05de\u05d9\u05dd \u05d4\u05d0\u05d7\u05e8\u05d5\u05e0\u05d9\u05dd"
+     ],
+     [
+      "\u05e1\u05d9\u05db\u05d5\u05df \u05e2\u05d9\u05e7\u05e8\u05d9",
+      "\u05d4\u05de\u05e0\u05d9\u05d4 \u05e2\u05dc\u05ea\u05d4 \u05d9\u05d5\u05ea\u05e8 \u05de-700% \u05d4\u05e9\u05e0\u05d4 \u05d5\u05ea\u05de\u05d7\u05d5\u05e8\u05d4 \u05d2\u05d1\u05d5\u05d4; \u05de\u05d9\u05de\u05d5\u05e9\u05d9 \u05e8\u05d5\u05d5\u05d7\u05d9\u05dd \u05d0\u05e4\u05e9\u05e8\u05d9\u05d9\u05dd"
+     ],
+     [
+      "\u05e0\u05d9\u05de\u05d5\u05e7",
+      "FDA granted priority review to the Moderna/Merck cancer vaccine (Dec 22), after positive Phase 2 bladder data on Dec 20; today's dip to 239 was bought and the stock is back well above the day's average price"
+     ],
+     [
+      "\u05e1\u05d8\u05d5\u05e4",
+      "$238.50 (-3.8%)"
+     ],
+     [
+      "\u05d9\u05e2\u05d3",
+      "$275.00 (+10.9%)"
+     ],
+     [
+      "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
+      "4 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 9.9% \u05de\u05d4\u05ea\u05d9\u05e7"
+     ],
+     [
+      "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
+      "$38 (0.4% \u05de\u05d4\u05ea\u05d9\u05e7)"
+     ]
+    ],
+    "trigger": "\u05d4-FDA \u05d4\u05e2\u05e0\u05d9\u05e7 \u05d1\u05d3\u05d9\u05e7\u05d4 \u05de\u05d6\u05d5\u05e8\u05d6\u05ea \u05dc\u05d7\u05d9\u05e1\u05d5\u05df \u05d4\u05e1\u05e8\u05d8\u05df, \u05d5\u05d4\u05de\u05e0\u05d9\u05d4 \u05d4\u05ea\u05d0\u05d5\u05e9\u05e9\u05d4 \u05de\u05d4\u05d9\u05e8\u05d9\u05d3\u05d4 \u05e9\u05dc \u05d4\u05d1\u05d5\u05e7\u05e8"
+   },
+   "opened": "2026-12-23T18:41:59Z",
+   "qty": 4,
+   "reason": "FDA granted priority review to the Moderna/Merck cancer vaccine (Dec 22), after positive Phase 2 bladder data on Dec 20; today's dip to 239 was bought and the stock is back well above the day's average price",
+   "stop": 238.5,
+   "target": 275.0
+  },
   "NB": {
-   "checked_to": "2026-12-23T17:40:00Z",
+   "checked_to": "2026-12-23T18:35:00Z",
    "entry": 2.4912,
-   "last": 2.65,
+   "last": 2.64,
    "meta": {},
    "opened": "2026-12-22T15:42:05Z",
    "qty": 777,
@@ -448,9 +518,9 @@
    "target": 3.1
   },
   "SIBN": {
-   "checked_to": "2026-12-23T17:40:00Z",
+   "checked_to": "2026-12-23T18:40:00Z",
    "entry": 25.6428,
-   "last": 25.655,
+   "last": 25.285,
    "meta": {
     "info": [
      [
@@ -507,9 +577,9 @@
    "target": 28.5
   },
   "TLS": {
-   "checked_to": "2026-12-23T17:35:00Z",
+   "checked_to": "2026-12-23T18:35:00Z",
    "entry": 11.8959,
-   "last": 11.74,
+   "last": 11.63,
    "meta": {
     "info": [
      [
