@@ -1,5 +1,5 @@
 {
- "cash": 4689.82,
+ "cash": 145.8978,
  "closed": [
   {
    "closed": "2026-12-21T18:00:00Z",
@@ -109,6 +109,20 @@
    "ret": -0.03545,
    "sym": "AUTL",
    "trigger": "\u05ea\u05d7\u05d6\u05d9\u05ea \u05d4\u05db\u05e0\u05e1\u05d5\u05ea \u05de\u05e2\u05dc \u05d4\u05d4\u05e0\u05d7\u05d9\u05d4 \u05e9\u05db\u05d1\u05e8 \u05d4\u05d5\u05e2\u05dc\u05ea\u05d4, \u05d5\u05d4\u05de\u05e0\u05d9\u05d4 \u05de\u05de\u05e9\u05d9\u05db\u05d4 \u05dc\u05e2\u05dc\u05d5\u05ea \u05d1\u05d9\u05d5\u05dd \u05d4\u05e9\u05e0\u05d9"
+  },
+  {
+   "closed": "2026-12-23T16:15:00Z",
+   "entry": 2.7014,
+   "entry_reason": "Same rare-earth sector rally (Dec 22); +14% on heavy volume, rebounding from Monday's drop on the Velta deal",
+   "exit": 3.3983,
+   "info": null,
+   "opened": "2026-12-22T15:42:05Z",
+   "pnl": 374.24,
+   "qty": 537,
+   "reason": "target",
+   "ret": 0.25798,
+   "sym": "CRML",
+   "trigger": null
   }
  ],
  "id": "claude_news",
@@ -320,24 +334,45 @@
   {
    "msg": "NB stop -> 2.45 (Fading to its day low while rare-earth peers rise; tighter stop limits the loss to under 2%)",
    "t": "2026-12-23T15:42:00Z"
+  },
+  {
+   "msg": "SELL 537 CRML @ 3.40 pnl 374.24 (target)",
+   "t": "2026-12-23T16:15:00Z"
+  },
+  {
+   "msg": "NOTE One buy: TLS, on today's target raise to $16 from $11. No offering news on Alpaca for TLS or the holdings. AREC passed over: +13% with no news of its own today and a $200M equity facility that can dilute. USAR, CRML and ALM are already up 15% or more. DUOT and NB get tighter stops; SIBN is holding above its 25.37 breakout level.",
+   "t": "2026-12-23T16:41:33Z"
+  },
+  {
+   "msg": "BUY 83 TLS @ 11.90 (B. Riley raised its target to $16 from $11 today (Buy), after $58M of new contract awards on Dec 10; the pullback held 11.67 and the stock is back above the day's average price)",
+   "t": "2026-12-23T16:41:33Z"
+  },
+  {
+   "msg": "DUOT stop -> 2.78 (New day high at 3.10; stop goes just under today's 2.80 low)",
+   "t": "2026-12-23T16:41:33Z"
+  },
+  {
+   "msg": "NB stop -> 2.50 (Below the day's average price; stop goes under today's 2.535 low and to about entry)",
+   "t": "2026-12-23T16:41:33Z"
+  },
+  {
+   "msg": "PARK +8 QQQ @ 672.68",
+   "t": "2026-12-23T16:41:33Z"
   }
  ],
  "meta": {},
+ "park": {
+  "cost": 5381.4496,
+  "last": 672.345,
+  "qty": 8,
+  "realized": 0.0,
+  "sym": "QQQ"
+ },
  "positions": {
-  "CRML": {
-   "checked_to": "2026-12-23T15:40:00Z",
-   "entry": 2.7014,
-   "last": 3.12,
-   "meta": {},
-   "opened": "2026-12-22T15:42:05Z",
-   "qty": 537,
-   "reason": "Same rare-earth sector rally (Dec 22); +14% on heavy volume, rebounding from Monday's drop on the Velta deal",
-   "stop": 2.8,
-   "target": 3.4
-  },
   "DUOT": {
+   "checked_to": "2026-12-23T16:40:00Z",
    "entry": 2.9565,
-   "last": 2.955,
+   "last": 3.05,
    "meta": {
     "info": [
      [
@@ -390,23 +425,24 @@
    "opened": "2026-12-23T15:42:00Z",
    "qty": 166,
    "reason": "Signed a five-year $127M data-center contract with Axe Compute today, with $65M cash upfront so the build needs no new equity or debt; +12%, holding most of the move",
-   "stop": 2.72,
+   "stop": 2.78,
    "target": 3.6
   },
   "NB": {
-   "checked_to": "2026-12-23T15:40:00Z",
+   "checked_to": "2026-12-23T16:40:00Z",
    "entry": 2.4912,
-   "last": 2.58,
+   "last": 2.6,
    "meta": {},
    "opened": "2026-12-22T15:42:05Z",
    "qty": 777,
    "reason": "Critical-minerals rally: Pentagon ban on Chinese magnets nears and China threatens countermeasures to the US chip bill (Dec 22); NB +15% on volume, peers MP, USAR, UAMY also up",
-   "stop": 2.45,
+   "stop": 2.5,
    "target": 3.1
   },
   "SIBN": {
+   "checked_to": "2026-12-23T16:35:00Z",
    "entry": 25.6428,
-   "last": 25.63,
+   "last": 25.46,
    "meta": {
     "info": [
      [
@@ -461,6 +497,64 @@
    "reason": "Piper Sandler raised its target to $30 today after Truist went to $32 on Dec 18; stock breaks above its 10-day high on heavy early volume",
    "stop": 24.25,
    "target": 28.5
+  },
+  "TLS": {
+   "entry": 11.8959,
+   "last": 11.89,
+   "meta": {
+    "info": [
+     [
+      "\u05e7\u05d8\u05dc\u05d9\u05d6\u05d8\u05d5\u05e8",
+      "B. Riley \u05d4\u05e2\u05dc\u05d5 \u05de\u05d7\u05d9\u05e8 \u05d9\u05e2\u05d3 \u05dc-16$ \u05de-11$ (Buy)"
+     ],
+     [
+      "\u05de\u05d5\u05e2\u05d3 \u05d4\u05d9\u05d3\u05d9\u05e2\u05d4",
+      "23.12.2026 \u05d1\u05d1\u05d5\u05e7\u05e8; \u05d1-10.12 \u05d3\u05d5\u05d5\u05d7 \u05e2\u05dc \u05d7\u05d5\u05d6\u05d9\u05dd \u05d7\u05d3\u05e9\u05d9\u05dd \u05d1\u05d4\u05d9\u05e7\u05e3 58 \u05de\u05d9\u05dc\u05d9\u05d5\u05df \u05d3\u05d5\u05dc\u05e8"
+     ],
+     [
+      "\u05e9\u05d9\u05e0\u05d5\u05d9 \u05d4\u05d9\u05d5\u05dd",
+      "\u05db-+2.5%, \u05de\u05d5\u05dc QQQ +0.5%"
+     ],
+     [
+      "\u05de\u05e8\u05d7\u05e7 \u05de\u05d4\u05e9\u05d9\u05d0",
+      "\u05db-1% \u05de\u05ea\u05d7\u05ea \u05dc\u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05dd, 12.01$; \u05e9\u05d9\u05d0 10 \u05d9\u05de\u05d9\u05dd 12.06$"
+     ],
+     [
+      "\u05d1\u05d3\u05d9\u05e7\u05ea \u05d3\u05d9\u05dc\u05d5\u05dc",
+      "\u05dc\u05d0 \u05e0\u05de\u05e6\u05d0\u05d4 \u05d9\u05d3\u05d9\u05e2\u05d4 \u05e2\u05dc \u05d4\u05e0\u05e4\u05e7\u05d4 \u05d1-Alpaca \u05de\u05d0\u05d6 \u05d0\u05de\u05e6\u05e2 \u05e0\u05d5\u05d1\u05de\u05d1\u05e8"
+     ],
+     [
+      "\u05e1\u05d9\u05db\u05d5\u05df \u05e2\u05d9\u05e7\u05e8\u05d9",
+      "\u05d4\u05de\u05d7\u05d6\u05d5\u05e8 \u05d4\u05d9\u05d5\u05dd \u05e2\u05d3\u05d9\u05d9\u05df \u05d3\u05dc\u05d9\u05dc (IEX), \u05d5\u05d4\u05de\u05e0\u05d9\u05d4 \u05db\u05d1\u05e8 \u05e2\u05dc\u05ea\u05d4 \u05db-24% \u05de\u05d0\u05d6 9.12"
+     ],
+     [
+      "\u05e0\u05d9\u05de\u05d5\u05e7",
+      "B. Riley raised its target to $16 from $11 today (Buy), after $58M of new contract awards on Dec 10; the pullback held 11.67 and the stock is back above the day's average price"
+     ],
+     [
+      "\u05e1\u05d8\u05d5\u05e4",
+      "$11.25 (-5.4%)"
+     ],
+     [
+      "\u05d9\u05e2\u05d3",
+      "$13.70 (+15.2%)"
+     ],
+     [
+      "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
+      "83 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 9.9% \u05de\u05d4\u05ea\u05d9\u05e7"
+     ],
+     [
+      "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
+      "$53 (0.5% \u05de\u05d4\u05ea\u05d9\u05e7)"
+     ]
+    ],
+    "trigger": "B. Riley \u05d4\u05e2\u05dc\u05d5 \u05d4\u05d9\u05d5\u05dd \u05de\u05d7\u05d9\u05e8 \u05d9\u05e2\u05d3 \u05dc-16$ \u05de-11$, \u05d5\u05d4\u05de\u05e0\u05d9\u05d4 \u05d7\u05d6\u05e8\u05d4 \u05de\u05e2\u05dc \u05d4\u05de\u05d7\u05d9\u05e8 \u05d4\u05de\u05de\u05d5\u05e6\u05e2 \u05d4\u05d9\u05d5\u05de\u05d9"
+   },
+   "opened": "2026-12-23T16:41:33Z",
+   "qty": 83,
+   "reason": "B. Riley raised its target to $16 from $11 today (Buy), after $58M of new contract awards on Dec 10; the pullback held 11.67 and the stock is back above the day's average price",
+   "stop": 11.25,
+   "target": 13.7
   }
  }
 }

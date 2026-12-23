@@ -1,5 +1,5 @@
 {
- "cash": 5562.5534,
+ "cash": 181.6246,
  "closed": [
   {
    "closed": "2026-12-21T16:41:34Z",
@@ -434,35 +434,59 @@
   {
    "msg": "NB stop -> 2.45 (Fading to its day low, below the day's average price; tighter stop limits the loss to under 2%)",
    "t": "2026-12-23T15:42:03Z"
+  },
+  {
+   "msg": "NOTE No buys. The strongest gainers are already up 15% or more; AREC is stalled at its average price. SGRY and SIBN, the only breakouts on the scanner, are already held. EXLS and PTC are still under their pivots, and TLS has not cleared its 12.06 ten-day high on volume. SGRY and NB stops go up; VUZI keeps its 1.29 stop.",
+   "t": "2026-12-23T16:41:35Z"
+  },
+  {
+   "msg": "SGRY stop -> 27.30 (Near its day high; stop goes just under today's 27.33 low, above entry)",
+   "t": "2026-12-23T16:41:35Z"
+  },
+  {
+   "msg": "NB stop -> 2.50 (Below the day's average price; stop goes under today's 2.535 low and to about entry)",
+   "t": "2026-12-23T16:41:35Z"
+  },
+  {
+   "msg": "PARK +8 QQQ @ 672.62",
+   "t": "2026-12-23T16:41:35Z"
   }
  ],
  "meta": {},
+ "park": {
+  "cost": 5380.9288,
+  "last": 672.28,
+  "qty": 8,
+  "realized": 0.0,
+  "sym": "QQQ"
+ },
  "positions": {
   "NB": {
-   "checked_to": "2026-12-23T15:40:00Z",
+   "checked_to": "2026-12-23T16:40:00Z",
    "entry": 2.4912,
-   "last": 2.58,
+   "last": 2.6,
    "meta": {},
    "opened": "2026-12-22T15:42:07Z",
    "qty": 469,
    "reason": "Top gainer (+15%) with strong volume, above the day's VWAP; several mining names lead the gainers list together",
-   "stop": 2.45,
+   "stop": 2.5,
    "target": 3.1
   },
   "SGRY": {
-   "checked_to": "2026-12-23T15:40:00Z",
+   "checked_to": "2026-12-23T16:35:00Z",
    "entry": 27.1936,
-   "last": 27.66,
+   "last": 27.69,
    "meta": {},
    "opened": "2026-12-18T15:41:48Z",
    "qty": 36,
    "reason": "VCP breakout above 26.61 pivot with strong 63d RS; half-size because QQQ is below its 200-day",
-   "stop": 27.2,
+   "stop": 27.3,
    "target": 31.0
   },
   "SIBN": {
+   "checked_to": "2026-12-23T16:35:00Z",
    "entry": 25.6428,
-   "last": 25.63,
+   "last": 25.46,
    "meta": {
     "info": [
      [
@@ -519,9 +543,9 @@
    "target": 28.5
   },
   "VUZI": {
-   "checked_to": "2026-12-23T15:40:00Z",
+   "checked_to": "2026-12-23T16:35:00Z",
    "entry": 1.3407,
-   "last": 1.31,
+   "last": 1.315,
    "meta": {},
    "opened": "2026-12-21T19:41:25Z",
    "qty": 726,
