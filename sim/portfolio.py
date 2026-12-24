@@ -172,6 +172,34 @@ class Portfolio:
         self.note(ts, "SELL %d %s @ %.2f pnl %.2f (%s)" % (p["qty"], sym, fill, pnl, reason))
         return fill
 
+    def sell_qty(self, sym, qty, price, ts, reason=""):
+        """Sell part of a position (all of it when qty >= its size)."""
+        p = self.positions.get(sym)
+        if not p or qty <= 0:
+            return None
+        if qty >= p["qty"]:
+            return self.sell(sym, price, ts, reason)
+        p["qty"] -= qty
+        self.positions[sym + "#part"] = dict(p, qty=qty)
+        fill = self.sell(sym + "#part", price, ts, reason)
+        self.closed[-1]["sym"] = sym
+        return fill
+
+    def add(self, sym, price, qty, ts, reason="", **meta):
+        """Buy more of a held position (or open it): the entry becomes the average cost."""
+        if sym not in self.positions:
+            return self.buy(sym, price, qty, ts, None, None, reason, **meta)
+        p = self.positions.pop(sym)
+        fill = self.buy(sym, price, qty, ts, None, None, reason, **meta)
+        if fill is None:
+            self.positions[sym] = p
+            return None
+        new = self.positions[sym]
+        n = p["qty"] + new["qty"]
+        new.update(entry=round((p["entry"] * p["qty"] + new["entry"] * new["qty"]) / n, 4), qty=n,
+                   opened=p["opened"], meta={**(p.get("meta") or {}), **(new.get("meta") or {})})
+        return fill
+
     def note(self, ts, text):
         self.log.append({"t": ts, "msg": text})
 

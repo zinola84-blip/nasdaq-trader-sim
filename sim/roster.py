@@ -79,10 +79,33 @@ def fire_manager(candidate_id, root=run.ROOT, reason="", today=None):
         raise SystemExit("unknown manager rules: %s" % ", ".join(sorted(bad)))
     today = today or dt.datetime.now(run.NY).date().isoformat()
     desk = cfg["desk"]
+    # the manager's own account leaves with him: sold at the last marks and archived
+    acct = next((t for t in cfg["traders"] if t.get("is_manager")), None)
+    final = None
+    if acct:
+        pf = Portfolio.load(root, acct["id"])
+        ts = run.utc_iso(dt.datetime.now(dt.timezone.utc))
+        for sym in list(pf.positions):
+            pf.sell(sym, pf.positions[sym].get("last") or pf.positions[sym]["entry"], ts, "manager replaced")
+        if pf.park and pf.park.get("qty"):
+            pf.sell_park(pf.park.get("last"), ts)
+        pf.save(root)
+        final = round(pf.cash, 2)
+        arch = os.path.join(root, "state", "archive", "%s_%s" % (acct["id"], today))
+        os.makedirs(arch, exist_ok=True)
+        for sub in ("traders", "equity", "daily"):
+            for ext in (".json", ".csv"):
+                src = os.path.join(root, "state", sub, acct["id"] + ext)
+                if os.path.exists(src):
+                    shutil.move(src, os.path.join(arch, sub + ext))
+        acct["persona"] = dict(acct.get("persona") or {}, name=cand["persona"]["name"])
+        acct["hired"] = today
+        metrics.write_daily_point(root, acct["id"], today, float(cfg["starting_cash"]))
     roster = _load(root, "roster.json", {"history": []})
     roster["history"].append({
         "id": "manager", "name": "מנהל החדר", "persona": desk.get("manager"), "strategy": "manager",
-        "hired": desk.get("manager_hired"), "fired": today, "final_equity": None, "total_return": None,
+        "hired": desk.get("manager_hired"), "fired": today, "final_equity": final,
+        "total_return": round(final / float(cfg["starting_cash"]) - 1, 5) if final is not None else None,
         "trades": None, "wins": None, "reason": reason, "replaced_by": cand["id"],
         "rules": desk.get("rules"), "rules_text": desk.get("rules_text")})
     _save(root, "roster.json", roster)

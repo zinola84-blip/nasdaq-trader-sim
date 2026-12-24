@@ -514,6 +514,37 @@ class NewStrategyTest(unittest.TestCase):
             self.assertTrue(all(t["pnl"] > 0 for t in pf.closed))
 
 
+class RotationTest(unittest.TestCase):
+    ETFS = ["XLK", "XLE", "XLF", "XLV", "XLI", "XLP", "XLU", "XLY", "XLB", "SPY", "GLD", "IWM", "EFA", "EEM", "TLT", "IEF"]
+
+    def test_targets(self):
+        up = [100 * 1.001 ** i for i in range(300)]
+        dn = [100 * 0.999 ** i for i in range(300)]
+        closes = {s: dn for s in strategies.ROT["universe"]}
+        closes.update(XLE=[c * 1.0005 ** i for i, c in enumerate(up)], XLV=up, QQQ=up)
+        w, sc = strategies.rotation_targets(closes)
+        self.assertAlmostEqual(w["QQQ"], 0.5 + 1 / 6)          # QQQ in the top 3 adds to the core
+        self.assertAlmostEqual(w["XLE"], 1 / 6)
+        self.assertAlmostEqual(w["XLV"], 1 / 6)
+        closes = {s: dn for s in strategies.ROT["universe"]}
+        w, _ = strategies.rotation_targets(closes)
+        self.assertAlmostEqual(w["IEF"], 0.5)                   # nothing positive: the safe asset
+
+    def test_gideon_rotates_once_a_month_and_is_not_frozen(self):
+        with Root() as root:
+            api = FakeApi(TODAY, symbols=["AAA", "BBB", "CCC", "DDD", "EEE", "QQQ", "TQQQ", "FFF"] + self.ETFS)
+            run.tick(root, api, et(9, 50).astimezone(UTC))
+            pf = Portfolio.load(root, "gideon")
+            self.assertIn("QQQ", pf.positions)
+            self.assertEqual(len(pf.positions), len(pf.meta["targets"]))
+            q = pf.positions["QQQ"]["qty"] * pf.positions["QQQ"]["last"]
+            self.assertAlmostEqual(q / pf.equity({}), pf.meta["targets"]["QQQ"], delta=0.03)
+            n = len(pf.closed)
+            run.tick(root, api, et(10, 50).astimezone(UTC))
+            self.assertEqual(len(Portfolio.load(root, "gideon").closed), n)   # holds until next month
+            self.assertEqual(Portfolio.load(root, "gideon").meta["rebal_month"], "2026-12")
+
+
 class ManagerOrderTest(unittest.TestCase):
     def test_manager_sell_order_runs_at_next_tick(self):
         from sim import manager

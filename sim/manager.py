@@ -11,7 +11,7 @@ import os
 
 from . import metrics
 
-INDEX_STRATEGIES = {"dipbuy", "trend", "benchmark", "vacant"}   # QQQ/TQQQ traders: no stock-picker rules
+INDEX_STRATEGIES = {"dipbuy", "trend", "benchmark", "vacant", "core_rotation"}   # QQQ/TQQQ traders: no stock-picker rules
 
 
 def log_path(root, day):
@@ -84,6 +84,8 @@ class Manager:
             return 0
         day_ret, dd = self.standing(tid, own)
         f, why = self.size_factor(tid, dd)
+        if m.get("no_dd_rule"):                 # tested without a cut or freeze (the manager's own account)
+            f, why = 1.0, ""
         if f == 0:
             self._log(tid, sym, "block", "ירידה מהשיא", why)
             return 0

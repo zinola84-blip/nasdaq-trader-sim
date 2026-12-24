@@ -635,6 +635,63 @@ def overnight_rebound(pf, ctx):
                info=info + _exit_lines(px, None, None, qty, eq))
 
 
+ROT = {"universe": ["XLK", "XLE", "XLF", "XLV", "XLI", "XLP", "XLU", "XLY", "XLB", "QQQ", "SPY",
+                    "GLD", "IWM", "EFA", "EEM", "TLT"],
+       "safe": "IEF", "core": "QQQ", "core_w": 0.50, "top": 3, "lookbacks": [63, 126, 252]}
+
+
+def rotation_symbols():
+    return sorted(set(ROT["universe"]) | {ROT["safe"], ROT["core"]})
+
+
+def rotation_targets(closes):
+    """closes: {sym: [daily closes through the previous session]}. Returns ({sym: weight}, scores)."""
+    scores = {}
+    for s in ROT["universe"]:
+        c = closes.get(s) or []
+        if len(c) > max(ROT["lookbacks"]):
+            scores[s] = sum(c[-1] / c[-1 - n] - 1 for n in ROT["lookbacks"]) / len(ROT["lookbacks"])
+    top = sorted(scores, key=lambda k: -scores[k])[:ROT["top"]]
+    slot = (1 - ROT["core_w"]) / ROT["top"]
+    w = {ROT["core"]: ROT["core_w"]}
+    for s in top:
+        k = s if scores[s] > 0 else ROT["safe"]
+        w[k] = w.get(k, 0) + slot
+    return w, scores
+
+
+def core_rotation(pf, ctx):
+    """The manager's own account: half QQQ, half the 3 strongest of 16 index/sector ETFs,
+    rebalanced at the first tick from 09:45 ET of each month (and at his start)."""
+    now, prices, ts = ctx["now"], ctx["prices"], ctx["ts"]
+    month = now.strftime("%Y-%m")
+    if pf.meta.get("rebal_month") == month or now < _at(ctx, 9, 45):
+        return
+    closes = ctx.get("etf_closes") or {}
+    w, scores = rotation_targets(closes)
+    need = set(w) | set(pf.positions)
+    if len(scores) < len(ROT["universe"]) // 2 or any(not prices.get(s) for s in need):
+        pf.note(ts, "ROTATION waiting: missing prices or history")
+        return
+    eq = pf.equity(prices)
+    want = {s: int(eq * w.get(s, 0) // (prices[s] * 1.001)) for s in need}
+    ranked = sorted(scores, key=lambda k: -scores[k])
+    info = [["הכלל", "50% ב-QQQ, ועוד שליש מהחצי השני בכל אחת משלוש התעודות החזקות מתוך 16"],
+            ["הדירוג (ממוצע תשואות 3, 6 ו-12 חודשים)", " · ".join("%s %s" % (k, _pct(scores[k])) for k in ranked[:5])],
+            ["היעד", " · ".join("%s %.0f%%" % (k, v * 100) for k, v in sorted(w.items(), key=lambda x: -x[1]))],
+            ["הבא בתור", "איזון מחדש ביום המסחר הראשון של החודש הבא, 09:45 ניו יורק"]]
+    for s in sorted(need):                       # sells first, to free cash
+        have = pf.positions.get(s, {}).get("qty", 0)
+        if have > want[s]:
+            pf.sell_qty(s, have - want[s], prices[s], ts, "איזון חודשי: היעד %.0f%%" % (w.get(s, 0) * 100))
+    for s in sorted(need, key=lambda k: -w.get(k, 0)):
+        have = pf.positions.get(s, {}).get("qty", 0)
+        if want[s] > have:
+            pf.add(s, prices[s], want[s] - have, ts, "monthly rotation",
+                   trigger="איזון חודשי: %s ביעד %.0f%% מהתיק" % (s, w[s] * 100), info=info)
+    pf.meta.update(rebal_month=month, targets=w, scores={k: round(v, 4) for k, v in scores.items()})
+
+
 def vacant(pf, ctx):
     """A held seat: no trades. Its cash parks in the index until the new trader starts."""
     return None
@@ -643,9 +700,9 @@ def vacant(pf, ctx):
 # tunable settings per strategy; a hire can override them with "params" in config/traders.json
 PARAMS = {"orb": ORB, "momentum": MOM, "oversold": OVS, "relstrength": RS, "chaser": CHASE,
           "benchmark": {}, "dipbuy": DIP, "trend": TREND, "leaders": LEAD, "breakout52": B52, "vacant": {},
-          "overnight_rebound": NIGHT}
+          "overnight_rebound": NIGHT, "core_rotation": ROT}
 
 STRATEGIES = {"orb": orb, "momentum": momentum, "oversold": oversold,
               "relstrength": relstrength, "benchmark": benchmark, "chaser": chaser,
               "dipbuy": dipbuy, "trend": trend, "leaders": leaders, "breakout52": breakout52, "vacant": vacant,
-              "overnight_rebound": overnight_rebound}
+              "overnight_rebound": overnight_rebound, "core_rotation": core_rotation}

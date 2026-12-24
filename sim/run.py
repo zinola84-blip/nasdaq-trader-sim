@@ -10,7 +10,7 @@ import os
 import sys
 from zoneinfo import ZoneInfo
 
-from . import features, manager, metrics
+from . import features, manager, metrics, strategies
 from .alpaca import Alpaca, last_price
 from .portfolio import Portfolio
 from .strategies import PARAMS, STRATEGIES
@@ -77,6 +77,27 @@ def market_context(api, root, now_utc, include_orb_universe=True, extra_symbols=
             "open_et": open_et, "close_et": close_et, "snaps": snaps}
 
 
+def etf_closes(api, root, today):
+    """Daily closes (SIP, adjusted) through the previous session for the manager's ETF list.
+    Most of these trade on NYSE Arca, so they are not in the NASDAQ feature rows. Cached per day."""
+    p = os.path.join(root, "state", "cache", "etf_closes.json")
+    try:
+        with open(p) as f:
+            doc = json.load(f)
+        if doc.get("for") == today.isoformat():
+            return doc["closes"]
+    except (OSError, ValueError):
+        pass
+    syms = strategies.rotation_symbols()
+    bars = api.bars(syms, "1Day", (today - dt.timedelta(days=400)).isoformat(),
+                    (today - dt.timedelta(days=1)).isoformat(), feed="sip", adjustment="all")
+    closes = {s: [b["c"] for b in bs if b["t"][:10] < today.isoformat()] for s, bs in bars.items()}
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    with open(p, "w") as f:
+        json.dump({"for": today.isoformat(), "closes": closes}, f)
+    return closes
+
+
 def park_cfg(cfg, tid):
     pk = cfg.get("desk", {}).get("park") or {}
     if not pk.get("symbol") or tid in pk.get("skip", []):
@@ -112,12 +133,17 @@ def tick(root=ROOT, api=None, now_utc=None):
     pfs = {t["id"]: Portfolio.load(root, t["id"]) for t in rule}
     others = {t["id"]: Portfolio.load(root, t["id"]) for t in cfg["traders"] if t["kind"] != "rule"}
     held = set().union(*[set(p.positions) for p in list(pfs.values()) + list(others.values())]) | {"QQQ", "TQQQ"}
+    rotating = any(t["strategy"] == "core_rotation" for t in rule)
+    if rotating:
+        held |= set(strategies.rotation_symbols())
     now = now_utc.astimezone(NY)
     orb_window = now.hour < 12  # 5-minute bars for the whole universe only in the morning
     ctx = market_context(api, root, now_utc, include_orb_universe=orb_window, extra_symbols=held)
     if not ctx:
         print("no session today")
         return
+    if rotating:
+        ctx["etf_closes"] = etf_closes(api, root, now.date())
     manager.attach(root, cfg, pfs, ctx["rows"], ctx["prices"], now, ctx["ts"], extra=others)
     if now >= now.replace(hour=9, minute=35, second=0, microsecond=0):   # the manager's own sales
         for tid, pf in manager.execute_orders(root, {**others, **pfs}, ctx["prices"], ctx["ts"],

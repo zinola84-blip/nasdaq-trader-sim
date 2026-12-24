@@ -5,12 +5,14 @@
 Writes traders.json, equity.json, positions.json, trades.json (each {"rows": [...], "meta": [...]}).
 Reads state/ and reports/ only; prices default to each position's last mark.
 """
+import datetime as dt
 import json
 import os
 import re
 import sys
 
 from . import case, metrics, run
+from . import manager as manager_mod
 from .portfolio import Portfolio
 
 
@@ -112,7 +114,7 @@ def export(root, out_dir, prices=None):
         e = ev.get(tid, {})
         traders.append({
             "id": tid, "name": t["name"], "kind": "Claude" if t["kind"] == "claude" else
-            ("ייחוס" if t.get("strategy") == "benchmark" else "חוקים"),
+            ("ייחוס" if t.get("strategy") == "benchmark" else "מנהל" if t.get("is_manager") else "חוקים"),
             "style": t["style"], "summary": t["summary"], "source": t["source"],
             "equity": round(eq, 2), "cash": round(pf.cash, 2),
             "total_return": round(eq / start - 1, 5),
@@ -128,12 +130,12 @@ def export(root, out_dir, prices=None):
             "invested_own": round(sum((p.get("last") or p["entry"]) * p["qty"] for p in pf.positions.values()), 2),
             "hired": t.get("hired"), "replaced": t.get("replaced"),
             "params": json.dumps(t.get("params"), ensure_ascii=False) if t.get("params") else None,
-            "fireable": t.get("strategy") not in ("benchmark", "vacant"),
+            "fireable": t.get("strategy") not in ("benchmark", "vacant") and not t.get("is_manager"),
             **_persona_cols(t),
         })
         row = traders[-1]
         m = t.get("manager") or {}
-        if t.get("strategy") not in ("benchmark", "vacant"):
+        if t.get("strategy") not in ("benchmark", "vacant") and not t.get("is_manager"):
             row["mood"], row["mood_label"], row["mood_why"] = case.mood(row, m.get("status"))
             row["case_keep"], row["case_expect"], row["case_view"] = case.trader_case(t, row, m.get("note") or "")
         else:
@@ -190,10 +192,78 @@ def export(root, out_dir, prices=None):
                 actions += sum(1 for l in fh if l.strip())
     me, ml, mw = case.manager_mood(last_desk.get("room"))
     mk, mx = case.manager_case(actions, last_desk.get("room"), last_desk.get("trial"))
+    for r in traders:
+        if r["kind"] == "מנהל":
+            r.update(mood=me, mood_label=ml, mood_why=mw)
     mgr_rows.append({"row": "manager", "key": "manager", "title": mp.get("name"), "text": mp.get("bio"),
                      "extra": " · ".join(mp.get("traits") or []), "day": None, "trader": None,
                      "mood": me, "mood_label": ml, "mood_why": mw, "case_keep": mk, "case_expect": mx,
                      "case_view": None})
+    # ---- the manager's cockpit: what needs attention, and what happened on the last trading day
+    byid = {r["id"]: r for r in traders}
+    rules = desk.get("rules") or {}
+    orders = manager_mod._orders(root)
+    trial = last_desk.get("trial") or {}
+    alerts = []
+    def alert(level, tid, text):
+        alerts.append({"row": "alert", "key": "a%d" % len(alerts), "title": level, "text": text,
+                       "extra": None, "day": None, "trader": tid})
+    for t in cfg["traders"]:
+        r, m = byid[t["id"]], t.get("manager") or {}
+        if t.get("strategy") == "benchmark":
+            continue
+        dd = -(r.get("max_drawdown") or 0)
+        bt = m.get("bt_max_dd")
+        half, frz = ((bt * rules.get("new_half_of_bt", 2 / 3), bt) if bt else
+                     (rules.get("dd_half", 0.10), rules.get("dd_freeze", 0.15)))
+        if m.get("freeze") or dd >= frz:
+            alert("אדום", t["id"], "מוקפא: אין קניות חדשות (ירידה %.1f%% מהשיא)" % (dd * 100))
+        elif dd >= half:
+            alert("כתום", t["id"], "קונה בחצי גודל: ירידה %.1f%% מהשיא (סף %.0f%%)" % (dd * 100, half * 100))
+        if (r.get("day_return") or 0) <= -rules.get("day_loss_freeze", 0.03) and \
+                t.get("strategy") not in manager_mod.INDEX_STRATEGIES:
+            alert("כתום", t["id"], "ירד %.1f%% ביום: לא קונה עד מחר" % (-(r["day_return"]) * 100))
+        if t["id"] in (trial.get("behind") or []):
+            alert("כתום", t["id"], "מפגר אחרי המתמודדים החדשים בניסיון (יום %s מתוך %s)" % (trial.get("day"), trial.get("of")))
+        if m.get("no_dd_rule") and dd >= 0.25:
+            alert("אדום", t["id"], "ירידה של %.1f%% מהשיא: מעל הגרוע בבדיקה. הבעלים מחליט אם להחליף את המנהל" % (dd * 100))
+        if t.get("strategy") == "vacant":
+            alert("אפור", t["id"], "עוד אין כללי השקעה: הכסף מושקע ב-QQQ")
+    for o in orders:
+        alert("כחול", o["trader"], "מכירה בהוראת המנהל ממתינה לפתיחה: %s. %s" % (o["sym"], o.get("reason") or ""))
+    mgr_rows += alerts
+    # the last trading day's events (times in New York)
+    stamps = [r["t"] for r in equity if len(r["t"]) > 10] + [p["opened"] for p in positions] + \
+        [c["closed"] for c in trades if c.get("closed")]
+    def et(ts):
+        if not ts:
+            return None, None
+        d = dt.datetime.fromisoformat(ts.replace("Z", "+00:00")).astimezone(run.NY)
+        return d.date().isoformat(), d.strftime("%H:%M")
+    last_day = et(max(stamps))[0] if stamps else None
+    events = []
+    if last_day:
+        for p in positions:
+            d, hm = et(p["opened"])
+            if d == last_day:
+                events.append((p["opened"], {"row": "event", "key": "b:%s:%s" % (p["trader"], p["sym"]), "title": hm,
+                               "text": p.get("trigger") or p.get("reason") or "", "trader": p["trader"], "day": d,
+                               "extra": json.dumps({"kind": "buy", "sym": p["sym"], "amount": round(p["entry"] * p["qty"], 2),
+                                                    "ref": "pos"}, ensure_ascii=False)}))
+        for c in trades:
+            d, hm = et(c["closed"] or "")
+            if d == last_day:
+                events.append((c["closed"], {"row": "event", "key": "s:%s:%s:%s" % (c["trader"], c["sym"], c["closed"]), "title": hm,
+                               "text": c.get("reason") or "", "trader": c["trader"], "day": d,
+                               "extra": json.dumps({"kind": "sell", "sym": c["sym"], "pnl": c.get("pnl"), "ret": c.get("ret"),
+                                                    "closed": c["closed"], "ref": "trade"}, ensure_ascii=False)}))
+        for i, l in enumerate(manager_mod.read_log(root, last_day)):
+            d, hm = et(l["t"])
+            events.append((l["t"], {"row": "event", "key": "m%d" % i, "title": hm, "trader": l["trader"], "day": d,
+                           "text": "%s: %s" % (l.get("rule") or "", l.get("detail") or ""),
+                           "extra": json.dumps({"kind": "mgr", "sym": l.get("sym"), "action": l.get("action")}, ensure_ascii=False)}))
+    events.sort(key=lambda x: x[0], reverse=True)
+    mgr_rows += [e for _, e in events[:80]]
     sw = desk.get("swap") or {}
     if sw.get("replace"):
         mgr_rows.append({"row": "swap", "key": "swap", "title": sw.get("decided"), "text": sw.get("reason"),
