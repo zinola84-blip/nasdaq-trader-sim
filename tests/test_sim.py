@@ -567,6 +567,23 @@ class ManagerOrderTest(unittest.TestCase):
             self.assertEqual([l["action"] for l in log if l["action"] == "sell"], ["sell", "sell"])
 
 
+class EarlyCloseTest(unittest.TestCase):
+    def test_overnight_rebound_on_a_13_00_close(self):
+        with Root() as root:
+            api = FakeApi(TODAY)
+            ctx = ctx_for(api, root, et(12, 45))
+            ctx["close_et"] = et(13, 0)
+            b = ctx["rows"]["BBB"]["close"]
+            ctx["rows"]["BBB"]["adv20"] = 80e6
+            ctx["prices"]["BBB"] = b * 0.8
+            ctx["snaps"]["BBB"]["dailyBar"].update(h=b, l=b * 0.79)
+            pf = Portfolio("night")
+            strategies.overnight_rebound(pf, dict(ctx, now=et(12, 30)))      # before close-20
+            self.assertEqual(pf.positions, {})
+            strategies.overnight_rebound(pf, ctx)
+            self.assertIn("BBB", pf.positions)
+
+
 class ManagerTest(unittest.TestCase):
     def _mgr(self, root, pfs, rows, prices, extra=None):
         from sim import manager
