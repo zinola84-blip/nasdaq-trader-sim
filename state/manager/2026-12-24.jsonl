@@ -8,3 +8,5 @@
 {"t": "2026-12-24T15:15:15Z", "trader": "orb", "sym": "ORBS", "action": "shrink", "rule": "הקטנת גודל", "detail": "833 במקום 5002 מניות: מניה מתחת ל-$5: עד 5%"}
 {"t": "2026-12-24T15:15:15Z", "trader": "orb", "sym": "SMCX", "action": "block", "rule": "תעודת סל", "detail": "סוחר מניות לא קונה תעודות סל"}
 {"t": "2026-12-24T15:15:15Z", "trader": "orb", "sym": "DFDV", "action": "shrink", "rule": "הקטנת גודל", "detail": "248 במקום 1489 מניות: מניה מתחת ל-$5: עד 5%"}
+{"t": "2026-12-24T17:30:18Z", "trader": "oversold", "sym": "SKRE", "action": "block", "rule": "תעודת סל", "detail": "סוחר מניות לא קונה תעודות סל"}
+{"t": "2026-12-24T17:30:18Z", "trader": "oversold", "sym": "ATER", "action": "shrink", "rule": "הקטנת גודל", "detail": "230 במקום 460 מניות: מניה מתחת ל-$5: עד 5%"}

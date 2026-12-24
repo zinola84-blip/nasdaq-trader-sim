@@ -563,16 +563,16 @@
  },
  "park": {
   "cost": 9474.586685714286,
-  "last": 681.9,
+  "last": 681.92,
   "qty": 14,
   "realized": 64.93778571428652,
   "sym": "QQQ"
  },
  "positions": {
   "DFDV": {
-   "checked_to": "2026-12-24T17:10:00Z",
+   "checked_to": "2026-12-24T17:25:00Z",
    "entry": 2.021,
-   "last": 2.0,
+   "last": 2.01,
    "meta": {
     "info": [
      [
