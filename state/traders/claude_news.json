@@ -420,21 +420,29 @@
   {
    "msg": "PARK +1 QQQ @ 682.90",
    "t": "2026-12-24T15:42:07Z"
+  },
+  {
+   "msg": "NOTE No buys. The dated news shows no new negative on the holdings. SGRY has a rival bid but already trades close to the bid story, so upside is limited. REPL is up about 2% with no fresh news and a recent director sale. MRNA recovered from the morning low, so its stop moved up to 243.50.",
+   "t": "2026-12-24T16:41:21Z"
+  },
+  {
+   "msg": "MRNA stop -> 243.50 (Recovered to about 251 from today's 244.61 low; stop moved to just under that low)",
+   "t": "2026-12-24T16:41:21Z"
   }
  ],
  "meta": {},
  "park": {
   "cost": 4718.9884999999995,
-  "last": 682.56,
+  "last": 681.875,
   "qty": 7,
   "realized": 3.522799999999961,
   "sym": "QQQ"
  },
  "positions": {
   "DUOT": {
-   "checked_to": "2026-12-24T15:40:00Z",
+   "checked_to": "2026-12-24T16:35:00Z",
    "entry": 2.9565,
-   "last": 2.9,
+   "last": 2.88,
    "meta": {
     "info": [
      [
@@ -491,9 +499,9 @@
    "target": 3.6
   },
   "MRNA": {
-   "checked_to": "2026-12-24T15:40:00Z",
+   "checked_to": "2026-12-24T16:40:00Z",
    "entry": 248.039,
-   "last": 246.68,
+   "last": 250.47,
    "meta": {
     "info": [
      [
@@ -546,12 +554,13 @@
    "opened": "2026-12-23T18:41:59Z",
    "qty": 4,
    "reason": "FDA granted priority review to the Moderna/Merck cancer vaccine (Dec 22), after positive Phase 2 bladder data on Dec 20; today's dip to 239 was bought and the stock is back well above the day's average price",
-   "stop": 238.5,
+   "stop": 243.5,
    "target": 275.0
   },
   "NTSK": {
+   "checked_to": "2026-12-24T16:40:00Z",
    "entry": 40.3502,
-   "last": 40.33,
+   "last": 40.3,
    "meta": {
     "info": [
      [
@@ -608,9 +617,9 @@
    "target": 45.0
   },
   "SIBN": {
-   "checked_to": "2026-12-24T15:25:00Z",
+   "checked_to": "2026-12-24T16:30:00Z",
    "entry": 25.6428,
-   "last": 25.255,
+   "last": 25.39,
    "meta": {
     "info": [
      [
@@ -667,9 +676,9 @@
    "target": 28.5
   },
   "TLS": {
-   "checked_to": "2026-12-24T15:40:00Z",
+   "checked_to": "2026-12-24T16:30:00Z",
    "entry": 11.8959,
-   "last": 11.86,
+   "last": 11.575,
    "meta": {
     "info": [
      [

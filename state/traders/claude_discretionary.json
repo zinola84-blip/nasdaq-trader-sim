@@ -556,20 +556,29 @@
   {
    "msg": "BUY 29 GEN @ 32.90 (Breakout above the 32.80 ten-day high after a tight three-day range, trading near the day high; steady, not extended)",
    "t": "2026-12-24T15:42:09Z"
+  },
+  {
+   "msg": "NOTE No buys. IDXX is just above its 729.55 breakout level, but volume is only about a tenth of a normal day in a shortened session, and GEN, bought on a similar breakout, is already back under its level. Most big gainers are up 15% or more, which is over the limit. SHMD is in profit, so its stop moved up to 2.53.",
+   "t": "2026-12-24T16:41:22Z"
+  },
+  {
+   "msg": "SHMD stop -> 2.53 (Up about 4% from entry; stop moved to just under today's low of 2.54)",
+   "t": "2026-12-24T16:41:22Z"
   }
  ],
  "meta": {},
  "park": {
   "cost": 6055.2378,
-  "last": 682.56,
+  "last": 681.875,
   "qty": 9,
   "realized": 1.9283000000000357,
   "sym": "QQQ"
  },
  "positions": {
   "GEN": {
+   "checked_to": "2026-12-24T16:40:00Z",
    "entry": 32.8964,
-   "last": 32.88,
+   "last": 32.77,
    "meta": {
     "info": [
      [
@@ -622,9 +631,9 @@
    "target": 35.5
   },
   "KOD": {
-   "checked_to": "2026-12-24T15:40:00Z",
+   "checked_to": "2026-12-24T16:40:00Z",
    "entry": 115.3176,
-   "last": 114.29,
+   "last": 114.67,
    "meta": {
     "info": [
      [
@@ -681,9 +690,9 @@
    "target": 128.0
   },
   "SHMD": {
-   "checked_to": "2026-12-24T15:35:00Z",
+   "checked_to": "2026-12-24T16:35:00Z",
    "entry": 2.5913,
-   "last": 2.585,
+   "last": 2.69,
    "meta": {
     "info": [
      [
@@ -736,13 +745,13 @@
    "opened": "2026-12-23T17:41:44Z",
    "qty": 187,
    "reason": "Breakout above the 2.46 ten-day high, making higher highs all session and trading at the day high, above the day's average price; no company news behind the move",
-   "stop": 2.45,
+   "stop": 2.53,
    "target": 3.1
   },
   "SIBN": {
-   "checked_to": "2026-12-24T15:25:00Z",
+   "checked_to": "2026-12-24T16:30:00Z",
    "entry": 25.6428,
-   "last": 25.255,
+   "last": 25.39,
    "meta": {
     "info": [
      [
