@@ -342,16 +342,16 @@
  "meta": {},
  "park": {
   "cost": 681.4606,
-  "last": 683.125,
+  "last": 682.455,
   "qty": 1,
   "realized": 0.0,
   "sym": "QQQ"
  },
  "positions": {
   "BMRN": {
-   "checked_to": "2026-12-24T15:10:00Z",
+   "checked_to": "2026-12-24T15:25:00Z",
    "entry": 63.8319,
-   "last": 63.82,
+   "last": 63.995,
    "meta": {
     "info": [
      [
@@ -396,9 +396,9 @@
    "target": null
   },
   "BSY": {
-   "checked_to": "2026-12-24T15:10:00Z",
+   "checked_to": "2026-12-24T15:25:00Z",
    "entry": 38.2941,
-   "last": 37.175,
+   "last": 37.17,
    "meta": {},
    "opened": "2026-12-17T20:40:51Z",
    "qty": 26,
@@ -407,9 +407,9 @@
    "target": null
   },
   "ENTX": {
-   "checked_to": "2026-12-24T14:55:00Z",
+   "checked_to": "2026-12-24T15:20:00Z",
    "entry": 3.1516,
-   "last": 3.11,
+   "last": 3.22,
    "meta": {},
    "opened": "2026-12-21T20:40:50Z",
    "qty": 325,
@@ -418,9 +418,9 @@
    "target": null
   },
   "FOSL": {
-   "checked_to": "2026-12-24T15:05:00Z",
+   "checked_to": "2026-12-24T15:25:00Z",
    "entry": 7.5838,
-   "last": 7.78,
+   "last": 7.79,
    "meta": {
     "info": [
      [
@@ -465,9 +465,9 @@
    "target": null
   },
   "HAS": {
-   "checked_to": "2026-12-24T15:10:00Z",
+   "checked_to": "2026-12-24T15:25:00Z",
    "entry": 104.5723,
-   "last": 107.655,
+   "last": 108.22,
    "meta": {},
    "opened": "2026-12-21T20:40:50Z",
    "qty": 9,
@@ -476,9 +476,9 @@
    "target": null
   },
   "MBX": {
-   "checked_to": "2026-12-24T14:45:00Z",
+   "checked_to": "2026-12-24T15:25:00Z",
    "entry": 71.5908,
-   "last": 70.3,
+   "last": 71.42,
    "meta": {},
    "opened": "2026-12-21T20:40:50Z",
    "qty": 14,
@@ -487,9 +487,9 @@
    "target": null
   },
   "PERI": {
-   "checked_to": "2026-12-24T15:10:00Z",
+   "checked_to": "2026-12-24T15:25:00Z",
    "entry": 11.1506,
-   "last": 11.17,
+   "last": 11.2,
    "meta": {
     "info": [
      [
@@ -545,9 +545,9 @@
    "target": null
   },
   "VOR": {
-   "checked_to": "2026-12-24T15:05:00Z",
+   "checked_to": "2026-12-24T15:25:00Z",
    "entry": 19.7599,
-   "last": 20.45,
+   "last": 20.345,
    "meta": {
     "info": [
      [
