@@ -1,0 +1,20 @@
+{
+ "cash": 461.513,
+ "closed": [],
+ "id": "gideon",
+ "log": [
+  {
+   "msg": "PARK +14 QQQ @ 681.32",
+   "t": "2026-12-24T14:30:21Z"
+  }
+ ],
+ "meta": {},
+ "park": {
+  "cost": 9538.487000000001,
+  "last": 680.98,
+  "qty": 14,
+  "realized": 0.0,
+  "sym": "QQQ"
+ },
+ "positions": {}
+}

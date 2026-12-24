@@ -1,5 +1,5 @@
 {
- "cash": 0.4382,
+ "cash": 535.044,
  "closed": [
   {
    "closed": "2026-12-21T17:30:00Z",
@@ -36,6 +36,20 @@
    "reason": "stop",
    "ret": -0.06201,
    "sym": "SANA"
+  },
+  {
+   "closed": "2026-12-24T14:30:00Z",
+   "entry": 1.5108,
+   "entry_reason": "chase +16.2% today",
+   "exit": 1.6092,
+   "info": null,
+   "opened": "2026-12-22T15:40:38Z",
+   "pnl": 116.01,
+   "qty": 1179,
+   "reason": "stop (gap)",
+   "ret": 0.06513,
+   "sym": "AREC",
+   "trigger": null
   }
  ],
  "id": "chaser",
@@ -83,34 +97,29 @@
   {
    "msg": "BUY 1773 AUTL @ 1.02 (chase +8.8% today)",
    "t": "2026-12-22T16:52:27Z"
+  },
+  {
+   "msg": "SELL 1179 AREC @ 1.61 pnl 116.01 (stop (gap))",
+   "t": "2026-12-24T14:30:00Z"
+  },
+  {
+   "msg": "PARK +2 QQQ @ 681.32",
+   "t": "2026-12-24T14:30:21Z"
   }
  ],
  "meta": {},
  "park": {
-  "cost": 0.0,
-  "last": 675.82,
-  "qty": 0,
+  "cost": 1362.641,
+  "last": 680.98,
+  "qty": 2,
   "realized": 0.0,
   "sym": "QQQ"
  },
  "positions": {
-  "AREC": {
-   "checked_to": "2026-12-23T20:40:00Z",
-   "entry": 1.5108,
-   "last": 1.845,
-   "meta": {
-    "high": 1.86
-   },
-   "opened": "2026-12-22T15:40:38Z",
-   "qty": 1179,
-   "reason": "chase +16.2% today",
-   "stop": 1.674,
-   "target": null
-  },
   "AUTL": {
-   "checked_to": "2026-12-23T20:40:00Z",
+   "checked_to": "2026-12-24T14:30:00Z",
    "entry": 1.0155,
-   "last": 1.005,
+   "last": 0.9804,
    "meta": {
     "high": 1.06
    },
@@ -147,9 +156,9 @@
    "target": null
   },
   "VUZI": {
-   "checked_to": "2026-12-23T20:40:00Z",
+   "checked_to": "2026-12-24T14:30:00Z",
    "entry": 1.3057,
-   "last": 1.285,
+   "last": 1.28,
    "meta": {
     "high": 1.365
    },

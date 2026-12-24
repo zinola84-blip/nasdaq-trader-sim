@@ -407,17 +407,13 @@
   }
  ],
  "meta": {
-  "day": "2026-12-23",
-  "traded": [
-   "METC",
-   "HTZ",
-   "UROY"
-  ],
-  "trades_today": 3
+  "day": "2026-12-24",
+  "traded": [],
+  "trades_today": 0
  },
  "park": {
   "cost": 9407.4461,
-  "last": 675.82,
+  "last": 680.98,
   "qty": 14,
   "realized": 0.0,
   "sym": "QQQ"
