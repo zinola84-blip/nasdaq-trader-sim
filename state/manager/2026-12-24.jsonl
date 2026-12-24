@@ -1,0 +1,7 @@
+{"t": "2026-12-24T14:45:17Z", "trader": "oversold", "sym": "NVDS", "action": "sell", "rule": "הוראת המנהל", "detail": "40 מניות ב-22.34: תעודה הפוכה ממונפת; סוחר מניות לא מחזיק תעודות סל (כלל 7)"}
+{"t": "2026-12-24T14:45:17Z", "trader": "chaser", "sym": "JDZG", "action": "block", "rule": "זינוק שכבר קרה", "detail": "+28.4% היום"}
+{"t": "2026-12-24T14:45:17Z", "trader": "chaser", "sym": "NUCL", "action": "block", "rule": "זינוק שכבר קרה", "detail": "+26.6% היום"}
+{"t": "2026-12-24T14:45:17Z", "trader": "chaser", "sym": "CMRC", "action": "block", "rule": "זינוק שכבר קרה", "detail": "+26.5% היום"}
+{"t": "2026-12-24T14:45:17Z", "trader": "chaser", "sym": "XRX", "action": "block", "rule": "זינוק שכבר קרה", "detail": "+26.2% היום"}
+{"t": "2026-12-24T14:45:17Z", "trader": "chaser", "sym": "AGLT", "action": "block", "rule": "זינוק שכבר קרה", "detail": "+16.1% היום"}
+{"t": "2026-12-24T14:45:17Z", "trader": "chaser", "sym": "CAN", "action": "shrink", "rule": "הקטנת גודל", "detail": "287 במקום 1149 מניות: מניה מתחת ל-$5: עד 5%"}

@@ -1,5 +1,5 @@
 {
- "cash": 287.8843,
+ "cash": 499.5757,
  "closed": [
   {
    "closed": "2026-12-18T20:40:56Z",
@@ -164,6 +164,20 @@
    "ret": 0.00778,
    "sym": "STOK",
    "trigger": null
+  },
+  {
+   "closed": "2026-12-24T14:45:17Z",
+   "entry": 25.2476,
+   "entry_reason": "RSI2 8.2",
+   "exit": 22.3288,
+   "info": null,
+   "opened": "2026-12-18T20:40:56Z",
+   "pnl": -116.75,
+   "qty": 40,
+   "reason": "\u05de\u05db\u05d9\u05e8\u05d4 \u05d1\u05d4\u05d5\u05e8\u05d0\u05ea \u05d4\u05de\u05e0\u05d4\u05dc: \u05ea\u05e2\u05d5\u05d3\u05d4 \u05d4\u05e4\u05d5\u05db\u05d4 \u05de\u05de\u05d5\u05e0\u05e4\u05ea; \u05e1\u05d5\u05d7\u05e8 \u05de\u05e0\u05d9\u05d5\u05ea \u05dc\u05d0 \u05de\u05d7\u05d6\u05d9\u05e7 \u05ea\u05e2\u05d5\u05d3\u05d5\u05ea \u05e1\u05dc (\u05db\u05dc\u05dc 7)",
+   "ret": -0.11561,
+   "sym": "NVDS",
+   "trigger": null
   }
  ],
  "id": "oversold",
@@ -315,13 +329,21 @@
   {
    "msg": "BUY 90 PERI @ 11.15 (RSI2 4.7)",
    "t": "2026-12-23T20:30:17Z"
+  },
+  {
+   "msg": "SELL 40 NVDS @ 22.33 pnl -116.75 (\u05de\u05db\u05d9\u05e8\u05d4 \u05d1\u05d4\u05d5\u05e8\u05d0\u05ea \u05d4\u05de\u05e0\u05d4\u05dc: \u05ea\u05e2\u05d5\u05d3\u05d4 \u05d4\u05e4\u05d5\u05db\u05d4 \u05de\u05de\u05d5\u05e0\u05e4\u05ea; \u05e1\u05d5\u05d7\u05e8 \u05de\u05e0\u05d9\u05d5\u05ea \u05dc\u05d0 \u05de\u05d7\u05d6\u05d9\u05e7 \u05ea\u05e2\u05d5\u05d3\u05d5\u05ea \u05e1\u05dc (\u05db\u05dc\u05dc 7))",
+   "t": "2026-12-24T14:45:17Z"
+  },
+  {
+   "msg": "PARK +1 QQQ @ 681.46",
+   "t": "2026-12-24T14:45:17Z"
   }
  ],
  "meta": {},
  "park": {
-  "cost": 0.0,
-  "last": 680.98,
-  "qty": 0,
+  "cost": 681.4606,
+  "last": 681.12,
+  "qty": 1,
   "realized": 0.0,
   "sym": "QQQ"
  },
@@ -329,7 +351,7 @@
   "BMRN": {
    "checked_to": "2026-12-24T14:30:00Z",
    "entry": 63.8319,
-   "last": 64.03,
+   "last": 64.05,
    "meta": {
     "info": [
      [
@@ -374,9 +396,9 @@
    "target": null
   },
   "BSY": {
-   "checked_to": "2026-12-24T14:30:00Z",
+   "checked_to": "2026-12-24T14:40:00Z",
    "entry": 38.2941,
-   "last": 37.3,
+   "last": 37.2,
    "meta": {},
    "opened": "2026-12-17T20:40:51Z",
    "qty": 26,
@@ -396,9 +418,9 @@
    "target": null
   },
   "FOSL": {
-   "checked_to": "2026-12-23T20:40:00Z",
+   "checked_to": "2026-12-24T14:35:00Z",
    "entry": 7.5838,
-   "last": 7.59,
+   "last": 7.73,
    "meta": {
     "info": [
      [
@@ -443,9 +465,9 @@
    "target": null
   },
   "HAS": {
-   "checked_to": "2026-12-23T20:40:00Z",
+   "checked_to": "2026-12-24T14:40:00Z",
    "entry": 104.5723,
-   "last": 106.66,
+   "last": 107.715,
    "meta": {},
    "opened": "2026-12-21T20:40:50Z",
    "qty": 9,
@@ -454,9 +476,9 @@
    "target": null
   },
   "MBX": {
-   "checked_to": "2026-12-24T14:30:00Z",
+   "checked_to": "2026-12-24T14:40:00Z",
    "entry": 71.5908,
-   "last": 69.38,
+   "last": 70.18,
    "meta": {},
    "opened": "2026-12-21T20:40:50Z",
    "qty": 14,
@@ -464,21 +486,10 @@
    "stop": 64.3995,
    "target": null
   },
-  "NVDS": {
-   "checked_to": "2026-12-24T14:30:00Z",
-   "entry": 25.2476,
-   "last": 22.77,
-   "meta": {},
-   "opened": "2026-12-18T20:40:56Z",
-   "qty": 40,
-   "reason": "RSI2 8.2",
-   "stop": 22.7115,
-   "target": null
-  },
   "PERI": {
-   "checked_to": "2026-12-23T20:35:00Z",
+   "checked_to": "2026-12-24T14:40:00Z",
    "entry": 11.1506,
-   "last": 11.17,
+   "last": 11.16,
    "meta": {
     "info": [
      [
@@ -523,9 +534,9 @@
    "target": null
   },
   "POOL": {
-   "checked_to": "2026-12-23T20:40:00Z",
+   "checked_to": "2026-12-24T14:35:00Z",
    "entry": 198.6993,
-   "last": 198.04,
+   "last": 199.49,
    "meta": {},
    "opened": "2026-12-17T20:40:51Z",
    "qty": 5,
@@ -534,9 +545,9 @@
    "target": null
   },
   "VOR": {
-   "checked_to": "2026-12-23T20:40:00Z",
+   "checked_to": "2026-12-24T14:40:00Z",
    "entry": 19.7599,
-   "last": 19.725,
+   "last": 20.3,
    "meta": {
     "info": [
      [
