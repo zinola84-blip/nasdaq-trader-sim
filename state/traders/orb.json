@@ -500,14 +500,14 @@
  },
  "park": {
   "cost": 6058.479685714286,
-  "last": 682.65,
+  "last": 682.68,
   "qty": 9,
   "realized": 64.93778571428652,
   "sym": "QQQ"
  },
  "positions": {
   "DFDV": {
-   "checked_to": "2026-12-24T15:40:00Z",
+   "checked_to": "2026-12-24T15:55:00Z",
    "entry": 2.021,
    "last": 2.02,
    "meta": {
@@ -564,9 +564,9 @@
    "target": 2.11
   },
   "RPD": {
-   "checked_to": "2026-12-24T15:40:00Z",
+   "checked_to": "2026-12-24T15:55:00Z",
    "entry": 20.5303,
-   "last": 21.01,
+   "last": 21.23,
    "meta": {
     "info": [
      [
