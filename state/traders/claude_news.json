@@ -1,5 +1,5 @@
 {
- "cash": 502.627,
+ "cash": 656.9135,
  "closed": [
   {
    "closed": "2026-12-21T18:00:00Z",
@@ -122,6 +122,20 @@
    "reason": "target",
    "ret": 0.25798,
    "sym": "CRML",
+   "trigger": null
+  },
+  {
+   "closed": "2026-12-24T14:30:00Z",
+   "entry": 2.4912,
+   "entry_reason": "Critical-minerals rally: Pentagon ban on Chinese magnets nears and China threatens countermeasures to the US chip bill (Dec 22); NB +15% on volume, peers MP, USAR, UAMY also up",
+   "exit": 2.3238,
+   "info": null,
+   "opened": "2026-12-22T15:42:05Z",
+   "pnl": -130.07,
+   "qty": 777,
+   "reason": "stop (gap)",
+   "ret": -0.0672,
+   "sym": "NB",
    "trigger": null
   }
  ],
@@ -386,21 +400,41 @@
   {
    "msg": "NOTE \u05d0\u05d9\u05df \u05e7\u05e0\u05d9\u05d5\u05ea \u05d7\u05d3\u05e9\u05d5\u05ea: \u05e0\u05d5\u05ea\u05e8\u05d5 \u05e4\u05d7\u05d5\u05ea \u05de-20 \u05d3\u05e7\u05d5\u05ea \u05dc\u05e1\u05d2\u05d9\u05e8\u05d4. \u05e0\u05d1\u05d3\u05e7\u05d5 \u05d7\u05d3\u05e9\u05d5\u05ea \u05dc\u05db\u05dc \u05d4\u05d4\u05d7\u05d6\u05e7\u05d5\u05ea \u05d5\u05dc\u05d0 \u05e0\u05de\u05e6\u05d0\u05d4 \u05d9\u05d3\u05d9\u05e2\u05d4 \u05e9\u05dc\u05d9\u05dc\u05d9\u05ea \u05d0\u05d5 \u05d4\u05e0\u05e4\u05e7\u05d4, \u05d5\u05dc\u05db\u05df \u05db\u05d5\u05dc\u05df \u05e0\u05e9\u05d0\u05e8\u05d5\u05ea. NB \u05e0\u05d7\u05dc\u05e9\u05ea \u05dc\u05e7\u05e8\u05d0\u05ea \u05d4\u05e1\u05d2\u05d9\u05e8\u05d4, \u05d5\u05d4\u05e1\u05d8\u05d5\u05e4 \u05d1-2.53$ \u05e0\u05d5\u05e2\u05dc \u05e8\u05d5\u05d5\u05d7 \u05e7\u05d8\u05df.",
    "t": "2026-12-23T20:41:17Z"
+  },
+  {
+   "msg": "SELL 777 NB @ 2.32 pnl -130.07 (stop (gap))",
+   "t": "2026-12-24T14:30:00Z"
+  },
+  {
+   "msg": "NOTE Bought NTSK on a breakout backed by strong December results and analyst target raises. No bad news on DUOT, TLS, MRNA or SIBN. SIBN is back under its breakout level, so its stop moved up to 24.85. MRNA is weak today but its reason stands and the 238.50 stop stays.",
+   "t": "2026-12-24T15:42:07Z"
+  },
+  {
+   "msg": "SIBN stop -> 24.85 (Slipped back under the 25.37 breakout level; a move below 25 means the breakout failed, so the risk is cut)",
+   "t": "2026-12-24T15:42:07Z"
+  },
+  {
+   "msg": "BUY 24 NTSK @ 40.35 (Earnings beat and raised revenue outlook in December, then target raises from J.P. Morgan (41) and Wells Fargo (40); today it breaks above the Dec 18 high of about 40)",
+   "t": "2026-12-24T15:42:07Z"
+  },
+  {
+   "msg": "PARK +1 QQQ @ 682.90",
+   "t": "2026-12-24T15:42:07Z"
   }
  ],
  "meta": {},
  "park": {
-  "cost": 4036.0872,
-  "last": 675.725,
-  "qty": 6,
+  "cost": 4718.9884999999995,
+  "last": 682.56,
+  "qty": 7,
   "realized": 3.522799999999961,
   "sym": "QQQ"
  },
  "positions": {
   "DUOT": {
-   "checked_to": "2026-12-23T20:35:00Z",
+   "checked_to": "2026-12-24T15:40:00Z",
    "entry": 2.9565,
-   "last": 2.855,
+   "last": 2.9,
    "meta": {
     "info": [
      [
@@ -457,9 +491,9 @@
    "target": 3.6
   },
   "MRNA": {
-   "checked_to": "2026-12-23T20:35:00Z",
+   "checked_to": "2026-12-24T15:40:00Z",
    "entry": 248.039,
-   "last": 248.845,
+   "last": 246.68,
    "meta": {
     "info": [
      [
@@ -515,21 +549,68 @@
    "stop": 238.5,
    "target": 275.0
   },
-  "NB": {
-   "checked_to": "2026-12-23T20:40:00Z",
-   "entry": 2.4912,
-   "last": 2.55,
-   "meta": {},
-   "opened": "2026-12-22T15:42:05Z",
-   "qty": 777,
-   "reason": "Critical-minerals rally: Pentagon ban on Chinese magnets nears and China threatens countermeasures to the US chip bill (Dec 22); NB +15% on volume, peers MP, USAR, UAMY also up",
-   "stop": 2.53,
-   "target": 3.1
+  "NTSK": {
+   "entry": 40.3502,
+   "last": 40.33,
+   "meta": {
+    "info": [
+     [
+      "\u05e7\u05d8\u05dc\u05d9\u05d6\u05d8\u05d5\u05e8",
+      "\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05e8\u05d1\u05e2\u05d5\u05df 3 \u05de\u05e2\u05dc \u05d4\u05e6\u05d9\u05e4\u05d9\u05d5\u05ea \u05d5\u05d4\u05e2\u05dc\u05d0\u05ea \u05ea\u05d7\u05d6\u05d9\u05ea \u05d4\u05d4\u05db\u05e0\u05e1\u05d5\u05ea; \u05d1\u05d9\u05e7\u05d5\u05e9 \u05dc\u05d0\u05d1\u05d8\u05d7\u05ea AI"
+     ],
+     [
+      "\u05de\u05d5\u05e2\u05d3 \u05d4\u05d9\u05d3\u05d9\u05e2\u05d4",
+      "\u05d4\u05d3\u05d5\u05d7 \u05d1\u05ea\u05d7\u05d9\u05dc\u05ea \u05d3\u05e6\u05de\u05d1\u05e8; J.P. Morgan \u05d4\u05e2\u05dc\u05d5 \u05d9\u05e2\u05d3 \u05dc-41$ \u05d1-16.12 \u05d5-Wells Fargo \u05dc-40$ \u05d1-18.12. \u05d0\u05d9\u05df \u05d9\u05d3\u05d9\u05e2\u05d4 \u05d7\u05d3\u05e9\u05d4 \u05de\u05d4\u05d9\u05d5\u05dd"
+     ],
+     [
+      "\u05e9\u05d9\u05e0\u05d5\u05d9 \u05d4\u05d9\u05d5\u05dd",
+      "\u05db-+3.4%, \u05de\u05d5\u05dc QQQ +0.7%"
+     ],
+     [
+      "\u05de\u05e8\u05d7\u05e7 \u05de\u05d4\u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05de\u05d9",
+      "\u05db-0.5% \u05de\u05ea\u05d7\u05ea \u05dc-40.55$ (IEX)"
+     ],
+     [
+      "\u05d1\u05d3\u05d9\u05e7\u05ea \u05d3\u05d9\u05dc\u05d5\u05dc",
+      "\u05dc\u05d0 \u05e0\u05de\u05e6\u05d0\u05d4 \u05d4\u05e0\u05e4\u05e7\u05d4; \u05e7\u05e8\u05df Lightspeed \u05d3\u05d9\u05d5\u05d5\u05d7\u05d4 \u05e2\u05dc \u05de\u05db\u05d9\u05e8\u05d5\u05ea \u05e7\u05d8\u05e0\u05d5\u05ea, \u05db-247 \u05d0\u05dc\u05e3 \u05d3\u05d5\u05dc\u05e8"
+     ],
+     [
+      "\u05e1\u05d9\u05db\u05d5\u05df \u05e2\u05d9\u05e7\u05e8\u05d9",
+      "\u05d4\u05de\u05e0\u05d9\u05d4 \u05db\u05d1\u05e8 \u05e2\u05dc\u05ea\u05d4 \u05db-60% \u05d1\u05d7\u05d5\u05d3\u05e9 \u05d5\u05e7\u05e8\u05d5\u05d1\u05d4 \u05dc\u05d9\u05e2\u05d3\u05d9 \u05d4\u05d0\u05e0\u05dc\u05d9\u05e1\u05d8\u05d9\u05dd; \u05d9\u05d5\u05dd \u05de\u05e1\u05d7\u05e8 \u05de\u05e7\u05d5\u05e6\u05e8"
+     ],
+     [
+      "\u05e0\u05d9\u05de\u05d5\u05e7",
+      "Earnings beat and raised revenue outlook in December, then target raises from J.P. Morgan (41) and Wells Fargo (40); today it breaks above the Dec 18 high of about 40"
+     ],
+     [
+      "\u05e1\u05d8\u05d5\u05e4",
+      "$38.20 (-5.3%)"
+     ],
+     [
+      "\u05d9\u05e2\u05d3",
+      "$45.00 (+11.6%)"
+     ],
+     [
+      "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
+      "24 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 9.9% \u05de\u05d4\u05ea\u05d9\u05e7"
+     ],
+     [
+      "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
+      "$51 (0.5% \u05de\u05d4\u05ea\u05d9\u05e7)"
+     ]
+    ],
+    "trigger": "\u05e4\u05e8\u05d9\u05e6\u05d4 \u05de\u05e2\u05dc \u05d4\u05e9\u05d9\u05d0 \u05e9\u05dc 18.12, \u05db-40$, \u05d0\u05d7\u05e8\u05d9 \u05d3\u05d5\u05d7 \u05d7\u05d6\u05e7 \u05d5\u05d4\u05e2\u05dc\u05d0\u05d5\u05ea \u05de\u05d7\u05d9\u05e8\u05d9 \u05d9\u05e2\u05d3"
+   },
+   "opened": "2026-12-24T15:42:07Z",
+   "qty": 24,
+   "reason": "Earnings beat and raised revenue outlook in December, then target raises from J.P. Morgan (41) and Wells Fargo (40); today it breaks above the Dec 18 high of about 40",
+   "stop": 38.2,
+   "target": 45.0
   },
   "SIBN": {
-   "checked_to": "2026-12-23T20:40:00Z",
+   "checked_to": "2026-12-24T15:25:00Z",
    "entry": 25.6428,
-   "last": 25.41,
+   "last": 25.255,
    "meta": {
     "info": [
      [
@@ -582,13 +663,13 @@
    "opened": "2026-12-23T15:42:00Z",
    "qty": 38,
    "reason": "Piper Sandler raised its target to $30 today after Truist went to $32 on Dec 18; stock breaks above its 10-day high on heavy early volume",
-   "stop": 24.25,
+   "stop": 24.85,
    "target": 28.5
   },
   "TLS": {
-   "checked_to": "2026-12-23T20:35:00Z",
+   "checked_to": "2026-12-24T15:40:00Z",
    "entry": 11.8959,
-   "last": 11.63,
+   "last": 11.86,
    "meta": {
     "info": [
      [

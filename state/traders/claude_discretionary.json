@@ -1,5 +1,5 @@
 {
- "cash": 37.274,
+ "cash": 173.1406,
  "closed": [
   {
    "closed": "2026-12-21T16:41:34Z",
@@ -190,6 +190,20 @@
    "reason": "This is a takeover stock, not a clean breakout: the signed deal is $25 cash (plus a fee of up to $1.61) and the price is above that, so upside is limited and a drop toward the deal price is possible. Taking the gain",
    "ret": 0.0205,
    "sym": "SGRY",
+   "trigger": null
+  },
+  {
+   "closed": "2026-12-24T14:30:00Z",
+   "entry": 2.4912,
+   "entry_reason": "Top gainer (+15%) with strong volume, above the day's VWAP; several mining names lead the gainers list together",
+   "exit": 2.3238,
+   "info": null,
+   "opened": "2026-12-22T15:42:07Z",
+   "pnl": -78.51,
+   "qty": 469,
+   "reason": "stop (gap)",
+   "ret": -0.0672,
+   "sym": "NB",
    "trigger": null
   }
  ],
@@ -526,21 +540,91 @@
   {
    "msg": "NOTE \u05d0\u05d9\u05df \u05e7\u05e0\u05d9\u05d5\u05ea \u05d7\u05d3\u05e9\u05d5\u05ea: \u05e0\u05d5\u05ea\u05e8\u05d5 \u05e4\u05d7\u05d5\u05ea \u05de-20 \u05d3\u05e7\u05d5\u05ea \u05dc\u05e1\u05d2\u05d9\u05e8\u05d4. KOD \u05d5-SHMD \u05e0\u05e1\u05d7\u05e8\u05d5\u05ea \u05de\u05e2\u05dc \u05d4\u05de\u05d7\u05d9\u05e8 \u05d4\u05de\u05de\u05d5\u05e6\u05e2 \u05d4\u05d9\u05d5\u05de\u05d9 \u05d5-SIBN \u05e1\u05d1\u05d9\u05d1\u05d5, \u05d5\u05d4\u05e1\u05d8\u05d5\u05e4\u05d9\u05dd \u05e0\u05e9\u05d0\u05e8\u05d9\u05dd. NB \u05e0\u05d7\u05dc\u05e9\u05ea \u05dc\u05e7\u05e8\u05d0\u05ea \u05d4\u05e1\u05d2\u05d9\u05e8\u05d4, \u05d5\u05d4\u05e1\u05d8\u05d5\u05e4 \u05d1-2.53$ \u05e0\u05d5\u05e2\u05dc \u05e8\u05d5\u05d5\u05d7 \u05e7\u05d8\u05df.",
    "t": "2026-12-23T20:41:19Z"
+  },
+  {
+   "msg": "SELL 469 NB @ 2.32 pnl -78.51 (stop (gap))",
+   "t": "2026-12-24T14:30:00Z"
+  },
+  {
+   "msg": "NOTE One buy, GEN, the cleanest breakout on the scanner. Skipped the big gainers: most are already up 15% or more. KOD and SHMD hold above their stops. SIBN is back under its breakout level, so its stop moved up to 24.85.",
+   "t": "2026-12-24T15:42:09Z"
+  },
+  {
+   "msg": "SIBN stop -> 24.85 (Slipped back under the 25.37 breakout level; a move below 25 means the breakout failed, so the risk is cut)",
+   "t": "2026-12-24T15:42:09Z"
+  },
+  {
+   "msg": "BUY 29 GEN @ 32.90 (Breakout above the 32.80 ten-day high after a tight three-day range, trading near the day high; steady, not extended)",
+   "t": "2026-12-24T15:42:09Z"
   }
  ],
  "meta": {},
  "park": {
   "cost": 6055.2378,
-  "last": 675.73,
+  "last": 682.56,
   "qty": 9,
   "realized": 1.9283000000000357,
   "sym": "QQQ"
  },
  "positions": {
+  "GEN": {
+   "entry": 32.8964,
+   "last": 32.88,
+   "meta": {
+    "info": [
+     [
+      "\u05ea\u05d1\u05e0\u05d9\u05ea",
+      "\u05d4\u05ea\u05db\u05d5\u05d5\u05e6\u05d5\u05ea \u05ea\u05e0\u05d5\u05d3\u05ea\u05d9\u05d5\u05ea \u05d5\u05e4\u05e8\u05d9\u05e6\u05d4 \u05de\u05e2\u05dc 32.80$"
+     ],
+     [
+      "\u05e9\u05d9\u05e0\u05d5\u05d9 \u05d4\u05d9\u05d5\u05dd",
+      "\u05db-+1.9%, \u05de\u05d5\u05dc QQQ +0.7%"
+     ],
+     [
+      "\u05de\u05e8\u05d7\u05e7 \u05de\u05d4\u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05de\u05d9",
+      "\u05db-0.3% \u05de\u05ea\u05d7\u05ea \u05dc-32.98$ (IEX)"
+     ],
+     [
+      "\u05d7\u05d5\u05d6\u05e7 \u05d1-63 \u05d9\u05de\u05d9\u05dd",
+      "+40%"
+     ],
+     [
+      "\u05e1\u05d9\u05db\u05d5\u05df \u05e2\u05d9\u05e7\u05e8\u05d9",
+      "\u05d4\u05e4\u05e8\u05d9\u05e6\u05d4 \u05e6\u05e8\u05d4 \u05d5\u05d4\u05e9\u05d9\u05d0 \u05e9\u05dc 8.12, 33.07$, \u05e2\u05d5\u05d3 \u05dc\u05d0 \u05e0\u05e9\u05d1\u05e8; \u05d9\u05d5\u05dd \u05de\u05e1\u05d7\u05e8 \u05de\u05e7\u05d5\u05e6\u05e8"
+     ],
+     [
+      "\u05e0\u05d9\u05de\u05d5\u05e7",
+      "Breakout above the 32.80 ten-day high after a tight three-day range, trading near the day high; steady, not extended"
+     ],
+     [
+      "\u05e1\u05d8\u05d5\u05e4",
+      "$31.70 (-3.6%)"
+     ],
+     [
+      "\u05d9\u05e2\u05d3",
+      "$35.50 (+8.0%)"
+     ],
+     [
+      "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
+      "29 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 9.9% \u05de\u05d4\u05ea\u05d9\u05e7"
+     ],
+     [
+      "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
+      "$34 (0.4% \u05de\u05d4\u05ea\u05d9\u05e7)"
+     ]
+    ],
+    "trigger": "\u05e4\u05e8\u05d9\u05e6\u05d4 \u05de\u05e2\u05dc \u05e9\u05d9\u05d0 10 \u05d9\u05de\u05d9\u05dd, 32.80$, \u05d0\u05d7\u05e8\u05d9 \u05e9\u05dc\u05d5\u05e9\u05d4 \u05d9\u05de\u05d9\u05dd \u05e9\u05dc \u05ea\u05e0\u05d5\u05e2\u05d4 \u05e6\u05e8\u05d4"
+   },
+   "opened": "2026-12-24T15:42:09Z",
+   "qty": 29,
+   "reason": "Breakout above the 32.80 ten-day high after a tight three-day range, trading near the day high; steady, not extended",
+   "stop": 31.7,
+   "target": 35.5
+  },
   "KOD": {
-   "checked_to": "2026-12-23T20:40:00Z",
+   "checked_to": "2026-12-24T15:40:00Z",
    "entry": 115.3176,
-   "last": 113.33,
+   "last": 114.29,
    "meta": {
     "info": [
      [
@@ -596,21 +680,10 @@
    "stop": 108.8,
    "target": 128.0
   },
-  "NB": {
-   "checked_to": "2026-12-23T20:40:00Z",
-   "entry": 2.4912,
-   "last": 2.555,
-   "meta": {},
-   "opened": "2026-12-22T15:42:07Z",
-   "qty": 469,
-   "reason": "Top gainer (+15%) with strong volume, above the day's VWAP; several mining names lead the gainers list together",
-   "stop": 2.53,
-   "target": 3.1
-  },
   "SHMD": {
-   "checked_to": "2026-12-23T20:35:00Z",
+   "checked_to": "2026-12-24T15:35:00Z",
    "entry": 2.5913,
-   "last": 2.59,
+   "last": 2.585,
    "meta": {
     "info": [
      [
@@ -667,9 +740,9 @@
    "target": 3.1
   },
   "SIBN": {
-   "checked_to": "2026-12-23T20:40:00Z",
+   "checked_to": "2026-12-24T15:25:00Z",
    "entry": 25.6428,
-   "last": 25.41,
+   "last": 25.255,
    "meta": {
     "info": [
      [
@@ -722,7 +795,7 @@
    "opened": "2026-12-23T15:42:03Z",
    "qty": 37,
    "reason": "VCP breakout above the 25.37 pivot with early volume already about double yesterday's full day (IEX); small gap, not extended",
-   "stop": 24.25,
+   "stop": 24.85,
    "target": 28.5
   }
  }
