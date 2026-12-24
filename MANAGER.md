@@ -23,10 +23,11 @@ Sections, each a bold lead-in:
 2. **מה הצליח:** up to 2 trades (`best`), trigger and why it worked.
 3. **מה התפקשש:** up to 2 trades (`worst`), trigger and the mistake: bad rule, bad execution, or
    plain bad luck.
-4. **חריגות מהחוקים:** what the manager blocked or cut (`manager_actions`), or "אין".
-5. **ההוראות למחר:** one change for each trader that needs one. Only things in his power
-   (block, shrink, freeze, warn); a proposal that needs the owner (fire, hire, more risk, a new
-   strategy) is written as a recommendation to the owner.
+4. **חריגות מהחוקים:** what the manager blocked, cut or sold (`manager_actions`), or "אין".
+5. **ההוראות למחר:** one change for each trader that needs one, as decisions he has already
+   made, not questions. Only things in his power (block, shrink, freeze, warn, sell a position);
+   a proposal that needs the owner (fire, hire, more risk, a new strategy) is written as a
+   recommendation to the owner.
 6. **מצב תעסוקה:** safe / probation / recommended for firing, from `traders[].status`.
    If `trial` is present, add "יום N מתוך 20 בניסיון" and how each trader on trial stands against
    the two new ones (`return_since_start`). When `trial.due` is true, recommend to the owner to
@@ -34,12 +35,21 @@ Sections, each a bold lead-in:
    config/traders.json so it is raised once. A trader holding cash because its rule says so (the
    TQQQ dip buyer while QQQ is below its SMA200) is not passive: do not flag it.
 
+**Single trades are Gideon's call, never the owner's** (owner, 2026-12-24: "גדעון המנהל הוא
+מחליט, אני לא הולך להתערב בכל קניה ומכירה"). Never ask the owner whether to buy, sell or keep a
+position. If he decides a position must go (a rule breach, a leveraged or inverse fund a stock
+picker should not hold, a risk he will not carry overnight), queue the sale himself:
+`python -m sim.manager sell <trader_id> <SYM> --reason "<short Hebrew reason>"` (add `--qty N`
+for part of it). The next market tick (09:35 ET or later) sells it at the live price and logs it;
+report it under section 4 the same day and with the fill the next day. Firing, hiring, more risk
+or a new strategy still go to the owner as a recommendation.
+
 If an instruction for tomorrow changes a rule he owns (a freeze, a smaller size, a per-trader
 limit), make it in config/traders.json (`desk.rules` or the trader's `manager` block, and its
 `note`), and say so in the report. Never change strategies, params or the roster.
 
 ## 3. Commit, dashboard, report
-`git add reports config/traders.json state/daily state/manager`, commit "desk report <day>",
+`git add reports config/traders.json state/daily state/manager` (state/manager/orders.json holds queued sales), commit "desk report <day>",
 `git pull --rebase origin main && git push origin HEAD:main` (retry up to 3x).
 Refresh the dashboard as in HOURLY.md step 4 (six datasets now: traders, equity, positions,
 trades, roster, manager).

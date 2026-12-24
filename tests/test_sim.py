@@ -514,6 +514,28 @@ class NewStrategyTest(unittest.TestCase):
             self.assertTrue(all(t["pnl"] > 0 for t in pf.closed))
 
 
+class ManagerOrderTest(unittest.TestCase):
+    def test_manager_sell_order_runs_at_next_tick(self):
+        from sim import manager
+        with Root() as root:
+            for tid, sym in (("oversold", "NVDS"), ("claude_news", "BBB")):
+                pf = Portfolio(tid)
+                pf.buy(sym, 10.0, 100, "2026-12-14T15:00:00Z")
+                pf.save(root)
+            manager.queue_sell(root, "oversold", "NVDS", "תעודה הפוכה ממונפת")
+            manager.queue_sell(root, "claude_news", "BBB", "סיכון", qty=40)
+            api = FakeApi(TODAY, symbols=["AAA", "BBB", "CCC", "DDD", "EEE", "QQQ", "TQQQ", "FFF", "NVDS"])
+            run.tick(root, api, et(9, 50).astimezone(UTC))
+            ov, cn = Portfolio.load(root, "oversold"), Portfolio.load(root, "claude_news")
+            self.assertNotIn("NVDS", ov.positions)
+            self.assertIn("הוראת המנהל", ov.closed[-1]["reason"])
+            self.assertEqual(cn.positions["BBB"]["qty"], 60)
+            self.assertEqual(cn.closed[-1]["sym"], "BBB")
+            self.assertEqual(manager._orders(root), [])
+            log = manager.read_log(root, TODAY.isoformat())
+            self.assertEqual([l["action"] for l in log if l["action"] == "sell"], ["sell", "sell"])
+
+
 class ManagerTest(unittest.TestCase):
     def _mgr(self, root, pfs, rows, prices, extra=None):
         from sim import manager

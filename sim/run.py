@@ -111,7 +111,7 @@ def tick(root=ROOT, api=None, now_utc=None):
     rule = [t for t in cfg["traders"] if t["kind"] == "rule"]
     pfs = {t["id"]: Portfolio.load(root, t["id"]) for t in rule}
     others = {t["id"]: Portfolio.load(root, t["id"]) for t in cfg["traders"] if t["kind"] != "rule"}
-    held = set().union(*[set(p.positions) for p in pfs.values()]) | {"QQQ", "TQQQ"}
+    held = set().union(*[set(p.positions) for p in list(pfs.values()) + list(others.values())]) | {"QQQ", "TQQQ"}
     now = now_utc.astimezone(NY)
     orb_window = now.hour < 12  # 5-minute bars for the whole universe only in the morning
     ctx = market_context(api, root, now_utc, include_orb_universe=orb_window, extra_symbols=held)
@@ -119,6 +119,12 @@ def tick(root=ROOT, api=None, now_utc=None):
         print("no session today")
         return
     manager.attach(root, cfg, pfs, ctx["rows"], ctx["prices"], now, ctx["ts"], extra=others)
+    if now >= now.replace(hour=9, minute=35, second=0, microsecond=0):   # the manager's own sales
+        for tid, pf in manager.execute_orders(root, {**others, **pfs}, ctx["prices"], ctx["ts"],
+                                              now.date().isoformat()).items():
+            if tid in others:
+                pf.mark(ctx["prices"])
+                pf.save(root)
     for t in rule:
         pf = pfs[t["id"]]
         if t.get("slippage"):

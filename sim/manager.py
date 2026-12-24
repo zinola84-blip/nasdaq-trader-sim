@@ -137,6 +137,89 @@ class Manager:
         return new
 
 
+# ---------------------------------------------------------------- the manager's own sell orders
+# The owner (2026-12-24): "גדעון המנהל הוא מחליט, אני לא הולך להתערב בכל קניה ומכירה".
+# Gideon may close any position on his own; he reports it afterwards with his reason.
+ORDERS = os.path.join("state", "manager", "orders.json")
+
+
+def _orders(root):
+    p = os.path.join(root, ORDERS)
+    if not os.path.exists(p):
+        return []
+    with open(p) as f:
+        return json.load(f)
+
+
+def _save_orders(root, orders):
+    p = os.path.join(root, ORDERS)
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    with open(p, "w") as f:
+        json.dump(orders, f, ensure_ascii=False, indent=1)
+
+
+def queue_sell(root, trader, sym, reason, qty=None, at=None):
+    """Queue a sale of a trader's position; the next market tick carries it out at the live price."""
+    orders = [o for o in _orders(root) if not (o["trader"] == trader and o["sym"] == sym)]
+    orders.append({"trader": trader, "sym": sym, "qty": qty, "reason": reason,
+                   "queued": at or dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")})
+    _save_orders(root, orders)
+    return orders[-1]
+
+
+def order_symbols(root):
+    return {o["sym"] for o in _orders(root)}
+
+
+def execute_orders(root, portfolios, prices, ts, day):
+    """Sell what the manager ordered. Returns the portfolios that changed. An order whose
+    position is gone is dropped; one without a price waits for the next tick."""
+    left, changed = [], {}
+    for o in _orders(root):
+        pf = portfolios.get(o["trader"])
+        if not pf or o["sym"] not in pf.positions:
+            continue
+        px = prices.get(o["sym"])
+        if not px:
+            left.append(o)
+            continue
+        pos = pf.positions[o["sym"]]
+        n = int(o.get("qty") or pos["qty"])
+        why = "מכירה בהוראת המנהל: " + (o.get("reason") or "")
+        if n >= pos["qty"]:
+            pf.sell(o["sym"], px, ts, why)
+        else:                                          # partial: split off and sell that part
+            pos["qty"] -= n
+            pf.positions[o["sym"] + "#m"] = dict(pos, qty=n)
+            pf.sell(o["sym"] + "#m", px, ts, why)
+            if pf.closed:
+                pf.closed[-1]["sym"] = o["sym"]
+        line = {"t": ts, "trader": o["trader"], "sym": o["sym"], "action": "sell", "rule": "הוראת המנהל",
+                "detail": "%d מניות ב-%.2f: %s" % (n, px, o.get("reason") or "")}
+        p = log_path(root, day)
+        os.makedirs(os.path.dirname(p), exist_ok=True)
+        with open(p, "a") as f:
+            f.write(json.dumps(line, ensure_ascii=False) + "\n")
+        changed[o["trader"]] = pf
+    _save_orders(root, left)
+    return changed
+
+
+def main(argv):
+    """python -m sim.manager sell <trader_id> <SYM> --reason "..." [--qty N]"""
+    import sys
+    if len(argv) >= 3 and argv[0] == "sell":
+        from . import run
+        reason = argv[argv.index("--reason") + 1] if "--reason" in argv else ""
+        qty = int(argv[argv.index("--qty") + 1]) if "--qty" in argv else None
+        cfg = run.load_cfg(run.ROOT)
+        if not any(t["id"] == argv[1] for t in cfg["traders"]):
+            raise SystemExit("no trader %s" % argv[1])
+        print(json.dumps(queue_sell(run.ROOT, argv[1], argv[2].upper(), reason, qty), ensure_ascii=False))
+        return
+    print(main.__doc__, file=sys.stderr)
+
+
 def attach(root, cfg, portfolios, rows, prices, now, ts, extra=None):
     """Give every portfolio in `portfolios` the manager's gate. `extra` adds holdings to count."""
     allp = dict(extra or {})
@@ -145,3 +228,8 @@ def attach(root, cfg, portfolios, rows, prices, now, ts, extra=None):
     for pf in portfolios.values():
         pf.gate = mgr.gate
     return mgr
+
+
+if __name__ == "__main__":
+    import sys
+    main(sys.argv[1:])
