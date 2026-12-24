@@ -94,6 +94,22 @@ def _info_cols(src, fallback):
             "info": json.dumps(info, ensure_ascii=False)}
 
 
+REASON_HE = {"stop": "סטופ", "stop (gap)": "סטופ (פער פתיחה)", "target": "יעד", "close above SMA5": "סגירה מעל ממוצע 5",
+             "QQQ closed above its SMA5": "QQQ סגר מעל ממוצע 5", "overnight: sold after the open": "לילה אחד: נמכרה אחרי הפתיחה",
+             "flat by close": "סגירה לפני סוף היום", "carried overnight: flattened at the next session": "נשארה מאתמול: נסגרה בפתיחה",
+             "close below SMA50": "סגירה מתחת לממוצע 50", "time stop": "יציאת זמן", "fired: liquidated": "פוטר: חוסל",
+             "QQQ closed below its SMA200": "QQQ סגר מתחת לממוצע 200"}
+
+
+def _he_reason(r):
+    r = r or ""
+    if r.startswith("dropped out of RS top"):
+        return "יצאה מצמרת החוזק היחסי"
+    if r.startswith("time stop"):
+        return "יציאת זמן"
+    return REASON_HE.get(r, r)
+
+
 def export(root, out_dir, prices=None):
     cfg = run.load_cfg(root)
     prices = prices or {}
@@ -254,7 +270,7 @@ def export(root, out_dir, prices=None):
             d, hm = et(c["closed"] or "")
             if d == last_day:
                 events.append((c["closed"], {"row": "event", "key": "s:%s:%s:%s" % (c["trader"], c["sym"], c["closed"]), "title": hm,
-                               "text": c.get("reason") or "", "trader": c["trader"], "day": d,
+                               "text": _he_reason(c.get("reason")), "trader": c["trader"], "day": d,
                                "extra": json.dumps({"kind": "sell", "sym": c["sym"], "pnl": c.get("pnl"), "ret": c.get("ret"),
                                                     "closed": c["closed"], "ref": "trade"}, ensure_ascii=False)}))
         for i, l in enumerate(manager_mod.read_log(root, last_day)):

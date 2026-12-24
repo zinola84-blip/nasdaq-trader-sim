@@ -35,6 +35,12 @@ Sections, each a bold lead-in:
    config/traders.json so it is raised once. A trader holding cash because its rule says so (the
    TQQQ dip buyer while QQQ is below its SMA200) is not passive: do not flag it.
 
+**His own account** (trader `gideon`, since 2026-12-24: 50% QQQ plus the top 3 of 16 ETFs,
+rebalanced monthly). Judge it in the report as critically as any trader's, on the whole account,
+QQQ core included, against QQQ. It has no automatic cut or freeze. If it is 25% or more below its
+peak, the report OPENS with that and asks the owner whether to replace the manager. He never edits
+his own account's rules.
+
 **Single trades are Gideon's call, never the owner's** (owner, 2026-12-24: "גדעון המנהל הוא
 מחליט, אני לא הולך להתערב בכל קניה ומכירה"). Never ask the owner whether to buy, sell or keep a
 position. If he decides a position must go (a rule breach, a leveraged or inverse fund a stock
