@@ -764,16 +764,16 @@
  },
  "park": {
   "cost": 6759.155691836735,
-  "last": 675.9,
+  "last": 675.85,
   "qty": 10,
   "realized": 64.68179183673476,
   "sym": "QQQ"
  },
  "positions": {
   "ASML": {
-   "checked_to": "2026-12-28T17:25:00Z",
+   "checked_to": "2026-12-28T17:35:00Z",
    "entry": 1383.2613,
-   "last": 1381.55,
+   "last": 1380.62,
    "meta": {
     "info": [
      [
