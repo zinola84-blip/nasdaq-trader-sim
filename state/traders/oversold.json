@@ -1,5 +1,5 @@
 {
- "cash": 43.4371,
+ "cash": 502.7471,
  "closed": [
   {
    "closed": "2026-12-18T20:40:56Z",
@@ -192,6 +192,53 @@
    "ret": 0.00896,
    "sym": "POOL",
    "trigger": null
+  },
+  {
+   "closed": "2026-12-28T14:30:00Z",
+   "entry": 2.2211,
+   "entry_reason": "RSI2 7.7",
+   "exit": 1.997,
+   "info": [
+    [
+     "RSI(2)",
+     "7.7 (\u05e1\u05e3: \u05de\u05ea\u05d7\u05ea \u05dc-10)"
+    ],
+    [
+     "\u05de\u05e2\u05dc SMA200",
+     "+137.0% (SMA200 $0.9367)"
+    ],
+    [
+     "\u05d9\u05e8\u05d9\u05d3\u05d4 \u05d1-3 \u05d9\u05de\u05d9\u05dd",
+     "-34.5%"
+    ],
+    [
+     "SMA5 \u05e2\u05db\u05e9\u05d9\u05d5",
+     "$3.11 \u00b7 \u05d9\u05d5\u05e6\u05d0\u05d9\u05dd \u05db\u05e9\u05e1\u05d5\u05d2\u05e8\u05d9\u05dd \u05de\u05e2\u05dc\u05d9\u05d5"
+    ],
+    [
+     "\u05db\u05dc\u05dc \u05d9\u05e6\u05d9\u05d0\u05d4",
+     "\u05de\u05e2\u05dc SMA5, \u05d0\u05d5 \u05d0\u05d7\u05e8\u05d9 14 \u05d9\u05d5\u05dd, \u05d0\u05d5 \u05e1\u05d8\u05d5\u05e4 10%"
+    ],
+    [
+     "\u05e1\u05d8\u05d5\u05e4",
+     "$2.00 (-10.0%)"
+    ],
+    [
+     "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
+     "460 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 10.0% \u05de\u05d4\u05ea\u05d9\u05e7"
+    ],
+    [
+     "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
+     "$102 (1.0% \u05de\u05d4\u05ea\u05d9\u05e7)"
+    ]
+   ],
+   "opened": "2026-12-24T17:30:18Z",
+   "pnl": -51.54,
+   "qty": 230,
+   "reason": "stop",
+   "ret": -0.1009,
+   "sym": "ATER",
+   "trigger": "\u05d9\u05e8\u05d9\u05d3\u05d4 \u05d7\u05d3\u05d4 (RSI2 7.7) \u05d1\u05ea\u05d5\u05da \u05de\u05d2\u05de\u05d4 \u05e2\u05d5\u05dc\u05d4"
   }
  ],
  "id": "oversold",
@@ -367,68 +414,25 @@
   {
    "msg": "BUY 230 ATER @ 2.22 (RSI2 7.7)",
    "t": "2026-12-24T17:30:18Z"
+  },
+  {
+   "msg": "SELL 230 ATER @ 2.00 pnl -51.54 (stop)",
+   "t": "2026-12-28T14:30:00Z"
   }
  ],
  "meta": {},
  "park": {
   "cost": 681.4606,
-  "last": 675.67,
+  "last": 673.47,
   "qty": 1,
   "realized": 0.0,
   "sym": "QQQ"
  },
  "positions": {
-  "ATER": {
-   "checked_to": "2026-12-24T17:40:00Z",
-   "entry": 2.2211,
-   "last": 2.29,
-   "meta": {
-    "info": [
-     [
-      "RSI(2)",
-      "7.7 (\u05e1\u05e3: \u05de\u05ea\u05d7\u05ea \u05dc-10)"
-     ],
-     [
-      "\u05de\u05e2\u05dc SMA200",
-      "+137.0% (SMA200 $0.9367)"
-     ],
-     [
-      "\u05d9\u05e8\u05d9\u05d3\u05d4 \u05d1-3 \u05d9\u05de\u05d9\u05dd",
-      "-34.5%"
-     ],
-     [
-      "SMA5 \u05e2\u05db\u05e9\u05d9\u05d5",
-      "$3.11 \u00b7 \u05d9\u05d5\u05e6\u05d0\u05d9\u05dd \u05db\u05e9\u05e1\u05d5\u05d2\u05e8\u05d9\u05dd \u05de\u05e2\u05dc\u05d9\u05d5"
-     ],
-     [
-      "\u05db\u05dc\u05dc \u05d9\u05e6\u05d9\u05d0\u05d4",
-      "\u05de\u05e2\u05dc SMA5, \u05d0\u05d5 \u05d0\u05d7\u05e8\u05d9 14 \u05d9\u05d5\u05dd, \u05d0\u05d5 \u05e1\u05d8\u05d5\u05e4 10%"
-     ],
-     [
-      "\u05e1\u05d8\u05d5\u05e4",
-      "$2.00 (-10.0%)"
-     ],
-     [
-      "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
-      "460 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 10.0% \u05de\u05d4\u05ea\u05d9\u05e7"
-     ],
-     [
-      "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
-      "$102 (1.0% \u05de\u05d4\u05ea\u05d9\u05e7)"
-     ]
-    ],
-    "trigger": "\u05d9\u05e8\u05d9\u05d3\u05d4 \u05d7\u05d3\u05d4 (RSI2 7.7) \u05d1\u05ea\u05d5\u05da \u05de\u05d2\u05de\u05d4 \u05e2\u05d5\u05dc\u05d4"
-   },
-   "opened": "2026-12-24T17:30:18Z",
-   "qty": 230,
-   "reason": "RSI2 7.7",
-   "stop": 1.998,
-   "target": null
-  },
   "BMRN": {
-   "checked_to": "2026-12-24T17:40:00Z",
+   "checked_to": "2026-12-28T14:40:00Z",
    "entry": 63.8319,
-   "last": 63.69,
+   "last": 63.51,
    "meta": {
     "info": [
      [
@@ -473,9 +477,9 @@
    "target": null
   },
   "BSY": {
-   "checked_to": "2026-12-24T17:40:00Z",
+   "checked_to": "2026-12-28T14:30:00Z",
    "entry": 38.2941,
-   "last": 37.04,
+   "last": 36.8,
    "meta": {},
    "opened": "2026-12-17T20:40:51Z",
    "qty": 26,
@@ -495,9 +499,9 @@
    "target": null
   },
   "FOSL": {
-   "checked_to": "2026-12-24T17:40:00Z",
+   "checked_to": "2026-12-28T14:40:00Z",
    "entry": 7.5838,
-   "last": 7.9,
+   "last": 7.665,
    "meta": {
     "info": [
      [
@@ -542,9 +546,9 @@
    "target": null
   },
   "HAS": {
-   "checked_to": "2026-12-24T17:40:00Z",
+   "checked_to": "2026-12-28T14:30:00Z",
    "entry": 104.5723,
-   "last": 107.28,
+   "last": 107.62,
    "meta": {},
    "opened": "2026-12-21T20:40:50Z",
    "qty": 9,
@@ -553,9 +557,9 @@
    "target": null
   },
   "MBX": {
-   "checked_to": "2026-12-24T17:40:00Z",
+   "checked_to": "2026-12-28T14:35:00Z",
    "entry": 71.5908,
-   "last": 69.76,
+   "last": 69.72,
    "meta": {},
    "opened": "2026-12-21T20:40:50Z",
    "qty": 14,
@@ -564,9 +568,9 @@
    "target": null
   },
   "MMSI": {
-   "checked_to": "2026-12-24T17:40:00Z",
+   "checked_to": "2026-12-28T14:30:00Z",
    "entry": 86.1531,
-   "last": 86.84,
+   "last": 86.765,
    "meta": {
     "info": [
      [
@@ -611,9 +615,9 @@
    "target": null
   },
   "PERI": {
-   "checked_to": "2026-12-24T17:25:00Z",
+   "checked_to": "2026-12-28T14:35:00Z",
    "entry": 11.1506,
-   "last": 11.16,
+   "last": 11.205,
    "meta": {
     "info": [
      [
@@ -658,9 +662,9 @@
    "target": null
   },
   "VOR": {
-   "checked_to": "2026-12-24T17:40:00Z",
+   "checked_to": "2026-12-28T14:40:00Z",
    "entry": 19.7599,
-   "last": 20.09,
+   "last": 19.56,
    "meta": {
     "info": [
      [

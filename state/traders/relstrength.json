@@ -1,6 +1,21 @@
 {
- "cash": 225.7147,
- "closed": [],
+ "cash": 215.391,
+ "closed": [
+  {
+   "closed": "2026-12-28T14:45:30Z",
+   "entry": 3.0515,
+   "entry_reason": "RS score 3.27",
+   "exit": 2.029,
+   "info": null,
+   "opened": "2026-12-21T15:40:55Z",
+   "pnl": -334.36,
+   "qty": 327,
+   "reason": "\u05de\u05db\u05d9\u05e8\u05d4 \u05d1\u05d4\u05d5\u05e8\u05d0\u05ea \u05d4\u05de\u05e0\u05d4\u05dc: \u05de\u05e0\u05d9\u05d4 \u05d1-2.29$ \u05e2\u05dd \u05de\u05d7\u05d6\u05d5\u05e8 \u05e9\u05dc \u05db-3 \u05de\u05d9\u05dc\u05d9\u05d5\u05df \u05d3\u05d5\u05dc\u05e8 \u05d1\u05d9\u05d5\u05dd, \u05de\u05ea\u05d7\u05ea \u05dc\u05db\u05dc\u05dc \u05d4-50 \u05de\u05d9\u05dc\u05d9\u05d5\u05df \u05e9\u05dc \u05e8\u05d5\u05e0\u05d9\u05ea, \u05d5\u05d1\u05dc\u05d9 \u05e1\u05d8\u05d5\u05e4",
+   "ret": -0.33508,
+   "sym": "ATER",
+   "trigger": null
+  }
+ ],
  "id": "relstrength",
  "log": [
   {
@@ -46,29 +61,27 @@
   {
    "msg": "BUY 48 XERS @ 20.43 (RS score 1.88)",
    "t": "2026-12-21T15:40:55Z"
+  },
+  {
+   "msg": "SELL 327 ATER @ 2.03 pnl -334.36 (\u05de\u05db\u05d9\u05e8\u05d4 \u05d1\u05d4\u05d5\u05e8\u05d0\u05ea \u05d4\u05de\u05e0\u05d4\u05dc: \u05de\u05e0\u05d9\u05d4 \u05d1-2.29$ \u05e2\u05dd \u05de\u05d7\u05d6\u05d5\u05e8 \u05e9\u05dc \u05db-3 \u05de\u05d9\u05dc\u05d9\u05d5\u05df \u05d3\u05d5\u05dc\u05e8 \u05d1\u05d9\u05d5\u05dd, \u05de\u05ea\u05d7\u05ea \u05dc\u05db\u05dc\u05dc \u05d4-50 \u05de\u05d9\u05dc\u05d9\u05d5\u05df \u05e9\u05dc \u05e8\u05d5\u05e0\u05d9\u05ea, \u05d5\u05d1\u05dc\u05d9 \u05e1\u05d8\u05d5\u05e4)",
+   "t": "2026-12-28T14:45:30Z"
+  },
+  {
+   "msg": "PARK +1 QQQ @ 673.81",
+   "t": "2026-12-28T14:45:30Z"
   }
  ],
  "meta": {
   "week": "2026-W52"
  },
  "park": {
-  "cost": 0.0,
-  "last": 675.67,
-  "qty": 0,
+  "cost": 673.8067,
+  "last": 673.47,
+  "qty": 1,
   "realized": 0.0,
   "sym": "QQQ"
  },
  "positions": {
-  "ATER": {
-   "entry": 3.0515,
-   "last": 2.29,
-   "meta": {},
-   "opened": "2026-12-21T15:40:55Z",
-   "qty": 327,
-   "reason": "RS score 3.27",
-   "stop": null,
-   "target": null
-  },
   "BGIN": {
    "entry": 6.3132,
    "last": 6.58,
@@ -81,7 +94,7 @@
   },
   "CDNA": {
    "entry": 92.126,
-   "last": 81.55,
+   "last": 81.01,
    "meta": {},
    "opened": "2026-12-21T15:40:55Z",
    "qty": 10,
@@ -91,7 +104,7 @@
   },
   "ELOG": {
    "entry": 2.7764,
-   "last": 2.88,
+   "last": 2.93,
    "meta": {},
    "opened": "2026-12-21T15:40:55Z",
    "qty": 360,
@@ -101,7 +114,7 @@
   },
   "KOD": {
    "entry": 119.4297,
-   "last": 113.7,
+   "last": 114.76,
    "meta": {},
    "opened": "2026-12-21T15:40:55Z",
    "qty": 8,
@@ -111,7 +124,7 @@
   },
   "MRNA": {
    "entry": 239.7098,
-   "last": 239.79,
+   "last": 234.58,
    "meta": {},
    "opened": "2026-12-21T15:40:55Z",
    "qty": 4,
@@ -121,7 +134,7 @@
   },
   "NTSK": {
    "entry": 38.034,
-   "last": 39.68,
+   "last": 39.53,
    "meta": {},
    "opened": "2026-12-21T15:40:55Z",
    "qty": 26,
@@ -151,7 +164,7 @@
   },
   "XERS": {
    "entry": 20.4302,
-   "last": 20.67,
+   "last": 20.835,
    "meta": {},
    "opened": "2026-12-21T15:40:55Z",
    "qty": 48,
