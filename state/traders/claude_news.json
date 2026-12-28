@@ -657,21 +657,33 @@
   {
    "msg": "NOTE No new buys. The day's catalysts are the China chip-export bill (rare earths) and the US strike on Cuba (drones). The desk already holds USAR for the first, and other rare-earth names are extended or up over 15%. Drone names have faded well below their morning highs, with RCAT, ONDS and AVAV below the day's average price. NTSK and TLS trade above the day's average price with no bad news found, so stops stay; USAR's stop is already at its entry.",
    "t": "2026-12-28T18:41:50Z"
+  },
+  {
+   "msg": "NOTE No new buys. Rare-earth names are still running on China export worries, but USAR already gives that exposure and CRML, UAMY and TMC are up 13-24% today. SGRY trades at 27.57 against a reported $28 UnitedHealth bid, so the upside is too small. Raised stops on USAR and TLS.",
+   "t": "2026-12-28T19:41:33Z"
+  },
+  {
+   "msg": "USAR stop -> 6.72 (Up about 15% today; stop moved to just above the day's average price to lock in a small gain)",
+   "t": "2026-12-28T19:41:33Z"
+  },
+  {
+   "msg": "TLS stop -> 11.30 (Stop moved to just under today's low of 11.37)",
+   "t": "2026-12-28T19:41:33Z"
   }
  ],
  "meta": {},
  "park": {
   "cost": 6745.295999999999,
-  "last": 677.54,
+  "last": 678.31,
   "qty": 10,
   "realized": 3.522799999999961,
   "sym": "QQQ"
  },
  "positions": {
   "NTSK": {
-   "checked_to": "2026-12-28T18:40:00Z",
+   "checked_to": "2026-12-28T19:35:00Z",
    "entry": 40.3502,
-   "last": 39.99,
+   "last": 40.095,
    "meta": {
     "info": [
      [
@@ -728,9 +740,9 @@
    "target": 45.0
   },
   "TLS": {
-   "checked_to": "2026-12-28T18:40:00Z",
+   "checked_to": "2026-12-28T19:40:00Z",
    "entry": 11.8959,
-   "last": 11.85,
+   "last": 11.98,
    "meta": {
     "info": [
      [
@@ -783,13 +795,13 @@
    "opened": "2026-12-23T16:41:33Z",
    "qty": 83,
    "reason": "B. Riley raised its target to $16 from $11 today (Buy), after $58M of new contract awards on Dec 10; the pullback held 11.67 and the stock is back above the day's average price",
-   "stop": 11.25,
+   "stop": 11.3,
    "target": 13.7
   },
   "USAR": {
-   "checked_to": "2026-12-28T18:40:00Z",
+   "checked_to": "2026-12-28T19:40:00Z",
    "entry": 6.5933,
-   "last": 6.855,
+   "last": 7.005,
    "meta": {
     "info": [
      [
@@ -842,7 +854,7 @@
    "opened": "2026-12-28T15:41:49Z",
    "qty": 117,
    "reason": "Trump said on Dec 27 the China chip-export bill will become law, which raises the risk of Chinese rare-earth export limits; the sector is up today and USAR recovered from 6.20 to above the day's average price",
-   "stop": 6.6,
+   "stop": 6.72,
    "target": 7.9
   }
  }
