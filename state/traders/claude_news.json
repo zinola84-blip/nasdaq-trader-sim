@@ -653,21 +653,25 @@
   {
    "msg": "USAR stop -> 6.60 (Up about 5.6% from entry on the China rare-earth story; stop moves to break-even, at the day's average price)",
    "t": "2026-12-28T17:42:13Z"
+  },
+  {
+   "msg": "NOTE No new buys. The day's catalysts are the China chip-export bill (rare earths) and the US strike on Cuba (drones). The desk already holds USAR for the first, and other rare-earth names are extended or up over 15%. Drone names have faded well below their morning highs, with RCAT, ONDS and AVAV below the day's average price. NTSK and TLS trade above the day's average price with no bad news found, so stops stay; USAR's stop is already at its entry.",
+   "t": "2026-12-28T18:41:50Z"
   }
  ],
  "meta": {},
  "park": {
   "cost": 6745.295999999999,
-  "last": 675.77,
+  "last": 677.54,
   "qty": 10,
   "realized": 3.522799999999961,
   "sym": "QQQ"
  },
  "positions": {
   "NTSK": {
-   "checked_to": "2026-12-28T17:35:00Z",
+   "checked_to": "2026-12-28T18:40:00Z",
    "entry": 40.3502,
-   "last": 39.86,
+   "last": 39.99,
    "meta": {
     "info": [
      [
@@ -724,9 +728,9 @@
    "target": 45.0
   },
   "TLS": {
-   "checked_to": "2026-12-28T17:40:00Z",
+   "checked_to": "2026-12-28T18:40:00Z",
    "entry": 11.8959,
-   "last": 11.88,
+   "last": 11.85,
    "meta": {
     "info": [
      [
@@ -783,9 +787,9 @@
    "target": 13.7
   },
   "USAR": {
-   "checked_to": "2026-12-28T17:40:00Z",
+   "checked_to": "2026-12-28T18:40:00Z",
    "entry": 6.5933,
-   "last": 6.96,
+   "last": 6.855,
    "meta": {
     "info": [
      [
