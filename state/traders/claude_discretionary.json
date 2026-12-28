@@ -1,5 +1,5 @@
 {
- "cash": 173.1406,
+ "cash": 581.0264,
  "closed": [
   {
    "closed": "2026-12-21T16:41:34Z",
@@ -572,21 +572,33 @@
   {
    "msg": "SHMD stop -> 2.60 (Holding near 2.70 after partial profit; raise the stop just above entry before the long weekend)",
    "t": "2026-12-24T17:41:25Z"
+  },
+  {
+   "msg": "NOTE One buy, RCEL, the strongest clean breakout on the scanners on a weak market day. The biggest gainers are over the 15% limit. SHMD is up about 7% from entry and its 2.60 stop sits just under today's low. GEN, KOD and SIBN are slightly below entry and above their stops, so they stay.",
+   "t": "2026-12-28T15:41:51Z"
+  },
+  {
+   "msg": "BUY 46 RCEL @ 20.47 (New high above the 19.97 ten-day high after a steady climb, trading at the day high while QQQ is down)",
+   "t": "2026-12-28T15:41:51Z"
+  },
+  {
+   "msg": "UNPARK -2 QQQ @ 674.76",
+   "t": "2026-12-28T15:41:51Z"
   }
  ],
  "meta": {},
  "park": {
-  "cost": 6055.2378,
-  "last": 680.4,
-  "qty": 9,
-  "realized": 1.9283000000000357,
+  "cost": 4709.6294,
+  "last": 675.095,
+  "qty": 7,
+  "realized": 5.8349000000000615,
   "sym": "QQQ"
  },
  "positions": {
   "GEN": {
-   "checked_to": "2026-12-24T17:40:00Z",
+   "checked_to": "2026-12-28T15:40:00Z",
    "entry": 32.8964,
-   "last": 32.72,
+   "last": 32.54,
    "meta": {
     "info": [
      [
@@ -639,9 +651,9 @@
    "target": 35.5
   },
   "KOD": {
-   "checked_to": "2026-12-24T17:30:00Z",
+   "checked_to": "2026-12-28T15:40:00Z",
    "entry": 115.3176,
-   "last": 114.17,
+   "last": 114.63,
    "meta": {
     "info": [
      [
@@ -697,10 +709,68 @@
    "stop": 108.8,
    "target": 128.0
   },
+  "RCEL": {
+   "entry": 20.4702,
+   "last": 20.46,
+   "meta": {
+    "info": [
+     [
+      "\u05ea\u05d1\u05e0\u05d9\u05ea",
+      "\u05e2\u05dc\u05d9\u05d9\u05d4 \u05de\u05e1\u05d5\u05d3\u05e8\u05ea \u05e9\u05dc \u05db\u05de\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d5\u05ea \u05d5\u05e4\u05e8\u05d9\u05e6\u05d4 \u05dc\u05e9\u05d9\u05d0 \u05d7\u05d3\u05e9"
+     ],
+     [
+      "\u05e9\u05d9\u05e0\u05d5\u05d9 \u05d4\u05d9\u05d5\u05dd",
+      "\u05db-+4.5%, \u05de\u05d5\u05dc QQQ \u05db-0.8%-"
+     ],
+     [
+      "\u05de\u05e8\u05d7\u05e7 \u05de\u05d4\u05e4\u05e8\u05d9\u05e6\u05d4",
+      "\u05db-2.5% \u05de\u05e2\u05dc 19.97$"
+     ],
+     [
+      "\u05d7\u05d5\u05d6\u05e7 \u05d9\u05d7\u05e1\u05d9",
+      "\u05de\u05e7\u05d5\u05dd 2 \u05d1\u05e1\u05d5\u05e8\u05e7 \u05d4\u05d7\u05d5\u05d6\u05e7 \u05d4\u05d9\u05d7\u05e1\u05d9"
+     ],
+     [
+      "\u05de\u05d7\u05d6\u05d5\u05e8",
+      "\u05db-92 \u05d0\u05dc\u05e3 \u05de\u05e0\u05d9\u05d5\u05ea \u05e2\u05d3 10:40 \u05d1\u05e0\u05d9\u05d5 \u05d9\u05d5\u05e8\u05e7, \u05de\u05d5\u05dc \u05db-200 \u05e2\u05d3 480 \u05d0\u05dc\u05e3 \u05dc\u05d9\u05d5\u05dd \u05e9\u05dc\u05dd \u05d1\u05e8\u05d5\u05d1 \u05d4\u05d9\u05de\u05d9\u05dd \u05d4\u05d0\u05d7\u05e8\u05d5\u05e0\u05d9\u05dd"
+     ],
+     [
+      "\u05e1\u05d9\u05db\u05d5\u05df \u05e2\u05d9\u05e7\u05e8\u05d9",
+      "\u05de\u05e0\u05d9\u05d4 \u05e7\u05d8\u05e0\u05d4 \u05e2\u05dd \u05de\u05d7\u05d6\u05d5\u05e8 \u05d3\u05dc\u05d9\u05dc; \u05d7\u05d6\u05e8\u05d4 \u05de\u05ea\u05d7\u05ea \u05dc-19.97$ \u05ea\u05e1\u05de\u05df \u05e4\u05e8\u05d9\u05e6\u05d4 \u05db\u05d5\u05e9\u05dc\u05ea"
+     ],
+     [
+      "\u05e0\u05d9\u05de\u05d5\u05e7",
+      "New high above the 19.97 ten-day high after a steady climb, trading at the day high while QQQ is down"
+     ],
+     [
+      "\u05e1\u05d8\u05d5\u05e4",
+      "$19.35 (-5.4%)"
+     ],
+     [
+      "\u05d9\u05e2\u05d3",
+      "$22.80 (+11.4%)"
+     ],
+     [
+      "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
+      "46 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 9.9% \u05de\u05d4\u05ea\u05d9\u05e7"
+     ],
+     [
+      "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
+      "$51 (0.5% \u05de\u05d4\u05ea\u05d9\u05e7)"
+     ]
+    ],
+    "trigger": "\u05e4\u05e8\u05d9\u05e6\u05d4 \u05de\u05e2\u05dc \u05e9\u05d9\u05d0 10 \u05d9\u05de\u05d9\u05dd, 19.97$, \u05d5\u05d4\u05de\u05e0\u05d9\u05d4 \u05d1\u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05dd \u05d1\u05d6\u05de\u05df \u05e9\u05d4\u05e9\u05d5\u05e7 \u05d9\u05d5\u05e8\u05d3"
+   },
+   "opened": "2026-12-28T15:41:51Z",
+   "qty": 46,
+   "reason": "New high above the 19.97 ten-day high after a steady climb, trading at the day high while QQQ is down",
+   "stop": 19.35,
+   "target": 22.8
+  },
   "SHMD": {
-   "checked_to": "2026-12-24T17:40:00Z",
+   "checked_to": "2026-12-28T15:35:00Z",
    "entry": 2.5913,
-   "last": 2.7,
+   "last": 2.75,
    "meta": {
     "info": [
      [
@@ -757,9 +827,9 @@
    "target": 3.1
   },
   "SIBN": {
-   "checked_to": "2026-12-24T17:35:00Z",
+   "checked_to": "2026-12-28T14:50:00Z",
    "entry": 25.6428,
-   "last": 25.24,
+   "last": 24.945,
    "meta": {
     "info": [
      [

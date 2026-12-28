@@ -1,5 +1,5 @@
 {
- "cash": 656.9135,
+ "cash": 635.8301,
  "closed": [
   {
    "closed": "2026-12-21T18:00:00Z",
@@ -137,6 +137,124 @@
    "ret": -0.0672,
    "sym": "NB",
    "trigger": null
+  },
+  {
+   "closed": "2026-12-28T14:30:00Z",
+   "entry": 2.9565,
+   "entry_reason": "Signed a five-year $127M data-center contract with Axe Compute today, with $65M cash upfront so the build needs no new equity or debt; +12%, holding most of the move",
+   "exit": 2.7786,
+   "info": [
+    [
+     "\u05e7\u05d8\u05dc\u05d9\u05d6\u05d8\u05d5\u05e8",
+     "\u05d7\u05d5\u05d6\u05d4 \u05dc-5 \u05e9\u05e0\u05d9\u05dd, 127 \u05de\u05d9\u05dc\u05d9\u05d5\u05df \u05d3\u05d5\u05dc\u05e8; 65 \u05de\u05d9\u05dc\u05d9\u05d5\u05df \u05de\u05e8\u05d0\u05e9, \u05d1\u05dc\u05d9 \u05d4\u05e0\u05e4\u05e7\u05d4 \u05dc\u05d1\u05e0\u05d9\u05d9\u05ea \u05d4\u05d0\u05ea\u05e8"
+    ],
+    [
+     "\u05de\u05d5\u05e2\u05d3 \u05d4\u05d9\u05d3\u05d9\u05e2\u05d4",
+     "23.12.2026, \u05dc\u05e4\u05e0\u05d9 \u05d4\u05e4\u05ea\u05d9\u05d7\u05d4"
+    ],
+    [
+     "\u05e9\u05d9\u05e0\u05d5\u05d9 \u05d4\u05d9\u05d5\u05dd",
+     "\u05db-+12%"
+    ],
+    [
+     "\u05de\u05e8\u05d7\u05e7 \u05de\u05d4\u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05de\u05d9",
+     "\u05db-3% \u05de\u05ea\u05d7\u05ea \u05dc-3.055$"
+    ],
+    [
+     "\u05d1\u05d3\u05d9\u05e7\u05ea \u05d3\u05d9\u05dc\u05d5\u05dc",
+     "\u05d0\u05d9\u05df \u05d4\u05e0\u05e4\u05e7\u05d4 \u05d1\u05d7\u05d3\u05e9\u05d5\u05ea; \u05d1-22.12 \u05e0\u05dc\u05e7\u05d7\u05d4 \u05d4\u05dc\u05d5\u05d5\u05d0\u05ea \u05d2\u05d9\u05e9\u05d5\u05e8 \u05e9\u05dc 50 \u05de\u05d9\u05dc\u05d9\u05d5\u05df \u05d3\u05d5\u05dc\u05e8"
+    ],
+    [
+     "\u05e1\u05d9\u05db\u05d5\u05df \u05e2\u05d9\u05e7\u05e8\u05d9",
+     "\u05d7\u05d5\u05d1 \u05d2\u05d9\u05e9\u05d5\u05e8, \u05d5\u05d4\u05db\u05e0\u05e1\u05d5\u05ea \u05d7\u05d5\u05d6\u05e8\u05d5\u05ea \u05e8\u05e7 \u05de\u05e8\u05d1\u05e2\u05d5\u05df 3 \u05e9\u05dc 2027"
+    ],
+    [
+     "\u05e0\u05d9\u05de\u05d5\u05e7",
+     "Signed a five-year $127M data-center contract with Axe Compute today, with $65M cash upfront so the build needs no new equity or debt; +12%, holding most of the move"
+    ],
+    [
+     "\u05e1\u05d8\u05d5\u05e4",
+     "$2.72 (-8.0%)"
+    ],
+    [
+     "\u05d9\u05e2\u05d3",
+     "$3.60 (+21.8%)"
+    ],
+    [
+     "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
+     "166 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 5.0% \u05de\u05d4\u05ea\u05d9\u05e7"
+    ],
+    [
+     "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
+     "$39 (0.4% \u05de\u05d4\u05ea\u05d9\u05e7)"
+    ]
+   ],
+   "opened": "2026-12-23T15:42:00Z",
+   "pnl": -29.53,
+   "qty": 166,
+   "reason": "stop (gap)",
+   "ret": -0.06017,
+   "sym": "DUOT",
+   "trigger": "\u05d7\u05d5\u05d6\u05d4 \u05d7\u05d3\u05e9 \u05e9\u05dc 127 \u05de\u05d9\u05dc\u05d9\u05d5\u05df \u05d3\u05d5\u05dc\u05e8 \u05de\u05d5\u05dc Axe Compute, \u05e2\u05dd 65 \u05de\u05d9\u05dc\u05d9\u05d5\u05df \u05d3\u05d5\u05dc\u05e8 \u05de\u05d6\u05d5\u05de\u05df \u05de\u05e8\u05d0\u05e9"
+  },
+  {
+   "closed": "2026-12-28T14:30:00Z",
+   "entry": 248.039,
+   "entry_reason": "FDA granted priority review to the Moderna/Merck cancer vaccine (Dec 22), after positive Phase 2 bladder data on Dec 20; today's dip to 239 was bought and the stock is back well above the day's average price",
+   "exit": 241.1294,
+   "info": [
+    [
+     "\u05e7\u05d8\u05dc\u05d9\u05d6\u05d8\u05d5\u05e8",
+     "\u05d1\u05d3\u05d9\u05e7\u05d4 \u05de\u05d6\u05d5\u05e8\u05d6\u05ea \u05e9\u05dc \u05d4-FDA \u05dc\u05d7\u05d9\u05e1\u05d5\u05df \u05d4\u05e1\u05e8\u05d8\u05df \u05e9\u05dc Moderna \u05d5-Merck"
+    ],
+    [
+     "\u05de\u05d5\u05e2\u05d3 \u05d4\u05d9\u05d3\u05d9\u05e2\u05d4",
+     "22.12.2026 \u05dc\u05e4\u05e0\u05d9 \u05d4\u05e4\u05ea\u05d9\u05d7\u05d4; \u05d1-20.12 \u05e4\u05d5\u05e8\u05e1\u05de\u05d5 \u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05e9\u05dc\u05d1 2 \u05d7\u05d9\u05d5\u05d1\u05d9\u05d5\u05ea \u05d1\u05e1\u05e8\u05d8\u05df \u05e9\u05dc\u05e4\u05d5\u05d7\u05d9\u05ea \u05d4\u05e9\u05ea\u05df"
+    ],
+    [
+     "\u05e9\u05d9\u05e0\u05d5\u05d9 \u05d4\u05d9\u05d5\u05dd",
+     "\u05db-0.6%- \u05de\u05d5\u05dc \u05d0\u05ea\u05de\u05d5\u05dc, \u05d0\u05d7\u05e8\u05d9 \u05d4\u05ea\u05d0\u05d5\u05e9\u05e9\u05d5\u05ea \u05e9\u05dc \u05db-3.5% \u05de\u05d4\u05e9\u05e4\u05dc, 239.25$"
+    ],
+    [
+     "\u05de\u05d5\u05dc \u05d4\u05de\u05d7\u05d9\u05e8 \u05d4\u05de\u05de\u05d5\u05e6\u05e2 \u05d4\u05d9\u05d5\u05de\u05d9",
+     "\u05db-248$ \u05de\u05d5\u05dc 244.2$"
+    ],
+    [
+     "\u05d1\u05d3\u05d9\u05e7\u05ea \u05d3\u05d9\u05dc\u05d5\u05dc",
+     "\u05dc\u05d0 \u05e0\u05de\u05e6\u05d0\u05d4 \u05d9\u05d3\u05d9\u05e2\u05d4 \u05e2\u05dc \u05d4\u05e0\u05e4\u05e7\u05d4 \u05d1-Alpaca \u05d1-8 \u05d4\u05d9\u05de\u05d9\u05dd \u05d4\u05d0\u05d7\u05e8\u05d5\u05e0\u05d9\u05dd"
+    ],
+    [
+     "\u05e1\u05d9\u05db\u05d5\u05df \u05e2\u05d9\u05e7\u05e8\u05d9",
+     "\u05d4\u05de\u05e0\u05d9\u05d4 \u05e2\u05dc\u05ea\u05d4 \u05d9\u05d5\u05ea\u05e8 \u05de-700% \u05d4\u05e9\u05e0\u05d4 \u05d5\u05ea\u05de\u05d7\u05d5\u05e8\u05d4 \u05d2\u05d1\u05d5\u05d4; \u05de\u05d9\u05de\u05d5\u05e9\u05d9 \u05e8\u05d5\u05d5\u05d7\u05d9\u05dd \u05d0\u05e4\u05e9\u05e8\u05d9\u05d9\u05dd"
+    ],
+    [
+     "\u05e0\u05d9\u05de\u05d5\u05e7",
+     "FDA granted priority review to the Moderna/Merck cancer vaccine (Dec 22), after positive Phase 2 bladder data on Dec 20; today's dip to 239 was bought and the stock is back well above the day's average price"
+    ],
+    [
+     "\u05e1\u05d8\u05d5\u05e4",
+     "$238.50 (-3.8%)"
+    ],
+    [
+     "\u05d9\u05e2\u05d3",
+     "$275.00 (+10.9%)"
+    ],
+    [
+     "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
+     "4 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 9.9% \u05de\u05d4\u05ea\u05d9\u05e7"
+    ],
+    [
+     "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
+     "$38 (0.4% \u05de\u05d4\u05ea\u05d9\u05e7)"
+    ]
+   ],
+   "opened": "2026-12-23T18:41:59Z",
+   "pnl": -27.64,
+   "qty": 4,
+   "reason": "stop (gap)",
+   "ret": -0.02786,
+   "sym": "MRNA",
+   "trigger": "\u05d4-FDA \u05d4\u05e2\u05e0\u05d9\u05e7 \u05d1\u05d3\u05d9\u05e7\u05d4 \u05de\u05d6\u05d5\u05e8\u05d6\u05ea \u05dc\u05d7\u05d9\u05e1\u05d5\u05df \u05d4\u05e1\u05e8\u05d8\u05df, \u05d5\u05d4\u05de\u05e0\u05d9\u05d4 \u05d4\u05ea\u05d0\u05d5\u05e9\u05e9\u05d4 \u05de\u05d4\u05d9\u05e8\u05d9\u05d3\u05d4 \u05e9\u05dc \u05d4\u05d1\u05d5\u05e7\u05e8"
   }
  ],
  "id": "claude_news",
@@ -436,139 +554,41 @@
   {
    "msg": "MRNA stop -> 248.10 (At the day high (~254); lock in break-even before the long weekend)",
    "t": "2026-12-24T17:41:24Z"
+  },
+  {
+   "msg": "SELL 166 DUOT @ 2.78 pnl -29.53 (stop (gap))",
+   "t": "2026-12-28T14:30:00Z"
+  },
+  {
+   "msg": "SELL 4 MRNA @ 241.13 pnl -27.64 (stop (gap))",
+   "t": "2026-12-28T14:30:00Z"
+  },
+  {
+   "msg": "NOTE Bought USAR on the rare-earth sector move after Trump said the China chip bill will become law; sized at 8% because the stock is volatile and headline-driven. NTSK, TLS and SIBN have no new bad news, so they stay with their stops. MRNA and DUOT were stopped out at the open.",
+   "t": "2026-12-28T15:41:49Z"
+  },
+  {
+   "msg": "BUY 117 USAR @ 6.59 (Trump said on Dec 27 the China chip-export bill will become law, which raises the risk of Chinese rare-earth export limits; the sector is up today and USAR recovered from 6.20 to above the day's average price)",
+   "t": "2026-12-28T15:41:49Z"
+  },
+  {
+   "msg": "PARK +1 QQQ @ 675.43",
+   "t": "2026-12-28T15:41:49Z"
   }
  ],
  "meta": {},
  "park": {
-  "cost": 4718.9884999999995,
-  "last": 680.4,
-  "qty": 7,
+  "cost": 5394.420999999999,
+  "last": 675.095,
+  "qty": 8,
   "realized": 3.522799999999961,
   "sym": "QQQ"
  },
  "positions": {
-  "DUOT": {
-   "checked_to": "2026-12-24T17:35:00Z",
-   "entry": 2.9565,
-   "last": 2.805,
-   "meta": {
-    "info": [
-     [
-      "\u05e7\u05d8\u05dc\u05d9\u05d6\u05d8\u05d5\u05e8",
-      "\u05d7\u05d5\u05d6\u05d4 \u05dc-5 \u05e9\u05e0\u05d9\u05dd, 127 \u05de\u05d9\u05dc\u05d9\u05d5\u05df \u05d3\u05d5\u05dc\u05e8; 65 \u05de\u05d9\u05dc\u05d9\u05d5\u05df \u05de\u05e8\u05d0\u05e9, \u05d1\u05dc\u05d9 \u05d4\u05e0\u05e4\u05e7\u05d4 \u05dc\u05d1\u05e0\u05d9\u05d9\u05ea \u05d4\u05d0\u05ea\u05e8"
-     ],
-     [
-      "\u05de\u05d5\u05e2\u05d3 \u05d4\u05d9\u05d3\u05d9\u05e2\u05d4",
-      "23.12.2026, \u05dc\u05e4\u05e0\u05d9 \u05d4\u05e4\u05ea\u05d9\u05d7\u05d4"
-     ],
-     [
-      "\u05e9\u05d9\u05e0\u05d5\u05d9 \u05d4\u05d9\u05d5\u05dd",
-      "\u05db-+12%"
-     ],
-     [
-      "\u05de\u05e8\u05d7\u05e7 \u05de\u05d4\u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05de\u05d9",
-      "\u05db-3% \u05de\u05ea\u05d7\u05ea \u05dc-3.055$"
-     ],
-     [
-      "\u05d1\u05d3\u05d9\u05e7\u05ea \u05d3\u05d9\u05dc\u05d5\u05dc",
-      "\u05d0\u05d9\u05df \u05d4\u05e0\u05e4\u05e7\u05d4 \u05d1\u05d7\u05d3\u05e9\u05d5\u05ea; \u05d1-22.12 \u05e0\u05dc\u05e7\u05d7\u05d4 \u05d4\u05dc\u05d5\u05d5\u05d0\u05ea \u05d2\u05d9\u05e9\u05d5\u05e8 \u05e9\u05dc 50 \u05de\u05d9\u05dc\u05d9\u05d5\u05df \u05d3\u05d5\u05dc\u05e8"
-     ],
-     [
-      "\u05e1\u05d9\u05db\u05d5\u05df \u05e2\u05d9\u05e7\u05e8\u05d9",
-      "\u05d7\u05d5\u05d1 \u05d2\u05d9\u05e9\u05d5\u05e8, \u05d5\u05d4\u05db\u05e0\u05e1\u05d5\u05ea \u05d7\u05d5\u05d6\u05e8\u05d5\u05ea \u05e8\u05e7 \u05de\u05e8\u05d1\u05e2\u05d5\u05df 3 \u05e9\u05dc 2027"
-     ],
-     [
-      "\u05e0\u05d9\u05de\u05d5\u05e7",
-      "Signed a five-year $127M data-center contract with Axe Compute today, with $65M cash upfront so the build needs no new equity or debt; +12%, holding most of the move"
-     ],
-     [
-      "\u05e1\u05d8\u05d5\u05e4",
-      "$2.72 (-8.0%)"
-     ],
-     [
-      "\u05d9\u05e2\u05d3",
-      "$3.60 (+21.8%)"
-     ],
-     [
-      "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
-      "166 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 5.0% \u05de\u05d4\u05ea\u05d9\u05e7"
-     ],
-     [
-      "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
-      "$39 (0.4% \u05de\u05d4\u05ea\u05d9\u05e7)"
-     ]
-    ],
-    "trigger": "\u05d7\u05d5\u05d6\u05d4 \u05d7\u05d3\u05e9 \u05e9\u05dc 127 \u05de\u05d9\u05dc\u05d9\u05d5\u05df \u05d3\u05d5\u05dc\u05e8 \u05de\u05d5\u05dc Axe Compute, \u05e2\u05dd 65 \u05de\u05d9\u05dc\u05d9\u05d5\u05df \u05d3\u05d5\u05dc\u05e8 \u05de\u05d6\u05d5\u05de\u05df \u05de\u05e8\u05d0\u05e9"
-   },
-   "opened": "2026-12-23T15:42:00Z",
-   "qty": 166,
-   "reason": "Signed a five-year $127M data-center contract with Axe Compute today, with $65M cash upfront so the build needs no new equity or debt; +12%, holding most of the move",
-   "stop": 2.78,
-   "target": 3.6
-  },
-  "MRNA": {
-   "checked_to": "2026-12-24T17:35:00Z",
-   "entry": 248.039,
-   "last": 253.65,
-   "meta": {
-    "info": [
-     [
-      "\u05e7\u05d8\u05dc\u05d9\u05d6\u05d8\u05d5\u05e8",
-      "\u05d1\u05d3\u05d9\u05e7\u05d4 \u05de\u05d6\u05d5\u05e8\u05d6\u05ea \u05e9\u05dc \u05d4-FDA \u05dc\u05d7\u05d9\u05e1\u05d5\u05df \u05d4\u05e1\u05e8\u05d8\u05df \u05e9\u05dc Moderna \u05d5-Merck"
-     ],
-     [
-      "\u05de\u05d5\u05e2\u05d3 \u05d4\u05d9\u05d3\u05d9\u05e2\u05d4",
-      "22.12.2026 \u05dc\u05e4\u05e0\u05d9 \u05d4\u05e4\u05ea\u05d9\u05d7\u05d4; \u05d1-20.12 \u05e4\u05d5\u05e8\u05e1\u05de\u05d5 \u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05e9\u05dc\u05d1 2 \u05d7\u05d9\u05d5\u05d1\u05d9\u05d5\u05ea \u05d1\u05e1\u05e8\u05d8\u05df \u05e9\u05dc\u05e4\u05d5\u05d7\u05d9\u05ea \u05d4\u05e9\u05ea\u05df"
-     ],
-     [
-      "\u05e9\u05d9\u05e0\u05d5\u05d9 \u05d4\u05d9\u05d5\u05dd",
-      "\u05db-0.6%- \u05de\u05d5\u05dc \u05d0\u05ea\u05de\u05d5\u05dc, \u05d0\u05d7\u05e8\u05d9 \u05d4\u05ea\u05d0\u05d5\u05e9\u05e9\u05d5\u05ea \u05e9\u05dc \u05db-3.5% \u05de\u05d4\u05e9\u05e4\u05dc, 239.25$"
-     ],
-     [
-      "\u05de\u05d5\u05dc \u05d4\u05de\u05d7\u05d9\u05e8 \u05d4\u05de\u05de\u05d5\u05e6\u05e2 \u05d4\u05d9\u05d5\u05de\u05d9",
-      "\u05db-248$ \u05de\u05d5\u05dc 244.2$"
-     ],
-     [
-      "\u05d1\u05d3\u05d9\u05e7\u05ea \u05d3\u05d9\u05dc\u05d5\u05dc",
-      "\u05dc\u05d0 \u05e0\u05de\u05e6\u05d0\u05d4 \u05d9\u05d3\u05d9\u05e2\u05d4 \u05e2\u05dc \u05d4\u05e0\u05e4\u05e7\u05d4 \u05d1-Alpaca \u05d1-8 \u05d4\u05d9\u05de\u05d9\u05dd \u05d4\u05d0\u05d7\u05e8\u05d5\u05e0\u05d9\u05dd"
-     ],
-     [
-      "\u05e1\u05d9\u05db\u05d5\u05df \u05e2\u05d9\u05e7\u05e8\u05d9",
-      "\u05d4\u05de\u05e0\u05d9\u05d4 \u05e2\u05dc\u05ea\u05d4 \u05d9\u05d5\u05ea\u05e8 \u05de-700% \u05d4\u05e9\u05e0\u05d4 \u05d5\u05ea\u05de\u05d7\u05d5\u05e8\u05d4 \u05d2\u05d1\u05d5\u05d4; \u05de\u05d9\u05de\u05d5\u05e9\u05d9 \u05e8\u05d5\u05d5\u05d7\u05d9\u05dd \u05d0\u05e4\u05e9\u05e8\u05d9\u05d9\u05dd"
-     ],
-     [
-      "\u05e0\u05d9\u05de\u05d5\u05e7",
-      "FDA granted priority review to the Moderna/Merck cancer vaccine (Dec 22), after positive Phase 2 bladder data on Dec 20; today's dip to 239 was bought and the stock is back well above the day's average price"
-     ],
-     [
-      "\u05e1\u05d8\u05d5\u05e4",
-      "$238.50 (-3.8%)"
-     ],
-     [
-      "\u05d9\u05e2\u05d3",
-      "$275.00 (+10.9%)"
-     ],
-     [
-      "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
-      "4 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 9.9% \u05de\u05d4\u05ea\u05d9\u05e7"
-     ],
-     [
-      "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
-      "$38 (0.4% \u05de\u05d4\u05ea\u05d9\u05e7)"
-     ]
-    ],
-    "trigger": "\u05d4-FDA \u05d4\u05e2\u05e0\u05d9\u05e7 \u05d1\u05d3\u05d9\u05e7\u05d4 \u05de\u05d6\u05d5\u05e8\u05d6\u05ea \u05dc\u05d7\u05d9\u05e1\u05d5\u05df \u05d4\u05e1\u05e8\u05d8\u05df, \u05d5\u05d4\u05de\u05e0\u05d9\u05d4 \u05d4\u05ea\u05d0\u05d5\u05e9\u05e9\u05d4 \u05de\u05d4\u05d9\u05e8\u05d9\u05d3\u05d4 \u05e9\u05dc \u05d4\u05d1\u05d5\u05e7\u05e8"
-   },
-   "opened": "2026-12-23T18:41:59Z",
-   "qty": 4,
-   "reason": "FDA granted priority review to the Moderna/Merck cancer vaccine (Dec 22), after positive Phase 2 bladder data on Dec 20; today's dip to 239 was bought and the stock is back well above the day's average price",
-   "stop": 248.1,
-   "target": 275.0
-  },
   "NTSK": {
-   "checked_to": "2026-12-24T17:40:00Z",
+   "checked_to": "2026-12-28T15:40:00Z",
    "entry": 40.3502,
-   "last": 40.14,
+   "last": 39.58,
    "meta": {
     "info": [
      [
@@ -625,9 +645,9 @@
    "target": 45.0
   },
   "SIBN": {
-   "checked_to": "2026-12-24T17:35:00Z",
+   "checked_to": "2026-12-28T14:50:00Z",
    "entry": 25.6428,
-   "last": 25.24,
+   "last": 24.945,
    "meta": {
     "info": [
      [
@@ -684,9 +704,9 @@
    "target": 28.5
   },
   "TLS": {
-   "checked_to": "2026-12-24T17:35:00Z",
+   "checked_to": "2026-12-28T15:40:00Z",
    "entry": 11.8959,
-   "last": 11.485,
+   "last": 11.665,
    "meta": {
     "info": [
      [
@@ -741,6 +761,64 @@
    "reason": "B. Riley raised its target to $16 from $11 today (Buy), after $58M of new contract awards on Dec 10; the pullback held 11.67 and the stock is back above the day's average price",
    "stop": 11.25,
    "target": 13.7
+  },
+  "USAR": {
+   "entry": 6.5933,
+   "last": 6.59,
+   "meta": {
+    "info": [
+     [
+      "\u05e7\u05d8\u05dc\u05d9\u05d6\u05d8\u05d5\u05e8",
+      "\u05d4\u05d7\u05d5\u05e7 \u05dc\u05d4\u05d2\u05d1\u05dc\u05ea \u05d9\u05e6\u05d5\u05d0 \u05e9\u05d1\u05d1\u05d9 AI \u05dc\u05e1\u05d9\u05df \u05d9\u05d9\u05db\u05e0\u05e1 \u05dc\u05ea\u05d5\u05e7\u05e3 \u05d1\u05dc\u05d9 \u05d7\u05ea\u05d9\u05de\u05ea \u05d4\u05e0\u05e9\u05d9\u05d0; \u05e1\u05d9\u05df \u05e9\u05d5\u05e7\u05dc\u05ea \u05d4\u05d2\u05d1\u05dc\u05d5\u05ea \u05e2\u05dc \u05d9\u05e6\u05d5\u05d0 \u05e2\u05e4\u05e8\u05d5\u05ea \u05e0\u05d3\u05d9\u05e8\u05d5\u05ea"
+     ],
+     [
+      "\u05de\u05d5\u05e2\u05d3 \u05d4\u05d9\u05d3\u05d9\u05e2\u05d4",
+      "27.12.2026; \u05d4\u05d7\u05d5\u05e7 \u05e0\u05db\u05e0\u05e1 \u05dc\u05ea\u05d5\u05e7\u05e3 \u05ea\u05d5\u05da \u05db-10 \u05d9\u05de\u05d9\u05dd"
+     ],
+     [
+      "\u05e9\u05d9\u05e0\u05d5\u05d9 \u05d4\u05d9\u05d5\u05dd",
+      "\u05db-+8%, \u05de\u05d5\u05dc QQQ \u05db-0.8%-; \u05d2\u05dd CRML, UAMY \u05d5-MP \u05e2\u05d5\u05dc\u05d5\u05ea"
+     ],
+     [
+      "\u05de\u05d5\u05dc \u05d4\u05de\u05d7\u05d9\u05e8 \u05d4\u05de\u05de\u05d5\u05e6\u05e2 \u05d4\u05d9\u05d5\u05de\u05d9",
+      "6.59$ \u05de\u05d5\u05dc 6.52$; \u05e9\u05e4\u05dc \u05d4\u05d9\u05d5\u05dd 6.20$, \u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05dd 7.06$"
+     ],
+     [
+      "\u05d1\u05d3\u05d9\u05e7\u05ea \u05d3\u05d9\u05dc\u05d5\u05dc",
+      "\u05d4\u05e0\u05e4\u05e7\u05d4 \u05e9\u05dc 300 \u05de\u05d9\u05dc\u05d9\u05d5\u05df \u05d3\u05d5\u05dc\u05e8 \u05db\u05d1\u05e8 \u05d1\u05d5\u05e6\u05e2\u05d4 \u05d1\u05d0\u05de\u05e6\u05e2 \u05d3\u05e6\u05de\u05d1\u05e8; \u05dc\u05d0 \u05e0\u05de\u05e6\u05d0\u05d4 \u05d4\u05e0\u05e4\u05e7\u05d4 \u05d7\u05d3\u05e9\u05d4"
+     ],
+     [
+      "\u05e1\u05d9\u05db\u05d5\u05df \u05e2\u05d9\u05e7\u05e8\u05d9",
+      "\u05d4\u05e4\u05e9\u05e8\u05d4 \u05d1\u05d9\u05df \u05d0\u05e8\u05d4\"\u05d1 \u05dc\u05e1\u05d9\u05df \u05ea\u05de\u05d7\u05e7 \u05d0\u05ea \u05d4\u05e2\u05dc\u05d9\u05d9\u05d4; \u05d7\u05d1\u05e8\u05d4 \u05d1\u05e9\u05dc\u05d1 \u05de\u05d5\u05e7\u05d3\u05dd \u05d5\u05de\u05e0\u05d9\u05d4 \u05ea\u05e0\u05d5\u05d3\u05ea\u05d9\u05ea \u05de\u05d0\u05d5\u05d3"
+     ],
+     [
+      "\u05e0\u05d9\u05de\u05d5\u05e7",
+      "Trump said on Dec 27 the China chip-export bill will become law, which raises the risk of Chinese rare-earth export limits; the sector is up today and USAR recovered from 6.20 to above the day's average price"
+     ],
+     [
+      "\u05e1\u05d8\u05d5\u05e4",
+      "$6.12 (-7.1%)"
+     ],
+     [
+      "\u05d9\u05e2\u05d3",
+      "$7.90 (+19.9%)"
+     ],
+     [
+      "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
+      "117 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 8.0% \u05de\u05d4\u05ea\u05d9\u05e7"
+     ],
+     [
+      "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
+      "$55 (0.6% \u05de\u05d4\u05ea\u05d9\u05e7)"
+     ]
+    ],
+    "trigger": "\u05d8\u05e8\u05d0\u05de\u05e4 \u05d4\u05d5\u05d3\u05d9\u05e2 \u05e9\u05d7\u05d5\u05e7 \u05d4\u05d2\u05d1\u05dc\u05ea \u05d4\u05e9\u05d1\u05d1\u05d9\u05dd \u05dc\u05e1\u05d9\u05df \u05d9\u05d9\u05db\u05e0\u05e1 \u05dc\u05ea\u05d5\u05e7\u05e3, \u05d5\u05de\u05e0\u05d9\u05d5\u05ea \u05d4\u05e2\u05e4\u05e8\u05d5\u05ea \u05d4\u05e0\u05d3\u05d9\u05e8\u05d5\u05ea \u05e2\u05d5\u05dc\u05d5\u05ea \u05de\u05d7\u05e9\u05e9 \u05dc\u05ea\u05d2\u05d5\u05d1\u05d4 \u05e1\u05d9\u05e0\u05d9\u05ea"
+   },
+   "opened": "2026-12-28T15:41:49Z",
+   "qty": 117,
+   "reason": "Trump said on Dec 27 the China chip-export bill will become law, which raises the risk of Chinese rare-earth export limits; the sector is up today and USAR recovered from 6.20 to above the day's average price",
+   "stop": 6.12,
+   "target": 7.9
   }
  }
 }
