@@ -58,9 +58,10 @@ For each trader in config/traders.json with `"kind": "claude"` (today `claude_ne
    Always run it, even with no orders: it records the hourly equity point.
 
 ## 3. Commit
-`git add state/traders state/equity` (only the Claude traders' files changed), commit
+`git add state/traders state/equity state/manager` (the Claude traders' files, plus the manager's
+log of any buy he blocked or shrank), commit
 "claude traders <UTC time>", then `git pull --rebase origin main && git push` (retry up to 3x).
-Discard any other local change (`git checkout -- .`).
+Discard any other local change (`git checkout -- .`), but never before state/manager is committed.
 
 ## 4. Refresh the dashboard (artifact slug 1cf0b081-9dd5-4976-b567-7046a7963cfb)
 Keep these files under /home/user/dash (upload_asset and db_write_files refuse /tmp).

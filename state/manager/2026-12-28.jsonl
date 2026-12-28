@@ -1,3 +1,4 @@
 {"t": "2026-12-28T14:45:30Z", "trader": "relstrength", "sym": "ATER", "action": "sell", "rule": "הוראת המנהל", "detail": "327 מניות ב-2.03: מניה ב-2.29$ עם מחזור של כ-3 מיליון דולר ביום, מתחת לכלל ה-50 מיליון של רונית, ובלי סטופ"}
 {"t": "2026-12-28T15:00:23Z", "trader": "relstrength", "sym": "ATER", "action": "block", "rule": "מחזור נמוך", "detail": "$4M ליום, נדרש $50M"}
 {"t": "2026-12-28T15:00:23Z", "trader": "relstrength", "sym": "TLS", "action": "block", "rule": "מחזור נמוך", "detail": "$15M ליום, נדרש $50M"}
+{"t": "2026-12-28T18:41:52Z", "trader": "claude_discretionary", "sym": "VELO", "action": "shrink", "rule": "הקטנת גודל", "detail": "172 במקום 337 מניות: מניה מתחת ל-$5: עד 5%", "restored": "שוחזר אחרי הריצה מנתוני העסקה (בקשה ל-337 לפי INFO, בוצעו 172)"}
