@@ -645,21 +645,29 @@
   {
    "msg": "PARK +2 QQQ @ 675.44",
    "t": "2026-12-28T16:41:52Z"
+  },
+  {
+   "msg": "NOTE No buys. The only fresh company catalyst on the scanners, UnitedHealth's $28 bid for Surgery Partners, leaves under 2% of upside at 27.57. The other rare-earth names have already jumped 13-29% today. USAR's stop moves up to break-even; no bad news found on NTSK or TLS.",
+   "t": "2026-12-28T17:42:13Z"
+  },
+  {
+   "msg": "USAR stop -> 6.60 (Up about 5.6% from entry on the China rare-earth story; stop moves to break-even, at the day's average price)",
+   "t": "2026-12-28T17:42:13Z"
   }
  ],
  "meta": {},
  "park": {
   "cost": 6745.295999999999,
-  "last": 675.1,
+  "last": 675.77,
   "qty": 10,
   "realized": 3.522799999999961,
   "sym": "QQQ"
  },
  "positions": {
   "NTSK": {
-   "checked_to": "2026-12-28T16:40:00Z",
+   "checked_to": "2026-12-28T17:35:00Z",
    "entry": 40.3502,
-   "last": 39.72,
+   "last": 39.86,
    "meta": {
     "info": [
      [
@@ -716,9 +724,9 @@
    "target": 45.0
   },
   "TLS": {
-   "checked_to": "2026-12-28T16:40:00Z",
+   "checked_to": "2026-12-28T17:40:00Z",
    "entry": 11.8959,
-   "last": 11.76,
+   "last": 11.88,
    "meta": {
     "info": [
      [
@@ -775,9 +783,9 @@
    "target": 13.7
   },
   "USAR": {
-   "checked_to": "2026-12-28T16:40:00Z",
+   "checked_to": "2026-12-28T17:40:00Z",
    "entry": 6.5933,
-   "last": 6.565,
+   "last": 6.96,
    "meta": {
     "info": [
      [
@@ -830,7 +838,7 @@
    "opened": "2026-12-28T15:41:49Z",
    "qty": 117,
    "reason": "Trump said on Dec 27 the China chip-export bill will become law, which raises the risk of Chinese rare-earth export limits; the sector is up today and USAR recovered from 6.20 to above the day's average price",
-   "stop": 6.12,
+   "stop": 6.6,
    "target": 7.9
   }
  }

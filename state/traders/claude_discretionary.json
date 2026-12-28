@@ -1,5 +1,5 @@
 {
- "cash": 377.6257,
+ "cash": 578.6789,
  "closed": [
   {
    "closed": "2026-12-21T16:41:34Z",
@@ -722,21 +722,33 @@
   {
    "msg": "PARK +1 QQQ @ 675.44",
    "t": "2026-12-28T16:41:54Z"
+  },
+  {
+   "msg": "NOTE One buy, TDUP, which is holding its gain near the day high on a weak market day. No news explains the move, so the stop is close. GEN has slipped back below its breakout level but is above its stop; KOD, RCEL and SGHT stay with their stops unchanged.",
+   "t": "2026-12-28T17:42:15Z"
+  },
+  {
+   "msg": "BUY 327 TDUP @ 1.45 (Up 11% and holding for over two hours in a tight range just under the day high, above the day's average price, while QQQ is down 0.7%; stop under the late-morning range)",
+   "t": "2026-12-28T17:42:15Z"
+  },
+  {
+   "msg": "UNPARK -1 QQQ @ 675.43",
+   "t": "2026-12-28T17:42:15Z"
   }
  ],
  "meta": {},
  "park": {
-  "cost": 5385.0669,
-  "last": 675.1,
-  "qty": 8,
-  "realized": 5.8349000000000615,
+  "cost": 4711.9335375,
+  "last": 675.77,
+  "qty": 7,
+  "realized": 8.133637500000077,
   "sym": "QQQ"
  },
  "positions": {
   "GEN": {
-   "checked_to": "2026-12-28T16:35:00Z",
+   "checked_to": "2026-12-28T17:40:00Z",
    "entry": 32.8964,
-   "last": 32.405,
+   "last": 32.38,
    "meta": {
     "info": [
      [
@@ -789,9 +801,9 @@
    "target": 35.5
   },
   "KOD": {
-   "checked_to": "2026-12-28T16:35:00Z",
+   "checked_to": "2026-12-28T17:40:00Z",
    "entry": 115.3176,
-   "last": 115.42,
+   "last": 114.24,
    "meta": {
     "info": [
      [
@@ -848,9 +860,9 @@
    "target": 128.0
   },
   "RCEL": {
-   "checked_to": "2026-12-28T16:35:00Z",
+   "checked_to": "2026-12-28T17:25:00Z",
    "entry": 20.4702,
-   "last": 20.39,
+   "last": 20.15,
    "meta": {
     "info": [
      [
@@ -907,8 +919,9 @@
    "target": 22.8
   },
   "SGHT": {
+   "checked_to": "2026-12-28T17:25:00Z",
    "entry": 14.9575,
-   "last": 14.95,
+   "last": 15.055,
    "meta": {
     "info": [
      [
@@ -963,6 +976,64 @@
    "reason": "New high for the month after a steady two-week climb with small daily ranges; trading at the day high while QQQ is down 0.8%",
    "stop": 14.3,
    "target": 16.4
+  },
+  "TDUP": {
+   "entry": 1.4507,
+   "last": 1.45,
+   "meta": {
+    "info": [
+     [
+      "\u05e9\u05d9\u05e0\u05d5\u05d9 \u05d4\u05d9\u05d5\u05dd",
+      "\u05db-+11%, \u05de\u05d5\u05dc QQQ -0.7%"
+     ],
+     [
+      "\u05de\u05e8\u05d7\u05e7 \u05de\u05d4\u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05de\u05d9",
+      "\u05db-2.4% \u05de\u05ea\u05d7\u05ea \u05dc-1.485$ (IEX)"
+     ],
+     [
+      "\u05de\u05d5\u05dc \u05d4\u05de\u05d7\u05d9\u05e8 \u05d4\u05de\u05de\u05d5\u05e6\u05e2 \u05d4\u05d9\u05d5\u05de\u05d9",
+      "\u05db-1.2% \u05de\u05e2\u05dc 1.432$"
+     ],
+     [
+      "\u05d4\u05ea\u05e0\u05d2\u05d3\u05d5\u05ea",
+      "\u05d4\u05e9\u05d9\u05d0 \u05e9\u05dc 21.12, 1.54$"
+     ],
+     [
+      "\u05d1\u05d3\u05d9\u05e7\u05ea \u05d3\u05d9\u05dc\u05d5\u05dc",
+      "\u05dc\u05d0 \u05e0\u05de\u05e6\u05d0\u05d4 \u05d4\u05e0\u05e4\u05e7\u05d4 \u05d1-Alpaca \u05d1-30 \u05d4\u05d9\u05de\u05d9\u05dd \u05d4\u05d0\u05d7\u05e8\u05d5\u05e0\u05d9\u05dd"
+     ],
+     [
+      "\u05e1\u05d9\u05db\u05d5\u05df \u05e2\u05d9\u05e7\u05e8\u05d9",
+      "\u05d0\u05d9\u05df \u05d9\u05d3\u05d9\u05e2\u05d4 \u05e9\u05de\u05e1\u05d1\u05d9\u05e8\u05d4 \u05d0\u05ea \u05d4\u05e2\u05dc\u05d9\u05d9\u05d4; \u05d1-7.12 Wells Fargo \u05d4\u05d5\u05e8\u05d9\u05d3\u05d5 \u05d4\u05de\u05dc\u05e6\u05d4, \u05e2\u05dd \u05d9\u05e2\u05d3 2$"
+     ],
+     [
+      "\u05e0\u05d9\u05de\u05d5\u05e7",
+      "Up 11% and holding for over two hours in a tight range just under the day high, above the day's average price, while QQQ is down 0.7%; stop under the late-morning range"
+     ],
+     [
+      "\u05e1\u05d8\u05d5\u05e4",
+      "$1.38 (-4.8%)"
+     ],
+     [
+      "\u05d9\u05e2\u05d3",
+      "$1.62 (+11.7%)"
+     ],
+     [
+      "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
+      "654 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 10.0% \u05de\u05d4\u05ea\u05d9\u05e7"
+     ],
+     [
+      "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
+      "$46 (0.5% \u05de\u05d4\u05ea\u05d9\u05e7)"
+     ]
+    ],
+    "trigger": "\u05d4\u05d7\u05d6\u05d9\u05e7\u05d4 \u05d9\u05d5\u05ea\u05e8 \u05de\u05e9\u05e2\u05ea\u05d9\u05d9\u05dd \u05d1\u05d8\u05d5\u05d5\u05d7 \u05e6\u05e8 \u05dc\u05d9\u05d3 \u05d4\u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05de\u05d9, \u05d1\u05d9\u05d5\u05dd \u05e9\u05d1\u05d5 QQQ \u05d9\u05d5\u05e8\u05d3"
+   },
+   "opened": "2026-12-28T17:42:15Z",
+   "qty": 327,
+   "reason": "Up 11% and holding for over two hours in a tight range just under the day high, above the day's average price, while QQQ is down 0.7%; stop under the late-morning range",
+   "stop": 1.38,
+   "target": 1.62
   }
  }
 }
