@@ -423,16 +423,16 @@
  "meta": {},
  "park": {
   "cost": 681.4606,
-  "last": 677.83,
+  "last": 677.32,
   "qty": 1,
   "realized": 0.0,
   "sym": "QQQ"
  },
  "positions": {
   "BMRN": {
-   "checked_to": "2026-12-28T18:40:00Z",
+   "checked_to": "2026-12-28T18:45:00Z",
    "entry": 63.8319,
-   "last": 63.5,
+   "last": 63.465,
    "meta": {
     "info": [
      [
@@ -477,9 +477,9 @@
    "target": null
   },
   "BSY": {
-   "checked_to": "2026-12-28T18:40:00Z",
+   "checked_to": "2026-12-28T18:55:00Z",
    "entry": 38.2941,
-   "last": 36.62,
+   "last": 36.66,
    "meta": {},
    "opened": "2026-12-17T20:40:51Z",
    "qty": 26,
@@ -488,7 +488,7 @@
    "target": null
   },
   "ENTX": {
-   "checked_to": "2026-12-28T18:40:00Z",
+   "checked_to": "2026-12-28T18:50:00Z",
    "entry": 3.1516,
    "last": 3.15,
    "meta": {},
@@ -499,9 +499,9 @@
    "target": null
   },
   "FOSL": {
-   "checked_to": "2026-12-28T18:40:00Z",
+   "checked_to": "2026-12-28T18:55:00Z",
    "entry": 7.5838,
-   "last": 7.48,
+   "last": 7.475,
    "meta": {
     "info": [
      [
@@ -546,9 +546,9 @@
    "target": null
   },
   "HAS": {
-   "checked_to": "2026-12-28T18:40:00Z",
+   "checked_to": "2026-12-28T18:55:00Z",
    "entry": 104.5723,
-   "last": 107.85,
+   "last": 108.0,
    "meta": {},
    "opened": "2026-12-21T20:40:50Z",
    "qty": 9,
@@ -557,9 +557,9 @@
    "target": null
   },
   "MBX": {
-   "checked_to": "2026-12-28T18:40:00Z",
+   "checked_to": "2026-12-28T18:55:00Z",
    "entry": 71.5908,
-   "last": 67.69,
+   "last": 67.735,
    "meta": {},
    "opened": "2026-12-21T20:40:50Z",
    "qty": 14,
@@ -568,9 +568,9 @@
    "target": null
   },
   "MMSI": {
-   "checked_to": "2026-12-28T18:25:00Z",
+   "checked_to": "2026-12-28T18:55:00Z",
    "entry": 86.1531,
-   "last": 86.2,
+   "last": 86.1,
    "meta": {
     "info": [
      [
@@ -662,9 +662,9 @@
    "target": null
   },
   "VOR": {
-   "checked_to": "2026-12-28T18:40:00Z",
+   "checked_to": "2026-12-28T18:55:00Z",
    "entry": 19.7599,
-   "last": 18.81,
+   "last": 19.04,
    "meta": {
     "info": [
      [
