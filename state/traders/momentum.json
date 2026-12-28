@@ -39,16 +39,16 @@
  "meta": {},
  "park": {
   "cost": 0.0,
-  "last": 675.44,
+  "last": 674.62,
   "qty": 0,
   "realized": 0.0,
   "sym": "QQQ"
  },
  "positions": {
   "AVAH": {
-   "checked_to": "2026-12-28T15:35:00Z",
+   "checked_to": "2026-12-28T15:40:00Z",
    "entry": 13.2066,
-   "last": 13.21,
+   "last": 13.25,
    "meta": {},
    "opened": "2026-12-17T16:41:04Z",
    "qty": 94,
@@ -112,9 +112,9 @@
    "target": 108.825
   },
   "PLTR": {
-   "checked_to": "2026-12-28T15:35:00Z",
+   "checked_to": "2026-12-28T15:40:00Z",
    "entry": 192.5162,
-   "last": 206.3,
+   "last": 206.16,
    "meta": {},
    "opened": "2026-12-17T17:40:46Z",
    "qty": 6,
@@ -123,9 +123,9 @@
    "target": 240.525
   },
   "SGRY": {
-   "checked_to": "2026-12-28T15:35:00Z",
+   "checked_to": "2026-12-28T15:40:00Z",
    "entry": 27.1936,
-   "last": 27.715,
+   "last": 27.69,
    "meta": {},
    "opened": "2026-12-18T15:40:54Z",
    "qty": 50,
