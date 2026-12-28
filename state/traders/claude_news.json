@@ -669,21 +669,29 @@
   {
    "msg": "TLS stop -> 11.30 (Stop moved to just under today's low of 11.37)",
    "t": "2026-12-28T19:41:33Z"
+  },
+  {
+   "msg": "NOTE No new buys: less than 20 minutes to the close. No fresh bad news or offerings found for NTSK, TLS or USAR. TLS rose about 5% while QQQ is down, so its stop moves up to 11.55. USAR keeps its stop at 6.72, already above entry; NTSK holds above the day's average price.",
+   "t": "2026-12-28T20:41:37Z"
+  },
+  {
+   "msg": "TLS stop -> 11.55 (Up about 5% today near the day high; raise the stop under today's average price (11.82))",
+   "t": "2026-12-28T20:41:37Z"
   }
  ],
  "meta": {},
  "park": {
   "cost": 6745.295999999999,
-  "last": 678.31,
+  "last": 677.98,
   "qty": 10,
   "realized": 3.522799999999961,
   "sym": "QQQ"
  },
  "positions": {
   "NTSK": {
-   "checked_to": "2026-12-28T19:35:00Z",
+   "checked_to": "2026-12-28T20:40:00Z",
    "entry": 40.3502,
-   "last": 40.095,
+   "last": 39.915,
    "meta": {
     "info": [
      [
@@ -740,9 +748,9 @@
    "target": 45.0
   },
   "TLS": {
-   "checked_to": "2026-12-28T19:40:00Z",
+   "checked_to": "2026-12-28T20:40:00Z",
    "entry": 11.8959,
-   "last": 11.98,
+   "last": 12.07,
    "meta": {
     "info": [
      [
@@ -795,13 +803,13 @@
    "opened": "2026-12-23T16:41:33Z",
    "qty": 83,
    "reason": "B. Riley raised its target to $16 from $11 today (Buy), after $58M of new contract awards on Dec 10; the pullback held 11.67 and the stock is back above the day's average price",
-   "stop": 11.3,
+   "stop": 11.55,
    "target": 13.7
   },
   "USAR": {
-   "checked_to": "2026-12-28T19:40:00Z",
+   "checked_to": "2026-12-28T20:40:00Z",
    "entry": 6.5933,
-   "last": 7.005,
+   "last": 6.855,
    "meta": {
     "info": [
      [
