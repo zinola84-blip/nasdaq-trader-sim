@@ -1,5 +1,5 @@
 {
- "cash": 455.0591,
+ "cash": 534.6353,
  "closed": [
   {
    "closed": "2026-12-17T18:10:00Z",
@@ -564,6 +564,61 @@
    "ret": -0.0164,
    "sym": "TSCO",
    "trigger": "\u05e4\u05e8\u05d9\u05e6\u05d4 \u05de\u05e2\u05dc \u05d8\u05d5\u05d5\u05d7 \u05d4\u05e4\u05ea\u05d9\u05d7\u05d4 $37.45 \u05d1-10:00 ET"
+  },
+  {
+   "closed": "2026-12-28T20:40:57Z",
+   "entry": 1383.2613,
+   "entry_reason": "ORB 1352.99-1377.37",
+   "exit": 1396.7863,
+   "info": [
+    [
+     "\u05d8\u05d5\u05d5\u05d7 \u05e4\u05ea\u05d9\u05d7\u05d4 (30 \u05d3\u05e7')",
+     "$1352.99 \u2013 $1377.37 \u00b7 \u05e8\u05d5\u05d7\u05d1 1.8%"
+    ],
+    [
+     "\u05e0\u05e8 \u05d4\u05e4\u05e8\u05d9\u05e6\u05d4",
+     "\u05e0\u05e8 5 \u05d3\u05e7' \u05e9\u05dc 10:00 ET \u05e0\u05e1\u05d2\u05e8 \u05de\u05e2\u05dc $1377.37"
+    ],
+    [
+     "\u05de\u05d7\u05d9\u05e8 \u05d1\u05db\u05e0\u05d9\u05e1\u05d4",
+     "$1382.57 \u00b7 +2.8% \u05de\u05e1\u05d2\u05d9\u05e8\u05ea \u05d0\u05ea\u05de\u05d5\u05dc"
+    ],
+    [
+     "\u05db\u05dc\u05dc \u05e1\u05d8\u05d5\u05e4",
+     "\u05d0\u05de\u05e6\u05e2 \u05d4\u05d8\u05d5\u05d5\u05d7"
+    ],
+    [
+     "\u05db\u05dc\u05dc \u05d9\u05e2\u05d3",
+     "\u05e4\u05d9 2 \u05de\u05d4\u05e1\u05d9\u05db\u05d5\u05df (2R)"
+    ],
+    [
+     "\u05d9\u05e6\u05d9\u05d0\u05d4",
+     "\u05e1\u05d2\u05d9\u05e8\u05ea \u05db\u05dc \u05d4\u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d5\u05ea \u05dc\u05e4\u05e0\u05d9 \u05e1\u05d5\u05e3 \u05d4\u05d9\u05d5\u05dd"
+    ],
+    [
+     "\u05e1\u05d8\u05d5\u05e4",
+     "$1365.18 (-1.3%)"
+    ],
+    [
+     "\u05d9\u05e2\u05d3",
+     "$1417.35 (+2.5%)"
+    ],
+    [
+     "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
+     "2 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 27.5% \u05de\u05d4\u05ea\u05d9\u05e7"
+    ],
+    [
+     "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
+     "$35 (0.3% \u05de\u05d4\u05ea\u05d9\u05e7)"
+    ]
+   ],
+   "opened": "2026-12-28T15:15:14Z",
+   "pnl": 27.05,
+   "qty": 2,
+   "reason": "flat by close",
+   "ret": 0.00978,
+   "sym": "ASML",
+   "trigger": "\u05e4\u05e8\u05d9\u05e6\u05d4 \u05de\u05e2\u05dc \u05d8\u05d5\u05d5\u05d7 \u05d4\u05e4\u05ea\u05d9\u05d7\u05d4 $1377.37 \u05d1-10:00 ET"
   }
  ],
  "id": "orb",
@@ -751,6 +806,14 @@
   {
    "msg": "PARK +4 QQQ @ 676.43",
    "t": "2026-12-28T17:15:14Z"
+  },
+  {
+   "msg": "SELL 2 ASML @ 1396.79 pnl 27.05 (flat by close)",
+   "t": "2026-12-28T20:40:57Z"
+  },
+  {
+   "msg": "PARK +4 QQQ @ 678.50",
+   "t": "2026-12-28T20:40:57Z"
   }
  ],
  "meta": {
@@ -763,69 +826,11 @@
   "trades_today": 3
  },
  "park": {
-  "cost": 6759.155691836735,
-  "last": 678.0,
-  "qty": 10,
+  "cost": 9473.152091836735,
+  "last": 678.16,
+  "qty": 14,
   "realized": 64.68179183673476,
   "sym": "QQQ"
  },
- "positions": {
-  "ASML": {
-   "checked_to": "2026-12-28T20:25:00Z",
-   "entry": 1383.2613,
-   "last": 1396.39,
-   "meta": {
-    "info": [
-     [
-      "\u05d8\u05d5\u05d5\u05d7 \u05e4\u05ea\u05d9\u05d7\u05d4 (30 \u05d3\u05e7')",
-      "$1352.99 \u2013 $1377.37 \u00b7 \u05e8\u05d5\u05d7\u05d1 1.8%"
-     ],
-     [
-      "\u05e0\u05e8 \u05d4\u05e4\u05e8\u05d9\u05e6\u05d4",
-      "\u05e0\u05e8 5 \u05d3\u05e7' \u05e9\u05dc 10:00 ET \u05e0\u05e1\u05d2\u05e8 \u05de\u05e2\u05dc $1377.37"
-     ],
-     [
-      "\u05de\u05d7\u05d9\u05e8 \u05d1\u05db\u05e0\u05d9\u05e1\u05d4",
-      "$1382.57 \u00b7 +2.8% \u05de\u05e1\u05d2\u05d9\u05e8\u05ea \u05d0\u05ea\u05de\u05d5\u05dc"
-     ],
-     [
-      "\u05db\u05dc\u05dc \u05e1\u05d8\u05d5\u05e4",
-      "\u05d0\u05de\u05e6\u05e2 \u05d4\u05d8\u05d5\u05d5\u05d7"
-     ],
-     [
-      "\u05db\u05dc\u05dc \u05d9\u05e2\u05d3",
-      "\u05e4\u05d9 2 \u05de\u05d4\u05e1\u05d9\u05db\u05d5\u05df (2R)"
-     ],
-     [
-      "\u05d9\u05e6\u05d9\u05d0\u05d4",
-      "\u05e1\u05d2\u05d9\u05e8\u05ea \u05db\u05dc \u05d4\u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d5\u05ea \u05dc\u05e4\u05e0\u05d9 \u05e1\u05d5\u05e3 \u05d4\u05d9\u05d5\u05dd"
-     ],
-     [
-      "\u05e1\u05d8\u05d5\u05e4",
-      "$1365.18 (-1.3%)"
-     ],
-     [
-      "\u05d9\u05e2\u05d3",
-      "$1417.35 (+2.5%)"
-     ],
-     [
-      "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
-      "2 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 27.5% \u05de\u05d4\u05ea\u05d9\u05e7"
-     ],
-     [
-      "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
-      "$35 (0.3% \u05de\u05d4\u05ea\u05d9\u05e7)"
-     ]
-    ],
-    "range_high": 1377.37,
-    "range_low": 1352.99,
-    "trigger": "\u05e4\u05e8\u05d9\u05e6\u05d4 \u05de\u05e2\u05dc \u05d8\u05d5\u05d5\u05d7 \u05d4\u05e4\u05ea\u05d9\u05d7\u05d4 $1377.37 \u05d1-10:00 ET"
-   },
-   "opened": "2026-12-28T15:15:14Z",
-   "qty": 2,
-   "reason": "ORB 1352.99-1377.37",
-   "stop": 1365.18,
-   "target": 1417.35
-  }
- }
+ "positions": {}
 }

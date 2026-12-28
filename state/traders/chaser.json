@@ -1,5 +1,5 @@
 {
- "cash": 61.2644,
+ "cash": 410.8789,
  "closed": [
   {
    "closed": "2026-12-21T17:30:00Z",
@@ -49,6 +49,62 @@
    "reason": "stop (gap)",
    "ret": 0.06513,
    "sym": "AREC",
+   "trigger": null
+  },
+  {
+   "closed": "2026-12-28T20:40:57Z",
+   "entry": 1.0155,
+   "entry_reason": "chase +8.8% today",
+   "exit": 1.1194,
+   "info": null,
+   "opened": "2026-12-22T16:52:27Z",
+   "pnl": 184.21,
+   "qty": 1773,
+   "reason": "time stop",
+   "ret": 0.10231,
+   "sym": "AUTL",
+   "trigger": null
+  },
+  {
+   "closed": "2026-12-28T20:40:57Z",
+   "entry": 6.2481,
+   "entry_reason": "chase +14.4% today",
+   "exit": 6.3218,
+   "info": null,
+   "opened": "2026-12-21T16:40:56Z",
+   "pnl": 23.36,
+   "qty": 317,
+   "reason": "time stop",
+   "ret": 0.0118,
+   "sym": "NAVI",
+   "trigger": null
+  },
+  {
+   "closed": "2026-12-28T20:40:57Z",
+   "entry": 2.6113,
+   "entry_reason": "chase +20.3% today",
+   "exit": 2.5487,
+   "info": null,
+   "opened": "2026-12-21T15:40:55Z",
+   "pnl": -47.95,
+   "qty": 766,
+   "reason": "time stop",
+   "ret": -0.02397,
+   "sym": "NRXP",
+   "trigger": null
+  },
+  {
+   "closed": "2026-12-28T20:40:57Z",
+   "entry": 1.3057,
+   "entry_reason": "chase +17.6% today",
+   "exit": 1.2744,
+   "info": null,
+   "opened": "2026-12-21T17:40:39Z",
+   "pnl": -45.98,
+   "qty": 1469,
+   "reason": "time stop",
+   "ret": -0.02397,
+   "sym": "VUZI",
    "trigger": null
   }
  ],
@@ -129,32 +185,39 @@
   {
    "msg": "BUY 287 CAN @ 1.65 (chase +13.8% today)",
    "t": "2026-12-24T14:45:17Z"
+  },
+  {
+   "msg": "SELL 1773 AUTL @ 1.12 pnl 184.21 (time stop)",
+   "t": "2026-12-28T20:40:57Z"
+  },
+  {
+   "msg": "SELL 317 NAVI @ 6.32 pnl 23.36 (time stop)",
+   "t": "2026-12-28T20:40:57Z"
+  },
+  {
+   "msg": "SELL 766 NRXP @ 2.55 pnl -47.95 (time stop)",
+   "t": "2026-12-28T20:40:57Z"
+  },
+  {
+   "msg": "SELL 1469 VUZI @ 1.27 pnl -45.98 (time stop)",
+   "t": "2026-12-28T20:40:57Z"
+  },
+  {
+   "msg": "PARK +11 QQQ @ 678.50",
+   "t": "2026-12-28T20:40:57Z"
   }
  ],
  "meta": {},
  "park": {
-  "cost": 1362.641,
-  "last": 678.0,
-  "qty": 2,
+  "cost": 8826.1311,
+  "last": 678.16,
+  "qty": 13,
   "realized": 0.0,
   "sym": "QQQ"
  },
  "positions": {
-  "AUTL": {
-   "checked_to": "2026-12-28T20:25:00Z",
-   "entry": 1.0155,
-   "last": 1.09,
-   "meta": {
-    "high": 1.095
-   },
-   "opened": "2026-12-22T16:52:27Z",
-   "qty": 1773,
-   "reason": "chase +8.8% today",
-   "stop": 0.9855,
-   "target": null
-  },
   "CAN": {
-   "checked_to": "2026-12-28T20:25:00Z",
+   "checked_to": "2026-12-28T20:35:00Z",
    "entry": 1.6508,
    "last": 2.065,
    "meta": {
@@ -199,45 +262,6 @@
    "qty": 287,
    "reason": "chase +13.8% today",
    "stop": 1.953,
-   "target": null
-  },
-  "NAVI": {
-   "checked_to": "2026-12-28T20:25:00Z",
-   "entry": 6.2481,
-   "last": 6.335,
-   "meta": {
-    "high": 6.535
-   },
-   "opened": "2026-12-21T16:40:56Z",
-   "qty": 317,
-   "reason": "chase +14.4% today",
-   "stop": 5.8815,
-   "target": null
-  },
-  "NRXP": {
-   "checked_to": "2026-12-28T20:20:00Z",
-   "entry": 2.6113,
-   "last": 2.55,
-   "meta": {
-    "high": 2.67
-   },
-   "opened": "2026-12-21T15:40:55Z",
-   "qty": 766,
-   "reason": "chase +20.3% today",
-   "stop": 2.403,
-   "target": null
-  },
-  "VUZI": {
-   "checked_to": "2026-12-28T20:20:00Z",
-   "entry": 1.3057,
-   "last": 1.275,
-   "meta": {
-    "high": 1.365
-   },
-   "opened": "2026-12-21T17:40:39Z",
-   "qty": 1469,
-   "reason": "chase +17.6% today",
-   "stop": 1.2285,
    "target": null
   }
  }
