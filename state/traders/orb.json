@@ -638,16 +638,16 @@
  },
  "park": {
   "cost": 676.7561918367355,
-  "last": 674.6,
+  "last": 674.59,
   "qty": 1,
   "realized": 64.68179183673476,
   "sym": "QQQ"
  },
  "positions": {
   "ASML": {
-   "checked_to": "2026-12-28T16:10:00Z",
+   "checked_to": "2026-12-28T16:25:00Z",
    "entry": 1383.2613,
-   "last": 1377.6,
+   "last": 1381.29,
    "meta": {
     "info": [
      [
@@ -702,9 +702,9 @@
    "target": 1417.35
   },
   "DLTR": {
-   "checked_to": "2026-12-28T16:10:00Z",
+   "checked_to": "2026-12-28T16:25:00Z",
    "entry": 155.2676,
-   "last": 153.8,
+   "last": 154.11,
    "meta": {
     "info": [
      [
@@ -759,9 +759,9 @@
    "target": 158.465
   },
   "TSCO": {
-   "checked_to": "2026-12-28T16:10:00Z",
+   "checked_to": "2026-12-28T16:25:00Z",
    "entry": 37.6388,
-   "last": 37.29,
+   "last": 37.2,
    "meta": {
     "info": [
      [
