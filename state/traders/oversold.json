@@ -475,16 +475,16 @@
  "meta": {},
  "park": {
   "cost": 0.0,
-  "last": 674.31,
+  "last": 673.79,
   "qty": 0,
   "realized": -3.799600000000055,
   "sym": "QQQ"
  },
  "positions": {
   "ANTX": {
-   "checked_to": "2026-12-29T19:35:00Z",
+   "checked_to": "2026-12-29T19:55:00Z",
    "entry": 5.0125,
-   "last": 4.92,
+   "last": 4.89,
    "meta": {
     "info": [
      [
@@ -529,9 +529,9 @@
    "target": null
   },
   "BMRN": {
-   "checked_to": "2026-12-29T19:40:00Z",
+   "checked_to": "2026-12-29T19:55:00Z",
    "entry": 63.8319,
-   "last": 64.22,
+   "last": 64.2,
    "meta": {
     "info": [
      [
@@ -576,9 +576,9 @@
    "target": null
   },
   "BSY": {
-   "checked_to": "2026-12-29T19:40:00Z",
+   "checked_to": "2026-12-29T19:55:00Z",
    "entry": 38.2941,
-   "last": 36.26,
+   "last": 36.355,
    "meta": {},
    "opened": "2026-12-17T20:40:51Z",
    "qty": 26,
@@ -634,9 +634,9 @@
    "target": null
   },
   "FOSL": {
-   "checked_to": "2026-12-29T19:40:00Z",
+   "checked_to": "2026-12-29T19:55:00Z",
    "entry": 7.5838,
-   "last": 7.24,
+   "last": 7.25,
    "meta": {
     "info": [
      [
@@ -692,9 +692,9 @@
    "target": null
   },
   "MMSI": {
-   "checked_to": "2026-12-29T19:40:00Z",
+   "checked_to": "2026-12-29T19:55:00Z",
    "entry": 86.1531,
-   "last": 85.38,
+   "last": 85.295,
    "meta": {
     "info": [
      [
@@ -739,9 +739,9 @@
    "target": null
   },
   "PERI": {
-   "checked_to": "2026-12-29T19:40:00Z",
+   "checked_to": "2026-12-29T19:55:00Z",
    "entry": 11.1506,
-   "last": 11.07,
+   "last": 11.08,
    "meta": {
     "info": [
      [
@@ -786,9 +786,9 @@
    "target": null
   },
   "SOPH": {
-   "checked_to": "2026-12-29T19:25:00Z",
+   "checked_to": "2026-12-29T19:55:00Z",
    "entry": 6.3432,
-   "last": 6.49,
+   "last": 6.62,
    "meta": {
     "info": [
      [
@@ -833,9 +833,9 @@
    "target": null
   },
   "VOR": {
-   "checked_to": "2026-12-29T19:40:00Z",
+   "checked_to": "2026-12-29T19:55:00Z",
    "entry": 19.7599,
-   "last": 19.075,
+   "last": 19.12,
    "meta": {
     "info": [
      [
