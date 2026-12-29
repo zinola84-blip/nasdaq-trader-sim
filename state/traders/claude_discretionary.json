@@ -1,5 +1,5 @@
 {
- "cash": 215.2389,
+ "cash": 413.6895,
  "closed": [
   {
    "closed": "2026-12-21T16:41:34Z",
@@ -1070,21 +1070,33 @@
   {
    "msg": "NOTE No new buy. RCEL looks best on the scanners, but it sits just under 20.51, where yesterday's breakout failed and cost a stop; a clear move above it is needed first. TXG has slipped below its average price of the day. RPD, SGHT and TDUP hold above their stops, unchanged.",
    "t": "2026-12-29T18:41:48Z"
+  },
+  {
+   "msg": "NOTE One small buy: VERX, near the top of its range and stronger than a falling QQQ. RPD, SGHT and TDUP stay with their stops unchanged; all are close to or above entry. Skipped the big gainers, most are fading or already up over 15%.",
+   "t": "2026-12-29T19:41:55Z"
+  },
+  {
+   "msg": "BUY 27 VERX @ 17.59 (Climbing steadily to the day high while QQQ slides, just under the 17.71 pivot that has capped it since Dec 14; not broken out yet, light volume. Stop under today's low)",
+   "t": "2026-12-29T19:41:55Z"
+  },
+  {
+   "msg": "UNPARK -1 QQQ @ 673.35",
+   "t": "2026-12-29T19:41:55Z"
   }
  ],
  "meta": {},
  "park": {
-  "cost": 7425.0894375,
-  "last": 674.55,
-  "qty": 11,
-  "realized": 8.133637500000077,
+  "cost": 6750.0813068181815,
+  "last": 673.685,
+  "qty": 10,
+  "realized": 6.473706818181881,
   "sym": "QQQ"
  },
  "positions": {
   "RPD": {
-   "checked_to": "2026-12-29T18:40:00Z",
+   "checked_to": "2026-12-29T19:40:00Z",
    "entry": 22.2611,
-   "last": 22.61,
+   "last": 22.32,
    "meta": {
     "info": [
      [
@@ -1141,7 +1153,7 @@
    "target": 24.0
   },
   "SGHT": {
-   "checked_to": "2026-12-29T18:20:00Z",
+   "checked_to": "2026-12-29T19:40:00Z",
    "entry": 14.9575,
    "last": 15.39,
    "meta": {
@@ -1200,9 +1212,9 @@
    "target": 16.4
   },
   "TDUP": {
-   "checked_to": "2026-12-29T18:40:00Z",
+   "checked_to": "2026-12-29T19:35:00Z",
    "entry": 1.4507,
-   "last": 1.485,
+   "last": 1.475,
    "meta": {
     "info": [
      [
@@ -1257,6 +1269,64 @@
    "reason": "Up 11% and holding for over two hours in a tight range just under the day high, above the day's average price, while QQQ is down 0.7%; stop under the late-morning range",
    "stop": 1.43,
    "target": 1.62
+  },
+  "VERX": {
+   "entry": 17.5888,
+   "last": 17.58,
+   "meta": {
+    "info": [
+     [
+      "\u05e7\u05d8\u05dc\u05d9\u05d6\u05d8\u05d5\u05e8",
+      "\u05d0\u05d9\u05df \u05d9\u05d3\u05d9\u05e2\u05d4 \u05d7\u05d3\u05e9\u05d4; \u05db\u05e0\u05d9\u05e1\u05d4 \u05d8\u05db\u05e0\u05d9\u05ea \u05dc\u05e4\u05e0\u05d9 \u05e4\u05e8\u05d9\u05e6\u05d4"
+     ],
+     [
+      "\u05e9\u05d9\u05e0\u05d5\u05d9 \u05d4\u05d9\u05d5\u05dd",
+      "\u05db-+0.8%, \u05de\u05d5\u05dc QQQ -0.7%"
+     ],
+     [
+      "\u05de\u05d5\u05dc \u05d4\u05e4\u05d9\u05d1\u05d5\u05d8",
+      "17.58$, \u05db-0.7% \u05de\u05ea\u05d7\u05ea \u05dc-17.71$; \u05e2\u05d5\u05d3 \u05dc\u05d0 \u05e4\u05e8\u05e6\u05d4"
+     ],
+     [
+      "\u05de\u05d5\u05dc \u05d4\u05de\u05de\u05d5\u05e6\u05e2 \u05d4\u05d9\u05d5\u05de\u05d9",
+      "\u05de\u05e2\u05dc 17.46$; \u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05dd 17.605$"
+     ],
+     [
+      "\u05de\u05d7\u05d6\u05d5\u05e8",
+      "\u05db-38% \u05de\u05de\u05d7\u05d6\u05d5\u05e8 \u05d9\u05d5\u05de\u05d9 \u05de\u05de\u05d5\u05e6\u05e2 (20 \u05d9\u05d5\u05dd, IEX), \u05d7\u05dc\u05e9"
+     ],
+     [
+      "\u05d1\u05d3\u05d9\u05e7\u05ea \u05d3\u05d9\u05dc\u05d5\u05dc",
+      "\u05dc\u05d0 \u05e0\u05de\u05e6\u05d0\u05d4 \u05d4\u05e0\u05e4\u05e7\u05d4 \u05d1-30 \u05d9\u05d5\u05dd; \u05d1-10.12 \u05d4\u05d5\u05d3\u05d9\u05e2\u05d4 \u05e2\u05dc \u05e6\u05de\u05e6\u05d5\u05dd \u05e9\u05dc \u05db-8% \u05d1\u05db\u05d5\u05d7 \u05d4\u05d0\u05d3\u05dd"
+     ],
+     [
+      "\u05e0\u05d9\u05de\u05d5\u05e7",
+      "Climbing steadily to the day high while QQQ slides, just under the 17.71 pivot that has capped it since Dec 14; not broken out yet, light volume. Stop under today's low"
+     ],
+     [
+      "\u05e1\u05d8\u05d5\u05e4",
+      "$17.19 (-2.2%)"
+     ],
+     [
+      "\u05d9\u05e2\u05d3",
+      "$18.80 (+6.9%)"
+     ],
+     [
+      "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
+      "27 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 5.0% \u05de\u05d4\u05ea\u05d9\u05e7"
+     ],
+     [
+      "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
+      "$11 (0.1% \u05de\u05d4\u05ea\u05d9\u05e7)"
+     ]
+    ],
+    "trigger": "\u05e2\u05dc\u05d9\u05d9\u05d4 \u05e8\u05e6\u05d5\u05e4\u05d4 \u05e2\u05d3 \u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05dd \u05d1\u05d6\u05de\u05df \u05e9-QQQ \u05e0\u05d7\u05dc\u05e9, \u05de\u05de\u05e9 \u05de\u05ea\u05d7\u05ea \u05dc\u05d4\u05ea\u05e0\u05d2\u05d3\u05d5\u05ea \u05e9\u05dc 17.71$"
+   },
+   "opened": "2026-12-29T19:41:55Z",
+   "qty": 27,
+   "reason": "Climbing steadily to the day high while QQQ slides, just under the 17.71 pivot that has capped it since Dec 14; not broken out yet, light volume. Stop under today's low",
+   "stop": 17.19,
+   "target": 18.8
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "cash": 497.2348,
+ "cash": 633.1315,
  "closed": [
   {
    "closed": "2026-12-21T18:00:00Z",
@@ -373,6 +373,183 @@
    "ret": -0.04702,
    "sym": "RGTI",
    "trigger": "\u05e8\u05d9\u05d2'\u05d8\u05d9 \u05d4\u05d5\u05d3\u05d9\u05e2\u05d4 \u05d4\u05d9\u05d5\u05dd \u05e9\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05e9\u05dc\u05d4 \u05d1\u05d4\u05d5\u05d3\u05d5 \u05d4\u05d5\u05ea\u05e7\u05e0\u05d4 \u05d5\u05d4\u05ea\u05e7\u05d1\u05dc\u05d4 \u05e2\u05dc \u05d9\u05d3\u05d9 \u05d4\u05dc\u05e7\u05d5\u05d7, \u05d5\u05db\u05dc \u05de\u05e0\u05d9\u05d5\u05ea \u05d4\u05e7\u05d5\u05d5\u05e0\u05d8\u05d5\u05dd \u05e2\u05d5\u05dc\u05d5\u05ea"
+  },
+  {
+   "closed": "2026-12-29T19:20:00Z",
+   "entry": 40.3502,
+   "entry_reason": "Earnings beat and raised revenue outlook in December, then target raises from J.P. Morgan (41) and Wells Fargo (40); today it breaks above the Dec 18 high of about 40",
+   "exit": 41.0295,
+   "info": [
+    [
+     "\u05e7\u05d8\u05dc\u05d9\u05d6\u05d8\u05d5\u05e8",
+     "\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05e8\u05d1\u05e2\u05d5\u05df 3 \u05de\u05e2\u05dc \u05d4\u05e6\u05d9\u05e4\u05d9\u05d5\u05ea \u05d5\u05d4\u05e2\u05dc\u05d0\u05ea \u05ea\u05d7\u05d6\u05d9\u05ea \u05d4\u05d4\u05db\u05e0\u05e1\u05d5\u05ea; \u05d1\u05d9\u05e7\u05d5\u05e9 \u05dc\u05d0\u05d1\u05d8\u05d7\u05ea AI"
+    ],
+    [
+     "\u05de\u05d5\u05e2\u05d3 \u05d4\u05d9\u05d3\u05d9\u05e2\u05d4",
+     "\u05d4\u05d3\u05d5\u05d7 \u05d1\u05ea\u05d7\u05d9\u05dc\u05ea \u05d3\u05e6\u05de\u05d1\u05e8; J.P. Morgan \u05d4\u05e2\u05dc\u05d5 \u05d9\u05e2\u05d3 \u05dc-41$ \u05d1-16.12 \u05d5-Wells Fargo \u05dc-40$ \u05d1-18.12. \u05d0\u05d9\u05df \u05d9\u05d3\u05d9\u05e2\u05d4 \u05d7\u05d3\u05e9\u05d4 \u05de\u05d4\u05d9\u05d5\u05dd"
+    ],
+    [
+     "\u05e9\u05d9\u05e0\u05d5\u05d9 \u05d4\u05d9\u05d5\u05dd",
+     "\u05db-+3.4%, \u05de\u05d5\u05dc QQQ +0.7%"
+    ],
+    [
+     "\u05de\u05e8\u05d7\u05e7 \u05de\u05d4\u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05de\u05d9",
+     "\u05db-0.5% \u05de\u05ea\u05d7\u05ea \u05dc-40.55$ (IEX)"
+    ],
+    [
+     "\u05d1\u05d3\u05d9\u05e7\u05ea \u05d3\u05d9\u05dc\u05d5\u05dc",
+     "\u05dc\u05d0 \u05e0\u05de\u05e6\u05d0\u05d4 \u05d4\u05e0\u05e4\u05e7\u05d4; \u05e7\u05e8\u05df Lightspeed \u05d3\u05d9\u05d5\u05d5\u05d7\u05d4 \u05e2\u05dc \u05de\u05db\u05d9\u05e8\u05d5\u05ea \u05e7\u05d8\u05e0\u05d5\u05ea, \u05db-247 \u05d0\u05dc\u05e3 \u05d3\u05d5\u05dc\u05e8"
+    ],
+    [
+     "\u05e1\u05d9\u05db\u05d5\u05df \u05e2\u05d9\u05e7\u05e8\u05d9",
+     "\u05d4\u05de\u05e0\u05d9\u05d4 \u05db\u05d1\u05e8 \u05e2\u05dc\u05ea\u05d4 \u05db-60% \u05d1\u05d7\u05d5\u05d3\u05e9 \u05d5\u05e7\u05e8\u05d5\u05d1\u05d4 \u05dc\u05d9\u05e2\u05d3\u05d9 \u05d4\u05d0\u05e0\u05dc\u05d9\u05e1\u05d8\u05d9\u05dd; \u05d9\u05d5\u05dd \u05de\u05e1\u05d7\u05e8 \u05de\u05e7\u05d5\u05e6\u05e8"
+    ],
+    [
+     "\u05e0\u05d9\u05de\u05d5\u05e7",
+     "Earnings beat and raised revenue outlook in December, then target raises from J.P. Morgan (41) and Wells Fargo (40); today it breaks above the Dec 18 high of about 40"
+    ],
+    [
+     "\u05e1\u05d8\u05d5\u05e4",
+     "$38.20 (-5.3%)"
+    ],
+    [
+     "\u05d9\u05e2\u05d3",
+     "$45.00 (+11.6%)"
+    ],
+    [
+     "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
+     "24 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 9.9% \u05de\u05d4\u05ea\u05d9\u05e7"
+    ],
+    [
+     "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
+     "$51 (0.5% \u05de\u05d4\u05ea\u05d9\u05e7)"
+    ]
+   ],
+   "opened": "2026-12-24T15:42:07Z",
+   "pnl": 16.3,
+   "qty": 24,
+   "reason": "stop",
+   "ret": 0.01684,
+   "sym": "NTSK",
+   "trigger": "\u05e4\u05e8\u05d9\u05e6\u05d4 \u05de\u05e2\u05dc \u05d4\u05e9\u05d9\u05d0 \u05e9\u05dc 18.12, \u05db-40$, \u05d0\u05d7\u05e8\u05d9 \u05d3\u05d5\u05d7 \u05d7\u05d6\u05e7 \u05d5\u05d4\u05e2\u05dc\u05d0\u05d5\u05ea \u05de\u05d7\u05d9\u05e8\u05d9 \u05d9\u05e2\u05d3"
+  },
+  {
+   "closed": "2026-12-29T19:00:00Z",
+   "entry": 11.8959,
+   "entry_reason": "B. Riley raised its target to $16 from $11 today (Buy), after $58M of new contract awards on Dec 10; the pullback held 11.67 and the stock is back above the day's average price",
+   "exit": 12.3938,
+   "info": [
+    [
+     "\u05e7\u05d8\u05dc\u05d9\u05d6\u05d8\u05d5\u05e8",
+     "B. Riley \u05d4\u05e2\u05dc\u05d5 \u05de\u05d7\u05d9\u05e8 \u05d9\u05e2\u05d3 \u05dc-16$ \u05de-11$ (Buy)"
+    ],
+    [
+     "\u05de\u05d5\u05e2\u05d3 \u05d4\u05d9\u05d3\u05d9\u05e2\u05d4",
+     "23.12.2026 \u05d1\u05d1\u05d5\u05e7\u05e8; \u05d1-10.12 \u05d3\u05d5\u05d5\u05d7 \u05e2\u05dc \u05d7\u05d5\u05d6\u05d9\u05dd \u05d7\u05d3\u05e9\u05d9\u05dd \u05d1\u05d4\u05d9\u05e7\u05e3 58 \u05de\u05d9\u05dc\u05d9\u05d5\u05df \u05d3\u05d5\u05dc\u05e8"
+    ],
+    [
+     "\u05e9\u05d9\u05e0\u05d5\u05d9 \u05d4\u05d9\u05d5\u05dd",
+     "\u05db-+2.5%, \u05de\u05d5\u05dc QQQ +0.5%"
+    ],
+    [
+     "\u05de\u05e8\u05d7\u05e7 \u05de\u05d4\u05e9\u05d9\u05d0",
+     "\u05db-1% \u05de\u05ea\u05d7\u05ea \u05dc\u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05dd, 12.01$; \u05e9\u05d9\u05d0 10 \u05d9\u05de\u05d9\u05dd 12.06$"
+    ],
+    [
+     "\u05d1\u05d3\u05d9\u05e7\u05ea \u05d3\u05d9\u05dc\u05d5\u05dc",
+     "\u05dc\u05d0 \u05e0\u05de\u05e6\u05d0\u05d4 \u05d9\u05d3\u05d9\u05e2\u05d4 \u05e2\u05dc \u05d4\u05e0\u05e4\u05e7\u05d4 \u05d1-Alpaca \u05de\u05d0\u05d6 \u05d0\u05de\u05e6\u05e2 \u05e0\u05d5\u05d1\u05de\u05d1\u05e8"
+    ],
+    [
+     "\u05e1\u05d9\u05db\u05d5\u05df \u05e2\u05d9\u05e7\u05e8\u05d9",
+     "\u05d4\u05de\u05d7\u05d6\u05d5\u05e8 \u05d4\u05d9\u05d5\u05dd \u05e2\u05d3\u05d9\u05d9\u05df \u05d3\u05dc\u05d9\u05dc (IEX), \u05d5\u05d4\u05de\u05e0\u05d9\u05d4 \u05db\u05d1\u05e8 \u05e2\u05dc\u05ea\u05d4 \u05db-24% \u05de\u05d0\u05d6 9.12"
+    ],
+    [
+     "\u05e0\u05d9\u05de\u05d5\u05e7",
+     "B. Riley raised its target to $16 from $11 today (Buy), after $58M of new contract awards on Dec 10; the pullback held 11.67 and the stock is back above the day's average price"
+    ],
+    [
+     "\u05e1\u05d8\u05d5\u05e4",
+     "$11.25 (-5.4%)"
+    ],
+    [
+     "\u05d9\u05e2\u05d3",
+     "$13.70 (+15.2%)"
+    ],
+    [
+     "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
+     "83 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 9.9% \u05de\u05d4\u05ea\u05d9\u05e7"
+    ],
+    [
+     "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
+     "$53 (0.5% \u05de\u05d4\u05ea\u05d9\u05e7)"
+    ]
+   ],
+   "opened": "2026-12-23T16:41:33Z",
+   "pnl": 41.33,
+   "qty": 83,
+   "reason": "stop",
+   "ret": 0.04185,
+   "sym": "TLS",
+   "trigger": "B. Riley \u05d4\u05e2\u05dc\u05d5 \u05d4\u05d9\u05d5\u05dd \u05de\u05d7\u05d9\u05e8 \u05d9\u05e2\u05d3 \u05dc-16$ \u05de-11$, \u05d5\u05d4\u05de\u05e0\u05d9\u05d4 \u05d7\u05d6\u05e8\u05d4 \u05de\u05e2\u05dc \u05d4\u05de\u05d7\u05d9\u05e8 \u05d4\u05de\u05de\u05d5\u05e6\u05e2 \u05d4\u05d9\u05d5\u05de\u05d9"
+  },
+  {
+   "closed": "2026-12-29T18:45:00Z",
+   "entry": 6.5933,
+   "entry_reason": "Trump said on Dec 27 the China chip-export bill will become law, which raises the risk of Chinese rare-earth export limits; the sector is up today and USAR recovered from 6.20 to above the day's average price",
+   "exit": 6.9965,
+   "info": [
+    [
+     "\u05e7\u05d8\u05dc\u05d9\u05d6\u05d8\u05d5\u05e8",
+     "\u05d4\u05d7\u05d5\u05e7 \u05dc\u05d4\u05d2\u05d1\u05dc\u05ea \u05d9\u05e6\u05d5\u05d0 \u05e9\u05d1\u05d1\u05d9 AI \u05dc\u05e1\u05d9\u05df \u05d9\u05d9\u05db\u05e0\u05e1 \u05dc\u05ea\u05d5\u05e7\u05e3 \u05d1\u05dc\u05d9 \u05d7\u05ea\u05d9\u05de\u05ea \u05d4\u05e0\u05e9\u05d9\u05d0; \u05e1\u05d9\u05df \u05e9\u05d5\u05e7\u05dc\u05ea \u05d4\u05d2\u05d1\u05dc\u05d5\u05ea \u05e2\u05dc \u05d9\u05e6\u05d5\u05d0 \u05e2\u05e4\u05e8\u05d5\u05ea \u05e0\u05d3\u05d9\u05e8\u05d5\u05ea"
+    ],
+    [
+     "\u05de\u05d5\u05e2\u05d3 \u05d4\u05d9\u05d3\u05d9\u05e2\u05d4",
+     "27.12.2026; \u05d4\u05d7\u05d5\u05e7 \u05e0\u05db\u05e0\u05e1 \u05dc\u05ea\u05d5\u05e7\u05e3 \u05ea\u05d5\u05da \u05db-10 \u05d9\u05de\u05d9\u05dd"
+    ],
+    [
+     "\u05e9\u05d9\u05e0\u05d5\u05d9 \u05d4\u05d9\u05d5\u05dd",
+     "\u05db-+8%, \u05de\u05d5\u05dc QQQ \u05db-0.8%-; \u05d2\u05dd CRML, UAMY \u05d5-MP \u05e2\u05d5\u05dc\u05d5\u05ea"
+    ],
+    [
+     "\u05de\u05d5\u05dc \u05d4\u05de\u05d7\u05d9\u05e8 \u05d4\u05de\u05de\u05d5\u05e6\u05e2 \u05d4\u05d9\u05d5\u05de\u05d9",
+     "6.59$ \u05de\u05d5\u05dc 6.52$; \u05e9\u05e4\u05dc \u05d4\u05d9\u05d5\u05dd 6.20$, \u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05dd 7.06$"
+    ],
+    [
+     "\u05d1\u05d3\u05d9\u05e7\u05ea \u05d3\u05d9\u05dc\u05d5\u05dc",
+     "\u05d4\u05e0\u05e4\u05e7\u05d4 \u05e9\u05dc 300 \u05de\u05d9\u05dc\u05d9\u05d5\u05df \u05d3\u05d5\u05dc\u05e8 \u05db\u05d1\u05e8 \u05d1\u05d5\u05e6\u05e2\u05d4 \u05d1\u05d0\u05de\u05e6\u05e2 \u05d3\u05e6\u05de\u05d1\u05e8; \u05dc\u05d0 \u05e0\u05de\u05e6\u05d0\u05d4 \u05d4\u05e0\u05e4\u05e7\u05d4 \u05d7\u05d3\u05e9\u05d4"
+    ],
+    [
+     "\u05e1\u05d9\u05db\u05d5\u05df \u05e2\u05d9\u05e7\u05e8\u05d9",
+     "\u05d4\u05e4\u05e9\u05e8\u05d4 \u05d1\u05d9\u05df \u05d0\u05e8\u05d4\"\u05d1 \u05dc\u05e1\u05d9\u05df \u05ea\u05de\u05d7\u05e7 \u05d0\u05ea \u05d4\u05e2\u05dc\u05d9\u05d9\u05d4; \u05d7\u05d1\u05e8\u05d4 \u05d1\u05e9\u05dc\u05d1 \u05de\u05d5\u05e7\u05d3\u05dd \u05d5\u05de\u05e0\u05d9\u05d4 \u05ea\u05e0\u05d5\u05d3\u05ea\u05d9\u05ea \u05de\u05d0\u05d5\u05d3"
+    ],
+    [
+     "\u05e0\u05d9\u05de\u05d5\u05e7",
+     "Trump said on Dec 27 the China chip-export bill will become law, which raises the risk of Chinese rare-earth export limits; the sector is up today and USAR recovered from 6.20 to above the day's average price"
+    ],
+    [
+     "\u05e1\u05d8\u05d5\u05e4",
+     "$6.12 (-7.1%)"
+    ],
+    [
+     "\u05d9\u05e2\u05d3",
+     "$7.90 (+19.9%)"
+    ],
+    [
+     "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
+     "117 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 8.0% \u05de\u05d4\u05ea\u05d9\u05e7"
+    ],
+    [
+     "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
+     "$55 (0.6% \u05de\u05d4\u05ea\u05d9\u05e7)"
+    ]
+   ],
+   "opened": "2026-12-28T15:41:49Z",
+   "pnl": 47.17,
+   "qty": 117,
+   "reason": "stop",
+   "ret": 0.06115,
+   "sym": "USAR",
+   "trigger": "\u05d8\u05e8\u05d0\u05de\u05e4 \u05d4\u05d5\u05d3\u05d9\u05e2 \u05e9\u05d7\u05d5\u05e7 \u05d4\u05d2\u05d1\u05dc\u05ea \u05d4\u05e9\u05d1\u05d1\u05d9\u05dd \u05dc\u05e1\u05d9\u05df \u05d9\u05d9\u05db\u05e0\u05e1 \u05dc\u05ea\u05d5\u05e7\u05e3, \u05d5\u05de\u05e0\u05d9\u05d5\u05ea \u05d4\u05e2\u05e4\u05e8\u05d5\u05ea \u05d4\u05e0\u05d3\u05d9\u05e8\u05d5\u05ea \u05e2\u05d5\u05dc\u05d5\u05ea \u05de\u05d7\u05e9\u05e9 \u05dc\u05ea\u05d2\u05d5\u05d1\u05d4 \u05e1\u05d9\u05e0\u05d9\u05ea"
   }
  ],
  "id": "claude_news",
@@ -812,21 +989,41 @@
   {
    "msg": "NTSK stop -> 41.05 (new day high; stop just under the last hour's low (41.13), locks in more of the gain)",
    "t": "2026-12-29T18:41:46Z"
+  },
+  {
+   "msg": "SELL 24 NTSK @ 41.03 pnl 16.30 (stop)",
+   "t": "2026-12-29T19:20:00Z"
+  },
+  {
+   "msg": "SELL 83 TLS @ 12.39 pnl 41.33 (stop)",
+   "t": "2026-12-29T19:00:00Z"
+  },
+  {
+   "msg": "SELL 117 USAR @ 7.00 pnl 47.17 (stop)",
+   "t": "2026-12-29T18:45:00Z"
+  },
+  {
+   "msg": "NOTE Holding MRNA: a US appeals court ruled for Moderna today, so it avoids a $1.3B patent payment to Arbutus/Genevant; this explains today's rise and strengthens the case. GEN holds above its 32.98 breakout level; stop stays at 32.30. No new buy: no other candidate has a fresh company catalyst, and QQQ is near its day low.",
+   "t": "2026-12-29T19:41:54Z"
+  },
+  {
+   "msg": "PARK +4 QQQ @ 674.02",
+   "t": "2026-12-29T19:41:54Z"
   }
  ],
  "meta": {},
  "park": {
-  "cost": 4721.7072,
-  "last": 674.55,
-  "qty": 7,
+  "cost": 7417.7944,
+  "last": 673.685,
+  "qty": 11,
   "realized": 11.008000000000038,
   "sym": "QQQ"
  },
  "positions": {
   "GEN": {
-   "checked_to": "2026-12-29T18:40:00Z",
+   "checked_to": "2026-12-29T19:40:00Z",
    "entry": 33.1716,
-   "last": 33.015,
+   "last": 33.09,
    "meta": {
     "info": [
      [
@@ -883,9 +1080,9 @@
    "target": 35.8
   },
   "MRNA": {
-   "checked_to": "2026-12-29T18:40:00Z",
+   "checked_to": "2026-12-29T19:35:00Z",
    "entry": 251.0955,
-   "last": 250.815,
+   "last": 248.58,
    "meta": {
     "info": [
      [
@@ -940,183 +1137,6 @@
    "reason": "Positive registrational results in propionic acidemia (Dec 24), after FDA priority review for the cancer vaccine (Dec 22); first strong rebound since the Dec 28 drop, +7% and holding near the day high while QQQ is down. No separate news found for today's move",
    "stop": 244.5,
    "target": 272.0
-  },
-  "NTSK": {
-   "checked_to": "2026-12-29T18:40:00Z",
-   "entry": 40.3502,
-   "last": 41.48,
-   "meta": {
-    "info": [
-     [
-      "\u05e7\u05d8\u05dc\u05d9\u05d6\u05d8\u05d5\u05e8",
-      "\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05e8\u05d1\u05e2\u05d5\u05df 3 \u05de\u05e2\u05dc \u05d4\u05e6\u05d9\u05e4\u05d9\u05d5\u05ea \u05d5\u05d4\u05e2\u05dc\u05d0\u05ea \u05ea\u05d7\u05d6\u05d9\u05ea \u05d4\u05d4\u05db\u05e0\u05e1\u05d5\u05ea; \u05d1\u05d9\u05e7\u05d5\u05e9 \u05dc\u05d0\u05d1\u05d8\u05d7\u05ea AI"
-     ],
-     [
-      "\u05de\u05d5\u05e2\u05d3 \u05d4\u05d9\u05d3\u05d9\u05e2\u05d4",
-      "\u05d4\u05d3\u05d5\u05d7 \u05d1\u05ea\u05d7\u05d9\u05dc\u05ea \u05d3\u05e6\u05de\u05d1\u05e8; J.P. Morgan \u05d4\u05e2\u05dc\u05d5 \u05d9\u05e2\u05d3 \u05dc-41$ \u05d1-16.12 \u05d5-Wells Fargo \u05dc-40$ \u05d1-18.12. \u05d0\u05d9\u05df \u05d9\u05d3\u05d9\u05e2\u05d4 \u05d7\u05d3\u05e9\u05d4 \u05de\u05d4\u05d9\u05d5\u05dd"
-     ],
-     [
-      "\u05e9\u05d9\u05e0\u05d5\u05d9 \u05d4\u05d9\u05d5\u05dd",
-      "\u05db-+3.4%, \u05de\u05d5\u05dc QQQ +0.7%"
-     ],
-     [
-      "\u05de\u05e8\u05d7\u05e7 \u05de\u05d4\u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05de\u05d9",
-      "\u05db-0.5% \u05de\u05ea\u05d7\u05ea \u05dc-40.55$ (IEX)"
-     ],
-     [
-      "\u05d1\u05d3\u05d9\u05e7\u05ea \u05d3\u05d9\u05dc\u05d5\u05dc",
-      "\u05dc\u05d0 \u05e0\u05de\u05e6\u05d0\u05d4 \u05d4\u05e0\u05e4\u05e7\u05d4; \u05e7\u05e8\u05df Lightspeed \u05d3\u05d9\u05d5\u05d5\u05d7\u05d4 \u05e2\u05dc \u05de\u05db\u05d9\u05e8\u05d5\u05ea \u05e7\u05d8\u05e0\u05d5\u05ea, \u05db-247 \u05d0\u05dc\u05e3 \u05d3\u05d5\u05dc\u05e8"
-     ],
-     [
-      "\u05e1\u05d9\u05db\u05d5\u05df \u05e2\u05d9\u05e7\u05e8\u05d9",
-      "\u05d4\u05de\u05e0\u05d9\u05d4 \u05db\u05d1\u05e8 \u05e2\u05dc\u05ea\u05d4 \u05db-60% \u05d1\u05d7\u05d5\u05d3\u05e9 \u05d5\u05e7\u05e8\u05d5\u05d1\u05d4 \u05dc\u05d9\u05e2\u05d3\u05d9 \u05d4\u05d0\u05e0\u05dc\u05d9\u05e1\u05d8\u05d9\u05dd; \u05d9\u05d5\u05dd \u05de\u05e1\u05d7\u05e8 \u05de\u05e7\u05d5\u05e6\u05e8"
-     ],
-     [
-      "\u05e0\u05d9\u05de\u05d5\u05e7",
-      "Earnings beat and raised revenue outlook in December, then target raises from J.P. Morgan (41) and Wells Fargo (40); today it breaks above the Dec 18 high of about 40"
-     ],
-     [
-      "\u05e1\u05d8\u05d5\u05e4",
-      "$38.20 (-5.3%)"
-     ],
-     [
-      "\u05d9\u05e2\u05d3",
-      "$45.00 (+11.6%)"
-     ],
-     [
-      "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
-      "24 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 9.9% \u05de\u05d4\u05ea\u05d9\u05e7"
-     ],
-     [
-      "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
-      "$51 (0.5% \u05de\u05d4\u05ea\u05d9\u05e7)"
-     ]
-    ],
-    "trigger": "\u05e4\u05e8\u05d9\u05e6\u05d4 \u05de\u05e2\u05dc \u05d4\u05e9\u05d9\u05d0 \u05e9\u05dc 18.12, \u05db-40$, \u05d0\u05d7\u05e8\u05d9 \u05d3\u05d5\u05d7 \u05d7\u05d6\u05e7 \u05d5\u05d4\u05e2\u05dc\u05d0\u05d5\u05ea \u05de\u05d7\u05d9\u05e8\u05d9 \u05d9\u05e2\u05d3"
-   },
-   "opened": "2026-12-24T15:42:07Z",
-   "qty": 24,
-   "reason": "Earnings beat and raised revenue outlook in December, then target raises from J.P. Morgan (41) and Wells Fargo (40); today it breaks above the Dec 18 high of about 40",
-   "stop": 41.05,
-   "target": 45.0
-  },
-  "TLS": {
-   "checked_to": "2026-12-29T18:40:00Z",
-   "entry": 11.8959,
-   "last": 12.54,
-   "meta": {
-    "info": [
-     [
-      "\u05e7\u05d8\u05dc\u05d9\u05d6\u05d8\u05d5\u05e8",
-      "B. Riley \u05d4\u05e2\u05dc\u05d5 \u05de\u05d7\u05d9\u05e8 \u05d9\u05e2\u05d3 \u05dc-16$ \u05de-11$ (Buy)"
-     ],
-     [
-      "\u05de\u05d5\u05e2\u05d3 \u05d4\u05d9\u05d3\u05d9\u05e2\u05d4",
-      "23.12.2026 \u05d1\u05d1\u05d5\u05e7\u05e8; \u05d1-10.12 \u05d3\u05d5\u05d5\u05d7 \u05e2\u05dc \u05d7\u05d5\u05d6\u05d9\u05dd \u05d7\u05d3\u05e9\u05d9\u05dd \u05d1\u05d4\u05d9\u05e7\u05e3 58 \u05de\u05d9\u05dc\u05d9\u05d5\u05df \u05d3\u05d5\u05dc\u05e8"
-     ],
-     [
-      "\u05e9\u05d9\u05e0\u05d5\u05d9 \u05d4\u05d9\u05d5\u05dd",
-      "\u05db-+2.5%, \u05de\u05d5\u05dc QQQ +0.5%"
-     ],
-     [
-      "\u05de\u05e8\u05d7\u05e7 \u05de\u05d4\u05e9\u05d9\u05d0",
-      "\u05db-1% \u05de\u05ea\u05d7\u05ea \u05dc\u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05dd, 12.01$; \u05e9\u05d9\u05d0 10 \u05d9\u05de\u05d9\u05dd 12.06$"
-     ],
-     [
-      "\u05d1\u05d3\u05d9\u05e7\u05ea \u05d3\u05d9\u05dc\u05d5\u05dc",
-      "\u05dc\u05d0 \u05e0\u05de\u05e6\u05d0\u05d4 \u05d9\u05d3\u05d9\u05e2\u05d4 \u05e2\u05dc \u05d4\u05e0\u05e4\u05e7\u05d4 \u05d1-Alpaca \u05de\u05d0\u05d6 \u05d0\u05de\u05e6\u05e2 \u05e0\u05d5\u05d1\u05de\u05d1\u05e8"
-     ],
-     [
-      "\u05e1\u05d9\u05db\u05d5\u05df \u05e2\u05d9\u05e7\u05e8\u05d9",
-      "\u05d4\u05de\u05d7\u05d6\u05d5\u05e8 \u05d4\u05d9\u05d5\u05dd \u05e2\u05d3\u05d9\u05d9\u05df \u05d3\u05dc\u05d9\u05dc (IEX), \u05d5\u05d4\u05de\u05e0\u05d9\u05d4 \u05db\u05d1\u05e8 \u05e2\u05dc\u05ea\u05d4 \u05db-24% \u05de\u05d0\u05d6 9.12"
-     ],
-     [
-      "\u05e0\u05d9\u05de\u05d5\u05e7",
-      "B. Riley raised its target to $16 from $11 today (Buy), after $58M of new contract awards on Dec 10; the pullback held 11.67 and the stock is back above the day's average price"
-     ],
-     [
-      "\u05e1\u05d8\u05d5\u05e4",
-      "$11.25 (-5.4%)"
-     ],
-     [
-      "\u05d9\u05e2\u05d3",
-      "$13.70 (+15.2%)"
-     ],
-     [
-      "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
-      "83 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 9.9% \u05de\u05d4\u05ea\u05d9\u05e7"
-     ],
-     [
-      "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
-      "$53 (0.5% \u05de\u05d4\u05ea\u05d9\u05e7)"
-     ]
-    ],
-    "trigger": "B. Riley \u05d4\u05e2\u05dc\u05d5 \u05d4\u05d9\u05d5\u05dd \u05de\u05d7\u05d9\u05e8 \u05d9\u05e2\u05d3 \u05dc-16$ \u05de-11$, \u05d5\u05d4\u05de\u05e0\u05d9\u05d4 \u05d7\u05d6\u05e8\u05d4 \u05de\u05e2\u05dc \u05d4\u05de\u05d7\u05d9\u05e8 \u05d4\u05de\u05de\u05d5\u05e6\u05e2 \u05d4\u05d9\u05d5\u05de\u05d9"
-   },
-   "opened": "2026-12-23T16:41:33Z",
-   "qty": 83,
-   "reason": "B. Riley raised its target to $16 from $11 today (Buy), after $58M of new contract awards on Dec 10; the pullback held 11.67 and the stock is back above the day's average price",
-   "stop": 12.4,
-   "target": 13.7
-  },
-  "USAR": {
-   "checked_to": "2026-12-29T18:40:00Z",
-   "entry": 6.5933,
-   "last": 7.115,
-   "meta": {
-    "info": [
-     [
-      "\u05e7\u05d8\u05dc\u05d9\u05d6\u05d8\u05d5\u05e8",
-      "\u05d4\u05d7\u05d5\u05e7 \u05dc\u05d4\u05d2\u05d1\u05dc\u05ea \u05d9\u05e6\u05d5\u05d0 \u05e9\u05d1\u05d1\u05d9 AI \u05dc\u05e1\u05d9\u05df \u05d9\u05d9\u05db\u05e0\u05e1 \u05dc\u05ea\u05d5\u05e7\u05e3 \u05d1\u05dc\u05d9 \u05d7\u05ea\u05d9\u05de\u05ea \u05d4\u05e0\u05e9\u05d9\u05d0; \u05e1\u05d9\u05df \u05e9\u05d5\u05e7\u05dc\u05ea \u05d4\u05d2\u05d1\u05dc\u05d5\u05ea \u05e2\u05dc \u05d9\u05e6\u05d5\u05d0 \u05e2\u05e4\u05e8\u05d5\u05ea \u05e0\u05d3\u05d9\u05e8\u05d5\u05ea"
-     ],
-     [
-      "\u05de\u05d5\u05e2\u05d3 \u05d4\u05d9\u05d3\u05d9\u05e2\u05d4",
-      "27.12.2026; \u05d4\u05d7\u05d5\u05e7 \u05e0\u05db\u05e0\u05e1 \u05dc\u05ea\u05d5\u05e7\u05e3 \u05ea\u05d5\u05da \u05db-10 \u05d9\u05de\u05d9\u05dd"
-     ],
-     [
-      "\u05e9\u05d9\u05e0\u05d5\u05d9 \u05d4\u05d9\u05d5\u05dd",
-      "\u05db-+8%, \u05de\u05d5\u05dc QQQ \u05db-0.8%-; \u05d2\u05dd CRML, UAMY \u05d5-MP \u05e2\u05d5\u05dc\u05d5\u05ea"
-     ],
-     [
-      "\u05de\u05d5\u05dc \u05d4\u05de\u05d7\u05d9\u05e8 \u05d4\u05de\u05de\u05d5\u05e6\u05e2 \u05d4\u05d9\u05d5\u05de\u05d9",
-      "6.59$ \u05de\u05d5\u05dc 6.52$; \u05e9\u05e4\u05dc \u05d4\u05d9\u05d5\u05dd 6.20$, \u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05dd 7.06$"
-     ],
-     [
-      "\u05d1\u05d3\u05d9\u05e7\u05ea \u05d3\u05d9\u05dc\u05d5\u05dc",
-      "\u05d4\u05e0\u05e4\u05e7\u05d4 \u05e9\u05dc 300 \u05de\u05d9\u05dc\u05d9\u05d5\u05df \u05d3\u05d5\u05dc\u05e8 \u05db\u05d1\u05e8 \u05d1\u05d5\u05e6\u05e2\u05d4 \u05d1\u05d0\u05de\u05e6\u05e2 \u05d3\u05e6\u05de\u05d1\u05e8; \u05dc\u05d0 \u05e0\u05de\u05e6\u05d0\u05d4 \u05d4\u05e0\u05e4\u05e7\u05d4 \u05d7\u05d3\u05e9\u05d4"
-     ],
-     [
-      "\u05e1\u05d9\u05db\u05d5\u05df \u05e2\u05d9\u05e7\u05e8\u05d9",
-      "\u05d4\u05e4\u05e9\u05e8\u05d4 \u05d1\u05d9\u05df \u05d0\u05e8\u05d4\"\u05d1 \u05dc\u05e1\u05d9\u05df \u05ea\u05de\u05d7\u05e7 \u05d0\u05ea \u05d4\u05e2\u05dc\u05d9\u05d9\u05d4; \u05d7\u05d1\u05e8\u05d4 \u05d1\u05e9\u05dc\u05d1 \u05de\u05d5\u05e7\u05d3\u05dd \u05d5\u05de\u05e0\u05d9\u05d4 \u05ea\u05e0\u05d5\u05d3\u05ea\u05d9\u05ea \u05de\u05d0\u05d5\u05d3"
-     ],
-     [
-      "\u05e0\u05d9\u05de\u05d5\u05e7",
-      "Trump said on Dec 27 the China chip-export bill will become law, which raises the risk of Chinese rare-earth export limits; the sector is up today and USAR recovered from 6.20 to above the day's average price"
-     ],
-     [
-      "\u05e1\u05d8\u05d5\u05e4",
-      "$6.12 (-7.1%)"
-     ],
-     [
-      "\u05d9\u05e2\u05d3",
-      "$7.90 (+19.9%)"
-     ],
-     [
-      "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
-      "117 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 8.0% \u05de\u05d4\u05ea\u05d9\u05e7"
-     ],
-     [
-      "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
-      "$55 (0.6% \u05de\u05d4\u05ea\u05d9\u05e7)"
-     ]
-    ],
-    "trigger": "\u05d8\u05e8\u05d0\u05de\u05e4 \u05d4\u05d5\u05d3\u05d9\u05e2 \u05e9\u05d7\u05d5\u05e7 \u05d4\u05d2\u05d1\u05dc\u05ea \u05d4\u05e9\u05d1\u05d1\u05d9\u05dd \u05dc\u05e1\u05d9\u05df \u05d9\u05d9\u05db\u05e0\u05e1 \u05dc\u05ea\u05d5\u05e7\u05e3, \u05d5\u05de\u05e0\u05d9\u05d5\u05ea \u05d4\u05e2\u05e4\u05e8\u05d5\u05ea \u05d4\u05e0\u05d3\u05d9\u05e8\u05d5\u05ea \u05e2\u05d5\u05dc\u05d5\u05ea \u05de\u05d7\u05e9\u05e9 \u05dc\u05ea\u05d2\u05d5\u05d1\u05d4 \u05e1\u05d9\u05e0\u05d9\u05ea"
-   },
-   "opened": "2026-12-28T15:41:49Z",
-   "qty": 117,
-   "reason": "Trump said on Dec 27 the China chip-export bill will become law, which raises the risk of Chinese rare-earth export limits; the sector is up today and USAR recovered from 6.20 to above the day's average price",
-   "stop": 7.0,
-   "target": 7.9
   }
  }
 }
