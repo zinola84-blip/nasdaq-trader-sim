@@ -1,5 +1,5 @@
 {
- "cash": 574.7993,
+ "cash": 497.2348,
  "closed": [
   {
    "closed": "2026-12-21T18:00:00Z",
@@ -784,21 +784,41 @@
   {
    "msg": "UNPARK -1 QQQ @ 676.90",
    "t": "2026-12-29T16:42:07Z"
+  },
+  {
+   "msg": "NOTE Bought MRNA on last week's trial results and FDA priority review, as it rebounds 7% in a weak market; no separate news was found for today. Raised stops on NTSK and TLS. USAR keeps fading and keeps its stop at 7.00, above entry. GEN is flat; its stop stays. CRML, CYPH and GEMI are up more than 15% and were skipped.",
+   "t": "2026-12-29T17:41:55Z"
+  },
+  {
+   "msg": "BUY 3 MRNA @ 251.10 (Positive registrational results in propionic acidemia (Dec 24), after FDA priority review for the cancer vaccine (Dec 22); first strong rebound since the Dec 28 drop, +7% and holding near the day high while QQQ is down. No separate news found for today's move)",
+   "t": "2026-12-29T17:41:55Z"
+  },
+  {
+   "msg": "NTSK stop -> 40.80 (stop just under the low of the last two hours (40.91), above entry)",
+   "t": "2026-12-29T17:41:55Z"
+  },
+  {
+   "msg": "TLS stop -> 12.40 (stop just under the midday low (12.47), locks in about 4%)",
+   "t": "2026-12-29T17:41:55Z"
+  },
+  {
+   "msg": "UNPARK -1 QQQ @ 675.72",
+   "t": "2026-12-29T17:41:55Z"
   }
  ],
  "meta": {},
  "park": {
-  "cost": 5396.2368,
-  "last": 676.025,
-  "qty": 8,
-  "realized": 9.815600000000018,
+  "cost": 4721.7072,
+  "last": 676.06,
+  "qty": 7,
+  "realized": 11.008000000000038,
   "sym": "QQQ"
  },
  "positions": {
   "GEN": {
-   "checked_to": "2026-12-29T17:35:00Z",
+   "checked_to": "2026-12-29T17:40:00Z",
    "entry": 33.1716,
-   "last": 33.02,
+   "last": 33.025,
    "meta": {
     "info": [
      [
@@ -853,6 +873,64 @@
    "reason": "Cybersecurity stocks are rallying together after a Jefferies survey today pointed to strong 2027 security budgets; GEN breaks above its Dec 24 high of 32.98 and has moved less than its peers",
    "stop": 32.3,
    "target": 35.8
+  },
+  "MRNA": {
+   "entry": 251.0955,
+   "last": 250.97,
+   "meta": {
+    "info": [
+     [
+      "\u05e7\u05d8\u05dc\u05d9\u05d6\u05d8\u05d5\u05e8",
+      "\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05d7\u05d9\u05d5\u05d1\u05d9\u05d5\u05ea \u05d1\u05e0\u05d9\u05e1\u05d5\u05d9 \u05e8\u05d9\u05e9\u05d5\u05dd \u05dc\u05d8\u05d9\u05e4\u05d5\u05dc \u05d1\u05de\u05d7\u05dc\u05d4 \u05de\u05d8\u05d1\u05d5\u05dc\u05d9\u05ea \u05e0\u05d3\u05d9\u05e8\u05d4 (propionic acidemia)"
+     ],
+     [
+      "\u05de\u05d5\u05e2\u05d3 \u05d4\u05d9\u05d3\u05d9\u05e2\u05d4",
+      "24.12.2026; \u05d1-22.12 \u05d4-FDA \u05e0\u05ea\u05df \u05d1\u05d3\u05d9\u05e7\u05d4 \u05de\u05d6\u05d5\u05e8\u05d6\u05ea \u05dc\u05d7\u05d9\u05e1\u05d5\u05df \u05d4\u05e1\u05e8\u05d8\u05df. \u05dc\u05d0 \u05e0\u05de\u05e6\u05d0\u05d4 \u05d9\u05d3\u05d9\u05e2\u05d4 \u05e0\u05e4\u05e8\u05d3\u05ea \u05e9\u05de\u05e1\u05d1\u05d9\u05e8\u05d4 \u05d0\u05ea \u05d4\u05e2\u05dc\u05d9\u05d9\u05d4 \u05d4\u05d9\u05d5\u05dd"
+     ],
+     [
+      "\u05e9\u05d9\u05e0\u05d5\u05d9 \u05d4\u05d9\u05d5\u05dd",
+      "\u05db-+7%, \u05de\u05d5\u05dc QQQ \u05db-0.4%-"
+     ],
+     [
+      "\u05de\u05d5\u05dc \u05d4\u05de\u05d7\u05d9\u05e8 \u05d4\u05de\u05de\u05d5\u05e6\u05e2 \u05d4\u05d9\u05d5\u05de\u05d9",
+      "\u05db-251$ \u05de\u05d5\u05dc 245.4$; \u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05dd 252.28$"
+     ],
+     [
+      "\u05d1\u05d3\u05d9\u05e7\u05ea \u05d3\u05d9\u05dc\u05d5\u05dc",
+      "\u05dc\u05d0 \u05e0\u05de\u05e6\u05d0\u05d4 \u05d9\u05d3\u05d9\u05e2\u05d4 \u05e2\u05dc \u05d4\u05e0\u05e4\u05e7\u05d4 \u05d1-Alpaca \u05de\u05d0\u05d6 12.12"
+     ],
+     [
+      "\u05e1\u05d9\u05db\u05d5\u05df \u05e2\u05d9\u05e7\u05e8\u05d9",
+      "\u05d4\u05de\u05e0\u05d9\u05d4 \u05e2\u05dc\u05ea\u05d4 \u05d9\u05d5\u05ea\u05e8 \u05de-700% \u05d4\u05e9\u05e0\u05d4; \u05e2\u05e1\u05e7\u05d4 \u05e7\u05d5\u05d3\u05de\u05ea \u05d1\u05d4 \u05e0\u05e1\u05d2\u05e8\u05d4 \u05d1\u05e1\u05d8\u05d5\u05e4 \u05d1-28.12"
+     ],
+     [
+      "\u05e0\u05d9\u05de\u05d5\u05e7",
+      "Positive registrational results in propionic acidemia (Dec 24), after FDA priority review for the cancer vaccine (Dec 22); first strong rebound since the Dec 28 drop, +7% and holding near the day high while QQQ is down. No separate news found for today's move"
+     ],
+     [
+      "\u05e1\u05d8\u05d5\u05e4",
+      "$244.50 (-2.6%)"
+     ],
+     [
+      "\u05d9\u05e2\u05d3",
+      "$272.00 (+8.4%)"
+     ],
+     [
+      "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
+      "3 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 7.7% \u05de\u05d4\u05ea\u05d9\u05e7"
+     ],
+     [
+      "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
+      "$19 (0.2% \u05de\u05d4\u05ea\u05d9\u05e7)"
+     ]
+    ],
+    "trigger": "\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05d7\u05d9\u05d5\u05d1\u05d9\u05d5\u05ea \u05d1\u05e0\u05d9\u05e1\u05d5\u05d9 \u05d4\u05e8\u05d9\u05e9\u05d5\u05dd \u05e9\u05dc mRNA-3927 (24.12), \u05d5\u05d4\u05de\u05e0\u05d9\u05d4 \u05de\u05ea\u05d0\u05d5\u05e9\u05e9\u05ea \u05d1\u05d7\u05d5\u05d6\u05e7\u05d4 \u05d5\u05de\u05d7\u05d6\u05d9\u05e7\u05d4 \u05dc\u05d9\u05d3 \u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05dd"
+   },
+   "opened": "2026-12-29T17:41:55Z",
+   "qty": 3,
+   "reason": "Positive registrational results in propionic acidemia (Dec 24), after FDA priority review for the cancer vaccine (Dec 22); first strong rebound since the Dec 28 drop, +7% and holding near the day high while QQQ is down. No separate news found for today's move",
+   "stop": 244.5,
+   "target": 272.0
   },
   "NTSK": {
    "checked_to": "2026-12-29T17:35:00Z",
@@ -910,13 +988,13 @@
    "opened": "2026-12-24T15:42:07Z",
    "qty": 24,
    "reason": "Earnings beat and raised revenue outlook in December, then target raises from J.P. Morgan (41) and Wells Fargo (40); today it breaks above the Dec 18 high of about 40",
-   "stop": 40.35,
+   "stop": 40.8,
    "target": 45.0
   },
   "TLS": {
    "checked_to": "2026-12-29T17:35:00Z",
    "entry": 11.8959,
-   "last": 12.625,
+   "last": 12.61,
    "meta": {
     "info": [
      [
@@ -969,13 +1047,13 @@
    "opened": "2026-12-23T16:41:33Z",
    "qty": 83,
    "reason": "B. Riley raised its target to $16 from $11 today (Buy), after $58M of new contract awards on Dec 10; the pullback held 11.67 and the stock is back above the day's average price",
-   "stop": 12.15,
+   "stop": 12.4,
    "target": 13.7
   },
   "USAR": {
-   "checked_to": "2026-12-29T17:35:00Z",
+   "checked_to": "2026-12-29T17:40:00Z",
    "entry": 6.5933,
-   "last": 7.13,
+   "last": 7.14,
    "meta": {
     "info": [
      [

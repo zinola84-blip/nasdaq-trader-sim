@@ -1050,21 +1050,37 @@
   {
    "msg": "SGHT stop -> 15.00 (holding near the day high; stop above entry and just under today's low of 15.05)",
    "t": "2026-12-29T16:42:08Z"
+  },
+  {
+   "msg": "NOTE One buy allowed: TXG, relative strength on a down day, close under its recent high. Raised stops on RPD and SGHT after both held their gains. TDUP is slightly above entry and keeps its stop at 1.43.",
+   "t": "2026-12-29T17:41:57Z"
+  },
+  {
+   "msg": "BLOCKED TXG by the desk manager",
+   "t": "2026-12-29T17:41:57Z"
+  },
+  {
+   "msg": "RPD stop -> 22.10 (stop under the midday low (22.33), cuts the risk to under 1%)",
+   "t": "2026-12-29T17:41:57Z"
+  },
+  {
+   "msg": "SGHT stop -> 15.20 (new high today; stop under the morning range low (15.23))",
+   "t": "2026-12-29T17:41:57Z"
   }
  ],
  "meta": {},
  "park": {
   "cost": 7425.0894375,
-  "last": 676.025,
+  "last": 676.06,
   "qty": 11,
   "realized": 8.133637500000077,
   "sym": "QQQ"
  },
  "positions": {
   "RPD": {
-   "checked_to": "2026-12-29T17:35:00Z",
+   "checked_to": "2026-12-29T17:40:00Z",
    "entry": 22.2611,
-   "last": 22.52,
+   "last": 22.46,
    "meta": {
     "info": [
      [
@@ -1117,7 +1133,7 @@
    "opened": "2026-12-29T15:41:43Z",
    "qty": 21,
    "reason": "Breaks above the recent high of about 21.88 and trades at the day high, well above the day's average price, while QQQ is flat; stop under today's low",
-   "stop": 21.8,
+   "stop": 22.1,
    "target": 24.0
   },
   "SGHT": {
@@ -1176,7 +1192,7 @@
    "opened": "2026-12-28T16:41:54Z",
    "qty": 62,
    "reason": "New high for the month after a steady two-week climb with small daily ranges; trading at the day high while QQQ is down 0.8%",
-   "stop": 15.0,
+   "stop": 15.2,
    "target": 16.4
   },
   "TDUP": {
