@@ -1,0 +1,489 @@
+{
+ "day": "2026-12-29",
+ "room": {
+  "pnl": -513.33,
+  "return": -0.00516,
+  "equity": 98921.75,
+  "vs_qqq": 0.00042
+ },
+ "qqq": {
+  "day_return": -0.00558,
+  "total_return": 0.06184
+ },
+ "best": [
+  {
+   "trader": "chaser",
+   "persona": "תומר אדלר",
+   "sym": "CAN",
+   "pnl": 78.41,
+   "ret": 0.1655,
+   "trigger": "עלתה +13.8% היום ונסחרת ליד השיא היומי",
+   "exit": "stop (gap)",
+   "opened": "2026-12-24T14:45:17Z"
+  },
+  {
+   "trader": "claude_discretionary",
+   "persona": "Claude – שיקול דעת על הסורקים",
+   "sym": "VELO",
+   "pnl": 58.84,
+   "ret": 0.12411,
+   "trigger": "עלייה של כ-10% שמחזיקה מעל המחיר הממוצע היומי בזמן שהשוק יורד",
+   "exit": "target",
+   "opened": "2026-12-28T18:41:52Z"
+  }
+ ],
+ "worst": [
+  {
+   "trader": "chaser",
+   "persona": "תומר אדלר",
+   "sym": "USAR",
+   "pnl": -197.69,
+   "ret": -0.10091,
+   "trigger": "עלתה +12.3% היום ונסחרת ליד השיא היומי",
+   "exit": "stop",
+   "opened": "2026-12-29T15:00:24Z"
+  },
+  {
+   "trader": "orb",
+   "persona": "אבי כץ",
+   "sym": "ALM",
+   "pnl": -49.35,
+   "ret": -0.01642,
+   "trigger": "פריצה מעל טווח הפתיחה $9.70 ב-10:00 ET",
+   "exit": "stop",
+   "opened": "2026-12-29T15:15:27Z"
+  }
+ ],
+ "closed_trades": 11,
+ "manager_actions": [
+  {
+   "t": "2026-12-29T14:45:14Z",
+   "trader": "chaser",
+   "sym": "GEMI",
+   "action": "block",
+   "rule": "זינוק שכבר קרה",
+   "detail": "+28.8% היום"
+  },
+  {
+   "t": "2026-12-29T14:45:14Z",
+   "trader": "chaser",
+   "sym": "MOBX",
+   "action": "block",
+   "rule": "זינוק שכבר קרה",
+   "detail": "+18.0% היום"
+  },
+  {
+   "t": "2026-12-29T14:45:14Z",
+   "trader": "chaser",
+   "sym": "BTBT",
+   "action": "block",
+   "rule": "זינוק שכבר קרה",
+   "detail": "+17.7% היום"
+  },
+  {
+   "t": "2026-12-29T14:45:14Z",
+   "trader": "chaser",
+   "sym": "GRML",
+   "action": "block",
+   "rule": "זינוק שכבר קרה",
+   "detail": "+17.5% היום"
+  },
+  {
+   "t": "2026-12-29T14:45:14Z",
+   "trader": "chaser",
+   "sym": "RGTX",
+   "action": "block",
+   "rule": "זינוק שכבר קרה",
+   "detail": "+16.3% היום"
+  },
+  {
+   "t": "2026-12-29T14:45:14Z",
+   "trader": "chaser",
+   "sym": "ALOY",
+   "action": "block",
+   "rule": "זינוק שכבר קרה",
+   "detail": "+15.0% היום"
+  },
+  {
+   "t": "2026-12-29T14:45:14Z",
+   "trader": "chaser",
+   "sym": "VELO",
+   "action": "shrink",
+   "rule": "הקטנת גודל",
+   "detail": "152 במקום 608 מניות: מניה מתחת ל-$5: עד 5%"
+  },
+  {
+   "t": "2026-12-29T15:00:24Z",
+   "trader": "chaser",
+   "sym": "IONX",
+   "action": "block",
+   "rule": "זינוק שכבר קרה",
+   "detail": "+30.9% היום"
+  },
+  {
+   "t": "2026-12-29T15:00:24Z",
+   "trader": "chaser",
+   "sym": "CRML",
+   "action": "block",
+   "rule": "זינוק שכבר קרה",
+   "detail": "+24.8% היום"
+  },
+  {
+   "t": "2026-12-29T15:00:24Z",
+   "trader": "chaser",
+   "sym": "GRML",
+   "action": "block",
+   "rule": "זינוק שכבר קרה",
+   "detail": "+23.9% היום"
+  },
+  {
+   "t": "2026-12-29T15:00:24Z",
+   "trader": "chaser",
+   "sym": "ALOY",
+   "action": "block",
+   "rule": "זינוק שכבר קרה",
+   "detail": "+19.8% היום"
+  },
+  {
+   "t": "2026-12-29T15:00:24Z",
+   "trader": "chaser",
+   "sym": "RGTX",
+   "action": "block",
+   "rule": "זינוק שכבר קרה",
+   "detail": "+19.4% היום"
+  },
+  {
+   "t": "2026-12-29T15:00:24Z",
+   "trader": "chaser",
+   "sym": "NFE",
+   "action": "block",
+   "rule": "זינוק שכבר קרה",
+   "detail": "+17.9% היום"
+  },
+  {
+   "t": "2026-12-29T15:00:24Z",
+   "trader": "chaser",
+   "sym": "MOBX",
+   "action": "block",
+   "rule": "זינוק שכבר קרה",
+   "detail": "+16.7% היום"
+  },
+  {
+   "t": "2026-12-29T15:00:24Z",
+   "trader": "chaser",
+   "sym": "NB",
+   "action": "shrink",
+   "rule": "הקטנת גודל",
+   "detail": "174 במקום 699 מניות: מניה מתחת ל-$5: עד 5%"
+  },
+  {
+   "t": "2026-12-29T15:15:27Z",
+   "trader": "orb",
+   "sym": "ALVO",
+   "action": "shrink",
+   "rule": "הקטנת גודל",
+   "detail": "154 במקום 926 מניות: מניה מתחת ל-$5: עד 5%"
+  },
+  {
+   "t": "2026-12-29T15:30:23Z",
+   "trader": "chaser",
+   "sym": "CRML",
+   "action": "block",
+   "rule": "זינוק שכבר קרה",
+   "detail": "+26.9% היום"
+  },
+  {
+   "t": "2026-12-29T15:30:23Z",
+   "trader": "chaser",
+   "sym": "NFE",
+   "action": "block",
+   "rule": "זינוק שכבר קרה",
+   "detail": "+21.6% היום"
+  },
+  {
+   "t": "2026-12-29T17:41:57Z",
+   "trader": "claude_discretionary",
+   "sym": "TXG",
+   "action": "block",
+   "rule": "תעודת סל",
+   "detail": "סוחר מניות לא קונה תעודות סל"
+  },
+  {
+   "t": "2026-12-29T19:00:36Z",
+   "trader": "chaser",
+   "sym": "NFE",
+   "action": "block",
+   "rule": "הפסד יומי",
+   "detail": "-3.9% היום: אין קניות חדשות עד מחר"
+  },
+  {
+   "t": "2026-12-29T19:15:17Z",
+   "trader": "chaser",
+   "sym": "NFE",
+   "action": "block",
+   "rule": "הפסד יומי",
+   "detail": "-4.0% היום: אין קניות חדשות עד מחר"
+  },
+  {
+   "t": "2026-12-29T19:30:20Z",
+   "trader": "chaser",
+   "sym": "NFE",
+   "action": "block",
+   "rule": "הפסד יומי",
+   "detail": "-4.5% היום: אין קניות חדשות עד מחר"
+  },
+  {
+   "t": "2026-12-29T19:40:58Z",
+   "trader": "chaser",
+   "sym": "NFE",
+   "action": "block",
+   "rule": "הפסד יומי",
+   "detail": "-4.4% היום: אין קניות חדשות עד מחר"
+  },
+  {
+   "t": "2026-12-29T19:45:15Z",
+   "trader": "chaser",
+   "sym": "NFE",
+   "action": "block",
+   "rule": "הפסד יומי",
+   "detail": "-4.5% היום: אין קניות חדשות עד מחר"
+  },
+  {
+   "t": "2026-12-29T19:45:15Z",
+   "trader": "chaser",
+   "sym": "LSAK",
+   "action": "block",
+   "rule": "הפסד יומי",
+   "detail": "-4.5% היום: אין קניות חדשות עד מחר"
+  },
+  {
+   "t": "2026-12-29T20:00:24Z",
+   "trader": "chaser",
+   "sym": "NFE",
+   "action": "block",
+   "rule": "הפסד יומי",
+   "detail": "-4.2% היום: אין קניות חדשות עד מחר"
+  },
+  {
+   "t": "2026-12-29T20:15:15Z",
+   "trader": "chaser",
+   "sym": "RXRX",
+   "action": "block",
+   "rule": "הפסד יומי",
+   "detail": "-4.1% היום: אין קניות חדשות עד מחר"
+  },
+  {
+   "t": "2026-12-29T20:30:19Z",
+   "trader": "oversold",
+   "sym": "OPK",
+   "action": "shrink",
+   "rule": "הקטנת גודל",
+   "detail": "317 במקום 635 מניות: מניה מתחת ל-$5: עד 5%"
+  }
+ ],
+ "manager_actions_count": {
+  "block": 24,
+  "shrink": 4
+ },
+ "traders": [
+  {
+   "id": "orb",
+   "name": "פריצת טווח פתיחה",
+   "persona": "אבי כץ",
+   "day_pnl": -121.43,
+   "day_return": -0.0121,
+   "own_day_pnl": -87.29,
+   "parked_day_pnl": -34.14,
+   "equity": 9914.45,
+   "total_return": -0.00855,
+   "drawdown": -0.03176,
+   "status": "על תנאי",
+   "manager_note": "הבעלים השאיר אותו (22.12). ממשיך תחת כללי החדר; סוגר הכול עד 15:35. בניסיון של 20 ימי מסחר מול הסוחרים החדשים.",
+   "buys_today": 3,
+   "closed_today": 3
+  },
+  {
+   "id": "momentum",
+   "name": "מומנטום / VCP",
+   "persona": "מיכל רוזן",
+   "day_pnl": 47.21,
+   "day_return": 0.00471,
+   "own_day_pnl": 51.18,
+   "parked_day_pnl": -3.97,
+   "equity": 10074.48,
+   "total_return": 0.00745,
+   "drawdown": -0.00142,
+   "status": "על תנאי",
+   "manager_note": "עד 10% לפוזיציה במקום 20%.",
+   "buys_today": 0,
+   "closed_today": 0
+  },
+  {
+   "id": "oversold",
+   "name": "ריבאונד ממכירת יתר",
+   "persona": "יוסי ברק",
+   "day_pnl": -31.78,
+   "day_return": -0.00316,
+   "own_day_pnl": -31.59,
+   "parked_day_pnl": -0.19,
+   "equity": 10015.37,
+   "total_return": 0.00154,
+   "drawdown": -0.03017,
+   "status": "בטוח",
+   "manager_note": "17 מ-19 בעסקאות סגורות, אבל מפסיד בבדיקת העבר. לא מגדילים, ובלי תעודות סל ממונפות או הפוכות.",
+   "buys_today": 1,
+   "closed_today": 1
+  },
+  {
+   "id": "leaders50",
+   "name": "מובילות גדולות",
+   "persona": "רועי אלמוג",
+   "day_pnl": 19.36,
+   "day_return": 0.00194,
+   "own_day_pnl": 26.78,
+   "parked_day_pnl": -7.42,
+   "equity": 10019.36,
+   "total_return": 0.00194,
+   "drawdown": 0.0,
+   "status": "חדש",
+   "manager_note": "נמדד מול הירידה המרבית בבדיקה שלו (52%).",
+   "buys_today": 10,
+   "closed_today": 0
+  },
+  {
+   "id": "claude_news",
+   "name": "Claude – אנליסט חדשות ופונדמנטלי",
+   "persona": null,
+   "day_pnl": -16.24,
+   "day_return": -0.00166,
+   "own_day_pnl": 13.79,
+   "parked_day_pnl": -30.03,
+   "equity": 9773.93,
+   "total_return": -0.02261,
+   "drawdown": -0.02931,
+   "status": "על תנאי",
+   "manager_note": "5 מ-14. עבר את הסף של 3 עסקאות מרוויחות, ומגבלת ה-10% לפוזיציה הוסרה לפי הכלל (29.12). לא קונים זינוק שכבר קרה. חובת בדיקת הנפקות לפני כל קנייה.",
+   "buys_today": 3,
+   "closed_today": 4
+  },
+  {
+   "id": "claude_discretionary",
+   "name": "Claude – שיקול דעת על הסורקים",
+   "persona": null,
+   "day_pnl": 54.56,
+   "day_return": 0.00573,
+   "own_day_pnl": 99.57,
+   "parked_day_pnl": -45.01,
+   "equity": 9578.58,
+   "total_return": -0.04214,
+   "drawdown": -0.04258,
+   "status": "על תנאי",
+   "manager_note": "5 מ-18. קנייה חדשה אחת בריצה. עד 5% לפוזיציה במקום 10% (28.12).",
+   "buys_today": 2,
+   "closed_today": 1
+  },
+  {
+   "id": "chaser",
+   "name": "רודף מומנטום",
+   "persona": "תומר אדלר",
+   "day_pnl": -349.42,
+   "day_return": -0.03558,
+   "own_day_pnl": -328.41,
+   "parked_day_pnl": -21.01,
+   "equity": 9472.39,
+   "total_return": -0.05276,
+   "drawdown": -0.05276,
+   "status": "על תנאי",
+   "manager_note": "אזהרה (29.12): נעצר בהפסד יומי של יותר מ-3%. הבעלים השאיר אותו (22.12). ממשיך תחת כללי החדר; בהקפאה ב-15% ירידה מהשיא חוזרת שאלת הפיטורים. בניסיון של 20 ימי מסחר מול הסוחרים החדשים.",
+   "buys_today": 5,
+   "closed_today": 2
+  },
+  {
+   "id": "sniper_tqqq",
+   "name": "קניית ירידות ב-TQQQ",
+   "persona": "נועה שחר",
+   "day_pnl": -55.58,
+   "day_return": -0.00551,
+   "own_day_pnl": 0.0,
+   "parked_day_pnl": -55.58,
+   "equity": 10038.07,
+   "total_return": 0.00381,
+   "drawdown": -0.00841,
+   "status": "חדש",
+   "manager_note": "נמדדת מול הירידה המרבית בבדיקה שלה ל-2021-2026 (30%). ב-2017-2020 היא הגיעה ל-63%, והסף נשאר 30% אלא אם הבעלים יחליט אחרת. כל עוד QQQ מתחת לממוצע 200 היא לא קונה, והכסף שלה חונה ב-QQQ.",
+   "buys_today": 0,
+   "closed_today": 0
+  },
+  {
+   "id": "night_rebound",
+   "name": "קפיצת לילה אחרי קריסה",
+   "persona": "דניאל שקד",
+   "day_pnl": -55.58,
+   "day_return": -0.0055,
+   "own_day_pnl": 0.0,
+   "parked_day_pnl": -55.58,
+   "equity": 10043.25,
+   "total_return": 0.00432,
+   "drawdown": -0.0084,
+   "status": "חדש",
+   "manager_note": "נמדד מול הירידה המרבית בבדיקה שלו (35%).",
+   "buys_today": 0,
+   "closed_today": 0
+  },
+  {
+   "id": "gideon",
+   "name": "התיק של המנהל",
+   "persona": "גדעון שמיר",
+   "day_pnl": -4.43,
+   "day_return": -0.00044,
+   "own_day_pnl": -4.43,
+   "parked_day_pnl": 0.0,
+   "equity": 9991.87,
+   "total_return": -0.00081,
+   "drawdown": -0.00091,
+   "status": "מנהל",
+   "manager_note": "פטור מכללי בוחרי המניות, ובלי הקטנה או הקפאה אוטומטית, כי כך נבדק. בירידה של 25% מהשיא הדוח היומי נפתח בזה ושואל את הבעלים אם להחליף אותו.",
+   "buys_today": 0,
+   "closed_today": 0
+  },
+  {
+   "id": "qqq",
+   "name": "מדד ייחוס QQQ",
+   "persona": null,
+   "day_pnl": -59.55,
+   "day_return": -0.00558,
+   "own_day_pnl": -59.55,
+   "parked_day_pnl": 0.0,
+   "equity": 10618.35,
+   "total_return": 0.06184,
+   "drawdown": -0.00852,
+   "status": "מדד ייחוס",
+   "manager_note": "לא נמדד ולא מפוטר.",
+   "buys_today": 0,
+   "closed_today": 0
+  }
+ ],
+ "trial": {
+  "day": 5,
+  "of": 20,
+  "due": false,
+  "return_since_start": {
+   "chaser": -0.02514,
+   "orb": -0.00363,
+   "sniper_tqqq": 0.0,
+   "night_rebound": 0.0
+  },
+  "behind": [
+   "chaser",
+   "orb"
+  ],
+  "rule": "בסוף 20 ימי מסחר מ-22.12: אם תומר אדלר או אבי כץ מפגרים אחרי המתמודדים החדשים בתשואה (נועה שחר, ובהמשך סוחר הפיצוצים), המנהל ממליץ לפטר אותם. הבעלים מחליט.",
+  "note": "נועה שחר יושבת במזומן כל עוד QQQ מתחת לממוצע 200. זה מכוון, לא פסיביות.",
+  "starts": {
+   "night_rebound": {
+    "start": "2026-12-23",
+    "day": 4
+   }
+  }
+ }
+}
