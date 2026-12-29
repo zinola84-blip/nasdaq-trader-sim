@@ -1066,21 +1066,25 @@
   {
    "msg": "SGHT stop -> 15.20 (new high today; stop under the morning range low (15.23))",
    "t": "2026-12-29T17:41:57Z"
+  },
+  {
+   "msg": "NOTE No new buy. RCEL looks best on the scanners, but it sits just under 20.51, where yesterday's breakout failed and cost a stop; a clear move above it is needed first. TXG has slipped below its average price of the day. RPD, SGHT and TDUP hold above their stops, unchanged.",
+   "t": "2026-12-29T18:41:48Z"
   }
  ],
  "meta": {},
  "park": {
   "cost": 7425.0894375,
-  "last": 674.59,
+  "last": 674.55,
   "qty": 11,
   "realized": 8.133637500000077,
   "sym": "QQQ"
  },
  "positions": {
   "RPD": {
-   "checked_to": "2026-12-29T18:35:00Z",
+   "checked_to": "2026-12-29T18:40:00Z",
    "entry": 22.2611,
-   "last": 22.6,
+   "last": 22.61,
    "meta": {
     "info": [
      [
@@ -1196,7 +1200,7 @@
    "target": 16.4
   },
   "TDUP": {
-   "checked_to": "2026-12-29T18:35:00Z",
+   "checked_to": "2026-12-29T18:40:00Z",
    "entry": 1.4507,
    "last": 1.485,
    "meta": {

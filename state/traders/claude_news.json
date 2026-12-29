@@ -804,21 +804,29 @@
   {
    "msg": "UNPARK -1 QQQ @ 675.72",
    "t": "2026-12-29T17:41:55Z"
+  },
+  {
+   "msg": "NOTE No new buy. OKTA is the strongest cyber name today, but the account already holds three cybersecurity stocks. REPL is up 4% with only a conference notice behind it. IONQ and other quantum names have faded all afternoon. No bad news found on Alpaca for the holdings; NTSK stop raised to 41.05.",
+   "t": "2026-12-29T18:41:46Z"
+  },
+  {
+   "msg": "NTSK stop -> 41.05 (new day high; stop just under the last hour's low (41.13), locks in more of the gain)",
+   "t": "2026-12-29T18:41:46Z"
   }
  ],
  "meta": {},
  "park": {
   "cost": 4721.7072,
-  "last": 674.57,
+  "last": 674.55,
   "qty": 7,
   "realized": 11.008000000000038,
   "sym": "QQQ"
  },
  "positions": {
   "GEN": {
-   "checked_to": "2026-12-29T18:35:00Z",
+   "checked_to": "2026-12-29T18:40:00Z",
    "entry": 33.1716,
-   "last": 33.005,
+   "last": 33.015,
    "meta": {
     "info": [
      [
@@ -875,7 +883,7 @@
    "target": 35.8
   },
   "MRNA": {
-   "checked_to": "2026-12-29T18:35:00Z",
+   "checked_to": "2026-12-29T18:40:00Z",
    "entry": 251.0955,
    "last": 250.815,
    "meta": {
@@ -934,7 +942,7 @@
    "target": 272.0
   },
   "NTSK": {
-   "checked_to": "2026-12-29T18:35:00Z",
+   "checked_to": "2026-12-29T18:40:00Z",
    "entry": 40.3502,
    "last": 41.48,
    "meta": {
@@ -989,11 +997,11 @@
    "opened": "2026-12-24T15:42:07Z",
    "qty": 24,
    "reason": "Earnings beat and raised revenue outlook in December, then target raises from J.P. Morgan (41) and Wells Fargo (40); today it breaks above the Dec 18 high of about 40",
-   "stop": 40.8,
+   "stop": 41.05,
    "target": 45.0
   },
   "TLS": {
-   "checked_to": "2026-12-29T18:35:00Z",
+   "checked_to": "2026-12-29T18:40:00Z",
    "entry": 11.8959,
    "last": 12.54,
    "meta": {
@@ -1052,9 +1060,9 @@
    "target": 13.7
   },
   "USAR": {
-   "checked_to": "2026-12-29T18:35:00Z",
+   "checked_to": "2026-12-29T18:40:00Z",
    "entry": 6.5933,
-   "last": 7.155,
+   "last": 7.115,
    "meta": {
     "info": [
      [
