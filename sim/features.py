@@ -21,8 +21,19 @@ FUND_NAME = re.compile(r"\b(ETF|ETN|Fund|Daily|\d+(\.\d+)?[Xx]|Leveraged|Inverse
                        r"Leverage Shares)\b")
 
 
+# an operating company's share class; "Daily" or "10x" inside such a name is part of the company's
+# name (Daily Journal Corp., 10x Genomics), not a leveraged product
+COMPANY_SHARES = re.compile(r"\b(Common Stock|Ordinary Shares|Depositary (Shares|Receipts))\b")
+FUND_WORD = re.compile(r"\b(ETF|ETN|Fund|Leveraged|Inverse|Bull|Bear)\b")
+
+
 def is_fund_name(name):
-    return bool(FUND_NAME.search(name or ""))
+    name = name or ""
+    if not FUND_NAME.search(name):
+        return False
+    if COMPANY_SHARES.search(name) and not FUND_WORD.search(name):
+        return False
+    return True
 
 
 def build_row(bars):

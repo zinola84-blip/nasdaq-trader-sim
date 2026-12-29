@@ -384,6 +384,13 @@ class NewStrategyTest(unittest.TestCase):
             strategies.PARAMS[k].clear()
             strategies.PARAMS[k].update(v)
 
+    def test_company_names_are_not_funds(self):
+        self.assertFalse(features.is_fund_name("10x Genomics, Inc. Class A Common Stock"))
+        self.assertFalse(features.is_fund_name("Daily Journal Corp. (S.C.) Common Stock"))
+        self.assertTrue(features.is_fund_name("Direxion Daily FAKE Bull 2X ETF"))
+        self.assertTrue(features.is_fund_name("GraniteShares 2x Long NVDA Daily ETF"))
+        self.assertTrue(features.is_fund_name("ProShares UltraPro QQQ"))
+
     def test_funds_are_marked(self):
         with Root() as root:
             rows = features.build(FakeApi(TODAY), root, TODAY)["rows"]
