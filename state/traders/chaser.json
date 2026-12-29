@@ -407,21 +407,25 @@
   {
    "msg": "PARK +2 QQQ @ 675.21",
    "t": "2026-12-29T19:00:36Z"
+  },
+  {
+   "msg": "BLOCKED NFE by the desk manager",
+   "t": "2026-12-29T19:15:17Z"
   }
  ],
  "meta": {},
  "park": {
   "cost": 4066.147446153846,
-  "last": 674.87,
+  "last": 674.0,
   "qty": 6,
   "realized": -6.551553846154093,
   "sym": "QQQ"
  },
  "positions": {
   "ARQQ": {
-   "checked_to": "2026-12-29T18:15:00Z",
+   "checked_to": "2026-12-29T19:05:00Z",
    "entry": 20.03,
-   "last": 19.41,
+   "last": 19.3,
    "meta": {
     "high": 20.94,
     "info": [
@@ -467,9 +471,9 @@
    "target": null
   },
   "CYPH": {
-   "checked_to": "2026-12-29T18:55:00Z",
+   "checked_to": "2026-12-29T19:10:00Z",
    "entry": 15.7379,
-   "last": 15.6,
+   "last": 15.64,
    "meta": {
     "high": 16.42,
     "info": [
@@ -515,9 +519,9 @@
    "target": null
   },
   "NB": {
-   "checked_to": "2026-12-29T18:55:00Z",
+   "checked_to": "2026-12-29T19:10:00Z",
    "entry": 2.8114,
-   "last": 2.555,
+   "last": 2.56,
    "meta": {
     "high": 2.81,
     "info": [
@@ -563,9 +567,9 @@
    "target": null
   },
   "VELO": {
-   "checked_to": "2026-12-29T18:55:00Z",
+   "checked_to": "2026-12-29T19:10:00Z",
    "entry": 3.2316,
-   "last": 3.08,
+   "last": 3.05,
    "meta": {
     "high": 3.3,
     "info": [
