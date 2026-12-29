@@ -809,16 +809,16 @@
  "meta": {},
  "park": {
   "cost": 4721.7072,
-  "last": 676.06,
+  "last": 674.57,
   "qty": 7,
   "realized": 11.008000000000038,
   "sym": "QQQ"
  },
  "positions": {
   "GEN": {
-   "checked_to": "2026-12-29T17:40:00Z",
+   "checked_to": "2026-12-29T18:35:00Z",
    "entry": 33.1716,
-   "last": 33.025,
+   "last": 33.005,
    "meta": {
     "info": [
      [
@@ -875,8 +875,9 @@
    "target": 35.8
   },
   "MRNA": {
+   "checked_to": "2026-12-29T18:35:00Z",
    "entry": 251.0955,
-   "last": 250.97,
+   "last": 250.815,
    "meta": {
     "info": [
      [
@@ -933,9 +934,9 @@
    "target": 272.0
   },
   "NTSK": {
-   "checked_to": "2026-12-29T17:35:00Z",
+   "checked_to": "2026-12-29T18:35:00Z",
    "entry": 40.3502,
-   "last": 41.3,
+   "last": 41.48,
    "meta": {
     "info": [
      [
@@ -992,9 +993,9 @@
    "target": 45.0
   },
   "TLS": {
-   "checked_to": "2026-12-29T17:35:00Z",
+   "checked_to": "2026-12-29T18:35:00Z",
    "entry": 11.8959,
-   "last": 12.61,
+   "last": 12.54,
    "meta": {
     "info": [
      [
@@ -1051,9 +1052,9 @@
    "target": 13.7
   },
   "USAR": {
-   "checked_to": "2026-12-29T17:40:00Z",
+   "checked_to": "2026-12-29T18:35:00Z",
    "entry": 6.5933,
-   "last": 7.14,
+   "last": 7.155,
    "meta": {
     "info": [
      [
