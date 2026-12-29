@@ -1082,12 +1082,20 @@
   {
    "msg": "UNPARK -1 QQQ @ 673.35",
    "t": "2026-12-29T19:41:55Z"
+  },
+  {
+   "msg": "NOTE No new buy: the last 20 minutes before the close are off limits. RPD, SGHT, TDUP and VERX all trade above the day's average price while QQQ is down 0.6%, so all four stay. TDUP stop raised to about breakeven; the other stops already sit at sensible levels.",
+   "t": "2026-12-29T20:41:41Z"
+  },
+  {
+   "msg": "TDUP stop -> 1.45 (stop just under today's low (1.46), about breakeven)",
+   "t": "2026-12-29T20:41:41Z"
   }
  ],
  "meta": {},
  "park": {
   "cost": 6750.0813068181815,
-  "last": 674.75,
+  "last": 674.82,
   "qty": 10,
   "realized": 6.473706818181881,
   "sym": "QQQ"
@@ -1096,7 +1104,7 @@
   "RPD": {
    "checked_to": "2026-12-29T20:35:00Z",
    "entry": 22.2611,
-   "last": 22.59,
+   "last": 22.615,
    "meta": {
     "info": [
      [
@@ -1267,7 +1275,7 @@
    "opened": "2026-12-28T17:42:15Z",
    "qty": 327,
    "reason": "Up 11% and holding for over two hours in a tight range just under the day high, above the day's average price, while QQQ is down 0.7%; stop under the late-morning range",
-   "stop": 1.43,
+   "stop": 1.45,
    "target": 1.62
   },
   "VERX": {

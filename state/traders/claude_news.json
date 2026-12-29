@@ -1009,12 +1009,24 @@
   {
    "msg": "PARK +4 QQQ @ 674.02",
    "t": "2026-12-29T19:41:54Z"
+  },
+  {
+   "msg": "NOTE No new buy: the last 20 minutes before the close are off limits. MRNA made a new day high of 253.29 after the appeals court patent win, so its stop moves up to 248.40. GEN holds near its day high; stop moves up to 32.60. No bad news found on Alpaca today for either holding.",
+   "t": "2026-12-29T20:41:40Z"
+  },
+  {
+   "msg": "MRNA stop -> 248.40 (stop just under the afternoon low (248.58), after the day's gain)",
+   "t": "2026-12-29T20:41:40Z"
+  },
+  {
+   "msg": "GEN stop -> 32.60 (stop just under today's low (32.62))",
+   "t": "2026-12-29T20:41:40Z"
   }
  ],
  "meta": {},
  "park": {
   "cost": 7417.7944,
-  "last": 674.73,
+  "last": 674.82,
   "qty": 11,
   "realized": 11.008000000000038,
   "sym": "QQQ"
@@ -1076,13 +1088,13 @@
    "opened": "2026-12-29T16:42:07Z",
    "qty": 29,
    "reason": "Cybersecurity stocks are rallying together after a Jefferies survey today pointed to strong 2027 security budgets; GEN breaks above its Dec 24 high of 32.98 and has moved less than its peers",
-   "stop": 32.3,
+   "stop": 32.6,
    "target": 35.8
   },
   "MRNA": {
    "checked_to": "2026-12-29T20:40:00Z",
    "entry": 251.0955,
-   "last": 252.54,
+   "last": 252.38,
    "meta": {
     "info": [
      [
@@ -1135,7 +1147,7 @@
    "opened": "2026-12-29T17:41:55Z",
    "qty": 3,
    "reason": "Positive registrational results in propionic acidemia (Dec 24), after FDA priority review for the cancer vaccine (Dec 22); first strong rebound since the Dec 28 drop, +7% and holding near the day high while QQQ is down. No separate news found for today's move",
-   "stop": 244.5,
+   "stop": 248.4,
    "target": 272.0
   }
  }
