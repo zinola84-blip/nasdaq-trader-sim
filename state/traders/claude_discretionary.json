@@ -1087,16 +1087,16 @@
  "meta": {},
  "park": {
   "cost": 6750.0813068181815,
-  "last": 673.685,
+  "last": 674.75,
   "qty": 10,
   "realized": 6.473706818181881,
   "sym": "QQQ"
  },
  "positions": {
   "RPD": {
-   "checked_to": "2026-12-29T19:40:00Z",
+   "checked_to": "2026-12-29T20:35:00Z",
    "entry": 22.2611,
-   "last": 22.32,
+   "last": 22.59,
    "meta": {
     "info": [
      [
@@ -1153,9 +1153,9 @@
    "target": 24.0
   },
   "SGHT": {
-   "checked_to": "2026-12-29T19:40:00Z",
+   "checked_to": "2026-12-29T20:35:00Z",
    "entry": 14.9575,
-   "last": 15.39,
+   "last": 15.41,
    "meta": {
     "info": [
      [
@@ -1212,9 +1212,9 @@
    "target": 16.4
   },
   "TDUP": {
-   "checked_to": "2026-12-29T19:35:00Z",
+   "checked_to": "2026-12-29T20:35:00Z",
    "entry": 1.4507,
-   "last": 1.475,
+   "last": 1.49,
    "meta": {
     "info": [
      [
@@ -1271,8 +1271,9 @@
    "target": 1.62
   },
   "VERX": {
+   "checked_to": "2026-12-29T20:35:00Z",
    "entry": 17.5888,
-   "last": 17.58,
+   "last": 17.61,
    "meta": {
     "info": [
      [

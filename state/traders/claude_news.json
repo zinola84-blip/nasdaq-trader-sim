@@ -1014,16 +1014,16 @@
  "meta": {},
  "park": {
   "cost": 7417.7944,
-  "last": 673.685,
+  "last": 674.73,
   "qty": 11,
   "realized": 11.008000000000038,
   "sym": "QQQ"
  },
  "positions": {
   "GEN": {
-   "checked_to": "2026-12-29T19:40:00Z",
+   "checked_to": "2026-12-29T20:40:00Z",
    "entry": 33.1716,
-   "last": 33.09,
+   "last": 33.215,
    "meta": {
     "info": [
      [
@@ -1080,9 +1080,9 @@
    "target": 35.8
   },
   "MRNA": {
-   "checked_to": "2026-12-29T19:35:00Z",
+   "checked_to": "2026-12-29T20:40:00Z",
    "entry": 251.0955,
-   "last": 248.58,
+   "last": 252.54,
    "meta": {
     "info": [
      [
