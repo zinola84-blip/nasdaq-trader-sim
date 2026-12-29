@@ -1,0 +1,177 @@
+{
+ "orb": {
+  "equity": 9914.45,
+  "day_return": -0.012099586682981278,
+  "total_return": -0.00855499999999998,
+  "sortino20": -1.4158395476524486,
+  "sharpe20": -0.9200255190304496,
+  "max_drawdown": -0.0339748272400201,
+  "trades": 22,
+  "win_rate": 0.22727272727272727,
+  "avg_trade": -0.005180454545454546,
+  "days": 9,
+  "vs_benchmark": -0.07039000000000006,
+  "disqualified": [],
+  "rank": 2
+ },
+ "momentum": {
+  "equity": 10074.48,
+  "day_return": 0.004708160845374509,
+  "total_return": 0.007447999999999899,
+  "sortino20": 4.690932175109954,
+  "sharpe20": 2.93084057380342,
+  "max_drawdown": -0.006701484119534307,
+  "trades": 1,
+  "win_rate": 0.0,
+  "avg_trade": -0.05463,
+  "days": 9,
+  "vs_benchmark": -0.054387000000000185,
+  "disqualified": [
+   "פחות מ-10 עסקאות סגורות"
+  ],
+  "rank": 8
+ },
+ "oversold": {
+  "equity": 10015.37,
+  "day_return": -0.003163086049277508,
+  "total_return": 0.0015370000000001216,
+  "sortino20": 0.4364579168441072,
+  "sharpe20": 0.3149123153881571,
+  "max_drawdown": -0.030169663200970587,
+  "trades": 19,
+  "win_rate": 0.8947368421052632,
+  "avg_trade": 0.00891315789473684,
+  "days": 9,
+  "vs_benchmark": -0.06029799999999996,
+  "disqualified": [],
+  "rank": 1
+ },
+ "leaders50": {
+  "equity": 10019.36,
+  "day_return": 0.0019360000000001598,
+  "total_return": 0.0019360000000001598,
+  "sortino20": null,
+  "sharpe20": null,
+  "max_drawdown": 0.0,
+  "trades": 0,
+  "win_rate": null,
+  "avg_trade": null,
+  "days": 1,
+  "vs_benchmark": -0.059898999999999925,
+  "disqualified": [
+   "פחות מ-10 עסקאות סגורות"
+  ],
+  "rank": 11
+ },
+ "claude_news": {
+  "equity": 9773.93,
+  "day_return": -0.0016588067418644714,
+  "total_return": -0.022606999999999933,
+  "sortino20": -3.419511744293893,
+  "sharpe20": -2.5463267740178632,
+  "max_drawdown": -0.04501733536862118,
+  "trades": 14,
+  "win_rate": 0.35714285714285715,
+  "avg_trade": -0.005914285714285715,
+  "days": 9,
+  "vs_benchmark": -0.08444200000000002,
+  "disqualified": [],
+  "rank": 3
+ },
+ "claude_discretionary": {
+  "equity": 9578.58,
+  "day_return": 0.005728673396317996,
+  "total_return": -0.04214200000000001,
+  "sortino20": -8.925690572520187,
+  "sharpe20": -9.780190220230557,
+  "max_drawdown": -0.04803780653338163,
+  "trades": 18,
+  "win_rate": 0.2777777777777778,
+  "avg_trade": -0.019314444444444447,
+  "days": 9,
+  "vs_benchmark": -0.1039770000000001,
+  "disqualified": [],
+  "rank": 5
+ },
+ "chaser": {
+  "equity": 9472.39,
+  "day_return": -0.03557592745125393,
+  "total_return": -0.05276100000000006,
+  "sortino20": -6.558492053504988,
+  "sharpe20": -5.591744397090237,
+  "max_drawdown": -0.05276100000000006,
+  "trades": 10,
+  "win_rate": 0.4,
+  "avg_trade": -0.00679,
+  "days": 7,
+  "vs_benchmark": -0.11459600000000014,
+  "disqualified": [],
+  "rank": 4
+ },
+ "sniper_tqqq": {
+  "equity": 10038.07,
+  "day_return": -0.005506432261867644,
+  "total_return": 0.003806999999999894,
+  "sortino20": 4.395278563276268,
+  "sharpe20": 2.293123379498456,
+  "max_drawdown": -0.008408416714494216,
+  "trades": 0,
+  "win_rate": null,
+  "avg_trade": null,
+  "days": 5,
+  "vs_benchmark": -0.05802800000000019,
+  "disqualified": [
+   "פחות מ-10 עסקאות סגורות"
+  ],
+  "rank": 9
+ },
+ "night_rebound": {
+  "equity": 10043.25,
+  "day_return": -0.005503607843680869,
+  "total_return": 0.004324999999999912,
+  "sortino20": 5.578946535219947,
+  "sharpe20": 2.7457011281694874,
+  "max_drawdown": -0.008404116358308511,
+  "trades": 0,
+  "win_rate": null,
+  "avg_trade": null,
+  "days": 4,
+  "vs_benchmark": -0.05751000000000017,
+  "disqualified": [
+   "פחות מ-10 עסקאות סגורות"
+  ],
+  "rank": 7
+ },
+ "gideon": {
+  "equity": 9991.87,
+  "day_return": -0.0004431639706690138,
+  "total_return": -0.0008129999999999526,
+  "sortino20": -10.025195570895416,
+  "sharpe20": -10.991946036772308,
+  "max_drawdown": -0.0009099117385612532,
+  "trades": 0,
+  "win_rate": null,
+  "avg_trade": null,
+  "days": 4,
+  "vs_benchmark": -0.06264800000000004,
+  "disqualified": [
+   "פחות מ-10 עסקאות סגורות"
+  ],
+  "rank": 10
+ },
+ "qqq": {
+  "equity": 10618.35,
+  "day_return": -0.005576939285814597,
+  "total_return": 0.061835000000000084,
+  "sortino20": 23.278761360969742,
+  "sharpe20": 6.795646171834034,
+  "max_drawdown": -0.012394598572305626,
+  "trades": 0,
+  "win_rate": null,
+  "avg_trade": null,
+  "days": 9,
+  "vs_benchmark": 0.0,
+  "disqualified": [],
+  "rank": 6
+ }
+}
