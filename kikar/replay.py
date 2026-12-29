@@ -5,7 +5,9 @@ Each call: {"post": id, "ts": post time UTC ISO, "action": "open"|"close", "symb
 "pct": share of equity (default .25), "explicit": true if he named the trade, false if interpreted, "view": Hebrew}
 A call fills at the open of the first regular-session 5-minute bar at least 15 minutes after the post.
 Prices are adjusted for splits and dividends; short borrow fees are not modelled.
-Usage: python -m kikar.replay [start YYYY-MM-DD]
+Usage: python -m kikar.replay
+Two results: "live" starts at state.json's live_from with the calls still open then (the real test);
+"history" starts at the first call and was built with hindsight about which posts to read as calls.
 """
 import datetime as dt
 import json
@@ -81,15 +83,35 @@ def replay(calls, bars):
             "daily": [[d, e, round(CASH * q / q0, 2)] for d, (e, q) in daily.items() if q]}
 
 
+def live_calls(calls, start):
+    """Calls still open at start are entered at start; later calls keep their own time."""
+    held = {}
+    for c in sorted(calls, key=lambda c: c["ts"]):
+        if when(c["ts"]) < when(start):
+            held.pop(c["symbol"], None)
+            if c["action"] == "open":
+                held[c["symbol"]] = dict(c, ts=start)
+    return list(held.values()) + [c for c in calls if when(c["ts"]) >= when(start)]
+
+
 def main():
     calls = json.load(open(os.path.join(HERE, "calls.json")))
-    start = sys.argv[1] if len(sys.argv) > 1 else min([c["ts"][:10] for c in calls],
-                                                     default=dt.date.today().isoformat())
+    live_from = json.load(open(os.path.join(HERE, "state.json")))["live_from"]
+    start = min([c["ts"][:10] for c in calls] + [live_from[:10]])
     end = (dt.datetime.now(UTC) - dt.timedelta(minutes=16)).strftime("%Y-%m-%dT%H:%M:%SZ")
     raw = Alpaca().bars({"QQQ"} | {c["symbol"] for c in calls}, "5Min", start, end)
-    out = replay(calls, {s: [b for b in r if regular(b["t"])] for s, r in raw.items()})
+    bars = {s: [b for b in r if regular(b["t"])] for s, r in raw.items()}
+    after = {s: [b for b in r if when(b["t"]) >= when(live_from)] for s, r in bars.items()}
+    out = {"live": replay(live_calls(calls, live_from), after) if any(after.values()) else
+           {"equity": CASH, "qqq": CASH, "open": [], "closed": [], "daily": [], "notes": [],
+            "pending": live_calls(calls, live_from)},
+           "history": replay(calls, bars)}
     json.dump(out, open(os.path.join(HERE, "result.json"), "w"), ensure_ascii=False, indent=1)
-    print(json.dumps({k: v for k, v in out.items() if k != "daily"}, ensure_ascii=False, indent=1))
+    for name, r in out.items():
+        print(name, "equity", r["equity"], "qqq", r["qqq"], "pending", len(r["pending"]), r["notes"])
+        for p in r["open"] + r["closed"]:
+            print("  ", p["symbol"], p["qty"], round(p["entry"], 2), "->", p.get("exit", p.get("last")),
+                  p["opened"], p.get("closed", "open"), p["pnl"])
 
 
 if __name__ == "__main__":

@@ -1,5 +1,5 @@
 import unittest
-from kikar.replay import replay
+from kikar.replay import live_calls, replay
 
 
 def bar(t, o, c):
@@ -31,6 +31,13 @@ class Kikar(unittest.TestCase):
         r = self.run_([self.call("2026-12-28T10:00:00Z", pct=5), self.call("2026-12-29T10:00:00Z")])
         self.assertLessEqual(abs(r["open"][0]["qty"]) * 100, 10000)
         self.assertEqual(len(r["pending"]), 1)
+
+    def test_live_start_keeps_only_calls_still_open(self):
+        calls = [self.call("2026-12-01T10:00:00Z"), self.call("2026-12-02T10:00:00Z", action="close"),
+                 self.call("2026-12-03T10:00:00Z", symbol="GLD", side="long"),
+                 self.call("2026-12-30T10:00:00Z", symbol="VGK")]
+        got = live_calls(calls, "2026-12-29T05:30:00+00:00")
+        self.assertEqual([(c["symbol"], c["ts"][:10]) for c in got], [("GLD", "2026-12-29"), ("VGK", "2026-12-30")])
 
 
 if __name__ == "__main__":
