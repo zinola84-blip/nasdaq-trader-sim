@@ -843,16 +843,16 @@
  },
  "park": {
   "cost": 3383.2686042274054,
-  "last": 677.77,
+  "last": 677.485,
   "qty": 5,
   "realized": 71.04910422740556,
   "sym": "QQQ"
  },
  "positions": {
   "ALM": {
-   "checked_to": "2026-12-29T15:55:00Z",
+   "checked_to": "2026-12-29T16:10:00Z",
    "entry": 9.7249,
-   "last": 9.73,
+   "last": 9.755,
    "meta": {
     "info": [
      [
@@ -907,9 +907,9 @@
    "target": 10.02
   },
   "ALVO": {
-   "checked_to": "2026-12-29T15:55:00Z",
+   "checked_to": "2026-12-29T16:10:00Z",
    "entry": 3.2466,
-   "last": 3.23,
+   "last": 3.225,
    "meta": {
     "info": [
      [
@@ -964,9 +964,9 @@
    "target": 3.375
   },
   "HLIT": {
-   "checked_to": "2026-12-29T15:55:00Z",
+   "checked_to": "2026-12-29T16:10:00Z",
    "entry": 11.4257,
-   "last": 11.38,
+   "last": 11.37,
    "meta": {
     "info": [
      [
