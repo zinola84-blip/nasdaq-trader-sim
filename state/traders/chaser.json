@@ -353,18 +353,18 @@
  "meta": {},
  "park": {
   "cost": 2715.732646153846,
-  "last": 678.74,
+  "last": 678.96,
   "qty": 4,
   "realized": -6.551553846154093,
   "sym": "QQQ"
  },
  "positions": {
   "ARQQ": {
-   "checked_to": "2026-12-29T15:30:00Z",
+   "checked_to": "2026-12-29T15:40:00Z",
    "entry": 20.03,
-   "last": 20.05,
+   "last": 20.64,
    "meta": {
-    "high": 20.38,
+    "high": 20.64,
     "info": [
      [
       "\u05e2\u05dc\u05d9\u05d9\u05d4 \u05d4\u05d9\u05d5\u05dd",
@@ -404,15 +404,15 @@
    "opened": "2026-12-29T14:45:14Z",
    "qty": 98,
    "reason": "chase +10.2% today",
-   "stop": 18.342,
+   "stop": 18.576,
    "target": null
   },
   "CYPH": {
-   "checked_to": "2026-12-29T15:35:00Z",
+   "checked_to": "2026-12-29T15:40:00Z",
    "entry": 15.7379,
-   "last": 15.92,
+   "last": 15.95,
    "meta": {
-    "high": 15.92,
+    "high": 15.95,
     "info": [
      [
       "\u05e2\u05dc\u05d9\u05d9\u05d4 \u05d4\u05d9\u05d5\u05dd",
@@ -452,13 +452,13 @@
    "opened": "2026-12-29T15:30:23Z",
    "qty": 123,
    "reason": "chase +14.6% today",
-   "stop": 14.328,
+   "stop": 14.355,
    "target": null
   },
   "NB": {
-   "checked_to": "2026-12-29T15:35:00Z",
+   "checked_to": "2026-12-29T15:40:00Z",
    "entry": 2.8114,
-   "last": 2.79,
+   "last": 2.735,
    "meta": {
     "high": 2.81,
     "info": [
@@ -504,9 +504,9 @@
    "target": null
   },
   "USAR": {
-   "checked_to": "2026-12-29T15:35:00Z",
+   "checked_to": "2026-12-29T15:40:00Z",
    "entry": 7.7439,
-   "last": 7.57,
+   "last": 7.49,
    "meta": {
     "high": 7.74,
     "info": [
@@ -552,11 +552,11 @@
    "target": null
   },
   "VELO": {
-   "checked_to": "2026-12-29T15:35:00Z",
+   "checked_to": "2026-12-29T15:40:00Z",
    "entry": 3.2316,
-   "last": 3.2,
+   "last": 3.3,
    "meta": {
-    "high": 3.23,
+    "high": 3.3,
     "info": [
      [
       "\u05e2\u05dc\u05d9\u05d9\u05d4 \u05d4\u05d9\u05d5\u05dd",
@@ -596,7 +596,7 @@
    "opened": "2026-12-29T14:45:14Z",
    "qty": 152,
    "reason": "chase +13.7% today",
-   "stop": 2.907,
+   "stop": 2.97,
    "target": null
   }
  }
