@@ -14,3 +14,5 @@
 {"t": "2026-12-29T15:00:24Z", "trader": "chaser", "sym": "MOBX", "action": "block", "rule": "זינוק שכבר קרה", "detail": "+16.7% היום"}
 {"t": "2026-12-29T15:00:24Z", "trader": "chaser", "sym": "NB", "action": "shrink", "rule": "הקטנת גודל", "detail": "174 במקום 699 מניות: מניה מתחת ל-$5: עד 5%"}
 {"t": "2026-12-29T15:15:27Z", "trader": "orb", "sym": "ALVO", "action": "shrink", "rule": "הקטנת גודל", "detail": "154 במקום 926 מניות: מניה מתחת ל-$5: עד 5%"}
+{"t": "2026-12-29T15:30:23Z", "trader": "chaser", "sym": "CRML", "action": "block", "rule": "זינוק שכבר קרה", "detail": "+26.9% היום"}
+{"t": "2026-12-29T15:30:23Z", "trader": "chaser", "sym": "NFE", "action": "block", "rule": "זינוק שכבר קרה", "detail": "+21.6% היום"}
