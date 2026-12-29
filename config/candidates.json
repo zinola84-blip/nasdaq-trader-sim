@@ -2,7 +2,6 @@
  "note": "Hiring pool. Each entry: id, name, kind (rule|claude), strategy (rule), params (optional overrides of sim.strategies.PARAMS[strategy]), style, summary, source, persona {name, nickname, traits[], bio, dials{סיכון,סבלנות,משמעת,קצב: 1-5}}, pitch (why hire). The dashboard offers three of them when a trader is fired. seats: {trader_id: [candidate ids]} picks the three offered for that seat; others get the first three.",
  "seats": {
   "chaser": [
-   "leaders50",
    "trend_tqqq",
    "dip_tqqq"
   ],
@@ -19,39 +18,6 @@
   ]
  },
  "pool": [
-  {
-   "id": "leaders50",
-   "name": "מובילות גדולות",
-   "kind": "rule",
-   "strategy": "leaders",
-   "params": {},
-   "style": "פוזיציה",
-   "summary": "מתוך 50 המניות הנסחרות ביותר: 10 בעלות העלייה החצי-שנתית הטובה ביותר ביחס לתנודתיות. החלפה פעם בחודש.",
-   "source": "בדיקה היסטורית 2021-2026, נתוני Alpaca",
-   "persona": {
-    "name": "רועי אלמוג",
-    "nickname": "רוכב המובילות",
-    "traits": [
-     "בטוח בעצמו",
-     "נאמן למנצחות",
-     "סובל ירידות",
-     "מתעלם מרעש"
-    ],
-    "bio": "קונה רק את החברות הגדולות שכבר מנצחות, ונותן להן לרוץ חודשים.",
-    "dials": {
-     "סיכון": 5,
-     "סבלנות": 4,
-     "משמעת": 3,
-     "קצב": 1
-    }
-   },
-   "pitch": "19.2% בשנה, אבל ירידה מרבית 52%, ורוב הרווח הגיע מ-2026. בלעדיה כ-6% בשנה.",
-   "manager": {
-    "status": "חדש",
-    "note": "נמדד מול הירידה המרבית בבדיקה שלו (52%).",
-    "bt_max_dd": 0.52
-   }
-  },
   {
    "id": "trend_tqqq",
    "name": "מגמה ממונפת",
@@ -363,6 +329,34 @@
     "סוחרי מניות לא קונים תעודות סל."
    ],
    "pitch": "באמצע: אותם חוקי קנייה כמו היום, אבל מקטינה מוקדם יותר סוחר שיורד. הספים הם שיקול דעת ולא נבדקו על העבר."
+  },
+  {
+   "id": "relstrength",
+   "name": "חוזק יחסי",
+   "kind": "rule",
+   "strategy": "relstrength",
+   "style": "פוזיציה",
+   "source": "claude-trading-skills: relative-strength-ranker, market-breadth / exposure-coach",
+   "summary": "10 המניות החזקות ביותר לפי ציון RS משוקלל (3/6/9/12 חודשים), איזון שבועי. בלי מסנן שוק (בוטל 18.12).",
+   "persona": {
+    "name": "רונית שגיא",
+    "nickname": "מנהלת התיק",
+    "traits": [
+     "שיטתית",
+     "חושבת בשבועות",
+     "רוכבת על המובילות",
+     "לא מתרגשת מתנודות"
+    ],
+    "bio": "מחזיקה את עשר המניות החזקות בשוק ומחליפה רק את מי שנפלה מהצמרת, פעם בשבוע.",
+    "dials": {
+     "סיכון": 3,
+     "סבלנות": 4,
+     "משמעת": 4,
+     "קצב": 1
+    }
+   },
+   "pitch": "חוזר מהחדר (2026-12-16 עד 2026-12-29): תשואה -3.64%, 10 עסקאות, 5 ברווח. ההיסטוריה בארכיון.",
+   "archive": "state/archive/relstrength_2026-12-29"
   }
  ]
 }

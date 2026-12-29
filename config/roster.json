@@ -30,6 +30,37 @@
    "reason": "החלטת המנהל, באישור הבעלים 23.12: מפנה את הכיסא לסוחר הפיצוצים",
    "replaced_by": "seat_explosive",
    "archive": "state/archive/breakout52_2026-12-23"
+  },
+  {
+   "id": "relstrength",
+   "name": "חוזק יחסי",
+   "persona": {
+    "name": "רונית שגיא",
+    "nickname": "מנהלת התיק",
+    "traits": [
+     "שיטתית",
+     "חושבת בשבועות",
+     "רוכבת על המובילות",
+     "לא מתרגשת מתנודות"
+    ],
+    "bio": "מחזיקה את עשר המניות החזקות בשוק ומחליפה רק את מי שנפלה מהצמרת, פעם בשבוע.",
+    "dials": {
+     "סיכון": 3,
+     "סבלנות": 4,
+     "משמעת": 4,
+     "קצב": 1
+    }
+   },
+   "strategy": "relstrength",
+   "hired": "2026-12-16",
+   "fired": "2026-12-29",
+   "final_equity": 9636.13,
+   "total_return": -0.03639,
+   "trades": 10,
+   "wins": 5,
+   "reason": "פוטרה בהחלטת הבעלים 29.12",
+   "replaced_by": "leaders50",
+   "archive": "state/archive/relstrength_2026-12-29"
   }
  ]
 }

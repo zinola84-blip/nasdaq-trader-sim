@@ -1,0 +1,259 @@
+{
+ "cash": 9636.1278,
+ "closed": [
+  {
+   "closed": "2026-12-28T14:45:30Z",
+   "entry": 3.0515,
+   "entry_reason": "RS score 3.27",
+   "exit": 2.029,
+   "info": null,
+   "opened": "2026-12-21T15:40:55Z",
+   "pnl": -334.36,
+   "qty": 327,
+   "reason": "\u05de\u05db\u05d9\u05e8\u05d4 \u05d1\u05d4\u05d5\u05e8\u05d0\u05ea \u05d4\u05de\u05e0\u05d4\u05dc: \u05de\u05e0\u05d9\u05d4 \u05d1-2.29$ \u05e2\u05dd \u05de\u05d7\u05d6\u05d5\u05e8 \u05e9\u05dc \u05db-3 \u05de\u05d9\u05dc\u05d9\u05d5\u05df \u05d3\u05d5\u05dc\u05e8 \u05d1\u05d9\u05d5\u05dd, \u05de\u05ea\u05d7\u05ea \u05dc\u05db\u05dc\u05dc \u05d4-50 \u05de\u05d9\u05dc\u05d9\u05d5\u05df \u05e9\u05dc \u05e8\u05d5\u05e0\u05d9\u05ea, \u05d5\u05d1\u05dc\u05d9 \u05e1\u05d8\u05d5\u05e4",
+   "ret": -0.33508,
+   "sym": "ATER",
+   "trigger": null
+  },
+  {
+   "closed": "2026-12-29T05:17:39Z",
+   "entry": 6.3132,
+   "entry_reason": "RS score 2.16",
+   "exit": 6.6267,
+   "info": null,
+   "opened": "2026-12-21T15:40:55Z",
+   "pnl": 49.53,
+   "qty": 158,
+   "reason": "fired: liquidated",
+   "ret": 0.04966,
+   "sym": "BGIN",
+   "trigger": null
+  },
+  {
+   "closed": "2026-12-29T05:17:39Z",
+   "entry": 92.126,
+   "entry_reason": "RS score 2.28",
+   "exit": 81.2294,
+   "info": null,
+   "opened": "2026-12-21T15:40:55Z",
+   "pnl": -108.97,
+   "qty": 10,
+   "reason": "fired: liquidated",
+   "ret": -0.11828,
+   "sym": "CDNA",
+   "trigger": null
+  },
+  {
+   "closed": "2026-12-29T05:17:39Z",
+   "entry": 2.7764,
+   "entry_reason": "RS score 2.61",
+   "exit": 2.9385,
+   "info": null,
+   "opened": "2026-12-21T15:40:55Z",
+   "pnl": 58.36,
+   "qty": 360,
+   "reason": "fired: liquidated",
+   "ret": 0.05838,
+   "sym": "ELOG",
+   "trigger": null
+  },
+  {
+   "closed": "2026-12-29T05:17:39Z",
+   "entry": 119.4297,
+   "entry_reason": "RS score 3.14",
+   "exit": 112.6736,
+   "info": null,
+   "opened": "2026-12-21T15:40:55Z",
+   "pnl": -54.05,
+   "qty": 8,
+   "reason": "fired: liquidated",
+   "ret": -0.05657,
+   "sym": "KOD",
+   "trigger": null
+  },
+  {
+   "closed": "2026-12-29T05:17:39Z",
+   "entry": 239.7098,
+   "entry_reason": "RS score 2.88",
+   "exit": 234.6926,
+   "info": null,
+   "opened": "2026-12-21T15:40:55Z",
+   "pnl": -20.07,
+   "qty": 4,
+   "reason": "fired: liquidated",
+   "ret": -0.02093,
+   "sym": "MRNA",
+   "trigger": null
+  },
+  {
+   "closed": "2026-12-29T05:17:39Z",
+   "entry": 38.034,
+   "entry_reason": "RS score 1.98",
+   "exit": 40.3498,
+   "info": null,
+   "opened": "2026-12-21T15:40:55Z",
+   "pnl": 60.21,
+   "qty": 26,
+   "reason": "fired: liquidated",
+   "ret": 0.06089,
+   "sym": "NTSK",
+   "trigger": null
+  },
+  {
+   "closed": "2026-12-29T05:17:39Z",
+   "entry": 15.998,
+   "entry_reason": "RS score 31.33",
+   "exit": 15.1024,
+   "info": null,
+   "opened": "2026-12-21T15:40:55Z",
+   "pnl": -55.53,
+   "qty": 62,
+   "reason": "fired: liquidated",
+   "ret": -0.05598,
+   "sym": "OPI",
+   "trigger": null
+  },
+  {
+   "closed": "2026-12-29T05:17:39Z",
+   "entry": 18.8944,
+   "entry_reason": "RS score 2.71",
+   "exit": 19.5752,
+   "info": null,
+   "opened": "2026-12-21T15:40:55Z",
+   "pnl": 35.4,
+   "qty": 52,
+   "reason": "fired: liquidated",
+   "ret": 0.03603,
+   "sym": "RCEL",
+   "trigger": null
+  },
+  {
+   "closed": "2026-12-29T05:17:39Z",
+   "entry": 20.4302,
+   "entry_reason": "RS score 1.88",
+   "exit": 20.4498,
+   "info": null,
+   "opened": "2026-12-21T15:40:55Z",
+   "pnl": 0.94,
+   "qty": 48,
+   "reason": "fired: liquidated",
+   "ret": 0.00096,
+   "sym": "XERS",
+   "trigger": null
+  }
+ ],
+ "id": "relstrength",
+ "log": [
+  {
+   "msg": "regime off, in cash",
+   "t": "2026-12-16T18:18:51Z"
+  },
+  {
+   "msg": "BUY 62 OPI @ 16.00 (RS score 31.33)",
+   "t": "2026-12-21T15:40:55Z"
+  },
+  {
+   "msg": "BUY 327 ATER @ 3.05 (RS score 3.27)",
+   "t": "2026-12-21T15:40:55Z"
+  },
+  {
+   "msg": "BUY 8 KOD @ 119.43 (RS score 3.14)",
+   "t": "2026-12-21T15:40:55Z"
+  },
+  {
+   "msg": "BUY 4 MRNA @ 239.71 (RS score 2.88)",
+   "t": "2026-12-21T15:40:55Z"
+  },
+  {
+   "msg": "BUY 52 RCEL @ 18.89 (RS score 2.71)",
+   "t": "2026-12-21T15:40:55Z"
+  },
+  {
+   "msg": "BUY 360 ELOG @ 2.78 (RS score 2.61)",
+   "t": "2026-12-21T15:40:55Z"
+  },
+  {
+   "msg": "BUY 10 CDNA @ 92.13 (RS score 2.28)",
+   "t": "2026-12-21T15:40:55Z"
+  },
+  {
+   "msg": "BUY 158 BGIN @ 6.31 (RS score 2.16)",
+   "t": "2026-12-21T15:40:55Z"
+  },
+  {
+   "msg": "BUY 26 NTSK @ 38.03 (RS score 1.98)",
+   "t": "2026-12-21T15:40:55Z"
+  },
+  {
+   "msg": "BUY 48 XERS @ 20.43 (RS score 1.88)",
+   "t": "2026-12-21T15:40:55Z"
+  },
+  {
+   "msg": "SELL 327 ATER @ 2.03 pnl -334.36 (\u05de\u05db\u05d9\u05e8\u05d4 \u05d1\u05d4\u05d5\u05e8\u05d0\u05ea \u05d4\u05de\u05e0\u05d4\u05dc: \u05de\u05e0\u05d9\u05d4 \u05d1-2.29$ \u05e2\u05dd \u05de\u05d7\u05d6\u05d5\u05e8 \u05e9\u05dc \u05db-3 \u05de\u05d9\u05dc\u05d9\u05d5\u05df \u05d3\u05d5\u05dc\u05e8 \u05d1\u05d9\u05d5\u05dd, \u05de\u05ea\u05d7\u05ea \u05dc\u05db\u05dc\u05dc \u05d4-50 \u05de\u05d9\u05dc\u05d9\u05d5\u05df \u05e9\u05dc \u05e8\u05d5\u05e0\u05d9\u05ea, \u05d5\u05d1\u05dc\u05d9 \u05e1\u05d8\u05d5\u05e4)",
+   "t": "2026-12-28T14:45:30Z"
+  },
+  {
+   "msg": "PARK +1 QQQ @ 673.81",
+   "t": "2026-12-28T14:45:30Z"
+  },
+  {
+   "msg": "BLOCKED ATER by the desk manager",
+   "t": "2026-12-28T15:00:23Z"
+  },
+  {
+   "msg": "BLOCKED TLS by the desk manager",
+   "t": "2026-12-28T15:00:23Z"
+  },
+  {
+   "msg": "SELL 158 BGIN @ 6.63 pnl 49.53 (fired: liquidated)",
+   "t": "2026-12-29T05:17:39Z"
+  },
+  {
+   "msg": "SELL 10 CDNA @ 81.23 pnl -108.97 (fired: liquidated)",
+   "t": "2026-12-29T05:17:39Z"
+  },
+  {
+   "msg": "SELL 360 ELOG @ 2.94 pnl 58.36 (fired: liquidated)",
+   "t": "2026-12-29T05:17:39Z"
+  },
+  {
+   "msg": "SELL 8 KOD @ 112.67 pnl -54.05 (fired: liquidated)",
+   "t": "2026-12-29T05:17:39Z"
+  },
+  {
+   "msg": "SELL 4 MRNA @ 234.69 pnl -20.07 (fired: liquidated)",
+   "t": "2026-12-29T05:17:39Z"
+  },
+  {
+   "msg": "SELL 26 NTSK @ 40.35 pnl 60.21 (fired: liquidated)",
+   "t": "2026-12-29T05:17:39Z"
+  },
+  {
+   "msg": "SELL 62 OPI @ 15.10 pnl -55.53 (fired: liquidated)",
+   "t": "2026-12-29T05:17:39Z"
+  },
+  {
+   "msg": "SELL 52 RCEL @ 19.58 pnl 35.40 (fired: liquidated)",
+   "t": "2026-12-29T05:17:39Z"
+  },
+  {
+   "msg": "SELL 48 XERS @ 20.45 pnl 0.94 (fired: liquidated)",
+   "t": "2026-12-29T05:17:39Z"
+  },
+  {
+   "msg": "UNPARK -1 QQQ @ 678.46 (all)",
+   "t": "2026-12-29T05:17:39Z"
+  }
+ ],
+ "meta": {
+  "week": "2026-W53"
+ },
+ "park": {
+  "cost": 0.0,
+  "last": 678.8,
+  "qty": 0,
+  "realized": 4.6539000000000215,
+  "sym": "QQQ"
+ },
+ "positions": {}
+}
