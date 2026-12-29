@@ -965,16 +965,16 @@
  },
  "park": {
   "cost": 6757.8051042274055,
-  "last": 674.1,
+  "last": 674.54,
   "qty": 10,
   "realized": 71.04910422740556,
   "sym": "QQQ"
  },
  "positions": {
   "HLIT": {
-   "checked_to": "2026-12-29T20:10:00Z",
+   "checked_to": "2026-12-29T20:25:00Z",
    "entry": 11.4257,
-   "last": 11.29,
+   "last": 11.33,
    "meta": {
     "info": [
      [
