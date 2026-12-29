@@ -1,5 +1,5 @@
 {
- "cash": 15.4983,
+ "cash": 574.7993,
  "closed": [
   {
    "closed": "2026-12-21T18:00:00Z",
@@ -314,6 +314,65 @@
    "ret": -0.03725,
    "sym": "SIBN",
    "trigger": "\u05d4\u05e2\u05dc\u05d0\u05ea \u05de\u05d7\u05d9\u05e8 \u05d9\u05e2\u05d3 \u05e9\u05e0\u05d9\u05d9\u05d4 \u05ea\u05d5\u05da \u05e9\u05d1\u05d5\u05e2, \u05d9\u05d7\u05d3 \u05e2\u05dd \u05e4\u05e8\u05d9\u05e6\u05d4 \u05de\u05e2\u05dc \u05e9\u05d9\u05d0 10 \u05d9\u05de\u05d9\u05dd"
+  },
+  {
+   "closed": "2026-12-29T16:42:07Z",
+   "entry": 11.0755,
+   "entry_reason": "Rigetti said today its 108-qubit system at C-DAC India is installed and accepted by the customer; the whole quantum group is up after IonQ's S&P MidCap 400 inclusion. Up less than IONQ, so less of the move is already spent",
+   "exit": 10.5547,
+   "info": [
+    [
+     "\u05e7\u05d8\u05dc\u05d9\u05d6\u05d8\u05d5\u05e8",
+     "\u05de\u05d7\u05e9\u05d1 \u05e7\u05d5\u05d5\u05e0\u05d8\u05d9 \u05e9\u05dc 108 \u05e7\u05d9\u05d5\u05d1\u05d9\u05d8 \u05d4\u05d5\u05ea\u05e7\u05df \u05d1-C-DAC \u05d1\u05d4\u05d5\u05d3\u05d5 \u05d5\u05e2\u05d1\u05e8 \u05e7\u05d1\u05dc\u05ea \u05dc\u05e7\u05d5\u05d7"
+    ],
+    [
+     "\u05de\u05d5\u05e2\u05d3 \u05d4\u05d9\u05d3\u05d9\u05e2\u05d4",
+     "29.12.2026, 09:32 \u05e9\u05e2\u05d5\u05df \u05e0\u05d9\u05d5 \u05d9\u05d5\u05e8\u05e7"
+    ],
+    [
+     "\u05ea\u05e0\u05d5\u05e2\u05ea \u05e1\u05e7\u05d8\u05d5\u05e8",
+     "IonQ \u05db-+13% \u05d0\u05d7\u05e8\u05d9 \u05d4\u05d4\u05d5\u05d3\u05e2\u05d4 \u05e2\u05dc \u05e6\u05d9\u05e8\u05d5\u05e3 \u05dc-S&P MidCap 400 \u05d1-4.1; D-Wave \u05db-+6%"
+    ],
+    [
+     "\u05e9\u05d9\u05e0\u05d5\u05d9 \u05d4\u05d9\u05d5\u05dd",
+     "\u05db-+8%, \u05de\u05d5\u05dc QQQ \u05dc\u05dc\u05d0 \u05e9\u05d9\u05e0\u05d5\u05d9"
+    ],
+    [
+     "\u05d1\u05d3\u05d9\u05e7\u05ea \u05d3\u05d9\u05dc\u05d5\u05dc",
+     "\u05dc\u05d0 \u05e0\u05de\u05e6\u05d0\u05d4 \u05d9\u05d3\u05d9\u05e2\u05d4 \u05e2\u05dc \u05d4\u05e0\u05e4\u05e7\u05d4 \u05d1-Alpaca \u05de\u05d0\u05d6 25.11"
+    ],
+    [
+     "\u05e1\u05d9\u05db\u05d5\u05df \u05e2\u05d9\u05e7\u05e8\u05d9",
+     "\u05d4\u05de\u05d7\u05d9\u05e8 \u05e7\u05e6\u05ea \u05de\u05ea\u05d7\u05ea \u05dc\u05de\u05de\u05d5\u05e6\u05e2 \u05d4\u05d9\u05d5\u05de\u05d9 (11.11$) \u05d5\u05db-3% \u05de\u05ea\u05d7\u05ea \u05dc\u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05dd; \u05de\u05e0\u05d9\u05d4 \u05ea\u05e0\u05d5\u05d3\u05ea\u05d9\u05ea \u05de\u05d0\u05d5\u05d3"
+    ],
+    [
+     "\u05e0\u05d9\u05de\u05d5\u05e7",
+     "Rigetti said today its 108-qubit system at C-DAC India is installed and accepted by the customer; the whole quantum group is up after IonQ's S&P MidCap 400 inclusion. Up less than IONQ, so less of the move is already spent"
+    ],
+    [
+     "\u05e1\u05d8\u05d5\u05e4",
+     "$10.45 (-5.6%)"
+    ],
+    [
+     "\u05d9\u05e2\u05d3",
+     "$12.50 (+12.9%)"
+    ],
+    [
+     "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
+     "80 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 8.9% \u05de\u05d4\u05ea\u05d9\u05e7"
+    ],
+    [
+     "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
+     "$50 (0.5% \u05de\u05d4\u05ea\u05d9\u05e7)"
+    ]
+   ],
+   "opened": "2026-12-29T15:41:42Z",
+   "pnl": -41.66,
+   "qty": 80,
+   "reason": "The quantum rally faded: Rigetti was up about 11% at the high, now about 3% and near the day low, well below the day's average price (10.99); D-Wave and IonQ are sliding too. Cut before the stop",
+   "ret": -0.04702,
+   "sym": "RGTI",
+   "trigger": "\u05e8\u05d9\u05d2'\u05d8\u05d9 \u05d4\u05d5\u05d3\u05d9\u05e2\u05d4 \u05d4\u05d9\u05d5\u05dd \u05e9\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05e9\u05dc\u05d4 \u05d1\u05d4\u05d5\u05d3\u05d5 \u05d4\u05d5\u05ea\u05e7\u05e0\u05d4 \u05d5\u05d4\u05ea\u05e7\u05d1\u05dc\u05d4 \u05e2\u05dc \u05d9\u05d3\u05d9 \u05d4\u05dc\u05e7\u05d5\u05d7, \u05d5\u05db\u05dc \u05de\u05e0\u05d9\u05d5\u05ea \u05d4\u05e7\u05d5\u05d5\u05e0\u05d8\u05d5\u05dd \u05e2\u05d5\u05dc\u05d5\u05ea"
   }
  ],
  "id": "claude_news",
@@ -701,21 +760,103 @@
   {
    "msg": "UNPARK -1 QQQ @ 678.45",
    "t": "2026-12-29T15:41:42Z"
+  },
+  {
+   "msg": "NOTE Sold RGTI: the quantum rally faded and the stock lost most of today's gain. Raised stops on NTSK and TLS after new highs. Bought GEN on the cybersecurity sector move; this makes three security stocks, about 30% of the account. USAR has pulled back from 7.85 and keeps its stop at 7.00, above entry.",
+   "t": "2026-12-29T16:42:07Z"
+  },
+  {
+   "msg": "SELL 80 RGTI @ 10.55 pnl -41.66 (The quantum rally faded: Rigetti was up about 11% at the high, now about 3% and near the day low, well below the day's average price (10.99); D-Wave and IonQ are sliding too. Cut before the stop)",
+   "t": "2026-12-29T16:42:07Z"
+  },
+  {
+   "msg": "NTSK stop -> 40.35 (new high today; stop up to the entry price, just under the day's average price (40.54))",
+   "t": "2026-12-29T16:42:07Z"
+  },
+  {
+   "msg": "TLS stop -> 12.15 (new high today; stop just under today's low of 12.17)",
+   "t": "2026-12-29T16:42:07Z"
+  },
+  {
+   "msg": "BUY 29 GEN @ 33.17 (Cybersecurity stocks are rallying together after a Jefferies survey today pointed to strong 2027 security budgets; GEN breaks above its Dec 24 high of 32.98 and has moved less than its peers)",
+   "t": "2026-12-29T16:42:07Z"
+  },
+  {
+   "msg": "UNPARK -1 QQQ @ 676.90",
+   "t": "2026-12-29T16:42:07Z"
   }
  ],
  "meta": {},
  "park": {
-  "cost": 6070.7663999999995,
-  "last": 678.79,
-  "qty": 9,
-  "realized": 7.44380000000001,
+  "cost": 5396.2368,
+  "last": 677.24,
+  "qty": 8,
+  "realized": 9.815600000000018,
   "sym": "QQQ"
  },
  "positions": {
+  "GEN": {
+   "entry": 33.1716,
+   "last": 33.155,
+   "meta": {
+    "info": [
+     [
+      "\u05e7\u05d8\u05dc\u05d9\u05d6\u05d8\u05d5\u05e8",
+      "\u05e1\u05e7\u05d8\u05d5\u05e8\u05d9, \u05dc\u05d0 \u05d9\u05d3\u05d9\u05e2\u05d4 \u05e2\u05dc \u05d4\u05d7\u05d1\u05e8\u05d4: \u05e1\u05e7\u05e8 Jefferies \u05e2\u05dc \u05ea\u05e7\u05e6\u05d9\u05d1\u05d9 \u05d0\u05d1\u05d8\u05d7\u05ea \u05de\u05d9\u05d3\u05e2 \u05dc-2027"
+     ],
+     [
+      "\u05de\u05d5\u05e2\u05d3 \u05d4\u05d9\u05d3\u05d9\u05e2\u05d4",
+      "29.12.2026, 07:31 \u05e9\u05e2\u05d5\u05df \u05e0\u05d9\u05d5 \u05d9\u05d5\u05e8\u05e7"
+     ],
+     [
+      "\u05ea\u05e0\u05d5\u05e2\u05ea \u05e1\u05e7\u05d8\u05d5\u05e8",
+      "OKTA \u05db-+4.8%, CRWD \u05db-+2.5%, PANW \u05db-+2.3%, \u05e7\u05e8\u05df CIBR \u05db-+1.7%"
+     ],
+     [
+      "\u05e9\u05d9\u05e0\u05d5\u05d9 \u05d4\u05d9\u05d5\u05dd",
+      "\u05db-+1.9%, \u05de\u05d5\u05dc QQQ -0.2%"
+     ],
+     [
+      "\u05de\u05d5\u05dc \u05d4\u05e4\u05d9\u05d1\u05d5\u05d8",
+      "33.16$, \u05de\u05e2\u05dc 32.98$ (\u05d4\u05e9\u05d9\u05d0 \u05e9\u05dc 24.12)"
+     ],
+     [
+      "\u05d1\u05d3\u05d9\u05e7\u05ea \u05d3\u05d9\u05dc\u05d5\u05dc \u05d5\u05e1\u05d9\u05db\u05d5\u05df",
+      "\u05dc\u05d0 \u05e0\u05de\u05e6\u05d0\u05d4 \u05d4\u05e0\u05e4\u05e7\u05d4 \u05d1-30 \u05d9\u05d5\u05dd; \u05d1\u05db\u05d9\u05e8 \u05de\u05db\u05e8 \u05de\u05e0\u05d9\u05d5\u05ea \u05d1\u05db-8 \u05de\u05d9\u05dc\u05d9\u05d5\u05df \u05d3\u05d5\u05dc\u05e8 (7.12). \u05d6\u05d5 \u05d0\u05d7\u05d6\u05e7\u05ea \u05e1\u05d9\u05d9\u05d1\u05e8 \u05e9\u05dc\u05d9\u05e9\u05d9\u05ea \u05d1\u05ea\u05d9\u05e7"
+     ],
+     [
+      "\u05e0\u05d9\u05de\u05d5\u05e7",
+      "Cybersecurity stocks are rallying together after a Jefferies survey today pointed to strong 2027 security budgets; GEN breaks above its Dec 24 high of 32.98 and has moved less than its peers"
+     ],
+     [
+      "\u05e1\u05d8\u05d5\u05e4",
+      "$32.30 (-2.6%)"
+     ],
+     [
+      "\u05d9\u05e2\u05d3",
+      "$35.80 (+8.0%)"
+     ],
+     [
+      "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
+      "29 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 9.8% \u05de\u05d4\u05ea\u05d9\u05e7"
+     ],
+     [
+      "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
+      "$25 (0.3% \u05de\u05d4\u05ea\u05d9\u05e7)"
+     ]
+    ],
+    "trigger": "\u05e1\u05e7\u05e8 \u05e9\u05dc Jefferies \u05de\u05d4\u05d1\u05d5\u05e7\u05e8 \u05de\u05e6\u05d1\u05d9\u05e2 \u05e2\u05dc \u05d2\u05d9\u05d3\u05d5\u05dc \u05d1\u05ea\u05e7\u05e6\u05d9\u05d1\u05d9 \u05d0\u05d1\u05d8\u05d7\u05ea \u05de\u05d9\u05d3\u05e2 \u05d1-2027, \u05db\u05dc \u05d4\u05e1\u05e7\u05d8\u05d5\u05e8 \u05e2\u05d5\u05dc\u05d4 \u05d5-GEN \u05e4\u05d5\u05e8\u05e6\u05ea \u05e9\u05d9\u05d0"
+   },
+   "opened": "2026-12-29T16:42:07Z",
+   "qty": 29,
+   "reason": "Cybersecurity stocks are rallying together after a Jefferies survey today pointed to strong 2027 security budgets; GEN breaks above its Dec 24 high of 32.98 and has moved less than its peers",
+   "stop": 32.3,
+   "target": 35.8
+  },
   "NTSK": {
-   "checked_to": "2026-12-29T15:40:00Z",
+   "checked_to": "2026-12-29T16:40:00Z",
    "entry": 40.3502,
-   "last": 40.99,
+   "last": 41.33,
    "meta": {
     "info": [
      [
@@ -768,71 +909,13 @@
    "opened": "2026-12-24T15:42:07Z",
    "qty": 24,
    "reason": "Earnings beat and raised revenue outlook in December, then target raises from J.P. Morgan (41) and Wells Fargo (40); today it breaks above the Dec 18 high of about 40",
-   "stop": 39.4,
+   "stop": 40.35,
    "target": 45.0
   },
-  "RGTI": {
-   "entry": 11.0755,
-   "last": 11.07,
-   "meta": {
-    "info": [
-     [
-      "\u05e7\u05d8\u05dc\u05d9\u05d6\u05d8\u05d5\u05e8",
-      "\u05de\u05d7\u05e9\u05d1 \u05e7\u05d5\u05d5\u05e0\u05d8\u05d9 \u05e9\u05dc 108 \u05e7\u05d9\u05d5\u05d1\u05d9\u05d8 \u05d4\u05d5\u05ea\u05e7\u05df \u05d1-C-DAC \u05d1\u05d4\u05d5\u05d3\u05d5 \u05d5\u05e2\u05d1\u05e8 \u05e7\u05d1\u05dc\u05ea \u05dc\u05e7\u05d5\u05d7"
-     ],
-     [
-      "\u05de\u05d5\u05e2\u05d3 \u05d4\u05d9\u05d3\u05d9\u05e2\u05d4",
-      "29.12.2026, 09:32 \u05e9\u05e2\u05d5\u05df \u05e0\u05d9\u05d5 \u05d9\u05d5\u05e8\u05e7"
-     ],
-     [
-      "\u05ea\u05e0\u05d5\u05e2\u05ea \u05e1\u05e7\u05d8\u05d5\u05e8",
-      "IonQ \u05db-+13% \u05d0\u05d7\u05e8\u05d9 \u05d4\u05d4\u05d5\u05d3\u05e2\u05d4 \u05e2\u05dc \u05e6\u05d9\u05e8\u05d5\u05e3 \u05dc-S&P MidCap 400 \u05d1-4.1; D-Wave \u05db-+6%"
-     ],
-     [
-      "\u05e9\u05d9\u05e0\u05d5\u05d9 \u05d4\u05d9\u05d5\u05dd",
-      "\u05db-+8%, \u05de\u05d5\u05dc QQQ \u05dc\u05dc\u05d0 \u05e9\u05d9\u05e0\u05d5\u05d9"
-     ],
-     [
-      "\u05d1\u05d3\u05d9\u05e7\u05ea \u05d3\u05d9\u05dc\u05d5\u05dc",
-      "\u05dc\u05d0 \u05e0\u05de\u05e6\u05d0\u05d4 \u05d9\u05d3\u05d9\u05e2\u05d4 \u05e2\u05dc \u05d4\u05e0\u05e4\u05e7\u05d4 \u05d1-Alpaca \u05de\u05d0\u05d6 25.11"
-     ],
-     [
-      "\u05e1\u05d9\u05db\u05d5\u05df \u05e2\u05d9\u05e7\u05e8\u05d9",
-      "\u05d4\u05de\u05d7\u05d9\u05e8 \u05e7\u05e6\u05ea \u05de\u05ea\u05d7\u05ea \u05dc\u05de\u05de\u05d5\u05e6\u05e2 \u05d4\u05d9\u05d5\u05de\u05d9 (11.11$) \u05d5\u05db-3% \u05de\u05ea\u05d7\u05ea \u05dc\u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05dd; \u05de\u05e0\u05d9\u05d4 \u05ea\u05e0\u05d5\u05d3\u05ea\u05d9\u05ea \u05de\u05d0\u05d5\u05d3"
-     ],
-     [
-      "\u05e0\u05d9\u05de\u05d5\u05e7",
-      "Rigetti said today its 108-qubit system at C-DAC India is installed and accepted by the customer; the whole quantum group is up after IonQ's S&P MidCap 400 inclusion. Up less than IONQ, so less of the move is already spent"
-     ],
-     [
-      "\u05e1\u05d8\u05d5\u05e4",
-      "$10.45 (-5.6%)"
-     ],
-     [
-      "\u05d9\u05e2\u05d3",
-      "$12.50 (+12.9%)"
-     ],
-     [
-      "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
-      "80 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 8.9% \u05de\u05d4\u05ea\u05d9\u05e7"
-     ],
-     [
-      "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
-      "$50 (0.5% \u05de\u05d4\u05ea\u05d9\u05e7)"
-     ]
-    ],
-    "trigger": "\u05e8\u05d9\u05d2'\u05d8\u05d9 \u05d4\u05d5\u05d3\u05d9\u05e2\u05d4 \u05d4\u05d9\u05d5\u05dd \u05e9\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05e9\u05dc\u05d4 \u05d1\u05d4\u05d5\u05d3\u05d5 \u05d4\u05d5\u05ea\u05e7\u05e0\u05d4 \u05d5\u05d4\u05ea\u05e7\u05d1\u05dc\u05d4 \u05e2\u05dc \u05d9\u05d3\u05d9 \u05d4\u05dc\u05e7\u05d5\u05d7, \u05d5\u05db\u05dc \u05de\u05e0\u05d9\u05d5\u05ea \u05d4\u05e7\u05d5\u05d5\u05e0\u05d8\u05d5\u05dd \u05e2\u05d5\u05dc\u05d5\u05ea"
-   },
-   "opened": "2026-12-29T15:41:42Z",
-   "qty": 80,
-   "reason": "Rigetti said today its 108-qubit system at C-DAC India is installed and accepted by the customer; the whole quantum group is up after IonQ's S&P MidCap 400 inclusion. Up less than IONQ, so less of the move is already spent",
-   "stop": 10.45,
-   "target": 12.5
-  },
   "TLS": {
-   "checked_to": "2026-12-29T15:40:00Z",
+   "checked_to": "2026-12-29T16:35:00Z",
    "entry": 11.8959,
-   "last": 12.5,
+   "last": 12.71,
    "meta": {
     "info": [
      [
@@ -885,13 +968,13 @@
    "opened": "2026-12-23T16:41:33Z",
    "qty": 83,
    "reason": "B. Riley raised its target to $16 from $11 today (Buy), after $58M of new contract awards on Dec 10; the pullback held 11.67 and the stock is back above the day's average price",
-   "stop": 11.95,
+   "stop": 12.15,
    "target": 13.7
   },
   "USAR": {
-   "checked_to": "2026-12-29T15:40:00Z",
+   "checked_to": "2026-12-29T16:40:00Z",
    "entry": 6.5933,
-   "last": 7.5,
+   "last": 7.165,
    "meta": {
     "info": [
      [
