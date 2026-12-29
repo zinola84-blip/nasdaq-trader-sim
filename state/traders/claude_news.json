@@ -1,5 +1,5 @@
 {
- "cash": 223.0877,
+ "cash": 15.4983,
  "closed": [
   {
    "closed": "2026-12-21T18:00:00Z",
@@ -677,21 +677,45 @@
   {
    "msg": "TLS stop -> 11.55 (Up about 5% today near the day high; raise the stop under today's average price (11.82))",
    "t": "2026-12-28T20:41:37Z"
+  },
+  {
+   "msg": "NOTE Raised stops on all three winners. Bought RGTI on a dated company catalyst plus a quantum sector rally. Passed on IONQ: already up about 13% and a resale prospectus for 3.4M shares was filed on Dec 22. Passed on CRML and GEMI: up more than 15% today.",
+   "t": "2026-12-29T15:41:42Z"
+  },
+  {
+   "msg": "USAR stop -> 7.00 (lock most of the gain: just under today's open of 7.08)",
+   "t": "2026-12-29T15:41:42Z"
+  },
+  {
+   "msg": "TLS stop -> 11.95 (new high today; stop now above entry and under today's low of 12.17)",
+   "t": "2026-12-29T15:41:42Z"
+  },
+  {
+   "msg": "NTSK stop -> 39.40 (new high today; stop under today's low of 39.89)",
+   "t": "2026-12-29T15:41:42Z"
+  },
+  {
+   "msg": "BUY 80 RGTI @ 11.08 (Rigetti said today its 108-qubit system at C-DAC India is installed and accepted by the customer; the whole quantum group is up after IonQ's S&P MidCap 400 inclusion. Up less than IONQ, so less of the move is already spent)",
+   "t": "2026-12-29T15:41:42Z"
+  },
+  {
+   "msg": "UNPARK -1 QQQ @ 678.45",
+   "t": "2026-12-29T15:41:42Z"
   }
  ],
  "meta": {},
  "park": {
-  "cost": 6745.295999999999,
-  "last": 677.98,
-  "qty": 10,
-  "realized": 3.522799999999961,
+  "cost": 6070.7663999999995,
+  "last": 678.79,
+  "qty": 9,
+  "realized": 7.44380000000001,
   "sym": "QQQ"
  },
  "positions": {
   "NTSK": {
-   "checked_to": "2026-12-28T20:40:00Z",
+   "checked_to": "2026-12-29T15:40:00Z",
    "entry": 40.3502,
-   "last": 39.915,
+   "last": 40.99,
    "meta": {
     "info": [
      [
@@ -744,13 +768,71 @@
    "opened": "2026-12-24T15:42:07Z",
    "qty": 24,
    "reason": "Earnings beat and raised revenue outlook in December, then target raises from J.P. Morgan (41) and Wells Fargo (40); today it breaks above the Dec 18 high of about 40",
-   "stop": 38.2,
+   "stop": 39.4,
    "target": 45.0
   },
+  "RGTI": {
+   "entry": 11.0755,
+   "last": 11.07,
+   "meta": {
+    "info": [
+     [
+      "\u05e7\u05d8\u05dc\u05d9\u05d6\u05d8\u05d5\u05e8",
+      "\u05de\u05d7\u05e9\u05d1 \u05e7\u05d5\u05d5\u05e0\u05d8\u05d9 \u05e9\u05dc 108 \u05e7\u05d9\u05d5\u05d1\u05d9\u05d8 \u05d4\u05d5\u05ea\u05e7\u05df \u05d1-C-DAC \u05d1\u05d4\u05d5\u05d3\u05d5 \u05d5\u05e2\u05d1\u05e8 \u05e7\u05d1\u05dc\u05ea \u05dc\u05e7\u05d5\u05d7"
+     ],
+     [
+      "\u05de\u05d5\u05e2\u05d3 \u05d4\u05d9\u05d3\u05d9\u05e2\u05d4",
+      "29.12.2026, 09:32 \u05e9\u05e2\u05d5\u05df \u05e0\u05d9\u05d5 \u05d9\u05d5\u05e8\u05e7"
+     ],
+     [
+      "\u05ea\u05e0\u05d5\u05e2\u05ea \u05e1\u05e7\u05d8\u05d5\u05e8",
+      "IonQ \u05db-+13% \u05d0\u05d7\u05e8\u05d9 \u05d4\u05d4\u05d5\u05d3\u05e2\u05d4 \u05e2\u05dc \u05e6\u05d9\u05e8\u05d5\u05e3 \u05dc-S&P MidCap 400 \u05d1-4.1; D-Wave \u05db-+6%"
+     ],
+     [
+      "\u05e9\u05d9\u05e0\u05d5\u05d9 \u05d4\u05d9\u05d5\u05dd",
+      "\u05db-+8%, \u05de\u05d5\u05dc QQQ \u05dc\u05dc\u05d0 \u05e9\u05d9\u05e0\u05d5\u05d9"
+     ],
+     [
+      "\u05d1\u05d3\u05d9\u05e7\u05ea \u05d3\u05d9\u05dc\u05d5\u05dc",
+      "\u05dc\u05d0 \u05e0\u05de\u05e6\u05d0\u05d4 \u05d9\u05d3\u05d9\u05e2\u05d4 \u05e2\u05dc \u05d4\u05e0\u05e4\u05e7\u05d4 \u05d1-Alpaca \u05de\u05d0\u05d6 25.11"
+     ],
+     [
+      "\u05e1\u05d9\u05db\u05d5\u05df \u05e2\u05d9\u05e7\u05e8\u05d9",
+      "\u05d4\u05de\u05d7\u05d9\u05e8 \u05e7\u05e6\u05ea \u05de\u05ea\u05d7\u05ea \u05dc\u05de\u05de\u05d5\u05e6\u05e2 \u05d4\u05d9\u05d5\u05de\u05d9 (11.11$) \u05d5\u05db-3% \u05de\u05ea\u05d7\u05ea \u05dc\u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05dd; \u05de\u05e0\u05d9\u05d4 \u05ea\u05e0\u05d5\u05d3\u05ea\u05d9\u05ea \u05de\u05d0\u05d5\u05d3"
+     ],
+     [
+      "\u05e0\u05d9\u05de\u05d5\u05e7",
+      "Rigetti said today its 108-qubit system at C-DAC India is installed and accepted by the customer; the whole quantum group is up after IonQ's S&P MidCap 400 inclusion. Up less than IONQ, so less of the move is already spent"
+     ],
+     [
+      "\u05e1\u05d8\u05d5\u05e4",
+      "$10.45 (-5.6%)"
+     ],
+     [
+      "\u05d9\u05e2\u05d3",
+      "$12.50 (+12.9%)"
+     ],
+     [
+      "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
+      "80 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 8.9% \u05de\u05d4\u05ea\u05d9\u05e7"
+     ],
+     [
+      "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
+      "$50 (0.5% \u05de\u05d4\u05ea\u05d9\u05e7)"
+     ]
+    ],
+    "trigger": "\u05e8\u05d9\u05d2'\u05d8\u05d9 \u05d4\u05d5\u05d3\u05d9\u05e2\u05d4 \u05d4\u05d9\u05d5\u05dd \u05e9\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05e9\u05dc\u05d4 \u05d1\u05d4\u05d5\u05d3\u05d5 \u05d4\u05d5\u05ea\u05e7\u05e0\u05d4 \u05d5\u05d4\u05ea\u05e7\u05d1\u05dc\u05d4 \u05e2\u05dc \u05d9\u05d3\u05d9 \u05d4\u05dc\u05e7\u05d5\u05d7, \u05d5\u05db\u05dc \u05de\u05e0\u05d9\u05d5\u05ea \u05d4\u05e7\u05d5\u05d5\u05e0\u05d8\u05d5\u05dd \u05e2\u05d5\u05dc\u05d5\u05ea"
+   },
+   "opened": "2026-12-29T15:41:42Z",
+   "qty": 80,
+   "reason": "Rigetti said today its 108-qubit system at C-DAC India is installed and accepted by the customer; the whole quantum group is up after IonQ's S&P MidCap 400 inclusion. Up less than IONQ, so less of the move is already spent",
+   "stop": 10.45,
+   "target": 12.5
+  },
   "TLS": {
-   "checked_to": "2026-12-28T20:40:00Z",
+   "checked_to": "2026-12-29T15:40:00Z",
    "entry": 11.8959,
-   "last": 12.07,
+   "last": 12.5,
    "meta": {
     "info": [
      [
@@ -803,13 +885,13 @@
    "opened": "2026-12-23T16:41:33Z",
    "qty": 83,
    "reason": "B. Riley raised its target to $16 from $11 today (Buy), after $58M of new contract awards on Dec 10; the pullback held 11.67 and the stock is back above the day's average price",
-   "stop": 11.55,
+   "stop": 11.95,
    "target": 13.7
   },
   "USAR": {
-   "checked_to": "2026-12-28T20:40:00Z",
+   "checked_to": "2026-12-29T15:40:00Z",
    "entry": 6.5933,
-   "last": 6.855,
+   "last": 7.5,
    "meta": {
     "info": [
      [
@@ -862,7 +944,7 @@
    "opened": "2026-12-28T15:41:49Z",
    "qty": 117,
    "reason": "Trump said on Dec 27 the China chip-export bill will become law, which raises the risk of Chinese rare-earth export limits; the sector is up today and USAR recovered from 6.20 to above the day's average price",
-   "stop": 6.72,
+   "stop": 7.0,
    "target": 7.9
   }
  }

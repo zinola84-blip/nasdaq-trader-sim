@@ -1,5 +1,5 @@
 {
- "cash": 149.78,
+ "cash": 215.2389,
  "closed": [
   {
    "closed": "2026-12-21T16:41:34Z",
@@ -496,6 +496,65 @@
    "ret": -0.01391,
    "sym": "GEN",
    "trigger": "\u05e4\u05e8\u05d9\u05e6\u05d4 \u05de\u05e2\u05dc \u05e9\u05d9\u05d0 10 \u05d9\u05de\u05d9\u05dd, 32.80$, \u05d0\u05d7\u05e8\u05d9 \u05e9\u05dc\u05d5\u05e9\u05d4 \u05d9\u05de\u05d9\u05dd \u05e9\u05dc \u05ea\u05e0\u05d5\u05e2\u05d4 \u05e6\u05e8\u05d4"
+  },
+  {
+   "closed": "2026-12-29T14:35:00Z",
+   "entry": 2.7564,
+   "entry_reason": "Top gainer (+10%) that has held above the day's average price while QQQ is down; day volume already above all of the previous session",
+   "exit": 3.0985,
+   "info": [
+    [
+     "\u05e9\u05d9\u05e0\u05d5\u05d9 \u05d4\u05d9\u05d5\u05dd",
+     "\u05db-+10%, \u05de\u05d5\u05dc QQQ \u05db-0.5%-"
+    ],
+    [
+     "\u05de\u05d5\u05dc \u05d4\u05de\u05d7\u05d9\u05e8 \u05d4\u05de\u05de\u05d5\u05e6\u05e2 \u05d4\u05d9\u05d5\u05de\u05d9",
+     "2.75$ \u05de\u05d5\u05dc 2.71$"
+    ],
+    [
+     "\u05de\u05e8\u05d7\u05e7 \u05de\u05d4\u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05de\u05d9",
+     "\u05db-3% \u05de\u05ea\u05d7\u05ea \u05dc-2.85$ (IEX)"
+    ],
+    [
+     "\u05de\u05d7\u05d6\u05d5\u05e8",
+     "\u05db-103 \u05d0\u05dc\u05e3 \u05de\u05e0\u05d9\u05d5\u05ea \u05e2\u05d3 13:40 \u05d1\u05e0\u05d9\u05d5 \u05d9\u05d5\u05e8\u05e7, \u05de\u05d5\u05dc 76 \u05d0\u05dc\u05e3 \u05d1\u05db\u05dc \u05d9\u05d5\u05dd \u05d4\u05de\u05e1\u05d7\u05e8 \u05d4\u05e7\u05d5\u05d3\u05dd (IEX)"
+    ],
+    [
+     "\u05d1\u05d3\u05d9\u05e7\u05ea \u05d3\u05d9\u05dc\u05d5\u05dc",
+     "\u05dc\u05d0 \u05e0\u05de\u05e6\u05d0\u05d4 \u05d9\u05d3\u05d9\u05e2\u05d4 \u05e2\u05dc \u05d4\u05e0\u05e4\u05e7\u05d4 \u05d1-Alpaca \u05d1\u05e9\u05d1\u05d5\u05e2\u05d9\u05d9\u05dd \u05d4\u05d0\u05d7\u05e8\u05d5\u05e0\u05d9\u05dd"
+    ],
+    [
+     "\u05e1\u05d9\u05db\u05d5\u05df \u05e2\u05d9\u05e7\u05e8\u05d9",
+     "\u05d0\u05d9\u05df \u05d9\u05d3\u05d9\u05e2\u05d4 \u05d7\u05d3\u05e9\u05d4 \u05de\u05d4\u05d9\u05d5\u05dd, \u05d5\u05d4\u05de\u05e0\u05d9\u05d4 \u05e0\u05d1\u05dc\u05de\u05d4 \u05d1\u05e2\u05d1\u05e8 \u05e1\u05d1\u05d9\u05d1 2.90$ \u05e2\u05d3 3.09$"
+    ],
+    [
+     "\u05e0\u05d9\u05de\u05d5\u05e7",
+     "Top gainer (+10%) that has held above the day's average price while QQQ is down; day volume already above all of the previous session"
+    ],
+    [
+     "\u05e1\u05d8\u05d5\u05e4",
+     "$2.58 (-6.4%)"
+    ],
+    [
+     "\u05d9\u05e2\u05d3",
+     "$3.10 (+12.5%)"
+    ],
+    [
+     "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
+     "337 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 9.8% \u05de\u05d4\u05ea\u05d9\u05e7"
+    ],
+    [
+     "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
+     "$59 (0.6% \u05de\u05d4\u05ea\u05d9\u05e7)"
+    ]
+   ],
+   "opened": "2026-12-28T18:41:52Z",
+   "pnl": 58.84,
+   "qty": 172,
+   "reason": "target",
+   "ret": 0.12411,
+   "sym": "VELO",
+   "trigger": "\u05e2\u05dc\u05d9\u05d9\u05d4 \u05e9\u05dc \u05db-10% \u05e9\u05de\u05d7\u05d6\u05d9\u05e7\u05d4 \u05de\u05e2\u05dc \u05d4\u05de\u05d7\u05d9\u05e8 \u05d4\u05de\u05de\u05d5\u05e6\u05e2 \u05d4\u05d9\u05d5\u05de\u05d9 \u05d1\u05d6\u05de\u05df \u05e9\u05d4\u05e9\u05d5\u05e7 \u05d9\u05d5\u05e8\u05d3"
   }
  ],
  "id": "claude_discretionary",
@@ -963,21 +1022,95 @@
   {
    "msg": "PARK +2 QQQ @ 678.34",
    "t": "2026-12-28T20:41:39Z"
+  },
+  {
+   "msg": "SELL 172 VELO @ 3.10 pnl 58.84 (target)",
+   "t": "2026-12-29T14:35:00Z"
+  },
+  {
+   "msg": "NOTE One buy per run is allowed: RPD, the cleanest breakout on the scanners. Raised the SGHT stop near breakeven. TDUP is back near entry; kept with its existing stop.",
+   "t": "2026-12-29T15:41:43Z"
+  },
+  {
+   "msg": "SGHT stop -> 14.90 (new high today; stop under today's low of 15.05, close to breakeven)",
+   "t": "2026-12-29T15:41:43Z"
+  },
+  {
+   "msg": "BUY 21 RPD @ 22.26 (Breaks above the recent high of about 21.88 and trades at the day high, well above the day's average price, while QQQ is flat; stop under today's low)",
+   "t": "2026-12-29T15:41:43Z"
   }
  ],
  "meta": {},
  "park": {
   "cost": 7425.0894375,
-  "last": 678.005,
+  "last": 678.79,
   "qty": 11,
   "realized": 8.133637500000077,
   "sym": "QQQ"
  },
  "positions": {
+  "RPD": {
+   "entry": 22.2611,
+   "last": 22.25,
+   "meta": {
+    "info": [
+     [
+      "\u05ea\u05d1\u05e0\u05d9\u05ea",
+      "\u05e4\u05e8\u05d9\u05e6\u05ea \u05e9\u05d9\u05d0 \u05e9\u05dc \u05e9\u05d1\u05d5\u05e2\u05d9\u05d9\u05dd \u05d0\u05d7\u05e8\u05d9 \u05e2\u05dc\u05d9\u05d9\u05d4 \u05d4\u05d3\u05e8\u05d2\u05ea\u05d9\u05ea \u05de-17$"
+     ],
+     [
+      "\u05e9\u05d9\u05e0\u05d5\u05d9 \u05d4\u05d9\u05d5\u05dd",
+      "\u05db-+3.4%, \u05de\u05d5\u05dc QQQ \u05dc\u05dc\u05d0 \u05e9\u05d9\u05e0\u05d5\u05d9"
+     ],
+     [
+      "\u05de\u05e8\u05d7\u05e7 \u05de\u05d4\u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05de\u05d9",
+      "\u05d1\u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05dd, 22.26$ (IEX)"
+     ],
+     [
+      "\u05de\u05d5\u05dc \u05d4\u05de\u05de\u05d5\u05e6\u05e2 \u05d4\u05d9\u05d5\u05de\u05d9",
+      "\u05db-2% \u05de\u05e2\u05dc 21.75$"
+     ],
+     [
+      "\u05e2\u05d5\u05e6\u05de\u05d4 \u05d9\u05d7\u05e1\u05d9\u05ea",
+      "\u05de\u05e7\u05d5\u05dd 11 \u05d1\u05e1\u05d5\u05e8\u05e7 \u05d4\u05e2\u05d5\u05e6\u05de\u05d4 \u05d4\u05d9\u05d7\u05e1\u05d9\u05ea"
+     ],
+     [
+      "\u05e1\u05d9\u05db\u05d5\u05df \u05e2\u05d9\u05e7\u05e8\u05d9",
+      "\u05d4\u05de\u05e0\u05d9\u05d4 \u05db\u05d1\u05e8 \u05e2\u05dc\u05ea\u05d4 \u05db-30% \u05d1\u05e9\u05dc\u05d5\u05e9\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d5\u05ea"
+     ],
+     [
+      "\u05e0\u05d9\u05de\u05d5\u05e7",
+      "Breaks above the recent high of about 21.88 and trades at the day high, well above the day's average price, while QQQ is flat; stop under today's low"
+     ],
+     [
+      "\u05e1\u05d8\u05d5\u05e4",
+      "$21.35 (-4.0%)"
+     ],
+     [
+      "\u05d9\u05e2\u05d3",
+      "$24.00 (+7.9%)"
+     ],
+     [
+      "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
+      "21 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 4.9% \u05de\u05d4\u05ea\u05d9\u05e7"
+     ],
+     [
+      "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
+      "$19 (0.2% \u05de\u05d4\u05ea\u05d9\u05e7)"
+     ]
+    ],
+    "trigger": "\u05e4\u05e8\u05d9\u05e6\u05d4 \u05de\u05e2\u05dc \u05d4\u05e9\u05d9\u05d0 \u05d4\u05d0\u05d7\u05e8\u05d5\u05df, 21.88$, \u05d5\u05d4\u05de\u05e0\u05d9\u05d4 \u05e0\u05e1\u05d7\u05e8\u05ea \u05d1\u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05dd \u05db\u05e9-QQQ \u05dc\u05dc\u05d0 \u05e9\u05d9\u05e0\u05d5\u05d9"
+   },
+   "opened": "2026-12-29T15:41:43Z",
+   "qty": 21,
+   "reason": "Breaks above the recent high of about 21.88 and trades at the day high, well above the day's average price, while QQQ is flat; stop under today's low",
+   "stop": 21.35,
+   "target": 24.0
+  },
   "SGHT": {
-   "checked_to": "2026-12-28T20:35:00Z",
+   "checked_to": "2026-12-29T15:40:00Z",
    "entry": 14.9575,
-   "last": 15.0,
+   "last": 15.325,
    "meta": {
     "info": [
      [
@@ -1030,13 +1163,13 @@
    "opened": "2026-12-28T16:41:54Z",
    "qty": 62,
    "reason": "New high for the month after a steady two-week climb with small daily ranges; trading at the day high while QQQ is down 0.8%",
-   "stop": 14.55,
+   "stop": 14.9,
    "target": 16.4
   },
   "TDUP": {
-   "checked_to": "2026-12-28T20:35:00Z",
+   "checked_to": "2026-12-29T15:40:00Z",
    "entry": 1.4507,
-   "last": 1.495,
+   "last": 1.465,
    "meta": {
     "info": [
      [
@@ -1091,65 +1224,6 @@
    "reason": "Up 11% and holding for over two hours in a tight range just under the day high, above the day's average price, while QQQ is down 0.7%; stop under the late-morning range",
    "stop": 1.43,
    "target": 1.62
-  },
-  "VELO": {
-   "checked_to": "2026-12-28T20:40:00Z",
-   "entry": 2.7564,
-   "last": 2.825,
-   "meta": {
-    "info": [
-     [
-      "\u05e9\u05d9\u05e0\u05d5\u05d9 \u05d4\u05d9\u05d5\u05dd",
-      "\u05db-+10%, \u05de\u05d5\u05dc QQQ \u05db-0.5%-"
-     ],
-     [
-      "\u05de\u05d5\u05dc \u05d4\u05de\u05d7\u05d9\u05e8 \u05d4\u05de\u05de\u05d5\u05e6\u05e2 \u05d4\u05d9\u05d5\u05de\u05d9",
-      "2.75$ \u05de\u05d5\u05dc 2.71$"
-     ],
-     [
-      "\u05de\u05e8\u05d7\u05e7 \u05de\u05d4\u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05de\u05d9",
-      "\u05db-3% \u05de\u05ea\u05d7\u05ea \u05dc-2.85$ (IEX)"
-     ],
-     [
-      "\u05de\u05d7\u05d6\u05d5\u05e8",
-      "\u05db-103 \u05d0\u05dc\u05e3 \u05de\u05e0\u05d9\u05d5\u05ea \u05e2\u05d3 13:40 \u05d1\u05e0\u05d9\u05d5 \u05d9\u05d5\u05e8\u05e7, \u05de\u05d5\u05dc 76 \u05d0\u05dc\u05e3 \u05d1\u05db\u05dc \u05d9\u05d5\u05dd \u05d4\u05de\u05e1\u05d7\u05e8 \u05d4\u05e7\u05d5\u05d3\u05dd (IEX)"
-     ],
-     [
-      "\u05d1\u05d3\u05d9\u05e7\u05ea \u05d3\u05d9\u05dc\u05d5\u05dc",
-      "\u05dc\u05d0 \u05e0\u05de\u05e6\u05d0\u05d4 \u05d9\u05d3\u05d9\u05e2\u05d4 \u05e2\u05dc \u05d4\u05e0\u05e4\u05e7\u05d4 \u05d1-Alpaca \u05d1\u05e9\u05d1\u05d5\u05e2\u05d9\u05d9\u05dd \u05d4\u05d0\u05d7\u05e8\u05d5\u05e0\u05d9\u05dd"
-     ],
-     [
-      "\u05e1\u05d9\u05db\u05d5\u05df \u05e2\u05d9\u05e7\u05e8\u05d9",
-      "\u05d0\u05d9\u05df \u05d9\u05d3\u05d9\u05e2\u05d4 \u05d7\u05d3\u05e9\u05d4 \u05de\u05d4\u05d9\u05d5\u05dd, \u05d5\u05d4\u05de\u05e0\u05d9\u05d4 \u05e0\u05d1\u05dc\u05de\u05d4 \u05d1\u05e2\u05d1\u05e8 \u05e1\u05d1\u05d9\u05d1 2.90$ \u05e2\u05d3 3.09$"
-     ],
-     [
-      "\u05e0\u05d9\u05de\u05d5\u05e7",
-      "Top gainer (+10%) that has held above the day's average price while QQQ is down; day volume already above all of the previous session"
-     ],
-     [
-      "\u05e1\u05d8\u05d5\u05e4",
-      "$2.58 (-6.4%)"
-     ],
-     [
-      "\u05d9\u05e2\u05d3",
-      "$3.10 (+12.5%)"
-     ],
-     [
-      "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
-      "337 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 9.8% \u05de\u05d4\u05ea\u05d9\u05e7"
-     ],
-     [
-      "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
-      "$59 (0.6% \u05de\u05d4\u05ea\u05d9\u05e7)"
-     ]
-    ],
-    "trigger": "\u05e2\u05dc\u05d9\u05d9\u05d4 \u05e9\u05dc \u05db-10% \u05e9\u05de\u05d7\u05d6\u05d9\u05e7\u05d4 \u05de\u05e2\u05dc \u05d4\u05de\u05d7\u05d9\u05e8 \u05d4\u05de\u05de\u05d5\u05e6\u05e2 \u05d4\u05d9\u05d5\u05de\u05d9 \u05d1\u05d6\u05de\u05df \u05e9\u05d4\u05e9\u05d5\u05e7 \u05d9\u05d5\u05e8\u05d3"
-   },
-   "opened": "2026-12-28T18:41:52Z",
-   "qty": 172,
-   "reason": "Top gainer (+10%) that has held above the day's average price while QQQ is down; day volume already above all of the previous session",
-   "stop": 2.66,
-   "target": 3.1
   }
  }
 }
