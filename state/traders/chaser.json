@@ -440,16 +440,16 @@
  "meta": {},
  "park": {
   "cost": 4066.147446153846,
-  "last": 674.73,
+  "last": 674.54,
   "qty": 6,
   "realized": -6.551553846154093,
   "sym": "QQQ"
  },
  "positions": {
   "ARQQ": {
-   "checked_to": "2026-12-29T20:35:00Z",
+   "checked_to": "2026-12-29T20:40:00Z",
    "entry": 20.03,
-   "last": 19.59,
+   "last": 19.45,
    "meta": {
     "high": 20.94,
     "info": [
@@ -497,7 +497,7 @@
   "CYPH": {
    "checked_to": "2026-12-29T20:40:00Z",
    "entry": 15.7379,
-   "last": 15.53,
+   "last": 15.625,
    "meta": {
     "high": 16.42,
     "info": [
@@ -543,9 +543,9 @@
    "target": null
   },
   "NB": {
-   "checked_to": "2026-12-29T20:35:00Z",
+   "checked_to": "2026-12-29T20:40:00Z",
    "entry": 2.8114,
-   "last": 2.56,
+   "last": 2.55,
    "meta": {
     "high": 2.81,
     "info": [
@@ -593,7 +593,7 @@
   "VELO": {
    "checked_to": "2026-12-29T20:40:00Z",
    "entry": 3.2316,
-   "last": 3.16,
+   "last": 3.19,
    "meta": {
     "high": 3.3,
     "info": [
