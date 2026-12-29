@@ -475,16 +475,16 @@
  "meta": {},
  "park": {
   "cost": 0.0,
-  "last": 676.1,
+  "last": 676.18,
   "qty": 0,
   "realized": -3.799600000000055,
   "sym": "QQQ"
  },
  "positions": {
   "ANTX": {
-   "checked_to": "2026-12-29T16:35:00Z",
+   "checked_to": "2026-12-29T17:55:00Z",
    "entry": 5.0125,
-   "last": 4.95,
+   "last": 4.91,
    "meta": {
     "info": [
      [
@@ -529,9 +529,9 @@
    "target": null
   },
   "BMRN": {
-   "checked_to": "2026-12-29T17:40:00Z",
+   "checked_to": "2026-12-29T17:55:00Z",
    "entry": 63.8319,
-   "last": 64.26,
+   "last": 64.19,
    "meta": {
     "info": [
      [
@@ -576,9 +576,9 @@
    "target": null
   },
   "BSY": {
-   "checked_to": "2026-12-29T17:40:00Z",
+   "checked_to": "2026-12-29T17:55:00Z",
    "entry": 38.2941,
-   "last": 36.315,
+   "last": 36.3,
    "meta": {},
    "opened": "2026-12-17T20:40:51Z",
    "qty": 26,
@@ -634,9 +634,9 @@
    "target": null
   },
   "FOSL": {
-   "checked_to": "2026-12-29T17:40:00Z",
+   "checked_to": "2026-12-29T17:45:00Z",
    "entry": 7.5838,
-   "last": 7.33,
+   "last": 7.325,
    "meta": {
     "info": [
      [
@@ -681,9 +681,9 @@
    "target": null
   },
   "MBX": {
-   "checked_to": "2026-12-29T17:15:00Z",
+   "checked_to": "2026-12-29T17:55:00Z",
    "entry": 71.5908,
-   "last": 68.145,
+   "last": 67.73,
    "meta": {},
    "opened": "2026-12-21T20:40:50Z",
    "qty": 14,
@@ -692,9 +692,9 @@
    "target": null
   },
   "MMSI": {
-   "checked_to": "2026-12-29T17:40:00Z",
+   "checked_to": "2026-12-29T17:55:00Z",
    "entry": 86.1531,
-   "last": 85.585,
+   "last": 85.475,
    "meta": {
     "info": [
      [
@@ -739,9 +739,9 @@
    "target": null
   },
   "PERI": {
-   "checked_to": "2026-12-29T17:40:00Z",
+   "checked_to": "2026-12-29T17:55:00Z",
    "entry": 11.1506,
-   "last": 11.05,
+   "last": 11.045,
    "meta": {
     "info": [
      [
@@ -833,9 +833,9 @@
    "target": null
   },
   "VOR": {
-   "checked_to": "2026-12-29T17:35:00Z",
+   "checked_to": "2026-12-29T17:55:00Z",
    "entry": 19.7599,
-   "last": 19.16,
+   "last": 19.13,
    "meta": {
     "info": [
      [
