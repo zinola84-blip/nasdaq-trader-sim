@@ -475,7 +475,7 @@
  "meta": {},
  "park": {
   "cost": 0.0,
-  "last": 677.24,
+  "last": 676.36,
   "qty": 0,
   "realized": -3.799600000000055,
   "sym": "QQQ"
@@ -529,9 +529,9 @@
    "target": null
   },
   "BMRN": {
-   "checked_to": "2026-12-29T16:55:00Z",
+   "checked_to": "2026-12-29T17:10:00Z",
    "entry": 63.8319,
-   "last": 64.47,
+   "last": 64.39,
    "meta": {
     "info": [
      [
@@ -576,9 +576,9 @@
    "target": null
   },
   "BSY": {
-   "checked_to": "2026-12-29T16:55:00Z",
+   "checked_to": "2026-12-29T17:10:00Z",
    "entry": 38.2941,
-   "last": 36.34,
+   "last": 36.31,
    "meta": {},
    "opened": "2026-12-17T20:40:51Z",
    "qty": 26,
@@ -587,7 +587,7 @@
    "target": null
   },
   "CSTL": {
-   "checked_to": "2026-12-29T16:50:00Z",
+   "checked_to": "2026-12-29T17:00:00Z",
    "entry": 34.2921,
    "last": 34.37,
    "meta": {
@@ -634,9 +634,9 @@
    "target": null
   },
   "FOSL": {
-   "checked_to": "2026-12-29T16:55:00Z",
+   "checked_to": "2026-12-29T17:10:00Z",
    "entry": 7.5838,
-   "last": 7.31,
+   "last": 7.34,
    "meta": {
     "info": [
      [
@@ -692,9 +692,9 @@
    "target": null
   },
   "MMSI": {
-   "checked_to": "2026-12-29T16:50:00Z",
+   "checked_to": "2026-12-29T17:10:00Z",
    "entry": 86.1531,
-   "last": 85.72,
+   "last": 85.675,
    "meta": {
     "info": [
      [
@@ -739,9 +739,9 @@
    "target": null
   },
   "PERI": {
-   "checked_to": "2026-12-29T16:25:00Z",
+   "checked_to": "2026-12-29T17:00:00Z",
    "entry": 11.1506,
-   "last": 11.07,
+   "last": 11.06,
    "meta": {
     "info": [
      [
@@ -786,9 +786,9 @@
    "target": null
   },
   "SOPH": {
-   "checked_to": "2026-12-29T16:40:00Z",
+   "checked_to": "2026-12-29T17:05:00Z",
    "entry": 6.3432,
-   "last": 6.49,
+   "last": 6.515,
    "meta": {
     "info": [
      [
@@ -833,9 +833,9 @@
    "target": null
   },
   "VOR": {
-   "checked_to": "2026-12-29T16:40:00Z",
+   "checked_to": "2026-12-29T17:00:00Z",
    "entry": 19.7599,
-   "last": 19.105,
+   "last": 19.115,
    "meta": {
     "info": [
      [
