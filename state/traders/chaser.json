@@ -1,5 +1,5 @@
 {
- "cash": 669.2589,
+ "cash": 255.8907,
  "closed": [
   {
    "closed": "2026-12-21T17:30:00Z",
@@ -241,22 +241,63 @@
   {
    "msg": "UNPARK -4 QQQ @ 678.13",
    "t": "2026-12-29T14:45:14Z"
+  },
+  {
+   "msg": "BLOCKED IONX by the desk manager",
+   "t": "2026-12-29T15:00:24Z"
+  },
+  {
+   "msg": "BLOCKED CRML by the desk manager",
+   "t": "2026-12-29T15:00:24Z"
+  },
+  {
+   "msg": "BLOCKED GRML by the desk manager",
+   "t": "2026-12-29T15:00:24Z"
+  },
+  {
+   "msg": "BLOCKED ALOY by the desk manager",
+   "t": "2026-12-29T15:00:24Z"
+  },
+  {
+   "msg": "BLOCKED RGTX by the desk manager",
+   "t": "2026-12-29T15:00:24Z"
+  },
+  {
+   "msg": "BLOCKED NFE by the desk manager",
+   "t": "2026-12-29T15:00:24Z"
+  },
+  {
+   "msg": "BLOCKED MOBX by the desk manager",
+   "t": "2026-12-29T15:00:24Z"
+  },
+  {
+   "msg": "BUY 253 USAR @ 7.74 (chase +12.3% today)",
+   "t": "2026-12-29T15:00:24Z"
+  },
+  {
+   "msg": "BUY 174 NB @ 2.81 (chase +10.6% today)",
+   "t": "2026-12-29T15:00:24Z"
+  },
+  {
+   "msg": "UNPARK -3 QQQ @ 678.34",
+   "t": "2026-12-29T15:00:24Z"
   }
  ],
  "meta": {},
  "park": {
-  "cost": 6110.398453846154,
-  "last": 678.47,
-  "qty": 9,
-  "realized": -3.2094461538463293,
+  "cost": 4073.5989692307694,
+  "last": 678.68,
+  "qty": 6,
+  "realized": -4.986830769230892,
   "sym": "QQQ"
  },
  "positions": {
   "ARQQ": {
+   "checked_to": "2026-12-29T14:55:00Z",
    "entry": 20.03,
-   "last": 20.02,
+   "last": 20.17,
    "meta": {
-    "high": 20.02,
+    "high": 20.17,
     "info": [
      [
       "\u05e2\u05dc\u05d9\u05d9\u05d4 \u05d4\u05d9\u05d5\u05dd",
@@ -296,13 +337,13 @@
    "opened": "2026-12-29T14:45:14Z",
    "qty": 98,
    "reason": "chase +10.2% today",
-   "stop": 18.018,
+   "stop": 18.153,
    "target": null
   },
   "CAN": {
-   "checked_to": "2026-12-29T14:40:00Z",
+   "checked_to": "2026-12-29T14:55:00Z",
    "entry": 1.6508,
-   "last": 2.08,
+   "last": 2.035,
    "meta": {
     "high": 2.17,
     "info": [
@@ -347,9 +388,104 @@
    "stop": 1.953,
    "target": null
   },
+  "NB": {
+   "entry": 2.8114,
+   "last": 2.81,
+   "meta": {
+    "high": 2.81,
+    "info": [
+     [
+      "\u05e2\u05dc\u05d9\u05d9\u05d4 \u05d4\u05d9\u05d5\u05dd",
+      "+10.6% \u05de\u05e1\u05d2\u05d9\u05e8\u05ea \u05d0\u05ea\u05de\u05d5\u05dc $2.54"
+     ],
+     [
+      "\u05de\u05d4\u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05de\u05d9",
+      "-0.7%"
+     ],
+     [
+      "\u05de\u05d7\u05d6\u05d5\u05e8 \u05d4\u05d9\u05d5\u05dd (IEX)",
+      "46,730"
+     ],
+     [
+      "\u05de\u05e7\u05d5\u05dd \u05d1\u05d9\u05df \u05d4\u05e2\u05d5\u05dc\u05d9\u05dd",
+      "#9 \u05de\u05ea\u05d5\u05da 14 \u05de\u05d5\u05e2\u05de\u05d3\u05d9\u05dd"
+     ],
+     [
+      "\u05db\u05dc\u05dc \u05d9\u05e6\u05d9\u05d0\u05d4",
+      "\u05e1\u05d8\u05d5\u05e4 \u05e0\u05d2\u05e8\u05e8 10% \u05de\u05ea\u05d7\u05ea \u05dc\u05e9\u05d9\u05d0, \u05d9\u05e6\u05d9\u05d0\u05d4 \u05d0\u05d7\u05e8\u05d9 5 \u05d9\u05de\u05d9\u05dd"
+     ],
+     [
+      "\u05e1\u05d8\u05d5\u05e4",
+      "$2.53 (-10.0%)"
+     ],
+     [
+      "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
+      "699 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 20.0% \u05de\u05d4\u05ea\u05d9\u05e7"
+     ],
+     [
+      "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
+      "$196 (2.0% \u05de\u05d4\u05ea\u05d9\u05e7)"
+     ]
+    ],
+    "trigger": "\u05e2\u05dc\u05ea\u05d4 +10.6% \u05d4\u05d9\u05d5\u05dd \u05d5\u05e0\u05e1\u05d7\u05e8\u05ea \u05dc\u05d9\u05d3 \u05d4\u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05de\u05d9"
+   },
+   "opened": "2026-12-29T15:00:24Z",
+   "qty": 174,
+   "reason": "chase +10.6% today",
+   "stop": 2.529,
+   "target": null
+  },
+  "USAR": {
+   "entry": 7.7439,
+   "last": 7.74,
+   "meta": {
+    "high": 7.74,
+    "info": [
+     [
+      "\u05e2\u05dc\u05d9\u05d9\u05d4 \u05d4\u05d9\u05d5\u05dd",
+      "+12.3% \u05de\u05e1\u05d2\u05d9\u05e8\u05ea \u05d0\u05ea\u05de\u05d5\u05dc $6.89"
+     ],
+     [
+      "\u05de\u05d4\u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05de\u05d9",
+      "-1.4%"
+     ],
+     [
+      "\u05de\u05d7\u05d6\u05d5\u05e8 \u05d4\u05d9\u05d5\u05dd (IEX)",
+      "436,993"
+     ],
+     [
+      "\u05de\u05e7\u05d5\u05dd \u05d1\u05d9\u05df \u05d4\u05e2\u05d5\u05dc\u05d9\u05dd",
+      "#8 \u05de\u05ea\u05d5\u05da 14 \u05de\u05d5\u05e2\u05de\u05d3\u05d9\u05dd"
+     ],
+     [
+      "\u05db\u05dc\u05dc \u05d9\u05e6\u05d9\u05d0\u05d4",
+      "\u05e1\u05d8\u05d5\u05e4 \u05e0\u05d2\u05e8\u05e8 10% \u05de\u05ea\u05d7\u05ea \u05dc\u05e9\u05d9\u05d0, \u05d9\u05e6\u05d9\u05d0\u05d4 \u05d0\u05d7\u05e8\u05d9 5 \u05d9\u05de\u05d9\u05dd"
+     ],
+     [
+      "\u05e1\u05d8\u05d5\u05e4",
+      "$6.97 (-10.0%)"
+     ],
+     [
+      "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
+      "253 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 19.9% \u05de\u05d4\u05ea\u05d9\u05e7"
+     ],
+     [
+      "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
+      "$196 (2.0% \u05de\u05d4\u05ea\u05d9\u05e7)"
+     ]
+    ],
+    "trigger": "\u05e2\u05dc\u05ea\u05d4 +12.3% \u05d4\u05d9\u05d5\u05dd \u05d5\u05e0\u05e1\u05d7\u05e8\u05ea \u05dc\u05d9\u05d3 \u05d4\u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05de\u05d9"
+   },
+   "opened": "2026-12-29T15:00:24Z",
+   "qty": 253,
+   "reason": "chase +12.3% today",
+   "stop": 6.966,
+   "target": null
+  },
   "VELO": {
+   "checked_to": "2026-12-29T14:55:00Z",
    "entry": 3.2316,
-   "last": 3.23,
+   "last": 3.21,
    "meta": {
     "high": 3.23,
     "info": [
