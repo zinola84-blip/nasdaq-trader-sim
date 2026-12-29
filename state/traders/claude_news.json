@@ -789,15 +789,16 @@
  "meta": {},
  "park": {
   "cost": 5396.2368,
-  "last": 677.24,
+  "last": 676.025,
   "qty": 8,
   "realized": 9.815600000000018,
   "sym": "QQQ"
  },
  "positions": {
   "GEN": {
+   "checked_to": "2026-12-29T17:35:00Z",
    "entry": 33.1716,
-   "last": 33.155,
+   "last": 33.02,
    "meta": {
     "info": [
      [
@@ -854,9 +855,9 @@
    "target": 35.8
   },
   "NTSK": {
-   "checked_to": "2026-12-29T16:40:00Z",
+   "checked_to": "2026-12-29T17:35:00Z",
    "entry": 40.3502,
-   "last": 41.33,
+   "last": 41.3,
    "meta": {
     "info": [
      [
@@ -913,9 +914,9 @@
    "target": 45.0
   },
   "TLS": {
-   "checked_to": "2026-12-29T16:35:00Z",
+   "checked_to": "2026-12-29T17:35:00Z",
    "entry": 11.8959,
-   "last": 12.71,
+   "last": 12.625,
    "meta": {
     "info": [
      [
@@ -972,9 +973,9 @@
    "target": 13.7
   },
   "USAR": {
-   "checked_to": "2026-12-29T16:40:00Z",
+   "checked_to": "2026-12-29T17:35:00Z",
    "entry": 6.5933,
-   "last": 7.165,
+   "last": 7.13,
    "meta": {
     "info": [
      [
