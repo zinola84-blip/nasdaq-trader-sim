@@ -817,17 +817,13 @@
   }
  ],
  "meta": {
-  "day": "2026-12-28",
-  "traded": [
-   "DLTR",
-   "TSCO",
-   "ASML"
-  ],
-  "trades_today": 3
+  "day": "2026-12-29",
+  "traded": [],
+  "trades_today": 0
  },
  "park": {
   "cost": 9473.152091836735,
-  "last": 677.56,
+  "last": 677.83,
   "qty": 14,
   "realized": 64.68179183673476,
   "sym": "QQQ"
