@@ -419,12 +419,20 @@
   {
    "msg": "BLOCKED NFE by the desk manager",
    "t": "2026-12-29T19:40:58Z"
+  },
+  {
+   "msg": "BLOCKED NFE by the desk manager",
+   "t": "2026-12-29T19:45:15Z"
+  },
+  {
+   "msg": "BLOCKED LSAK by the desk manager",
+   "t": "2026-12-29T19:45:15Z"
   }
  ],
  "meta": {},
  "park": {
   "cost": 4066.147446153846,
-  "last": 673.63,
+  "last": 674.31,
   "qty": 6,
   "realized": -6.551553846154093,
   "sym": "QQQ"
@@ -479,9 +487,9 @@
    "target": null
   },
   "CYPH": {
-   "checked_to": "2026-12-29T19:30:00Z",
+   "checked_to": "2026-12-29T19:40:00Z",
    "entry": 15.7379,
-   "last": 15.49,
+   "last": 15.44,
    "meta": {
     "high": 16.42,
     "info": [
@@ -527,9 +535,9 @@
    "target": null
   },
   "NB": {
-   "checked_to": "2026-12-29T19:30:00Z",
+   "checked_to": "2026-12-29T19:40:00Z",
    "entry": 2.8114,
-   "last": 2.555,
+   "last": 2.55,
    "meta": {
     "high": 2.81,
     "info": [
@@ -575,9 +583,9 @@
    "target": null
   },
   "VELO": {
-   "checked_to": "2026-12-29T19:35:00Z",
+   "checked_to": "2026-12-29T19:40:00Z",
    "entry": 3.2316,
-   "last": 3.06,
+   "last": 3.075,
    "meta": {
     "high": 3.3,
     "info": [
