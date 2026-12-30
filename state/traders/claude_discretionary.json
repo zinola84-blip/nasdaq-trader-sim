@@ -1272,21 +1272,29 @@
   {
    "msg": "UNPARK -1 QQQ @ 668.70",
    "t": "2026-12-30T18:41:39Z"
+  },
+  {
+   "msg": "NOTE No new buys: QQQ is at its day low and no scanner name is clearly breaking out; the names near their pivots are flat. AMPL slipped back under its day average and is held only while its 19.15 stop holds. ALLT, AVPT and SGHT keep their stops; VERX moves to a stop above entry.",
+   "t": "2026-12-30T19:41:36Z"
+  },
+  {
+   "msg": "VERX stop -> 17.65 (At the day high above the pivot while QQQ falls; stop moves above entry and just under today's low of 17.69)",
+   "t": "2026-12-30T19:41:36Z"
   }
  ],
  "meta": {},
  "park": {
   "cost": 6073.566305578512,
-  "last": 669.03,
+  "last": 665.78,
   "qty": 9,
   "realized": -4.012594421487506,
   "sym": "QQQ"
  },
  "positions": {
   "ALLT": {
-   "checked_to": "2026-12-30T18:40:00Z",
+   "checked_to": "2026-12-30T19:40:00Z",
    "entry": 10.9655,
-   "last": 10.91,
+   "last": 10.74,
    "meta": {
     "info": [
      [
@@ -1343,8 +1351,9 @@
    "target": 12.2
   },
   "AMPL": {
+   "checked_to": "2026-12-30T19:35:00Z",
    "entry": 19.6198,
-   "last": 19.61,
+   "last": 19.345,
    "meta": {
     "info": [
      [
@@ -1401,9 +1410,9 @@
    "target": 20.9
   },
   "AVPT": {
-   "checked_to": "2026-12-30T18:40:00Z",
+   "checked_to": "2026-12-30T19:40:00Z",
    "entry": 21.4457,
-   "last": 22.645,
+   "last": 21.98,
    "meta": {
     "info": [
      [
@@ -1460,9 +1469,9 @@
    "target": 23.8
   },
   "SGHT": {
-   "checked_to": "2026-12-30T18:35:00Z",
+   "checked_to": "2026-12-30T19:30:00Z",
    "entry": 14.9575,
-   "last": 15.31,
+   "last": 15.37,
    "meta": {
     "info": [
      [
@@ -1519,9 +1528,9 @@
    "target": 16.4
   },
   "VERX": {
-   "checked_to": "2026-12-30T18:35:00Z",
+   "checked_to": "2026-12-30T19:40:00Z",
    "entry": 17.5888,
-   "last": 17.775,
+   "last": 17.96,
    "meta": {
     "info": [
      [
@@ -1574,7 +1583,7 @@
    "opened": "2026-12-29T19:41:55Z",
    "qty": 27,
    "reason": "Climbing steadily to the day high while QQQ slides, just under the 17.71 pivot that has capped it since Dec 14; not broken out yet, light volume. Stop under today's low",
-   "stop": 17.5,
+   "stop": 17.65,
    "target": 18.8
   }
  }

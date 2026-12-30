@@ -1,5 +1,5 @@
 {
- "cash": 224.1596,
+ "cash": 501.0942,
  "closed": [
   {
    "closed": "2026-12-21T18:00:00Z",
@@ -550,6 +550,65 @@
    "ret": 0.06115,
    "sym": "USAR",
    "trigger": "\u05d8\u05e8\u05d0\u05de\u05e4 \u05d4\u05d5\u05d3\u05d9\u05e2 \u05e9\u05d7\u05d5\u05e7 \u05d4\u05d2\u05d1\u05dc\u05ea \u05d4\u05e9\u05d1\u05d1\u05d9\u05dd \u05dc\u05e1\u05d9\u05df \u05d9\u05d9\u05db\u05e0\u05e1 \u05dc\u05ea\u05d5\u05e7\u05e3, \u05d5\u05de\u05e0\u05d9\u05d5\u05ea \u05d4\u05e2\u05e4\u05e8\u05d5\u05ea \u05d4\u05e0\u05d3\u05d9\u05e8\u05d5\u05ea \u05e2\u05d5\u05dc\u05d5\u05ea \u05de\u05d7\u05e9\u05e9 \u05dc\u05ea\u05d2\u05d5\u05d1\u05d4 \u05e1\u05d9\u05e0\u05d9\u05ea"
+  },
+  {
+   "closed": "2026-12-30T19:41:34Z",
+   "entry": 12.9965,
+   "entry_reason": "The cybersecurity group is rallying hard (CIBR +4.0%) after Wyoming's cyber emergency while QQQ falls; TLS is at a new December high but up only 3.5%, less than its peers. B. Riley raised its target to $16 on Dec 23. No fresh company news today",
+   "exit": 12.5737,
+   "info": [
+    [
+     "\u05e7\u05d8\u05dc\u05d9\u05d6\u05d8\u05d5\u05e8",
+     "\u05e1\u05e7\u05d8\u05d5\u05e8\u05d9: \u05e2\u05dc\u05d9\u05d5\u05ea \u05d1\u05e1\u05d9\u05d9\u05d1\u05e8 \u05d0\u05d7\u05e8\u05d9 \u05d4\u05db\u05e8\u05d6\u05ea \u05de\u05e6\u05d1 \u05d7\u05d9\u05e8\u05d5\u05dd \u05d1\u05d5\u05d5\u05d9\u05d5\u05de\u05d9\u05e0\u05d2. \u05d0\u05d9\u05df \u05d9\u05d3\u05d9\u05e2\u05d4 \u05d7\u05d3\u05e9\u05d4 \u05e2\u05dc \u05d4\u05d7\u05d1\u05e8\u05d4 \u05de\u05d4\u05d9\u05d5\u05dd"
+    ],
+    [
+     "\u05de\u05d5\u05e2\u05d3 \u05d4\u05d9\u05d3\u05d9\u05e2\u05d4",
+     "29.12.2026, 16:32 \u05e9\u05e2\u05d5\u05df \u05e0\u05d9\u05d5 \u05d9\u05d5\u05e8\u05e7; B. Riley \u05d4\u05e2\u05dc\u05d5 \u05d9\u05e2\u05d3 \u05dc-16$ \u05d1-23.12"
+    ],
+    [
+     "\u05e9\u05d9\u05e0\u05d5\u05d9 \u05d4\u05d9\u05d5\u05dd",
+     "\u05db-+3.5%, \u05de\u05d5\u05dc QQQ \u05db-0.6%- \u05d5\u05e7\u05e8\u05df CIBR \u05db-+4.0%"
+    ],
+    [
+     "\u05de\u05d5\u05dc \u05d4\u05de\u05d7\u05d9\u05e8 \u05d4\u05de\u05de\u05d5\u05e6\u05e2 \u05d4\u05d9\u05d5\u05de\u05d9",
+     "12.99$ \u05de\u05d5\u05dc 12.95$; \u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05dd 13.11$ (IEX)"
+    ],
+    [
+     "\u05d1\u05d3\u05d9\u05e7\u05ea \u05d3\u05d9\u05dc\u05d5\u05dc",
+     "\u05dc\u05d0 \u05e0\u05de\u05e6\u05d0\u05d4 \u05d9\u05d3\u05d9\u05e2\u05d4 \u05e2\u05dc \u05d4\u05e0\u05e4\u05e7\u05d4 \u05d1-Alpaca \u05de\u05d0\u05d6 10.11"
+    ],
+    [
+     "\u05e1\u05d9\u05db\u05d5\u05df \u05e2\u05d9\u05e7\u05e8\u05d9",
+     "\u05d6\u05d5 \u05d0\u05d7\u05d6\u05e7\u05ea \u05e1\u05d9\u05d9\u05d1\u05e8 \u05e9\u05dc\u05d9\u05e9\u05d9\u05ea \u05d1\u05ea\u05d9\u05e7, \u05d5\u05d4\u05de\u05e0\u05d9\u05d4 \u05db\u05d1\u05e8 \u05e2\u05dc\u05ea\u05d4 \u05db-35% \u05de\u05d0\u05d6 10.12"
+    ],
+    [
+     "\u05e0\u05d9\u05de\u05d5\u05e7",
+     "The cybersecurity group is rallying hard (CIBR +4.0%) after Wyoming's cyber emergency while QQQ falls; TLS is at a new December high but up only 3.5%, less than its peers. B. Riley raised its target to $16 on Dec 23. No fresh company news today"
+    ],
+    [
+     "\u05e1\u05d8\u05d5\u05e4",
+     "$12.55 (-3.4%)"
+    ],
+    [
+     "\u05d9\u05e2\u05d3",
+     "$14.40 (+10.9%)"
+    ],
+    [
+     "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
+     "75 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 9.9% \u05de\u05d4\u05ea\u05d9\u05e7"
+    ],
+    [
+     "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
+     "$33 (0.3% \u05de\u05d4\u05ea\u05d9\u05e7)"
+    ]
+   ],
+   "opened": "2026-12-30T16:41:35Z",
+   "pnl": -31.71,
+   "qty": 75,
+   "reason": "The sector move it was bought for is fading (CIBR from +4.0% to +2.4%) and TLS gave back its whole gain: at the day low, under the day's average price of 12.92, weaker than its peers",
+   "ret": -0.03253,
+   "sym": "TLS",
+   "trigger": "\u05e1\u05e7\u05d8\u05d5\u05e8 \u05d4\u05e1\u05d9\u05d9\u05d1\u05e8 \u05e2\u05d5\u05dc\u05d4 \u05d1\u05db-4% \u05d1\u05d6\u05de\u05df \u05e9-QQQ \u05d9\u05d5\u05e8\u05d3, \u05d5-TLS \u05d1\u05e9\u05d9\u05d0 \u05d7\u05d3\u05e9 \u05dc\u05d3\u05e6\u05de\u05d1\u05e8 \u05d0\u05d1\u05dc \u05e2\u05dc\u05ea\u05d4 \u05e4\u05d7\u05d5\u05ea \u05de\u05d4\u05d0\u05d7\u05e8\u05d5\u05ea"
   }
  ],
  "id": "claude_news",
@@ -1069,21 +1128,37 @@
   {
    "msg": "NTSK stop -> 44.00 (New day high at 45.36; stop moves just above the entry price and under the day's average price (44.17))",
    "t": "2026-12-30T18:41:38Z"
+  },
+  {
+   "msg": "NOTE No new buys: QQQ is at its day low (-1.3%) and the cybersecurity rally is losing strength. Sold TLS, the weakest of the three cybersecurity names. MRNA's stop now locks in a small gain. NTSK and GEN keep their stops, both above entry; no new dated news against any holding.",
+   "t": "2026-12-30T19:41:34Z"
+  },
+  {
+   "msg": "SELL 75 TLS @ 12.57 pnl -31.71 (The sector move it was bought for is fading (CIBR from +4.0% to +2.4%) and TLS gave back its whole gain: at the day low, under the day's average price of 12.92, weaker than its peers)",
+   "t": "2026-12-30T19:41:34Z"
+  },
+  {
+   "msg": "MRNA stop -> 255.00 (Up almost 3% from entry; stop moves above the entry price and under the afternoon lows (257.86))",
+   "t": "2026-12-30T19:41:34Z"
+  },
+  {
+   "msg": "PARK +1 QQQ @ 666.09",
+   "t": "2026-12-30T19:41:34Z"
   }
  ],
  "meta": {},
  "park": {
-  "cost": 5394.759563636364,
-  "last": 669.03,
-  "qty": 8,
+  "cost": 6060.852463636364,
+  "last": 665.76,
+  "qty": 9,
   "realized": 3.9897636363638185,
   "sym": "QQQ"
  },
  "positions": {
   "GEN": {
-   "checked_to": "2026-12-30T18:40:00Z",
+   "checked_to": "2026-12-30T19:40:00Z",
    "entry": 33.1716,
-   "last": 34.685,
+   "last": 34.445,
    "meta": {
     "info": [
      [
@@ -1140,9 +1215,9 @@
    "target": 35.8
   },
   "MRNA": {
-   "checked_to": "2026-12-30T18:40:00Z",
+   "checked_to": "2026-12-30T19:40:00Z",
    "entry": 251.0955,
-   "last": 259.75,
+   "last": 258.27,
    "meta": {
     "info": [
      [
@@ -1195,13 +1270,13 @@
    "opened": "2026-12-29T17:41:55Z",
    "qty": 3,
    "reason": "Positive registrational results in propionic acidemia (Dec 24), after FDA priority review for the cancer vaccine (Dec 22); first strong rebound since the Dec 28 drop, +7% and holding near the day high while QQQ is down. No separate news found for today's move",
-   "stop": 250.9,
+   "stop": 255.0,
    "target": 272.0
   },
   "NTSK": {
-   "checked_to": "2026-12-30T18:40:00Z",
+   "checked_to": "2026-12-30T19:40:00Z",
    "entry": 43.947,
-   "last": 45.12,
+   "last": 44.44,
    "meta": {
     "info": [
      [
@@ -1256,65 +1331,6 @@
    "reason": "Rosenblatt raised its target to $48 from $38 this morning (Buy) while the whole cybersecurity group rallies and QQQ is down; new high after the 40.55 breakout, holding above the day's average price",
    "stop": 44.0,
    "target": 49.0
-  },
-  "TLS": {
-   "checked_to": "2026-12-30T18:35:00Z",
-   "entry": 12.9965,
-   "last": 12.87,
-   "meta": {
-    "info": [
-     [
-      "\u05e7\u05d8\u05dc\u05d9\u05d6\u05d8\u05d5\u05e8",
-      "\u05e1\u05e7\u05d8\u05d5\u05e8\u05d9: \u05e2\u05dc\u05d9\u05d5\u05ea \u05d1\u05e1\u05d9\u05d9\u05d1\u05e8 \u05d0\u05d7\u05e8\u05d9 \u05d4\u05db\u05e8\u05d6\u05ea \u05de\u05e6\u05d1 \u05d7\u05d9\u05e8\u05d5\u05dd \u05d1\u05d5\u05d5\u05d9\u05d5\u05de\u05d9\u05e0\u05d2. \u05d0\u05d9\u05df \u05d9\u05d3\u05d9\u05e2\u05d4 \u05d7\u05d3\u05e9\u05d4 \u05e2\u05dc \u05d4\u05d7\u05d1\u05e8\u05d4 \u05de\u05d4\u05d9\u05d5\u05dd"
-     ],
-     [
-      "\u05de\u05d5\u05e2\u05d3 \u05d4\u05d9\u05d3\u05d9\u05e2\u05d4",
-      "29.12.2026, 16:32 \u05e9\u05e2\u05d5\u05df \u05e0\u05d9\u05d5 \u05d9\u05d5\u05e8\u05e7; B. Riley \u05d4\u05e2\u05dc\u05d5 \u05d9\u05e2\u05d3 \u05dc-16$ \u05d1-23.12"
-     ],
-     [
-      "\u05e9\u05d9\u05e0\u05d5\u05d9 \u05d4\u05d9\u05d5\u05dd",
-      "\u05db-+3.5%, \u05de\u05d5\u05dc QQQ \u05db-0.6%- \u05d5\u05e7\u05e8\u05df CIBR \u05db-+4.0%"
-     ],
-     [
-      "\u05de\u05d5\u05dc \u05d4\u05de\u05d7\u05d9\u05e8 \u05d4\u05de\u05de\u05d5\u05e6\u05e2 \u05d4\u05d9\u05d5\u05de\u05d9",
-      "12.99$ \u05de\u05d5\u05dc 12.95$; \u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05dd 13.11$ (IEX)"
-     ],
-     [
-      "\u05d1\u05d3\u05d9\u05e7\u05ea \u05d3\u05d9\u05dc\u05d5\u05dc",
-      "\u05dc\u05d0 \u05e0\u05de\u05e6\u05d0\u05d4 \u05d9\u05d3\u05d9\u05e2\u05d4 \u05e2\u05dc \u05d4\u05e0\u05e4\u05e7\u05d4 \u05d1-Alpaca \u05de\u05d0\u05d6 10.11"
-     ],
-     [
-      "\u05e1\u05d9\u05db\u05d5\u05df \u05e2\u05d9\u05e7\u05e8\u05d9",
-      "\u05d6\u05d5 \u05d0\u05d7\u05d6\u05e7\u05ea \u05e1\u05d9\u05d9\u05d1\u05e8 \u05e9\u05dc\u05d9\u05e9\u05d9\u05ea \u05d1\u05ea\u05d9\u05e7, \u05d5\u05d4\u05de\u05e0\u05d9\u05d4 \u05db\u05d1\u05e8 \u05e2\u05dc\u05ea\u05d4 \u05db-35% \u05de\u05d0\u05d6 10.12"
-     ],
-     [
-      "\u05e0\u05d9\u05de\u05d5\u05e7",
-      "The cybersecurity group is rallying hard (CIBR +4.0%) after Wyoming's cyber emergency while QQQ falls; TLS is at a new December high but up only 3.5%, less than its peers. B. Riley raised its target to $16 on Dec 23. No fresh company news today"
-     ],
-     [
-      "\u05e1\u05d8\u05d5\u05e4",
-      "$12.55 (-3.4%)"
-     ],
-     [
-      "\u05d9\u05e2\u05d3",
-      "$14.40 (+10.9%)"
-     ],
-     [
-      "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
-      "75 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 9.9% \u05de\u05d4\u05ea\u05d9\u05e7"
-     ],
-     [
-      "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
-      "$33 (0.3% \u05de\u05d4\u05ea\u05d9\u05e7)"
-     ]
-    ],
-    "trigger": "\u05e1\u05e7\u05d8\u05d5\u05e8 \u05d4\u05e1\u05d9\u05d9\u05d1\u05e8 \u05e2\u05d5\u05dc\u05d4 \u05d1\u05db-4% \u05d1\u05d6\u05de\u05df \u05e9-QQQ \u05d9\u05d5\u05e8\u05d3, \u05d5-TLS \u05d1\u05e9\u05d9\u05d0 \u05d7\u05d3\u05e9 \u05dc\u05d3\u05e6\u05de\u05d1\u05e8 \u05d0\u05d1\u05dc \u05e2\u05dc\u05ea\u05d4 \u05e4\u05d7\u05d5\u05ea \u05de\u05d4\u05d0\u05d7\u05e8\u05d5\u05ea"
-   },
-   "opened": "2026-12-30T16:41:35Z",
-   "qty": 75,
-   "reason": "The cybersecurity group is rallying hard (CIBR +4.0%) after Wyoming's cyber emergency while QQQ falls; TLS is at a new December high but up only 3.5%, less than its peers. B. Riley raised its target to $16 on Dec 23. No fresh company news today",
-   "stop": 12.55,
-   "target": 14.4
   }
  }
 }
