@@ -1053,21 +1053,29 @@
   {
    "msg": "UNPARK -1 QQQ @ 670.50",
    "t": "2026-12-30T16:41:35Z"
+  },
+  {
+   "msg": "NOTE No new buys. The book already holds three cybersecurity names and the group has flattened since the morning while QQQ sits at its day low; a fourth would add the same risk. Raised the NTSK stop to 42.90. GEN, MRNA and TLS keep their stops. From tomorrow this trader buys only from the overnight research plan.",
+   "t": "2026-12-30T17:41:46Z"
+  },
+  {
+   "msg": "NTSK stop -> 42.90 (Up about 1% since entry and holding above the day's average price; cut the open risk by about half)",
+   "t": "2026-12-30T17:41:46Z"
   }
  ],
  "meta": {},
  "park": {
   "cost": 5394.759563636364,
-  "last": 670.835,
+  "last": 670.91,
   "qty": 8,
   "realized": 3.9897636363638185,
   "sym": "QQQ"
  },
  "positions": {
   "GEN": {
-   "checked_to": "2026-12-30T16:40:00Z",
+   "checked_to": "2026-12-30T17:40:00Z",
    "entry": 33.1716,
-   "last": 34.8,
+   "last": 34.725,
    "meta": {
     "info": [
      [
@@ -1124,9 +1132,9 @@
    "target": 35.8
   },
   "MRNA": {
-   "checked_to": "2026-12-30T16:40:00Z",
+   "checked_to": "2026-12-30T17:35:00Z",
    "entry": 251.0955,
-   "last": 256.64,
+   "last": 259.62,
    "meta": {
     "info": [
      [
@@ -1183,9 +1191,9 @@
    "target": 272.0
   },
   "NTSK": {
-   "checked_to": "2026-12-30T16:40:00Z",
+   "checked_to": "2026-12-30T17:40:00Z",
    "entry": 43.947,
-   "last": 44.18,
+   "last": 44.39,
    "meta": {
     "info": [
      [
@@ -1238,10 +1246,11 @@
    "opened": "2026-12-30T15:42:12Z",
    "qty": 33,
    "reason": "Rosenblatt raised its target to $48 from $38 this morning (Buy) while the whole cybersecurity group rallies and QQQ is down; new high after the 40.55 breakout, holding above the day's average price",
-   "stop": 41.9,
+   "stop": 42.9,
    "target": 49.0
   },
   "TLS": {
+   "checked_to": "2026-12-30T17:35:00Z",
    "entry": 12.9965,
    "last": 12.99,
    "meta": {
