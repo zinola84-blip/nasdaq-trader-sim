@@ -1048,16 +1048,16 @@
  },
  "park": {
   "cost": 675.5767645876713,
-  "last": 671.4,
+  "last": 671.13,
   "qty": 1,
   "realized": 72.87216458767136,
   "sym": "QQQ"
  },
  "positions": {
   "CVLT": {
-   "checked_to": "2026-12-30T16:50:00Z",
+   "checked_to": "2026-12-30T17:10:00Z",
    "entry": 197.3486,
-   "last": 198.99,
+   "last": 200.1,
    "meta": {
     "info": [
      [
@@ -1112,9 +1112,9 @@
    "target": 202.22
   },
   "SAIL": {
-   "checked_to": "2026-12-30T16:55:00Z",
+   "checked_to": "2026-12-30T17:10:00Z",
    "entry": 29.7549,
-   "last": 30.46,
+   "last": 30.53,
    "meta": {
     "info": [
      [
@@ -1169,9 +1169,9 @@
    "target": 30.56
   },
   "TENB": {
-   "checked_to": "2026-12-30T16:55:00Z",
+   "checked_to": "2026-12-30T17:10:00Z",
    "entry": 63.1716,
-   "last": 63.02,
+   "last": 63.095,
    "meta": {
     "info": [
      [
