@@ -556,7 +556,7 @@
  "meta": {},
  "park": {
   "cost": 1348.554,
-  "last": 672.88,
+  "last": 671.31,
   "qty": 2,
   "realized": -3.799600000000055,
   "sym": "QQQ"
@@ -610,9 +610,9 @@
    "target": null
   },
   "BSY": {
-   "checked_to": "2026-12-30T15:55:00Z",
+   "checked_to": "2026-12-30T16:10:00Z",
    "entry": 38.2941,
-   "last": 36.33,
+   "last": 36.14,
    "meta": {},
    "opened": "2026-12-17T20:40:51Z",
    "qty": 26,
@@ -621,9 +621,9 @@
    "target": null
   },
   "CSTL": {
-   "checked_to": "2026-12-30T15:40:00Z",
+   "checked_to": "2026-12-30T16:10:00Z",
    "entry": 34.2921,
-   "last": 34.5,
+   "last": 34.64,
    "meta": {
     "info": [
      [
@@ -668,9 +668,9 @@
    "target": null
   },
   "FOSL": {
-   "checked_to": "2026-12-30T15:55:00Z",
+   "checked_to": "2026-12-30T16:10:00Z",
    "entry": 7.5838,
-   "last": 7.3,
+   "last": 7.275,
    "meta": {
     "info": [
      [
@@ -715,9 +715,9 @@
    "target": null
   },
   "MMSI": {
-   "checked_to": "2026-12-30T15:55:00Z",
+   "checked_to": "2026-12-30T16:10:00Z",
    "entry": 86.1531,
-   "last": 84.72,
+   "last": 84.63,
    "meta": {
     "info": [
      [
@@ -762,7 +762,7 @@
    "target": null
   },
   "OPK": {
-   "checked_to": "2026-12-30T15:55:00Z",
+   "checked_to": "2026-12-30T16:05:00Z",
    "entry": 1.5808,
    "last": 1.575,
    "meta": {
@@ -903,9 +903,9 @@
    "target": null
   },
   "VOR": {
-   "checked_to": "2026-12-30T15:50:00Z",
+   "checked_to": "2026-12-30T16:10:00Z",
    "entry": 19.7599,
-   "last": 18.68,
+   "last": 18.525,
    "meta": {
     "info": [
      [
