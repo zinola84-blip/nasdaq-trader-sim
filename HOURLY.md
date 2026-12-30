@@ -65,6 +65,10 @@ Discard any other local change (`git checkout -- .`), but never before state/man
 
 ## 4. Refresh the dashboard (artifact slug 1cf0b081-9dd5-4976-b567-7046a7963cfb)
 Keep these files under /home/user/dash (upload_asset and db_write_files refuse /tmp).
+0. Refresh the kikar test (an independent paper portfolio; its source is another branch):
+   `git fetch origin claude/project-thread-fy5qg1 && git checkout FETCH_HEAD -- kikar && python -m kikar.replay`,
+   then `git add kikar && git commit -m "kikar refresh <UTC time>"` (skip if nothing changed) and push as in 3.
+   If the fetch or replay fails, go on with the kikar/ already on main.
 1. `python -m sim.export /home/user/dash/export` (writes traders/equity/positions/trades/roster/manager.json).
 2. `upload_asset` the six files to that slug (names traders.json, equity.json, ..., manager.json).
 3. Write `/home/user/dash/urls.json` = {"traders": url, "equity": url, "positions": url,
