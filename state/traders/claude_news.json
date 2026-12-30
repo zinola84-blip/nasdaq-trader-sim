@@ -1144,21 +1144,29 @@
   {
    "msg": "PARK +1 QQQ @ 666.09",
    "t": "2026-12-30T19:41:34Z"
+  },
+  {
+   "msg": "NOTE No new buys in the last 20 minutes before the close. GEN, MRNA and NTSK all hold gains with no negative news found on Alpaca in the last 26 hours; GEN's stop moves up to just under today's low. From tomorrow this trader follows the research plan.",
+   "t": "2026-12-30T20:41:15Z"
+  },
+  {
+   "msg": "GEN stop -> 34.05 (Just below today's low of 34.12; protects the gain overnight)",
+   "t": "2026-12-30T20:41:15Z"
   }
  ],
  "meta": {},
  "park": {
   "cost": 6060.852463636364,
-  "last": 669.64,
+  "last": 669.445,
   "qty": 9,
   "realized": 3.9897636363638185,
   "sym": "QQQ"
  },
  "positions": {
   "GEN": {
-   "checked_to": "2026-12-30T20:35:00Z",
+   "checked_to": "2026-12-30T20:40:00Z",
    "entry": 33.1716,
-   "last": 34.645,
+   "last": 34.65,
    "meta": {
     "info": [
      [
@@ -1211,7 +1219,7 @@
    "opened": "2026-12-29T16:42:07Z",
    "qty": 29,
    "reason": "Cybersecurity stocks are rallying together after a Jefferies survey today pointed to strong 2027 security budgets; GEN breaks above its Dec 24 high of 32.98 and has moved less than its peers",
-   "stop": 33.9,
+   "stop": 34.05,
    "target": 35.8
   },
   "MRNA": {
@@ -1274,7 +1282,7 @@
    "target": 272.0
   },
   "NTSK": {
-   "checked_to": "2026-12-30T20:35:00Z",
+   "checked_to": "2026-12-30T20:40:00Z",
    "entry": 43.947,
    "last": 44.9,
    "meta": {
