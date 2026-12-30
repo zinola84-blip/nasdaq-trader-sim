@@ -110,6 +110,52 @@ def _he_reason(r):
     return REASON_HE.get(r, r)
 
 
+KIKAR_NAME = "מבחן: ערוץ כיכר השוק"
+
+
+def _kikar(root, traders, equity, positions, trades, start):
+    """The independent paper test that follows the @kikarhashuk Telegram channel (kikar/).
+    Not a desk trader: the manager does not run it, it holds no seat, and it is not in the desk totals."""
+    res = _json(root, "kikar/result.json", {}).get("live")
+    if not res:
+        return
+    tpl = {k: None for k in traders[0]} if traders else {}
+    daily = res.get("daily") or []
+    prev = daily[-2][1] if len(daily) > 1 else start
+    eq = float(res["equity"])
+    open_ = res.get("open") or []
+    invested = sum(p["qty"] * (p.get("last") or p["entry"]) for p in open_)
+    wins = [c for c in res.get("closed") or [] if (c.get("pnl") or 0) > 0]
+    traders.append(dict(tpl, id="kikar", name=KIKAR_NAME, kind="עצמאי", style="עוקב אחרי פוסטים",
+        summary="תיק נייר עצמאי שקונה ומוכר רק כשהערוץ הציבורי כיכר השוק בטלגרם כותב שקנה, מחזיק או מכר. "
+                "25% מהתיק לכל עסקה, 15 דקות אחרי הפוסט. גדעון לא מנהל אותו: הוא מתחרה בו על הובלת הצוות.",
+        source="ערוץ הטלגרם @kikarhashuk, מ-29.12.2026", equity=round(eq, 2), cash=round(eq - invested, 2),
+        total_return=round(eq / start - 1, 5), own_return=round(eq / start - 1, 5),
+        day_return=round(eq / prev - 1, 5) if daily else None,
+        vs_benchmark=round((eq - float(res["qqq"])) / start, 5),      # its QQQ twin also starts at $10,000
+        trades=len(res.get("closed") or []), win_rate=(len(wins) / len(res["closed"])) if res.get("closed") else None,
+        open_positions=len(open_), park_value=0.0, park_pnl=0.0, invested_own=round(invested, 2),
+        hired="2026-12-29", fireable=False, persona="כיכר השוק", nickname="מבחן עצמאי",
+        traits="לא בניהול גדעון · מתחרה בגדעון",
+        bio="כל קנייה כאן היא פוסט של הערוץ. אין כללים של החדר, אין סטופ ואין הגבלות של המנהל."))
+    for d, e, _q in daily:
+        equity.append({"trader": "kikar", "t": d, "equity": e, "kind": "close"})
+    for p in open_:
+        last = p.get("last") or p["entry"]
+        positions.append({"trader": "kikar", "sym": p["symbol"], "qty": p["qty"], "entry": round(p["entry"], 4),
+                          "last": last, "pnl_pct": round(last / p["entry"] - 1, 5), "value": round(last * p["qty"], 2),
+                          "stop": None, "target": None, "opened": p["opened"], "reason": "פוסט %s" % p.get("post"),
+                          "trigger": p.get("view") or "", "info": json.dumps([["פוסט בערוץ", str(p.get("post"))],
+                              ["מה נכתב", p.get("view") or ""], ["מפורש", "כן" if p.get("explicit") else "פרשנות"],
+                              ["כלל", "25% מהתיק, 15 דקות אחרי הפוסט, בלי סטופ"]], ensure_ascii=False)})
+    for c in res.get("closed") or []:
+        trades.append({"trader": "kikar", "sym": c["symbol"], "qty": c["qty"], "entry": c["entry"], "exit": c.get("exit"),
+                       "pnl": c.get("pnl"), "ret": round(c["exit"] / c["entry"] - 1, 5) if c.get("exit") else None,
+                       "opened": c["opened"], "closed": c.get("closed"), "reason": "פוסט %s" % c.get("exit_post"),
+                       "entry_reason": c.get("view"), "trigger": c.get("view"),
+                       "info": json.dumps([["פוסט כניסה", str(c.get("post"))], ["פוסט יציאה", str(c.get("exit_post"))]], ensure_ascii=False)})
+
+
 def export(root, out_dir, prices=None):
     cfg = run.load_cfg(root)
     prices = prices or {}
@@ -171,6 +217,7 @@ def export(root, out_dir, prices=None):
                             "reason", "entry_reason")},
                            **_info_cols(c, [["סיבת כניסה (מקור)", c.get("entry_reason") or "—"],
                                             ["הערה", "נקנתה לפני שנשמרו נתוני הטריגר המלאים"]])})
+    _kikar(root, traders, equity, positions, trades, start)
     trades.sort(key=lambda r: r["closed"] or "", reverse=True)
     roster = []
     for h in _json(root, "config/roster.json", {"history": []})["history"]:
@@ -280,6 +327,19 @@ def export(root, out_dir, prices=None):
                            "extra": json.dumps({"kind": "mgr", "sym": l.get("sym"), "action": l.get("action")}, ensure_ascii=False)}))
     events.sort(key=lambda x: x[0], reverse=True)
     mgr_rows += [e for _, e in events[:80]]
+    # head to head for leading the team: Gideon's own account against the kikar test, each vs QQQ
+    qd = metrics.read_daily(root, "qqq")
+    def qqq_since(day):
+        base = [e for d, e in qd if d < day]
+        return (qd[-1][1] / base[-1] - 1) if base and qd else None
+    for r in traders:
+        if r["id"] in ("gideon", "kikar"):
+            st = r.get("hired") or ""
+            q = qqq_since(st) if r["id"] == "gideon" else r.get("vs_benchmark") is not None and r["total_return"] - r["vs_benchmark"]
+            mgr_rows.append({"row": "duel", "key": "duel_" + r["id"], "title": r.get("persona") or r["name"],
+                             "text": r["name"], "trader": r["id"], "day": st,
+                             "extra": json.dumps({"ret": r["total_return"], "qqq": q if q is not False else None,
+                                                  "equity": r["equity"]})})
     sw = desk.get("swap") or {}
     if sw.get("replace"):
         mgr_rows.append({"row": "swap", "key": "swap", "title": sw.get("decided"), "text": sw.get("reason"),
