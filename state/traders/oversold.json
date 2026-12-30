@@ -556,16 +556,16 @@
  "meta": {},
  "park": {
   "cost": 1348.554,
-  "last": 665.81,
+  "last": 666.91,
   "qty": 2,
   "realized": -3.799600000000055,
   "sym": "QQQ"
  },
  "positions": {
   "ANTX": {
-   "checked_to": "2026-12-30T19:35:00Z",
+   "checked_to": "2026-12-30T19:40:00Z",
    "entry": 5.0125,
-   "last": 4.88,
+   "last": 4.86,
    "meta": {
     "info": [
      [
@@ -610,9 +610,9 @@
    "target": null
   },
   "BSY": {
-   "checked_to": "2026-12-30T19:35:00Z",
+   "checked_to": "2026-12-30T19:40:00Z",
    "entry": 38.2941,
-   "last": 35.86,
+   "last": 35.88,
    "meta": {},
    "opened": "2026-12-17T20:40:51Z",
    "qty": 26,
@@ -621,9 +621,9 @@
    "target": null
   },
   "CSTL": {
-   "checked_to": "2026-12-30T19:35:00Z",
+   "checked_to": "2026-12-30T19:40:00Z",
    "entry": 34.2921,
-   "last": 34.025,
+   "last": 34.17,
    "meta": {
     "info": [
      [
@@ -668,9 +668,9 @@
    "target": null
   },
   "FOSL": {
-   "checked_to": "2026-12-30T19:35:00Z",
+   "checked_to": "2026-12-30T19:40:00Z",
    "entry": 7.5838,
-   "last": 7.42,
+   "last": 7.43,
    "meta": {
     "info": [
      [
@@ -715,9 +715,9 @@
    "target": null
   },
   "MMSI": {
-   "checked_to": "2026-12-30T19:30:00Z",
+   "checked_to": "2026-12-30T19:40:00Z",
    "entry": 86.1531,
-   "last": 84.865,
+   "last": 84.84,
    "meta": {
     "info": [
      [
@@ -762,9 +762,9 @@
    "target": null
   },
   "OPK": {
-   "checked_to": "2026-12-30T19:35:00Z",
+   "checked_to": "2026-12-30T19:40:00Z",
    "entry": 1.5808,
-   "last": 1.55,
+   "last": 1.565,
    "meta": {
     "info": [
      [
@@ -856,9 +856,9 @@
    "target": null
   },
   "SOPH": {
-   "checked_to": "2026-12-30T19:30:00Z",
+   "checked_to": "2026-12-30T19:40:00Z",
    "entry": 6.3432,
-   "last": 6.26,
+   "last": 6.23,
    "meta": {
     "info": [
      [
@@ -903,9 +903,9 @@
    "target": null
   },
   "VOR": {
-   "checked_to": "2026-12-30T19:35:00Z",
+   "checked_to": "2026-12-30T19:40:00Z",
    "entry": 19.7599,
-   "last": 18.84,
+   "last": 18.86,
    "meta": {
     "info": [
      [
