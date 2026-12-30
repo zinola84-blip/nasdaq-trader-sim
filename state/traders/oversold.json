@@ -556,16 +556,16 @@
  "meta": {},
  "park": {
   "cost": 1348.554,
-  "last": 672.06,
+  "last": 672.88,
   "qty": 2,
   "realized": -3.799600000000055,
   "sym": "QQQ"
  },
  "positions": {
   "ANTX": {
-   "checked_to": "2026-12-30T15:30:00Z",
+   "checked_to": "2026-12-30T15:50:00Z",
    "entry": 5.0125,
-   "last": 4.855,
+   "last": 4.84,
    "meta": {
     "info": [
      [
@@ -610,9 +610,9 @@
    "target": null
   },
   "BSY": {
-   "checked_to": "2026-12-30T15:40:00Z",
+   "checked_to": "2026-12-30T15:55:00Z",
    "entry": 38.2941,
-   "last": 36.28,
+   "last": 36.33,
    "meta": {},
    "opened": "2026-12-17T20:40:51Z",
    "qty": 26,
@@ -668,9 +668,9 @@
    "target": null
   },
   "FOSL": {
-   "checked_to": "2026-12-30T15:35:00Z",
+   "checked_to": "2026-12-30T15:55:00Z",
    "entry": 7.5838,
-   "last": 7.31,
+   "last": 7.3,
    "meta": {
     "info": [
      [
@@ -715,9 +715,9 @@
    "target": null
   },
   "MMSI": {
-   "checked_to": "2026-12-30T15:35:00Z",
+   "checked_to": "2026-12-30T15:55:00Z",
    "entry": 86.1531,
-   "last": 84.69,
+   "last": 84.72,
    "meta": {
     "info": [
      [
@@ -762,9 +762,9 @@
    "target": null
   },
   "OPK": {
-   "checked_to": "2026-12-30T15:40:00Z",
+   "checked_to": "2026-12-30T15:55:00Z",
    "entry": 1.5808,
-   "last": 1.58,
+   "last": 1.575,
    "meta": {
     "info": [
      [
@@ -809,9 +809,9 @@
    "target": null
   },
   "PERI": {
-   "checked_to": "2026-12-30T15:25:00Z",
+   "checked_to": "2026-12-30T15:55:00Z",
    "entry": 11.1506,
-   "last": 11.08,
+   "last": 11.07,
    "meta": {
     "info": [
      [
@@ -856,9 +856,9 @@
    "target": null
   },
   "SOPH": {
-   "checked_to": "2026-12-30T15:40:00Z",
+   "checked_to": "2026-12-30T15:55:00Z",
    "entry": 6.3432,
-   "last": 6.355,
+   "last": 6.22,
    "meta": {
     "info": [
      [
@@ -903,9 +903,9 @@
    "target": null
   },
   "VOR": {
-   "checked_to": "2026-12-30T15:35:00Z",
+   "checked_to": "2026-12-30T15:50:00Z",
    "entry": 19.7599,
-   "last": 18.72,
+   "last": 18.68,
    "meta": {
     "info": [
      [
