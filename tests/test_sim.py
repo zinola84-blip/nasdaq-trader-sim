@@ -261,6 +261,32 @@ class MetricsTest(unittest.TestCase):
             self.assertTrue(m["momentum"]["disqualified"])  # < 10 trades
 
 
+class ResearchCheckTest(unittest.TestCase):
+    def doc(self, **kw):
+        src = {"title": "t", "url": "https://x.example", "kind": "news", "strength": 2, "date": "2027-01-04"}
+        e = {"sym": "ABCD", "side": "buy", "why": "w", "against": "a", "sources": [src],
+             "entry": {"type": "open", "until": "11:30"}, "max_price": 10.3, "stop": 9.6, "target": 11.5,
+             "size_pct": 0.1, "exit_by": "2027-01-11"}
+        e.update(kw)
+        note = {"headline": "h", "summary": "s", "learned": [{"what": "x", "source": src, "led_to": None}], "skipped": []}
+        from sim import research
+        return {"plans": {t: ([e] if t == "claude_news" else []) for t in research.TRADERS},
+                "notes": {t: note for t in research.TRADERS}}
+
+    def bad(self, **kw):
+        from sim import research
+        return research.check_doc(self.doc(**kw), {"ABCD": 10.0}, "2027-01-05")
+
+    def test_good_plan_passes(self):
+        self.assertEqual(self.bad(), [])
+
+    def test_rules_are_enforced(self):
+        forum = [{"title": "t", "url": "https://x.example", "kind": "forum", "strength": 1, "date": "2027-01-04"}]
+        for kw, word in (({"sources": forum}, "strength"), ({"max_price": 10.8, "target": 14}, "5%"),
+                         ({"target": 10.6}, "reward"), ({"against": ""}, "against"), ({"exit_by": "2027-01-04"}, "past")):
+            self.assertTrue(any(word in m for m in self.bad(**kw)), kw)
+
+
 if __name__ == "__main__":
     unittest.main()
 
