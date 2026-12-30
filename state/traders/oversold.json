@@ -556,7 +556,7 @@
  "meta": {},
  "park": {
   "cost": 1348.554,
-  "last": 673.34,
+  "last": 672.06,
   "qty": 2,
   "realized": -3.799600000000055,
   "sym": "QQQ"
@@ -612,7 +612,7 @@
   "BSY": {
    "checked_to": "2026-12-30T15:40:00Z",
    "entry": 38.2941,
-   "last": 36.275,
+   "last": 36.28,
    "meta": {},
    "opened": "2026-12-17T20:40:51Z",
    "qty": 26,
@@ -762,7 +762,7 @@
    "target": null
   },
   "OPK": {
-   "checked_to": "2026-12-30T15:30:00Z",
+   "checked_to": "2026-12-30T15:40:00Z",
    "entry": 1.5808,
    "last": 1.58,
    "meta": {
@@ -856,9 +856,9 @@
    "target": null
   },
   "SOPH": {
-   "checked_to": "2026-12-30T15:30:00Z",
+   "checked_to": "2026-12-30T15:40:00Z",
    "entry": 6.3432,
-   "last": 6.43,
+   "last": 6.355,
    "meta": {
     "info": [
      [
