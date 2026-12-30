@@ -1,0 +1,574 @@
+{
+ "made": "2026-12-30T22:35:15Z",
+ "by": "מחקר ערב, חוט האסטרטגיה",
+ "final": false,
+ "plans": {
+  "claude_news": [
+   {
+    "sym": "JAZZ",
+    "side": "buy",
+    "why": "Stifel העלתה היום יעד ל-300$ (מ-275$) והשאירה המלצת קנייה, אבל המניה ירדה 2.6% עם השוק. בחודש הבא החברה מציגה בכנס הבריאות של JPMorgan.",
+    "against": "Bernstein הורידה יעד ל-220$ בגלל תחרות, והמניה חלשה מהשוק כבר חודש.",
+    "sources": [
+     {
+      "title": "Stifel מעלה יעד ל-Jazz ל-300$ מ-275$, המלצת קנייה",
+      "url": "https://www.marketscreener.com/news/stifel-adjusts-price-target-on-jazz-pharmaceuticals-public-to-300-from-275-maintains-buy-rating-ce7959d8de8ff526",
+      "kind": "analyst",
+      "strength": 2,
+      "date": "2026-12-30"
+     },
+     {
+      "title": "Tickeron: סיכום על Jazz, זרזים וסיכונים",
+      "url": "https://tickeron.com/blogs/jazz-pharmaceuticals-jazz-stifel-s-300-target-points-to-29-upside-as-ziihera-s-2027-ramp-takes-shape-82518/",
+      "kind": "other",
+      "strength": 1,
+      "date": "2026-12-30"
+     }
+    ],
+    "entry": {
+     "type": "open",
+     "until": "11:30"
+    },
+    "stop": 223.5,
+    "target": 252.5,
+    "exit_by": "2027-01-07",
+    "max_price": 235,
+    "size_pct": 0.1
+   },
+   {
+    "sym": "NTSK",
+    "side": "buy",
+    "why": "Rosenblatt העלתה יעד ל-48$ מ-38$, וכל ענף הסייבר חזק. ממשיכים להחזיק עם סטופ צמוד.",
+    "against": "עלתה 62% בחודש ונסחרת 7% מתחת ליעד החדש. נשאר מעט אוויר.",
+    "sources": [
+     {
+      "title": "Rosenblatt מעלה יעד ל-Netskope ל-48$ מ-38$",
+      "url": "https://www.marketscreener.com/news/rosenblatt-adjusts-price-target-on-netskope-to-48-from-38-maintains-buy-rating-ce7959d8d189ff23",
+      "kind": "analyst",
+      "strength": 2,
+      "date": "2026-12-30"
+     },
+     {
+      "title": "Unusual Whales: סיכום הסגירה, ראלי סייבר ופרוטוקול הפד",
+      "url": "https://unusualwhales.com/news/stock-market-close-fed-minutes-cybersecurity-rally-2026-12-30",
+      "kind": "news",
+      "strength": 2,
+      "date": "2026-12-30"
+     }
+    ],
+    "entry": {
+     "type": "keep"
+    },
+    "stop": 44.0,
+    "target": 49.0,
+    "exit_by": "2027-01-07"
+   },
+   {
+    "sym": "GEN",
+    "side": "buy",
+    "why": "חלק מהראלי בסייבר, עלתה היום 4.6% כשהשוק ירד. ממשיכים להחזיק עם סטופ מתחת לשפל של היום.",
+    "against": "לא מצאתי חדשה של החברה עצמה. אם הראלי בענף נעצר, גם היא תיעצר.",
+    "sources": [
+     {
+      "title": "Unusual Whales: סיכום הסגירה, ראלי סייבר ופרוטוקול הפד",
+      "url": "https://unusualwhales.com/news/stock-market-close-fed-minutes-cybersecurity-rally-2026-12-30",
+      "kind": "news",
+      "strength": 2,
+      "date": "2026-12-30"
+     }
+    ],
+    "entry": {
+     "type": "keep"
+    },
+    "stop": 34.05,
+    "target": 36.5,
+    "exit_by": "2027-01-07"
+   },
+   {
+    "sym": "MRNA",
+    "side": "buy",
+    "why": "בית משפט לערעורים פסק לטובתה בתיק הפטנט מול Arbutus, וה-FDA נתן עדיפות לבדיקת החיסון למלנומה. ממשיכים להחזיק.",
+    "against": "עלתה 751% השנה ונסחרת הרבה מעל היעד הממוצע של האנליסטים (כ-170$).",
+    "sources": [
+     {
+      "title": "Moderna ניצחה בערעור על פטנט חיסון הקורונה",
+      "url": "https://www.marketscreener.com/news/moderna-wins-appeals-court-ruling-in-covid-vaccine-patent-case-ce7959d8da80f624",
+      "kind": "news",
+      "strength": 2,
+      "date": "2026-12-29"
+     },
+     {
+      "title": "FinanceFeeds: Moderna עלתה 751% השנה",
+      "url": "https://financefeeds.com/moderna-stock-up-751-percent-2026-melanoma/",
+      "kind": "news",
+      "strength": 2,
+      "date": "2026-12-24"
+     }
+    ],
+    "entry": {
+     "type": "keep"
+    },
+    "stop": 255.0,
+    "target": 272.0,
+    "exit_by": "2027-01-07"
+   }
+  ],
+  "claude_discretionary": [
+   {
+    "sym": "SAIL",
+    "side": "buy",
+    "why": "הכסף זרם היום לסייבר. SailPoint שברה שיא של 28.95$ עם יעדים של 30$ עד 32$ מכמה בתי השקעות. קונים רק אם היא חוזרת לאזור הפריצה.",
+    "against": "מודל השווי של InvestingPro רואה אותה יקרה, והיעדים קרובים מאוד למחיר.",
+    "sources": [
+     {
+      "title": "Investing.com: SailPoint בשיא, יעדי האנליסטים",
+      "url": "https://www.investing.com/news/company-news/sailpoint-stock-hits-alltime-high-at-2895-usd-93CH-5107452",
+      "kind": "news",
+      "strength": 2,
+      "date": "2026-12-30"
+     },
+     {
+      "title": "Unusual Whales: סיכום הסגירה, ראלי סייבר ופרוטוקול הפד",
+      "url": "https://unusualwhales.com/news/stock-market-close-fed-minutes-cybersecurity-rally-2026-12-30",
+      "kind": "news",
+      "strength": 2,
+      "date": "2026-12-30"
+     }
+    ],
+    "entry": {
+     "type": "limit",
+     "until": "15:00",
+     "price": 29.0
+    },
+    "stop": 27.6,
+    "target": 31.2,
+    "exit_by": "2027-01-07",
+    "max_price": 29.0,
+    "size_pct": 0.05
+   }
+  ],
+  "oversold": [
+   {
+    "sym": "VOR",
+    "side": "buy",
+    "why": "Jefferies בחרה בה כאחת המניות המובילות ל-2027 עם יעד 55$. לחברה 482 מיליון דולר במזומן. לא מצאתי חדשה רעה מאחורי הירידה של 23% מהשיא.",
+    "against": "יש לה אפשרות לגייס 150 מיליון דולר במכירת מניות, ותוצאות הניסוי שיכריע צפויות במחצית הראשונה של 2027.",
+    "sources": [
+     {
+      "title": "GuruFocus: Jefferies בוחרת ב-Vor כמניה מובילה ל-2027",
+      "url": "https://www.gurufocus.com/news/9274414/top-bank-names-2-biotech-stocks-to-buy-for-2027",
+      "kind": "analyst",
+      "strength": 2,
+      "date": "2026-12-29"
+     },
+     {
+      "title": "Tickeron: הסיכונים ב-Vor",
+      "url": "https://tickeron.com/blogs/vor-biopharma-vor-a-binary-myasthenia-gravis-bet-that-jefferies-just-named-a-top-2027-pick-79608/",
+      "kind": "other",
+      "strength": 1,
+      "date": "2026-12-28"
+     }
+    ],
+    "entry": {
+     "type": "keep"
+    },
+    "stop": 17.775,
+    "target": 20.9,
+    "exit_by": "2027-01-07"
+   }
+  ],
+  "momentum": [
+   {
+    "sym": "PLTR",
+    "side": "buy",
+    "why": "JPMorgan שמה אותה בין מניות התוכנה המועדפות ל-2027 עם יעד 262$. קרובה לשיא. הסטופ עולה ל-202$ כדי לנעול חלק מהרווח.",
+    "against": "מייקל ברי בשורט, והתמחור גבוה. קצב החוזים החדשים בארה״ב האט.",
+    "sources": [
+     {
+      "title": "TIKR: JPMorgan רואה 262$ ב-Palantir, Burry בשורט",
+      "url": "https://www.tikr.com/blog/jpmorgan-sees-palantir-at-262-michael-burry-is-short-new-contracts-will-settle-it",
+      "kind": "analyst",
+      "strength": 2,
+      "date": "2026-12-27"
+     }
+    ],
+    "entry": {
+     "type": "keep"
+    },
+    "stop": 202.0,
+    "target": 240.5,
+    "exit_by": "2027-01-14"
+   },
+   {
+    "sym": "AXGN",
+    "side": "buy",
+    "why": "קרובה לשיא, מציגה בכנס הבריאות של JPMorgan בינואר, ו-Truist נתנה יעד 77$. הסטופ עולה ל-63$.",
+    "against": "בעל עניין מכר מניות ב-1.17 מיליון דולר באמצע דצמבר.",
+    "sources": [
+     {
+      "title": "Axogen תציג בכנס הבריאות של JPMorgan",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3427971/0/en/axogen-inc-to-participate-in-the-j-p-morgan-2027-healthcare-conference.html",
+      "kind": "filing",
+      "strength": 3,
+      "date": "2026-12-29"
+     },
+     {
+      "title": "Truist: יעד 77$ ל-Axogen",
+      "url": "https://www.quiverquant.com/news/New+Analyst+Forecast%3A+%24AXGN+Given+%2477+Price+Target",
+      "kind": "analyst",
+      "strength": 2,
+      "date": "2026-12-18"
+     }
+    ],
+    "entry": {
+     "type": "keep"
+    },
+    "stop": 63.0,
+    "target": 77.0,
+    "exit_by": "2027-01-14"
+   },
+   {
+    "sym": "AVAH",
+    "side": "buy",
+    "why": "נכנסת למדד S&P SmallCap 600 ב-5.1, וקרנות המדד צריכות לקנות אותה עד אז. מוכרים ביום הכניסה.",
+    "against": "ההודעה כבר ידועה מ-28.12 והמניה כמעט לא זזה מאז.",
+    "sources": [
+     {
+      "title": "Aveanna נכנסת למדד S&P SmallCap 600",
+      "url": "https://www.marketscreener.com/news/aveanna-healthcare-set-to-join-s-p-smallcap-600-ce7959d8d989f226",
+      "kind": "news",
+      "strength": 2,
+      "date": "2026-12-28"
+     }
+    ],
+    "entry": {
+     "type": "keep"
+    },
+    "stop": 12.7,
+    "target": 15.0,
+    "exit_by": "2027-01-05"
+   }
+  ]
+ },
+ "notes": {
+  "claude_news": {
+   "headline": "קנייה אחת חדשה, JAZZ, ושלוש מניות שנשארות",
+   "summary": "השוק ירד כי הפד צפוי להמשיך להעלות ריבית ב-2027. חיפשתי חברות עם חדשה משלהן שהמחיר עוד לא שיקף. מצאתי אחת, JAZZ. בשלוש המניות שאני מחזיק יש עדיין סיבה להישאר, אבל הסטופים צמודים.",
+   "learned": [
+    {
+     "what": "בפרוטוקול הפד כמעט כל החברים תומכים בהמשך העלאות ריבית ב-2027. S&P ירד 0.84%.",
+     "source": {
+      "title": "Yahoo Finance: המדדים יורדים אחרי פרוטוקול הפד",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
+      "kind": "news",
+      "strength": 2,
+      "date": "2026-12-30"
+     },
+     "led_to": null
+    },
+    {
+     "what": "Stifel העלתה יעד ל-Jazz ל-300$ ביום שהמניה ירדה.",
+     "source": {
+      "title": "Stifel מעלה יעד ל-Jazz ל-300$ מ-275$, המלצת קנייה",
+      "url": "https://www.marketscreener.com/news/stifel-adjusts-price-target-on-jazz-pharmaceuticals-public-to-300-from-275-maintains-buy-rating-ce7959d8de8ff526",
+      "kind": "analyst",
+      "strength": 2,
+      "date": "2026-12-30"
+     },
+     "led_to": "JAZZ"
+    },
+    {
+     "what": "Rosenblatt העלתה יעד ל-Netskope ל-48$.",
+     "source": {
+      "title": "Rosenblatt מעלה יעד ל-Netskope ל-48$ מ-38$",
+      "url": "https://www.marketscreener.com/news/rosenblatt-adjusts-price-target-on-netskope-to-48-from-38-maintains-buy-rating-ce7959d8d189ff23",
+      "kind": "analyst",
+      "strength": 2,
+      "date": "2026-12-30"
+     },
+     "led_to": "NTSK"
+    },
+    {
+     "what": "Moderna ניצחה בערעור בתיק הפטנט.",
+     "source": {
+      "title": "Moderna ניצחה בערעור על פטנט חיסון הקורונה",
+      "url": "https://www.marketscreener.com/news/moderna-wins-appeals-court-ruling-in-covid-vaccine-patent-case-ce7959d8da80f624",
+      "kind": "news",
+      "strength": 2,
+      "date": "2026-12-29"
+     },
+     "led_to": "MRNA"
+    }
+   ],
+   "skipped": [
+    {
+     "sym": "SHOP",
+     "why_not": "Rosenblatt העלתה יעד רק מ-186$ ל-190$, שהם 8% מעל המחיר. מעט מדי."
+    },
+    {
+     "sym": "CHYM",
+     "why_not": "Texas Capital הורידה המלצה להחזק ב-29.12."
+    },
+    {
+     "sym": "KTOS",
+     "why_not": "הזמנה של 84.6 מיליון דולר, אבל המניה כמעט לא הגיבה ונמצאת 27% מתחת לשיא."
+    },
+    {
+     "sym": "DDOG",
+     "why_not": "קפצה 3.8% היום, ומנהל בחברה מכר מניות ב-9.7 מיליון דולר."
+    }
+   ]
+  },
+  "claude_discretionary": {
+   "headline": "הכסף בסייבר. קונים את SAIL רק בירידה ל-29$",
+   "summary": "ענף הסייבר עלה כשכל השוק ירד, אחרי שגוגל הודיעה על גניבת קוד. המניות הגדולות כבר יקרות, ולכן אני לא רודף. אם SAIL חוזרת לאזור הפריצה אני קונה, ואם לא, אין עסקה.",
+   "learned": [
+    {
+     "what": "גוגל חשפה שפורץ העתיק קוד של שני מודלי Gemini, ומניות הסייבר עלו יום שני ברצף.",
+     "source": {
+      "title": "Startup Fortune: מניות הסייבר קופצות אחרי גניבת הקוד מגוגל",
+      "url": "https://startupfortune.com/cybersecurity-stocks-jump-again-as-google-code-theft-feeds-ai-fear/",
+      "kind": "news",
+      "strength": 2,
+      "date": "2026-12-30"
+     },
+     "led_to": "SAIL"
+    },
+    {
+     "what": "סל הסייבר של Goldman עלה 101% השנה. האנליסטים חלוקים כמה כבר מתומחר.",
+     "source": {
+      "title": "Unusual Whales: סיכום הסגירה, ראלי סייבר ופרוטוקול הפד",
+      "url": "https://unusualwhales.com/news/stock-market-close-fed-minutes-cybersecurity-rally-2026-12-30",
+      "kind": "news",
+      "strength": 2,
+      "date": "2026-12-30"
+     },
+     "led_to": null
+    },
+    {
+     "what": "PANW, OKTA ו-CSCO נסחרות מעל היעד הממוצע של האנליסטים.",
+     "source": {
+      "title": "TipRanks: PANW, OKTA ו-CSCO נסחרות מעל יעדי האנליסטים",
+      "url": "https://www.tipranks.com/news/article/3-buy-rated-cybersecurity-stocks-trading-above-wall-street-price-targets-heading-into-2027",
+      "kind": "analyst",
+      "strength": 2,
+      "date": "2026-12-30"
+     },
+     "led_to": null
+    },
+    {
+     "what": "ב-Reddit האזכורים של PANW ו-CRWD קפצו פי 13 ויותר ביממה. זה סימן להתחממות, לא סיבה לקנות.",
+     "source": {
+      "title": "ApeWisdom: המניות המדוברות ב-r/wallstreetbets",
+      "url": "https://apewisdom.io/wallstreetbets/",
+      "kind": "forum",
+      "strength": 1,
+      "date": "2026-12-30"
+     },
+     "led_to": null
+    }
+   ],
+   "skipped": [
+    {
+     "sym": "PANW",
+     "why_not": "מעל היעד הממוצע של האנליסטים, וההתלהבות בפורומים קפצה."
+    },
+    {
+     "sym": "OKTA",
+     "why_not": "עלתה 23% בחודש ונסחרת מעל היעד הממוצע."
+    },
+    {
+     "sym": "CSCO",
+     "why_not": "מעל היעד הממוצע של האנליסטים."
+    },
+    {
+     "sym": "CHKP",
+     "why_not": "רוב היעדים שמצאתי נמוכים מהמחיר."
+    },
+    {
+     "sym": "AMPL",
+     "why_not": "לא מצאתי חדשה טרייה שתומכת. נמכרת."
+    },
+    {
+     "sym": "SGHT",
+     "why_not": "לא מצאתי חדשה טרייה שתומכת. נמכרת."
+    },
+    {
+     "sym": "VERX",
+     "why_not": "לא מצאתי חדשה טרייה שתומכת. נמכרת."
+    }
+   ]
+  },
+  "oversold": {
+   "headline": "אין קנייה חדשה. לרוב הנפילות שבדקתי יש סיבה",
+   "summary": "בדקתי למה מניות חזקות נפלו השבוע. ברובן מצאתי סיבה אמיתית: הנפקה, תחרות או מכירות של בעלי עניין. נשארת רק VOR. שאר המניות הישנות נמכרות, כי לא מצאתי מחקר טרי שתומך בהן.",
+   "learned": [
+    {
+     "what": "Dianthus גייסה 403 מיליון דולר ב-90$ למניה. זו כנראה הסיבה שהיא יורדת, והמחיר עדיין מעל מחיר ההנפקה.",
+     "source": {
+      "title": "Investing.com: Wedbush על Dianthus אחרי הנפקה של 403 מיליון דולר",
+      "url": "https://www.investing.com/news/analyst-ratings/dianthus-therapeutics-stock-price-target-raised-to-132-by-wedbush-after-403m-offering-93CH-5104454",
+      "kind": "analyst",
+      "strength": 2,
+      "date": "2026-12-28"
+     },
+     "led_to": null
+    },
+    {
+     "what": "Stifel: מתחרים צפויים לקחת מ-TransMedics נתח בהשתלות כבד. היעד שלהם 80$.",
+     "source": {
+      "title": "Tickeron: למה TransMedics ירדה 5%, הערת Stifel",
+      "url": "https://tickeron.com/blogs/why-is-transmedics-group-tmdx-stock-down-5-24-today-82603/",
+      "kind": "other",
+      "strength": 1,
+      "date": "2026-12-30"
+     },
+     "led_to": null
+    },
+    {
+     "what": "מנכ״ל Impinj ודירקטור מכרו בדצמבר מניות בכ-27 מיליון דולר.",
+     "source": {
+      "title": "דיווחי בעלי עניין ב-Impinj, דצמבר",
+      "url": "https://edgarhawk.com/insider/PI",
+      "kind": "filing",
+      "strength": 2,
+      "date": "2026-12-15"
+     },
+     "led_to": null
+    },
+    {
+     "what": "Jefferies בחרה ב-Vor כמניה מובילה ל-2027.",
+     "source": {
+      "title": "GuruFocus: Jefferies בוחרת ב-Vor כמניה מובילה ל-2027",
+      "url": "https://www.gurufocus.com/news/9274414/top-bank-names-2-biotech-stocks-to-buy-for-2027",
+      "kind": "analyst",
+      "strength": 2,
+      "date": "2026-12-29"
+     },
+     "led_to": "VOR"
+    }
+   ],
+   "skipped": [
+    {
+     "sym": "DNTH",
+     "why_not": "גייסה הון ב-90$ למניה, מתחת למחיר היום."
+    },
+    {
+     "sym": "TMDX",
+     "why_not": "ירדה 4.8% אחרי הערה של Stifel על אובדן נתח שוק."
+    },
+    {
+     "sym": "PI",
+     "why_not": "מכירות גדולות של המנכ״ל ושל דירקטור בדצמבר."
+    },
+    {
+     "sym": "ARQT",
+     "why_not": "תובעת יצרנית שמנסה לשווק גרסה גנרית לתרופה המרכזית שלה."
+    },
+    {
+     "sym": "TARS",
+     "why_not": "ירדה 5% היום ולא מצאתי למה. מיולי תלויה מעליה גם האשמה של קרן השורט Culper על תוכנית סיוע לחולי Medicare."
+    },
+    {
+     "sym": "BSY",
+     "why_not": "בעל עניין מכר מניות ב-19 מיליון דולר. נמכרת."
+    },
+    {
+     "sym": "PERI",
+     "why_not": "Lake Street הורידה המלצה להחזק ב-22.12. נמכרת."
+    },
+    {
+     "sym": "MMSI",
+     "why_not": "לא מצאתי חדשה טרייה שתומכת. נמכרת."
+    }
+   ]
+  },
+  "momentum": {
+   "headline": "שלוש מניות נשארות, ושלוש שנמכרות תקועות בעסקאות רכישה",
+   "summary": "גיליתי ששלוש מהמניות שלי הן חברות בתהליך רכישה, והמחיר שלהן כמעט לא יכול לעלות. הן נמכרות. נשארות PLTR, AXGN ו-AVAH, שיש להן סיבה עסקית. לא מצאתי פריצה חדשה עם סיבה טרייה וחזקה.",
+   "learned": [
+    {
+     "what": "JPMorgan מחזיקה ב-Palantir כמועדפת ל-2027, יעד 262$.",
+     "source": {
+      "title": "TIKR: JPMorgan רואה 262$ ב-Palantir, Burry בשורט",
+      "url": "https://www.tikr.com/blog/jpmorgan-sees-palantir-at-262-michael-burry-is-short-new-contracts-will-settle-it",
+      "kind": "analyst",
+      "strength": 2,
+      "date": "2026-12-27"
+     },
+     "led_to": "PLTR"
+    },
+    {
+     "what": "Aveanna נכנסת למדד S&P SmallCap 600 ב-5.1.",
+     "source": {
+      "title": "Aveanna נכנסת למדד S&P SmallCap 600",
+      "url": "https://www.marketscreener.com/news/aveanna-healthcare-set-to-join-s-p-smallcap-600-ce7959d8d989f226",
+      "kind": "news",
+      "strength": 2,
+      "date": "2026-12-28"
+     },
+     "led_to": "AVAH"
+    },
+    {
+     "what": "Axogen מציגה בכנס הבריאות של JPMorgan.",
+     "source": {
+      "title": "Axogen תציג בכנס הבריאות של JPMorgan",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3427971/0/en/axogen-inc-to-participate-in-the-j-p-morgan-2027-healthcare-conference.html",
+      "kind": "filing",
+      "strength": 3,
+      "date": "2026-12-29"
+     },
+     "led_to": "AXGN"
+    },
+    {
+     "what": "UnitedHealth מציעה 28$ ל-Surgery Partners. המניה כבר ב-27.60$.",
+     "source": {
+      "title": "Surgery Partners: UnitedHealth מציעה 28$ למניה",
+      "url": "https://finviz.com/news/436499/surgery-partners-special-committee-of-the-board-of-directors-determines-unsolicited-proposal-from-unitedhealth-group-reasonably-likely-to-result-in-a-superior-proposal",
+      "kind": "filing",
+      "strength": 3,
+      "date": "2026-12-28"
+     },
+     "led_to": null
+    },
+    {
+     "what": "CCC נמכרת ב-7.75$ למניה. המניה ב-7.74$.",
+     "source": {
+      "title": "CCC נמכרת ב-7.75$ למניה",
+      "url": "https://coverager.com/gtcr-and-elliott-to-acquire-ccc-in-6-1-billion-deal/",
+      "kind": "news",
+      "strength": 2,
+      "date": "2026-10-15"
+     },
+     "led_to": null
+    }
+   ],
+   "skipped": [
+    {
+     "sym": "SGRY",
+     "why_not": "הצעת רכש ב-28$ והמחיר 27.60$. נמכרת."
+    },
+    {
+     "sym": "CCC",
+     "why_not": "נרכשת ב-7.75$, אין מה להרוויח. נמכרת."
+    },
+    {
+     "sym": "GSAT",
+     "why_not": "אמזון רוכשת אותה בעד 90$ למניה והמחיר 87.48$. נמכרת."
+    },
+    {
+     "sym": "CDW",
+     "why_not": "קרובה לשיא, אבל ההעלאות של האנליסטים הן מתחילת דצמבר. מחכה לסיבה טרייה."
+    },
+    {
+     "sym": "IDXX",
+     "why_not": "לא מצאתי חדשה טרייה שתומכת. נמכרת."
+    },
+    {
+     "sym": "CBLL",
+     "why_not": "לא מצאתי חדשה טרייה מלבד השתתפות בכנס. נמכרת."
+    }
+   ]
+  }
+ }
+}

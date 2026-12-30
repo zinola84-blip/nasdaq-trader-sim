@@ -57,8 +57,7 @@ run or headlines from the pack, with their real link and date. Never write a sou
 - `until`: default "11:30". The code never buys before 09:45 ET.
 - `stop`: 4% to 8% below the entry, at a level that means the idea was wrong. `target`: at least 1.5 times the
   risk measured from `max_price` (oversold: at least 1).
-- `size_pct` is a fraction of the account: 0.10 by default, 0.05 for a stock under $5 or when the best
-  source is only 2. Each trader's own cap still applies (claude_discretionary 0.05).
+- `size_pct` is a fraction of the account: 0.10 by default, 0.05 for a stock under $5. Each trader's own cap still applies (claude_discretionary 0.05).
 - Holdings bought from an earlier plan keep their stop, target and `exit_by`. To change them, or to keep an old
   holding on the switch day (2026-12-31), write an entry of type `keep` with sources and a reason. Never lower a stop.
 - A holding with fresh bad news: queue a sale with `python -m sim.manager sell <trader> <SYM> --reason "..."`.
