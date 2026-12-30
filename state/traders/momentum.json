@@ -61,21 +61,25 @@
   {
    "msg": "PARK +1 QQQ @ 675.89",
    "t": "2026-12-28T17:45:15Z"
+  },
+  {
+   "msg": "PLTR stop to breakeven",
+   "t": "2026-12-30T20:45:15Z"
   }
  ],
  "meta": {},
  "park": {
   "cost": 675.8878,
-  "last": 669.64,
+  "last": 669.155,
   "qty": 1,
   "realized": 0.0,
   "sym": "QQQ"
  },
  "positions": {
   "AVAH": {
-   "checked_to": "2026-12-30T20:35:00Z",
+   "checked_to": "2026-12-30T20:40:00Z",
    "entry": 13.2066,
-   "last": 13.415,
+   "last": 13.455,
    "meta": {},
    "opened": "2026-12-17T16:41:04Z",
    "qty": 94,
@@ -84,9 +88,9 @@
    "target": 16.5
   },
   "AXGN": {
-   "checked_to": "2026-12-30T20:35:00Z",
+   "checked_to": "2026-12-30T20:40:00Z",
    "entry": 65.7328,
-   "last": 67.38,
+   "last": 67.29,
    "meta": {},
    "opened": "2026-12-16T18:18:51Z",
    "qty": 19,
@@ -97,7 +101,7 @@
   "CBLL": {
    "checked_to": "2026-12-30T20:30:00Z",
    "entry": 31.2856,
-   "last": 30.805,
+   "last": 30.83,
    "meta": {},
    "opened": "2026-12-16T18:18:51Z",
    "qty": 39,
@@ -128,9 +132,9 @@
    "target": 108.825
   },
   "IDXX": {
-   "checked_to": "2026-12-30T20:30:00Z",
+   "checked_to": "2026-12-30T20:40:00Z",
    "entry": 734.6671,
-   "last": 725.71,
+   "last": 725.18,
    "meta": {
     "info": [
      [
@@ -187,18 +191,18 @@
    "target": 917.875
   },
   "PLTR": {
-   "checked_to": "2026-12-30T20:35:00Z",
+   "checked_to": "2026-12-30T20:40:00Z",
    "entry": 192.5162,
-   "last": 212.64,
+   "last": 212.705,
    "meta": {},
    "opened": "2026-12-17T17:40:46Z",
    "qty": 6,
    "reason": "VCP breakout over 192.22",
-   "stop": 177.0264,
+   "stop": 192.5162,
    "target": 240.525
   },
   "SGRY": {
-   "checked_to": "2026-12-30T20:35:00Z",
+   "checked_to": "2026-12-30T20:40:00Z",
    "entry": 27.1936,
    "last": 27.65,
    "meta": {},
