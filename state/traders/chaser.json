@@ -507,15 +507,16 @@
  "meta": {},
  "park": {
   "cost": 677.6912410256409,
-  "last": 676.66,
+  "last": 676.98,
   "qty": 1,
   "realized": -13.39925897435944,
   "sym": "QQQ"
  },
  "positions": {
   "ALLT": {
+   "checked_to": "2026-12-30T14:55:00Z",
    "entry": 10.8154,
-   "last": 10.81,
+   "last": 10.69,
    "meta": {
     "high": 10.81,
     "info": [
@@ -561,11 +562,11 @@
    "target": null
   },
   "ARQQ": {
-   "checked_to": "2026-12-30T14:40:00Z",
+   "checked_to": "2026-12-30T14:55:00Z",
    "entry": 20.03,
-   "last": 21.02,
+   "last": 22.73,
    "meta": {
-    "high": 21.02,
+    "high": 22.73,
     "info": [
      [
       "\u05e2\u05dc\u05d9\u05d9\u05d4 \u05d4\u05d9\u05d5\u05dd",
@@ -605,15 +606,15 @@
    "opened": "2026-12-29T14:45:14Z",
    "qty": 98,
    "reason": "chase +10.2% today",
-   "stop": 18.918,
+   "stop": 20.457,
    "target": null
   },
   "CYPH": {
-   "checked_to": "2026-12-30T14:40:00Z",
+   "checked_to": "2026-12-30T14:55:00Z",
    "entry": 15.7379,
-   "last": 18.295,
+   "last": 19.56,
    "meta": {
-    "high": 18.295,
+    "high": 19.56,
     "info": [
      [
       "\u05e2\u05dc\u05d9\u05d9\u05d4 \u05d4\u05d9\u05d5\u05dd",
@@ -653,14 +654,15 @@
    "opened": "2026-12-29T15:30:23Z",
    "qty": 123,
    "reason": "chase +14.6% today",
-   "stop": 16.4655,
+   "stop": 17.604,
    "target": null
   },
   "RPD": {
+   "checked_to": "2026-12-30T14:55:00Z",
    "entry": 24.7474,
-   "last": 24.735,
+   "last": 24.9,
    "meta": {
-    "high": 24.735,
+    "high": 24.9,
     "info": [
      [
       "\u05e2\u05dc\u05d9\u05d9\u05d4 \u05d4\u05d9\u05d5\u05dd",
@@ -700,13 +702,13 @@
    "opened": "2026-12-30T14:45:13Z",
    "qty": 80,
    "reason": "chase +8.7% today",
-   "stop": 22.2615,
+   "stop": 22.41,
    "target": null
   },
   "VELO": {
-   "checked_to": "2026-12-30T14:40:00Z",
+   "checked_to": "2026-12-30T14:55:00Z",
    "entry": 3.2316,
-   "last": 3.09,
+   "last": 3.24,
    "meta": {
     "high": 3.3,
     "info": [
