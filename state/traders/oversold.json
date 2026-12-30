@@ -556,7 +556,7 @@
  "meta": {},
  "park": {
   "cost": 1348.554,
-  "last": 669.47,
+  "last": 668.14,
   "qty": 2,
   "realized": -3.799600000000055,
   "sym": "QQQ"
@@ -610,9 +610,9 @@
    "target": null
   },
   "BSY": {
-   "checked_to": "2026-12-30T17:55:00Z",
+   "checked_to": "2026-12-30T18:10:00Z",
    "entry": 38.2941,
-   "last": 35.915,
+   "last": 35.91,
    "meta": {},
    "opened": "2026-12-17T20:40:51Z",
    "qty": 26,
@@ -621,9 +621,9 @@
    "target": null
   },
   "CSTL": {
-   "checked_to": "2026-12-30T17:35:00Z",
+   "checked_to": "2026-12-30T18:10:00Z",
    "entry": 34.2921,
-   "last": 34.29,
+   "last": 34.13,
    "meta": {
     "info": [
      [
@@ -668,9 +668,9 @@
    "target": null
   },
   "FOSL": {
-   "checked_to": "2026-12-30T17:55:00Z",
+   "checked_to": "2026-12-30T18:10:00Z",
    "entry": 7.5838,
-   "last": 7.39,
+   "last": 7.4,
    "meta": {
     "info": [
      [
@@ -715,9 +715,9 @@
    "target": null
   },
   "MMSI": {
-   "checked_to": "2026-12-30T17:55:00Z",
+   "checked_to": "2026-12-30T18:05:00Z",
    "entry": 86.1531,
-   "last": 84.46,
+   "last": 84.59,
    "meta": {
     "info": [
      [
@@ -762,7 +762,7 @@
    "target": null
   },
   "OPK": {
-   "checked_to": "2026-12-30T17:55:00Z",
+   "checked_to": "2026-12-30T18:00:00Z",
    "entry": 1.5808,
    "last": 1.56,
    "meta": {
@@ -809,9 +809,9 @@
    "target": null
   },
   "PERI": {
-   "checked_to": "2026-12-30T17:50:00Z",
+   "checked_to": "2026-12-30T18:10:00Z",
    "entry": 11.1506,
-   "last": 11.08,
+   "last": 11.065,
    "meta": {
     "info": [
      [
@@ -856,9 +856,9 @@
    "target": null
   },
   "SOPH": {
-   "checked_to": "2026-12-30T17:50:00Z",
+   "checked_to": "2026-12-30T18:10:00Z",
    "entry": 6.3432,
-   "last": 6.235,
+   "last": 6.245,
    "meta": {
     "info": [
      [
@@ -903,9 +903,9 @@
    "target": null
   },
   "VOR": {
-   "checked_to": "2026-12-30T17:55:00Z",
+   "checked_to": "2026-12-30T18:10:00Z",
    "entry": 19.7599,
-   "last": 18.83,
+   "last": 18.67,
    "meta": {
     "info": [
      [
