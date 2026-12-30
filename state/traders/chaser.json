@@ -507,18 +507,18 @@
  "meta": {},
  "park": {
   "cost": 677.6912410256409,
-  "last": 676.055,
+  "last": 675.33,
   "qty": 1,
   "realized": -13.39925897435944,
   "sym": "QQQ"
  },
  "positions": {
   "ALLT": {
-   "checked_to": "2026-12-30T15:10:00Z",
+   "checked_to": "2026-12-30T15:25:00Z",
    "entry": 10.8154,
-   "last": 10.79,
+   "last": 10.945,
    "meta": {
-    "high": 10.81,
+    "high": 10.945,
     "info": [
      [
       "\u05e2\u05dc\u05d9\u05d9\u05d4 \u05d4\u05d9\u05d5\u05dd",
@@ -558,15 +558,15 @@
    "opened": "2026-12-30T14:45:13Z",
    "qty": 183,
    "reason": "chase +8.8% today",
-   "stop": 9.729,
+   "stop": 9.8505,
    "target": null
   },
   "ARQQ": {
-   "checked_to": "2026-12-30T15:10:00Z",
+   "checked_to": "2026-12-30T15:25:00Z",
    "entry": 20.03,
-   "last": 22.41,
+   "last": 22.92,
    "meta": {
-    "high": 22.73,
+    "high": 22.92,
     "info": [
      [
       "\u05e2\u05dc\u05d9\u05d9\u05d4 \u05d4\u05d9\u05d5\u05dd",
@@ -606,13 +606,13 @@
    "opened": "2026-12-29T14:45:14Z",
    "qty": 98,
    "reason": "chase +10.2% today",
-   "stop": 20.457,
+   "stop": 20.628,
    "target": null
   },
   "CYPH": {
-   "checked_to": "2026-12-30T15:10:00Z",
+   "checked_to": "2026-12-30T15:25:00Z",
    "entry": 15.7379,
-   "last": 19.62,
+   "last": 19.47,
    "meta": {
     "high": 19.62,
     "info": [
@@ -658,11 +658,11 @@
    "target": null
   },
   "RPD": {
-   "checked_to": "2026-12-30T15:10:00Z",
+   "checked_to": "2026-12-30T15:25:00Z",
    "entry": 24.7474,
-   "last": 24.94,
+   "last": 25.01,
    "meta": {
-    "high": 24.94,
+    "high": 25.01,
     "info": [
      [
       "\u05e2\u05dc\u05d9\u05d9\u05d4 \u05d4\u05d9\u05d5\u05dd",
@@ -702,13 +702,13 @@
    "opened": "2026-12-30T14:45:13Z",
    "qty": 80,
    "reason": "chase +8.7% today",
-   "stop": 22.446,
+   "stop": 22.509,
    "target": null
   },
   "VELO": {
-   "checked_to": "2026-12-30T15:10:00Z",
+   "checked_to": "2026-12-30T15:25:00Z",
    "entry": 3.2316,
-   "last": 3.16,
+   "last": 3.2,
    "meta": {
     "high": 3.3,
     "info": [
