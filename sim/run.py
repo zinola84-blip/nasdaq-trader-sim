@@ -120,6 +120,14 @@ def park_repark(cfg, pf, prices, ts):
     pf.repark(pk["symbol"], prices.get(pk["symbol"]), ts, pk.get("buffer", 25.0))
 
 
+def effective(t, day):
+    """A trader as it trades on `day`: from plan_from on, the researched-plan executor with its own
+    plan_params (the trader's own caps)."""
+    if t.get("plan_from") and day >= t["plan_from"]:
+        return dict(t, strategy="research_plan", params=t.get("plan_params"))
+    return t
+
+
 def tick(root=ROOT, api=None, now_utc=None):
     api = api or Alpaca()
     cfg = load_cfg(root)
@@ -129,9 +137,12 @@ def tick(root=ROOT, api=None, now_utc=None):
         print("market closed:", clock.get("timestamp"))
         maybe_report(root, api, cfg, now_utc)
         return
-    rule = [t for t in cfg["traders"] if t["kind"] == "rule"]
+    today = now_utc.astimezone(NY).date().isoformat()
+    rule = [effective(t, today) for t in cfg["traders"]]
+    rule = [t for t in rule if t["kind"] == "rule" or t.get("strategy") == "research_plan"]
+    ids = {t["id"] for t in rule}
     pfs = {t["id"]: Portfolio.load(root, t["id"]) for t in rule}
-    others = {t["id"]: Portfolio.load(root, t["id"]) for t in cfg["traders"] if t["kind"] != "rule"}
+    others = {t["id"]: Portfolio.load(root, t["id"]) for t in cfg["traders"] if t["id"] not in ids}
     held = set().union(*[set(p.positions) for p in list(pfs.values()) + list(others.values())]) | {"QQQ", "TQQQ"}
     if any(t["strategy"] == "research_plan" for t in rule):
         held |= plans.symbols(root, now_utc.astimezone(NY).date().isoformat())
@@ -158,6 +169,7 @@ def tick(root=ROOT, api=None, now_utc=None):
         pf = pfs[t["id"]]
         if t.get("slippage"):
             pf.slip = float(t["slippage"])
+        ctx["plan_switch"] = t.get("plan_from") == today
         knobs = PARAMS.get(t["strategy"], {})
         saved = dict(knobs)
         parked = park_unpark(cfg, pf, ctx["prices"])

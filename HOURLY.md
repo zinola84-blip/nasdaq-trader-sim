@@ -28,6 +28,11 @@ whole pool; for `manager`, kind "manager"). If fewer than 3, say so in the step 
 strategy desk refills the pool.
 
 ## 2. Trade the Claude traders
+**Research plan traders:** a trader whose `plan_from` date is today or earlier trades only from the
+researched plan in state/plans/<day>.json, and the 15-minute tick runs it in code (sim.strategies.research_plan).
+Do NOT buy, sell or decide anything for it here, even if it is a Claude trader (from 2026-12-31:
+claude_news and claude_discretionary). Skip it in this step.
+
 For each trader in config/traders.json with `"kind": "claude"` (today `claude_news` and
 `claude_discretionary`; a hired Claude trader trades by its own `summary` and `persona`):
 1. `python -m sim.claude_cli context <id> > /tmp/ctx_<id>.json` and read it.
@@ -58,7 +63,7 @@ For each trader in config/traders.json with `"kind": "claude"` (today `claude_ne
    Always run it, even with no orders: it records the hourly equity point.
 
 ## 3. Commit
-`git add state/traders state/equity state/manager` (the Claude traders' files, plus the manager's
+`git add state/traders state/equity state/manager state/plans` (the Claude traders' files, plus the manager's
 log of any buy he blocked or shrank), commit
 "claude traders <UTC time>", then `git pull --rebase origin main && git push` (retry up to 3x).
 Discard any other local change (`git checkout -- .`), but never before state/manager is committed.

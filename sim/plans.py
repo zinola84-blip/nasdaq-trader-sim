@@ -3,7 +3,9 @@
 {"made": iso, "by": "...", "plans": {"<trader_id>": [entry, ...]}}
 entry: {"sym", "side": "buy", "why", "sources": [{"title", "url", "kind", "strength": 1-3}],
         "entry": {"type": "open"|"limit"|"above", "price", "until": "HH:MM" (ET)},
-        "stop", "target", "size_pct", "valid_until": "YYYY-MM-DD", "exit_at_close": bool}
+        "stop", "target", "size_pct", "max_price", "exit_by": "YYYY-MM-DD", "against"}
+top level "final": true is required before anything trades; type "keep" keeps a holding under the plan.
+"notes": {"<trader_id>": {"headline", "summary", "learned": [{"what", "source": {...}, "led_to"}], "skipped": [...]}}
 The research runs write these files; sim.strategies.research_plan carries them out.
 """
 import json
@@ -11,7 +13,7 @@ import os
 import re
 
 KINDS = {"news", "analyst", "forum", "filing", "other"}
-TYPES = {"open", "limit", "above"}
+TYPES = {"open", "limit", "above", "keep"}
 
 
 def path(root, day):
@@ -36,6 +38,8 @@ def problems(entry):
     e = entry.get("entry") or {}
     if e.get("type") not in TYPES:
         out.append("entry.type must be open, limit or above")
+    if e.get("type") != "keep" and not (entry.get("max_price") or 0) > 0:
+        out.append("max_price missing")
     if e.get("type") in ("limit", "above") and not (e.get("price") or 0) > 0:
         out.append("entry.price missing")
     if e.get("until") and not re.fullmatch(r"\d{1,2}:\d{2}", str(e["until"])):
@@ -44,6 +48,8 @@ def problems(entry):
     if not (stop or 0) > 0 or not (target or 0) > 0 or stop >= target:
         out.append("stop and target must be positive, stop below target")
     sp = entry.get("size_pct")
+    if e.get("type") == "keep":
+        return out
     if not (isinstance(sp, (int, float)) and 0 < sp <= 1):
         out.append("size_pct must be in (0, 1]")
     if not entry.get("why"):

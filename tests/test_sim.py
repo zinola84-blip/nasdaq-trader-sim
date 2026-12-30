@@ -689,28 +689,31 @@ class ParkTest(unittest.TestCase):
 
 
 class ResearchPlanTest(unittest.TestCase):
+    def _plan(self, root, entries, final=True):
+        from sim import plans
+        os.makedirs(os.path.join(root, "state", "plans"), exist_ok=True)
+        with open(plans.path(root, TODAY.isoformat()), "w") as f:
+            json.dump({"final": final, "plans": {"r1": entries}}, f)
+
     def test_plan_entries_exits_and_status(self):
         from sim import plans
         with Root() as root:
             api = FakeApi(TODAY)
-            ctx = ctx_for(api, root, et(9, 31))
+            ctx = ctx_for(api, root, et(9, 40))
             ctx["root"] = root
             b = ctx["rows"]["BBB"]["close"]
-            day = TODAY.isoformat()
-            plan = {"plans": {"r1": [
+            self._plan(root, [
                 {"sym": "BBB", "why": "דוח חזק", "entry": {"type": "limit", "price": b, "until": "11:00"},
-                 "stop": b * 0.95, "target": b * 1.10, "size_pct": 0.5, "exit_at_close": True,
-                 "sources": [{"title": "x", "kind": "news", "strength": 3}]},
+                 "max_price": b * 1.02, "stop": b * 0.95, "target": b * 1.10, "size_pct": 0.5,
+                 "exit_by": TODAY.isoformat(), "against": "השוק חלש",
+                 "sources": [{"title": "x", "kind": "news", "strength": 3, "date": "2026-12-14"}]},
                 {"sym": "CCC", "why": "y", "entry": {"type": "above", "price": 10**6, "until": "10:00"},
-                 "stop": 1, "target": 10**7, "size_pct": 0.1},
-                {"sym": "DDD", "why": "z", "entry": {"type": "open"}, "stop": 5, "target": 4, "size_pct": 0.1}]}}
-            os.makedirs(os.path.join(root, "state", "plans"))
-            with open(plans.path(root, day), "w") as f:
-                json.dump(plan, f)
-            self.assertIn("BBB", plans.symbols(root, day))
+                 "max_price": 10**7, "stop": 1, "target": 10**8, "size_pct": 0.1},
+                {"sym": "DDD", "why": "z", "entry": {"type": "open"}, "max_price": 9, "stop": 5, "target": 4, "size_pct": 0.1}])
+            self.assertIn("BBB", plans.symbols(root, TODAY.isoformat()))
             pf = Portfolio("r1")
             ctx["prices"]["BBB"] = b * 1.01
-            strategies.research_plan(pf, ctx)                    # before 09:35: nothing
+            strategies.research_plan(pf, ctx)                    # before 09:45: nothing
             self.assertEqual(pf.positions, {})
             ctx = dict(ctx, now=et(9, 45))
             strategies.research_plan(pf, ctx)                    # above the limit: waits
@@ -724,7 +727,45 @@ class ResearchPlanTest(unittest.TestCase):
             self.assertTrue(st["DDD"].startswith("skipped"))
             strategies.research_plan(pf, dict(ctx, now=et(10, 30)))
             self.assertEqual(pf.meta["plan"]["status"]["CCC"], "expired")
-            close = dict(ctx, now=ctx["close_et"] - dt.timedelta(minutes=5))
-            strategies.research_plan(pf, close)
+            strategies.research_plan(pf, dict(ctx, now=et(15, 40)))
+            self.assertIn("BBB", pf.positions)
+            strategies.research_plan(pf, dict(ctx, now=et(15, 45)))   # exit_by today, 15:45
             self.assertEqual(pf.positions, {})
-            self.assertEqual(pf.closed[-1]["reason"], "plan: flat at the close")
+            self.assertEqual(pf.closed[-1]["reason"], "plan: exit date")
+
+    def test_no_final_plan_no_buys_and_max_price(self):
+        with Root() as root:
+            api = FakeApi(TODAY)
+            ctx = dict(ctx_for(api, root, et(10, 0)), root=root)
+            b = ctx["rows"]["BBB"]["close"]
+            e = {"sym": "BBB", "why": "w", "entry": {"type": "open"}, "max_price": b * 0.9,
+                 "stop": b * 0.5, "target": b * 2, "size_pct": 0.1}
+            self._plan(root, [e], final=False)
+            pf = Portfolio("r1")
+            strategies.research_plan(pf, ctx)
+            self.assertEqual(pf.positions, {})
+            self.assertEqual(pf.meta["plan"]["status"]["BBB"], "waiting for the final plan")
+            self._plan(root, [e], final=True)
+            strategies.research_plan(pf, ctx)
+            self.assertEqual(pf.meta["plan"]["status"]["BBB"], "waiting: above max price")
+
+    def test_switch_day_sells_unkept_holdings(self):
+        with Root() as root:
+            api = FakeApi(TODAY)
+            ctx = dict(ctx_for(api, root, et(9, 45)), root=root, plan_switch=True)
+            b, c = ctx["rows"]["BBB"]["close"], ctx["rows"]["CCC"]["close"]
+            pf = Portfolio("r1")
+            pf.buy("BBB", b, 10, "t0", b * 0.5, b * 2, "old")
+            pf.buy("CCC", c, 10, "t0", None, None, "old")
+            self._plan(root, [{"sym": "BBB", "why": "still good", "entry": {"type": "keep"},
+                               "stop": b * 0.8, "target": b * 1.5, "exit_by": "2026-12-20"}])
+            strategies.research_plan(pf, ctx)
+            self.assertEqual(sorted(pf.positions), ["BBB"])
+            self.assertAlmostEqual(pf.positions["BBB"]["stop"], b * 0.8)
+            self.assertEqual(pf.closed[-1]["reason"], "plan switch: not supported by the research")
+
+    def test_effective_switches_on_plan_from(self):
+        t = {"id": "x", "kind": "claude", "strategy": "claude_news", "plan_from": "2026-12-31", "plan_params": {"cap": 0.05}}
+        self.assertEqual(run.effective(t, "2026-12-30")["strategy"], "claude_news")
+        self.assertEqual(run.effective(t, "2026-12-31")["strategy"], "research_plan")
+        self.assertEqual(run.effective(t, "2026-12-31")["params"], {"cap": 0.05})

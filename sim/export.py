@@ -191,7 +191,7 @@ def export(root, out_dir, prices=None):
             "own_return": round((eq - pf.park_pnl(prices)) / start - 1, 5),
             "invested_own": round(sum((p.get("last") or p["entry"]) * p["qty"] for p in pf.positions.values()), 2),
             "hired": t.get("hired"), "replaced": t.get("replaced"),
-            "group": t.get("group"), "group_since": t.get("group_since"),
+            "group": t.get("group"), "group_since": t.get("group_since") or t.get("plan_from"),
             "params": json.dumps(t.get("params"), ensure_ascii=False) if t.get("params") else None,
             "fireable": t.get("strategy") not in ("benchmark", "vacant") and not t.get("is_manager"),
             **_persona_cols(t),
@@ -354,12 +354,12 @@ def export(root, out_dir, prices=None):
                 mgr_rows.append({"row": "plan", "key": "plan:%s:%s" % (tid, e.get("sym")), "title": e.get("sym"),
                                  "text": e.get("why"), "trader": tid, "day": pday,
                                  "extra": json.dumps({k: e.get(k) for k in ("entry", "stop", "target", "size_pct", "sources",
-                                                      "exit_at_close", "valid_until")} | {"status": status.get(e.get("sym"))},
+                                                      "max_price", "exit_by", "against")} | {"status": status.get(e.get("sym"))},
                                                      ensure_ascii=False)})
         for tid, n in (pdoc.get("notes") or {}).items():
             mgr_rows.append({"row": "learn", "key": "learn:" + tid, "title": n.get("headline"), "text": n.get("summary"),
                              "trader": tid, "day": pday,
-                             "extra": json.dumps({"learned": n.get("learned") or [], "made": pdoc.get("made"),
+                             "extra": json.dumps({"learned": n.get("learned") or [], "made": pdoc.get("made"), "final": bool(pdoc.get("final")),
                                                   "skipped": n.get("skipped") or []}, ensure_ascii=False)})
     sw = desk.get("swap") or {}
     if sw.get("replace"):
