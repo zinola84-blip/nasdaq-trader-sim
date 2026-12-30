@@ -698,11 +698,103 @@ def vacant(pf, ctx):
 
 
 # tunable settings per strategy; a hire can override them with "params" in config/traders.json
-PARAMS = {"orb": ORB, "momentum": MOM, "oversold": OVS, "relstrength": RS, "chaser": CHASE,
+PLAN = {"cap": 0.25, "max_open": 6, "first_entry": (9, 35), "flatten_min": 10}
+
+
+def _hm(s):
+    h, m = str(s).split(":")
+    return int(h), int(m)
+
+
+def research_plan(pf, ctx):
+    """Carry out today's researched plan (sim.plans): enter only on the plan's own condition and
+    before its deadline; exit at the plan's stop or target, at the close when the plan says so, or
+    after valid_until. Size from size_pct, capped at PLAN['cap']. Status per entry goes to
+    pf.meta['plan'] for the dashboard."""
+    from . import plans as P
+    prices, ts, now = ctx["prices"], ctx["ts"], ctx["now"]
+    day = now.date().isoformat()
+    entries = (ctx.get("plans") or {}).get(pf.id)
+    if entries is None:
+        entries = P.for_trader(ctx.get("root", "."), day, pf.id)
+    # exits first
+    for sym in list(pf.positions):
+        p = pf.positions[sym]
+        m = p.get("meta") or {}
+        px = prices.get(sym)
+        if not px or not m.get("plan_day"):
+            continue
+        if p.get("stop") and px <= p["stop"]:
+            pf.sell(sym, px, ts, "plan: stop")
+        elif p.get("target") and px >= p["target"]:
+            pf.sell(sym, px, ts, "plan: target")
+        elif m.get("exit_at_close") and _near_close(ctx, PLAN["flatten_min"]):
+            pf.sell(sym, px, ts, "plan: flat at the close")
+        elif m.get("valid_until") and m["valid_until"] < day and now >= _at(ctx, 9, 45):
+            pf.sell(sym, px, ts, "plan: expired")
+    st = pf.meta.setdefault("plan", {})
+    if st.get("day") != day:
+        st.clear()
+        st.update({"day": day, "status": {}})
+    status = st["status"]
+    if now < _at(ctx, *PLAN["first_entry"]):
+        for e in entries:
+            status.setdefault(e.get("sym", "?"), "waiting for the open")
+        return
+    eq = pf.equity(prices)
+    for e in entries:
+        sym = e.get("sym", "?")
+        if status.get(sym) in ("bought", "expired", "blocked by the manager") or str(status.get(sym, "")).startswith("skipped"):
+            continue
+        bad = P.problems(e)
+        if bad:
+            status[sym] = "skipped: " + "; ".join(bad)
+            continue
+        en = e["entry"]
+        if en.get("until") and now > _at(ctx, *_hm(en["until"])):
+            status[sym] = "expired"
+            continue
+        if sym in pf.positions:
+            status[sym] = "bought"
+            continue
+        px = prices.get(sym)
+        if not px:
+            status[sym] = "no price yet"
+            continue
+        if px <= e["stop"] or px >= e["target"]:
+            status[sym] = "waiting: price outside stop/target"
+            continue
+        if en["type"] == "limit" and px > en["price"]:
+            status[sym] = "waiting: above the limit"
+            continue
+        if en["type"] == "above" and px < en["price"]:
+            status[sym] = "waiting: below the trigger"
+            continue
+        if len(pf.positions) >= PLAN["max_open"]:
+            status[sym] = "waiting: position limit"
+            continue
+        qty = int(min(eq * min(float(e["size_pct"]), PLAN["cap"]), pf.cash) // (px * (1 + pf.slip)))
+        if qty <= 0:
+            status[sym] = "waiting: no cash"
+            continue
+        srcs = e.get("sources") or []
+        info = [["הסיבה", e["why"]]]
+        for s_ in srcs[:4]:
+            info.append(["מקור (%s, חוזק %s/3)" % (s_.get("kind", ""), s_.get("strength", "?")),
+                         (s_.get("title") or "") + ((" · " + s_["url"]) if s_.get("url") else "")])
+        cond = {"open": "בפתיחה", "limit": "עד %s" % _px(en.get("price")), "above": "מעל %s" % _px(en.get("price"))}[en["type"]]
+        info.append(["תנאי הכניסה", cond + ((" עד %s ניו יורק" % en["until"]) if en.get("until") else "")])
+        ok = pf.buy(sym, px, qty, ts, e["stop"], e["target"], "research plan",
+                    trigger="תוכנית מהמחקר של הבוקר: " + e["why"][:120], plan_day=day,
+                    exit_at_close=bool(e.get("exit_at_close")), valid_until=e.get("valid_until") or day,
+                    info=info + _exit_lines(px, e["stop"], e["target"], qty, eq))
+        status[sym] = "bought" if sym in pf.positions else "blocked by the manager"
+
+PARAMS = {"research_plan": PLAN, "orb": ORB, "momentum": MOM, "oversold": OVS, "relstrength": RS, "chaser": CHASE,
           "benchmark": {}, "dipbuy": DIP, "trend": TREND, "leaders": LEAD, "breakout52": B52, "vacant": {},
           "overnight_rebound": NIGHT, "core_rotation": ROT}
 
-STRATEGIES = {"orb": orb, "momentum": momentum, "oversold": oversold,
+STRATEGIES = {"research_plan": research_plan, "orb": orb, "momentum": momentum, "oversold": oversold,
               "relstrength": relstrength, "benchmark": benchmark, "chaser": chaser,
               "dipbuy": dipbuy, "trend": trend, "leaders": leaders, "breakout52": breakout52, "vacant": vacant,
               "overnight_rebound": overnight_rebound, "core_rotation": core_rotation}

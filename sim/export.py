@@ -191,6 +191,7 @@ def export(root, out_dir, prices=None):
             "own_return": round((eq - pf.park_pnl(prices)) / start - 1, 5),
             "invested_own": round(sum((p.get("last") or p["entry"]) * p["qty"] for p in pf.positions.values()), 2),
             "hired": t.get("hired"), "replaced": t.get("replaced"),
+            "group": t.get("group"), "group_since": t.get("group_since"),
             "params": json.dumps(t.get("params"), ensure_ascii=False) if t.get("params") else None,
             "fireable": t.get("strategy") not in ("benchmark", "vacant") and not t.get("is_manager"),
             **_persona_cols(t),
@@ -340,6 +341,26 @@ def export(root, out_dir, prices=None):
                              "text": r["name"], "trader": r["id"], "day": st,
                              "extra": json.dumps({"ret": r["total_return"], "qqq": q if q is not False else None,
                                                   "equity": r["equity"]})})
+    # researched plans: the newest plan file, what each research trader learned and why
+    pdir = os.path.join(root, "state", "plans")
+    pfiles = sorted(f for f in os.listdir(pdir) if f.endswith(".json")) if os.path.isdir(pdir) else []
+    if pfiles:
+        pday = pfiles[-1][:-5]
+        pdoc = _json(root, "state/plans/" + pfiles[-1], {})
+        for tid, es in (pdoc.get("plans") or {}).items():
+            st = (Portfolio.load(root, tid).meta.get("plan") or {})
+            status = st.get("status", {}) if st.get("day") == pday else {}
+            for e in es:
+                mgr_rows.append({"row": "plan", "key": "plan:%s:%s" % (tid, e.get("sym")), "title": e.get("sym"),
+                                 "text": e.get("why"), "trader": tid, "day": pday,
+                                 "extra": json.dumps({k: e.get(k) for k in ("entry", "stop", "target", "size_pct", "sources",
+                                                      "exit_at_close", "valid_until")} | {"status": status.get(e.get("sym"))},
+                                                     ensure_ascii=False)})
+        for tid, n in (pdoc.get("notes") or {}).items():
+            mgr_rows.append({"row": "learn", "key": "learn:" + tid, "title": n.get("headline"), "text": n.get("summary"),
+                             "trader": tid, "day": pday,
+                             "extra": json.dumps({"learned": n.get("learned") or [], "made": pdoc.get("made"),
+                                                  "skipped": n.get("skipped") or []}, ensure_ascii=False)})
     sw = desk.get("swap") or {}
     if sw.get("replace"):
         mgr_rows.append({"row": "swap", "key": "swap", "title": sw.get("decided"), "text": sw.get("reason"),

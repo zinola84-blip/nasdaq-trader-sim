@@ -686,3 +686,45 @@ class ParkTest(unittest.TestCase):
                            {"AAA": 10.0}, et(11, 0), "t")
             pf.buy("AAA", 10.0, 50, "t")
             self.assertEqual(pf.positions["AAA"]["qty"], 50)
+
+
+class ResearchPlanTest(unittest.TestCase):
+    def test_plan_entries_exits_and_status(self):
+        from sim import plans
+        with Root() as root:
+            api = FakeApi(TODAY)
+            ctx = ctx_for(api, root, et(9, 31))
+            ctx["root"] = root
+            b = ctx["rows"]["BBB"]["close"]
+            day = TODAY.isoformat()
+            plan = {"plans": {"r1": [
+                {"sym": "BBB", "why": "דוח חזק", "entry": {"type": "limit", "price": b, "until": "11:00"},
+                 "stop": b * 0.95, "target": b * 1.10, "size_pct": 0.5, "exit_at_close": True,
+                 "sources": [{"title": "x", "kind": "news", "strength": 3}]},
+                {"sym": "CCC", "why": "y", "entry": {"type": "above", "price": 10**6, "until": "10:00"},
+                 "stop": 1, "target": 10**7, "size_pct": 0.1},
+                {"sym": "DDD", "why": "z", "entry": {"type": "open"}, "stop": 5, "target": 4, "size_pct": 0.1}]}}
+            os.makedirs(os.path.join(root, "state", "plans"))
+            with open(plans.path(root, day), "w") as f:
+                json.dump(plan, f)
+            self.assertIn("BBB", plans.symbols(root, day))
+            pf = Portfolio("r1")
+            ctx["prices"]["BBB"] = b * 1.01
+            strategies.research_plan(pf, ctx)                    # before 09:35: nothing
+            self.assertEqual(pf.positions, {})
+            ctx = dict(ctx, now=et(9, 45))
+            strategies.research_plan(pf, ctx)                    # above the limit: waits
+            self.assertEqual(pf.positions, {})
+            ctx["prices"]["BBB"] = b * 0.99
+            strategies.research_plan(pf, ctx)
+            p = pf.positions["BBB"]
+            self.assertLessEqual(p["qty"] * p["entry"], 2500.01)  # size capped at 25%
+            st = pf.meta["plan"]["status"]
+            self.assertEqual(st["BBB"], "bought")
+            self.assertTrue(st["DDD"].startswith("skipped"))
+            strategies.research_plan(pf, dict(ctx, now=et(10, 30)))
+            self.assertEqual(pf.meta["plan"]["status"]["CCC"], "expired")
+            close = dict(ctx, now=ctx["close_et"] - dt.timedelta(minutes=5))
+            strategies.research_plan(pf, close)
+            self.assertEqual(pf.positions, {})
+            self.assertEqual(pf.closed[-1]["reason"], "plan: flat at the close")

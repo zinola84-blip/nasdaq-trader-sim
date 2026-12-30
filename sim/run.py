@@ -10,7 +10,7 @@ import os
 import sys
 from zoneinfo import ZoneInfo
 
-from . import features, manager, metrics, strategies
+from . import features, manager, metrics, plans, strategies
 from .alpaca import Alpaca, last_price
 from .portfolio import Portfolio
 from .strategies import PARAMS, STRATEGIES
@@ -133,6 +133,8 @@ def tick(root=ROOT, api=None, now_utc=None):
     pfs = {t["id"]: Portfolio.load(root, t["id"]) for t in rule}
     others = {t["id"]: Portfolio.load(root, t["id"]) for t in cfg["traders"] if t["kind"] != "rule"}
     held = set().union(*[set(p.positions) for p in list(pfs.values()) + list(others.values())]) | {"QQQ", "TQQQ"}
+    if any(t["strategy"] == "research_plan" for t in rule):
+        held |= plans.symbols(root, now_utc.astimezone(NY).date().isoformat())
     rotating = any(t["strategy"] == "core_rotation" for t in rule)
     if rotating:
         held |= set(strategies.rotation_symbols())
@@ -142,6 +144,7 @@ def tick(root=ROOT, api=None, now_utc=None):
     if not ctx:
         print("no session today")
         return
+    ctx["root"] = root
     if rotating:
         ctx["etf_closes"] = etf_closes(api, root, now.date())
     manager.attach(root, cfg, pfs, ctx["rows"], ctx["prices"], now, ctx["ts"], extra=others)
