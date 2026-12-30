@@ -1,5 +1,5 @@
 {
- "cash": 643.1902,
+ "cash": 1124.7504,
  "closed": [
   {
    "closed": "2026-12-21T16:41:34Z",
@@ -673,6 +673,65 @@
    "ret": -0.00097,
    "sym": "TDUP",
    "trigger": "\u05d4\u05d7\u05d6\u05d9\u05e7\u05d4 \u05d9\u05d5\u05ea\u05e8 \u05de\u05e9\u05e2\u05ea\u05d9\u05d9\u05dd \u05d1\u05d8\u05d5\u05d5\u05d7 \u05e6\u05e8 \u05dc\u05d9\u05d3 \u05d4\u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05de\u05d9, \u05d1\u05d9\u05d5\u05dd \u05e9\u05d1\u05d5 QQQ \u05d9\u05d5\u05e8\u05d3"
+  },
+  {
+   "closed": "2026-12-30T19:55:00Z",
+   "entry": 21.4457,
+   "entry_reason": "Breaks out of a two-week range under 19.6 with a gap and keeps climbing to the day high while QQQ is down; about 65% of yesterday's full volume traded in the first 70 minutes",
+   "exit": 21.8891,
+   "info": [
+    [
+     "\u05ea\u05d1\u05e0\u05d9\u05ea",
+     "\u05e4\u05e8\u05d9\u05e6\u05d4 \u05d1\u05e4\u05e2\u05e8 \u05de\u05e2\u05dc 19.58$, \u05d4\u05e9\u05d9\u05d0 \u05e9\u05dc \u05d4\u05e9\u05d1\u05d5\u05e2\u05d9\u05d9\u05dd \u05d4\u05d0\u05d7\u05e8\u05d5\u05e0\u05d9\u05dd"
+    ],
+    [
+     "\u05e9\u05d9\u05e0\u05d5\u05d9 \u05d4\u05d9\u05d5\u05dd",
+     "\u05db-+10.5%, \u05de\u05d5\u05dc QQQ \u05db-0.2%-"
+    ],
+    [
+     "\u05de\u05d7\u05d6\u05d5\u05e8",
+     "\u05db-65% \u05de\u05d4\u05de\u05d7\u05d6\u05d5\u05e8 \u05e9\u05dc \u05db\u05dc \u05d9\u05d5\u05dd \u05d0\u05ea\u05de\u05d5\u05dc \u05e2\u05d3 10:45 \u05d1\u05e0\u05d9\u05d5 \u05d9\u05d5\u05e8\u05e7 (IEX)"
+    ],
+    [
+     "\u05de\u05d5\u05dc \u05d4\u05de\u05d7\u05d9\u05e8 \u05d4\u05de\u05de\u05d5\u05e6\u05e2 \u05d4\u05d9\u05d5\u05de\u05d9",
+     "\u05db-21.4$ \u05de\u05d5\u05dc 20.96$; \u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05dd 21.55$"
+    ],
+    [
+     "\u05d1\u05d3\u05d9\u05e7\u05ea \u05d3\u05d9\u05dc\u05d5\u05dc",
+     "\u05dc\u05d0 \u05e0\u05de\u05e6\u05d0\u05d4 \u05d9\u05d3\u05d9\u05e2\u05d4 \u05e2\u05dc \u05d4\u05e0\u05e4\u05e7\u05d4 \u05d1-Alpaca \u05de\u05d0\u05d6 14.12"
+    ],
+    [
+     "\u05e1\u05d9\u05db\u05d5\u05df \u05e2\u05d9\u05e7\u05e8\u05d9",
+     "\u05dc\u05d0 \u05e0\u05de\u05e6\u05d0\u05d4 \u05d9\u05d3\u05d9\u05e2\u05d4 \u05e9\u05de\u05e1\u05d1\u05d9\u05e8\u05d4 \u05d0\u05ea \u05d4\u05d6\u05d9\u05e0\u05d5\u05e7, \u05d5\u05dc\u05db\u05df \u05d4\u05d5\u05d0 \u05e2\u05dc\u05d5\u05dc \u05dc\u05d4\u05ea\u05e4\u05d5\u05d2\u05d2"
+    ],
+    [
+     "\u05e0\u05d9\u05de\u05d5\u05e7",
+     "Breaks out of a two-week range under 19.6 with a gap and keeps climbing to the day high while QQQ is down; about 65% of yesterday's full volume traded in the first 70 minutes"
+    ],
+    [
+     "\u05e1\u05d8\u05d5\u05e4",
+     "$20.45 (-4.6%)"
+    ],
+    [
+     "\u05d9\u05e2\u05d3",
+     "$23.80 (+11.0%)"
+    ],
+    [
+     "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
+     "22 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 4.9% \u05de\u05d4\u05ea\u05d9\u05e7"
+    ],
+    [
+     "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
+     "$22 (0.2% \u05de\u05d4\u05ea\u05d9\u05e7)"
+    ]
+   ],
+   "opened": "2026-12-30T15:42:13Z",
+   "pnl": 9.75,
+   "qty": 22,
+   "reason": "stop",
+   "ret": 0.02068,
+   "sym": "AVPT",
+   "trigger": "\u05e4\u05e8\u05d9\u05e6\u05d4 \u05de\u05d8\u05d5\u05d5\u05d7 \u05e9\u05dc \u05e9\u05d1\u05d5\u05e2\u05d9\u05d9\u05dd \u05de\u05ea\u05d7\u05ea \u05dc-19.6$, \u05d5\u05d4\u05de\u05e0\u05d9\u05d4 \u05de\u05de\u05e9\u05d9\u05db\u05d4 \u05dc\u05d8\u05e4\u05e1 \u05dc\u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05dd \u05d1\u05d6\u05de\u05df \u05e9-QQQ \u05d9\u05d5\u05e8\u05d3"
   }
  ],
  "id": "claude_discretionary",
@@ -1280,21 +1339,25 @@
   {
    "msg": "VERX stop -> 17.65 (At the day high above the pivot while QQQ falls; stop moves above entry and just under today's low of 17.69)",
    "t": "2026-12-30T19:41:36Z"
+  },
+  {
+   "msg": "SELL 22 AVPT @ 21.89 pnl 9.75 (stop)",
+   "t": "2026-12-30T19:55:00Z"
   }
  ],
  "meta": {},
  "park": {
   "cost": 6073.566305578512,
-  "last": 665.78,
+  "last": 669.64,
   "qty": 9,
   "realized": -4.012594421487506,
   "sym": "QQQ"
  },
  "positions": {
   "ALLT": {
-   "checked_to": "2026-12-30T19:40:00Z",
+   "checked_to": "2026-12-30T20:35:00Z",
    "entry": 10.9655,
-   "last": 10.74,
+   "last": 10.695,
    "meta": {
     "info": [
      [
@@ -1351,9 +1414,9 @@
    "target": 12.2
   },
   "AMPL": {
-   "checked_to": "2026-12-30T19:35:00Z",
+   "checked_to": "2026-12-30T20:35:00Z",
    "entry": 19.6198,
-   "last": 19.345,
+   "last": 19.505,
    "meta": {
     "info": [
      [
@@ -1409,69 +1472,10 @@
    "stop": 19.15,
    "target": 20.9
   },
-  "AVPT": {
-   "checked_to": "2026-12-30T19:40:00Z",
-   "entry": 21.4457,
-   "last": 21.98,
-   "meta": {
-    "info": [
-     [
-      "\u05ea\u05d1\u05e0\u05d9\u05ea",
-      "\u05e4\u05e8\u05d9\u05e6\u05d4 \u05d1\u05e4\u05e2\u05e8 \u05de\u05e2\u05dc 19.58$, \u05d4\u05e9\u05d9\u05d0 \u05e9\u05dc \u05d4\u05e9\u05d1\u05d5\u05e2\u05d9\u05d9\u05dd \u05d4\u05d0\u05d7\u05e8\u05d5\u05e0\u05d9\u05dd"
-     ],
-     [
-      "\u05e9\u05d9\u05e0\u05d5\u05d9 \u05d4\u05d9\u05d5\u05dd",
-      "\u05db-+10.5%, \u05de\u05d5\u05dc QQQ \u05db-0.2%-"
-     ],
-     [
-      "\u05de\u05d7\u05d6\u05d5\u05e8",
-      "\u05db-65% \u05de\u05d4\u05de\u05d7\u05d6\u05d5\u05e8 \u05e9\u05dc \u05db\u05dc \u05d9\u05d5\u05dd \u05d0\u05ea\u05de\u05d5\u05dc \u05e2\u05d3 10:45 \u05d1\u05e0\u05d9\u05d5 \u05d9\u05d5\u05e8\u05e7 (IEX)"
-     ],
-     [
-      "\u05de\u05d5\u05dc \u05d4\u05de\u05d7\u05d9\u05e8 \u05d4\u05de\u05de\u05d5\u05e6\u05e2 \u05d4\u05d9\u05d5\u05de\u05d9",
-      "\u05db-21.4$ \u05de\u05d5\u05dc 20.96$; \u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05dd 21.55$"
-     ],
-     [
-      "\u05d1\u05d3\u05d9\u05e7\u05ea \u05d3\u05d9\u05dc\u05d5\u05dc",
-      "\u05dc\u05d0 \u05e0\u05de\u05e6\u05d0\u05d4 \u05d9\u05d3\u05d9\u05e2\u05d4 \u05e2\u05dc \u05d4\u05e0\u05e4\u05e7\u05d4 \u05d1-Alpaca \u05de\u05d0\u05d6 14.12"
-     ],
-     [
-      "\u05e1\u05d9\u05db\u05d5\u05df \u05e2\u05d9\u05e7\u05e8\u05d9",
-      "\u05dc\u05d0 \u05e0\u05de\u05e6\u05d0\u05d4 \u05d9\u05d3\u05d9\u05e2\u05d4 \u05e9\u05de\u05e1\u05d1\u05d9\u05e8\u05d4 \u05d0\u05ea \u05d4\u05d6\u05d9\u05e0\u05d5\u05e7, \u05d5\u05dc\u05db\u05df \u05d4\u05d5\u05d0 \u05e2\u05dc\u05d5\u05dc \u05dc\u05d4\u05ea\u05e4\u05d5\u05d2\u05d2"
-     ],
-     [
-      "\u05e0\u05d9\u05de\u05d5\u05e7",
-      "Breaks out of a two-week range under 19.6 with a gap and keeps climbing to the day high while QQQ is down; about 65% of yesterday's full volume traded in the first 70 minutes"
-     ],
-     [
-      "\u05e1\u05d8\u05d5\u05e4",
-      "$20.45 (-4.6%)"
-     ],
-     [
-      "\u05d9\u05e2\u05d3",
-      "$23.80 (+11.0%)"
-     ],
-     [
-      "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
-      "22 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 4.9% \u05de\u05d4\u05ea\u05d9\u05e7"
-     ],
-     [
-      "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
-      "$22 (0.2% \u05de\u05d4\u05ea\u05d9\u05e7)"
-     ]
-    ],
-    "trigger": "\u05e4\u05e8\u05d9\u05e6\u05d4 \u05de\u05d8\u05d5\u05d5\u05d7 \u05e9\u05dc \u05e9\u05d1\u05d5\u05e2\u05d9\u05d9\u05dd \u05de\u05ea\u05d7\u05ea \u05dc-19.6$, \u05d5\u05d4\u05de\u05e0\u05d9\u05d4 \u05de\u05de\u05e9\u05d9\u05db\u05d4 \u05dc\u05d8\u05e4\u05e1 \u05dc\u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05dd \u05d1\u05d6\u05de\u05df \u05e9-QQQ \u05d9\u05d5\u05e8\u05d3"
-   },
-   "opened": "2026-12-30T15:42:13Z",
-   "qty": 22,
-   "reason": "Breaks out of a two-week range under 19.6 with a gap and keeps climbing to the day high while QQQ is down; about 65% of yesterday's full volume traded in the first 70 minutes",
-   "stop": 21.9,
-   "target": 23.8
-  },
   "SGHT": {
-   "checked_to": "2026-12-30T19:30:00Z",
+   "checked_to": "2026-12-30T20:35:00Z",
    "entry": 14.9575,
-   "last": 15.37,
+   "last": 15.38,
    "meta": {
     "info": [
      [
@@ -1528,9 +1532,9 @@
    "target": 16.4
   },
   "VERX": {
-   "checked_to": "2026-12-30T19:40:00Z",
+   "checked_to": "2026-12-30T20:35:00Z",
    "entry": 17.5888,
-   "last": 17.96,
+   "last": 18.08,
    "meta": {
     "info": [
      [
