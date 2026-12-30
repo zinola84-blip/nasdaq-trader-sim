@@ -1174,16 +1174,16 @@
  },
  "park": {
   "cost": 6703.279164587671,
-  "last": 667.16,
+  "last": 668.72,
   "qty": 10,
   "realized": 72.87216458767136,
   "sym": "QQQ"
  },
  "positions": {
   "CVLT": {
-   "checked_to": "2026-12-30T20:10:00Z",
+   "checked_to": "2026-12-30T20:25:00Z",
    "entry": 197.3486,
-   "last": 196.04,
+   "last": 197.43,
    "meta": {
     "info": [
      [
