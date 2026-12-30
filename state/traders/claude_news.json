@@ -1061,21 +1061,29 @@
   {
    "msg": "NTSK stop -> 42.90 (Up about 1% since entry and holding above the day's average price; cut the open risk by about half)",
    "t": "2026-12-30T17:41:46Z"
+  },
+  {
+   "msg": "NOTE No new buys. Checked QMCO, up almost 5%, but found no dated company news behind the move, and three of the four holdings are already cybersecurity. NTSK made a new high, so its stop now sits at about breakeven. TLS slipped under the day's average price and keeps its stop under today's low. MRNA is up after the Dec 29 patent appeal win. No bad news found on Alpaca for the holdings.",
+   "t": "2026-12-30T18:41:38Z"
+  },
+  {
+   "msg": "NTSK stop -> 44.00 (New day high at 45.36; stop moves just above the entry price and under the day's average price (44.17))",
+   "t": "2026-12-30T18:41:38Z"
   }
  ],
  "meta": {},
  "park": {
   "cost": 5394.759563636364,
-  "last": 670.91,
+  "last": 669.03,
   "qty": 8,
   "realized": 3.9897636363638185,
   "sym": "QQQ"
  },
  "positions": {
   "GEN": {
-   "checked_to": "2026-12-30T17:40:00Z",
+   "checked_to": "2026-12-30T18:40:00Z",
    "entry": 33.1716,
-   "last": 34.725,
+   "last": 34.685,
    "meta": {
     "info": [
      [
@@ -1132,9 +1140,9 @@
    "target": 35.8
   },
   "MRNA": {
-   "checked_to": "2026-12-30T17:35:00Z",
+   "checked_to": "2026-12-30T18:40:00Z",
    "entry": 251.0955,
-   "last": 259.62,
+   "last": 259.75,
    "meta": {
     "info": [
      [
@@ -1191,9 +1199,9 @@
    "target": 272.0
   },
   "NTSK": {
-   "checked_to": "2026-12-30T17:40:00Z",
+   "checked_to": "2026-12-30T18:40:00Z",
    "entry": 43.947,
-   "last": 44.39,
+   "last": 45.12,
    "meta": {
     "info": [
      [
@@ -1246,13 +1254,13 @@
    "opened": "2026-12-30T15:42:12Z",
    "qty": 33,
    "reason": "Rosenblatt raised its target to $48 from $38 this morning (Buy) while the whole cybersecurity group rallies and QQQ is down; new high after the 40.55 breakout, holding above the day's average price",
-   "stop": 42.9,
+   "stop": 44.0,
    "target": 49.0
   },
   "TLS": {
-   "checked_to": "2026-12-30T17:35:00Z",
+   "checked_to": "2026-12-30T18:35:00Z",
    "entry": 12.9965,
-   "last": 12.99,
+   "last": 12.87,
    "meta": {
     "info": [
      [

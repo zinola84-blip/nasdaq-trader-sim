@@ -1,5 +1,5 @@
 {
- "cash": 445.3699,
+ "cash": 643.1902,
  "closed": [
   {
    "closed": "2026-12-21T16:41:34Z",
@@ -1256,21 +1256,37 @@
   {
    "msg": "VERX stop -> 17.50 (Tight range above the pivot; a drop under today's low of 17.69 and back below 17.5 means the breakout failed)",
    "t": "2026-12-30T17:41:47Z"
+  },
+  {
+   "msg": "NOTE One small buy: AMPL, holding near its day high just under the pivot while QQQ falls. AVPT made a new high, so its stop now locks in a gain. SGHT is at its day low and sits close to its stop, which is above the entry price. ALLT and VERX keep their stops. Skipped gainers already up about 15% or more.",
+   "t": "2026-12-30T18:41:39Z"
+  },
+  {
+   "msg": "AVPT stop -> 21.90 (New day high at 22.74; stop under the last hour's lows, locks in a gain)",
+   "t": "2026-12-30T18:41:39Z"
+  },
+  {
+   "msg": "BUY 24 AMPL @ 19.62 (Up 2% near the day high while QQQ is down 0.8%, just under the 19.64 pivot; turned up from 19.41 over the last half hour. Not broken out yet)",
+   "t": "2026-12-30T18:41:39Z"
+  },
+  {
+   "msg": "UNPARK -1 QQQ @ 668.70",
+   "t": "2026-12-30T18:41:39Z"
   }
  ],
  "meta": {},
  "park": {
-  "cost": 6748.407006198347,
-  "last": 670.91,
-  "qty": 10,
-  "realized": 2.132606198347162,
+  "cost": 6073.566305578512,
+  "last": 669.03,
+  "qty": 9,
+  "realized": -4.012594421487506,
   "sym": "QQQ"
  },
  "positions": {
   "ALLT": {
-   "checked_to": "2026-12-30T17:40:00Z",
+   "checked_to": "2026-12-30T18:40:00Z",
    "entry": 10.9655,
-   "last": 10.89,
+   "last": 10.91,
    "meta": {
     "info": [
      [
@@ -1326,10 +1342,68 @@
    "stop": 10.5,
    "target": 12.2
   },
+  "AMPL": {
+   "entry": 19.6198,
+   "last": 19.61,
+   "meta": {
+    "info": [
+     [
+      "\u05e9\u05d9\u05e0\u05d5\u05d9 \u05d4\u05d9\u05d5\u05dd",
+      "\u05db-+2.0%, \u05de\u05d5\u05dc QQQ \u05db-0.8%-"
+     ],
+     [
+      "\u05ea\u05d1\u05e0\u05d9\u05ea",
+      "\u05d4\u05ea\u05db\u05d5\u05d5\u05e6\u05d5\u05ea \u05de\u05ea\u05d7\u05ea \u05dc\u05e4\u05d9\u05d1\u05d5\u05d8 19.64$; \u05e2\u05d3\u05d9\u05d9\u05df \u05dc\u05d0 \u05e4\u05e8\u05e6\u05d4"
+     ],
+     [
+      "\u05de\u05d5\u05dc \u05d4\u05de\u05d7\u05d9\u05e8 \u05d4\u05de\u05de\u05d5\u05e6\u05e2 \u05d4\u05d9\u05d5\u05de\u05d9",
+      "19.61$ \u05de\u05d5\u05dc 19.48$; \u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05dd 19.68$ (IEX)"
+     ],
+     [
+      "\u05de\u05d7\u05d6\u05d5\u05e8",
+      "\u05db-62% \u05de\u05de\u05d7\u05d6\u05d5\u05e8 \u05db\u05dc \u05d9\u05d5\u05dd \u05d0\u05ea\u05de\u05d5\u05dc, \u05e2\u05d3 13:40 \u05d1\u05e0\u05d9\u05d5 \u05d9\u05d5\u05e8\u05e7 (IEX)"
+     ],
+     [
+      "\u05d1\u05d3\u05d9\u05e7\u05ea \u05d3\u05d9\u05dc\u05d5\u05dc",
+      "\u05dc\u05d0 \u05e0\u05de\u05e6\u05d0\u05d4 \u05d9\u05d3\u05d9\u05e2\u05d4 \u05e2\u05dc \u05d4\u05e0\u05e4\u05e7\u05d4 \u05d1-Alpaca \u05de\u05d0\u05d6 25.11"
+     ],
+     [
+      "\u05e1\u05d9\u05db\u05d5\u05df \u05e2\u05d9\u05e7\u05e8\u05d9",
+      "\u05e4\u05e8\u05d9\u05e6\u05d4 \u05db\u05d5\u05e9\u05dc\u05ea \u05d1\u05e9\u05d5\u05e7 \u05d9\u05d5\u05e8\u05d3; \u05d4\u05e1\u05d8\u05d5\u05e4 \u05de\u05ea\u05d7\u05ea \u05dc\u05e9\u05e4\u05dc \u05d4\u05d9\u05d5\u05dd, 19.23$"
+     ],
+     [
+      "\u05e0\u05d9\u05de\u05d5\u05e7",
+      "Up 2% near the day high while QQQ is down 0.8%, just under the 19.64 pivot; turned up from 19.41 over the last half hour. Not broken out yet"
+     ],
+     [
+      "\u05e1\u05d8\u05d5\u05e4",
+      "$19.15 (-2.3%)"
+     ],
+     [
+      "\u05d9\u05e2\u05d3",
+      "$20.90 (+6.6%)"
+     ],
+     [
+      "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
+      "24 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 4.9% \u05de\u05d4\u05ea\u05d9\u05e7"
+     ],
+     [
+      "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
+      "$11 (0.1% \u05de\u05d4\u05ea\u05d9\u05e7)"
+     ]
+    ],
+    "trigger": "\u05d4\u05de\u05e0\u05d9\u05d4 \u05e2\u05d5\u05dc\u05d4 2% \u05d1\u05d6\u05de\u05df \u05e9-QQQ \u05d9\u05d5\u05e8\u05d3, \u05d5\u05e0\u05de\u05e6\u05d0\u05ea \u05de\u05de\u05e9 \u05de\u05ea\u05d7\u05ea \u05dc\u05e0\u05e7\u05d5\u05d3\u05ea \u05d4\u05e4\u05e8\u05d9\u05e6\u05d4, 19.64$"
+   },
+   "opened": "2026-12-30T18:41:39Z",
+   "qty": 24,
+   "reason": "Up 2% near the day high while QQQ is down 0.8%, just under the 19.64 pivot; turned up from 19.41 over the last half hour. Not broken out yet",
+   "stop": 19.15,
+   "target": 20.9
+  },
   "AVPT": {
-   "checked_to": "2026-12-30T17:40:00Z",
+   "checked_to": "2026-12-30T18:40:00Z",
    "entry": 21.4457,
-   "last": 22.06,
+   "last": 22.645,
    "meta": {
     "info": [
      [
@@ -1382,13 +1456,13 @@
    "opened": "2026-12-30T15:42:13Z",
    "qty": 22,
    "reason": "Breaks out of a two-week range under 19.6 with a gap and keeps climbing to the day high while QQQ is down; about 65% of yesterday's full volume traded in the first 70 minutes",
-   "stop": 21.2,
+   "stop": 21.9,
    "target": 23.8
   },
   "SGHT": {
-   "checked_to": "2026-12-30T17:30:00Z",
+   "checked_to": "2026-12-30T18:35:00Z",
    "entry": 14.9575,
-   "last": 15.47,
+   "last": 15.31,
    "meta": {
     "info": [
      [
@@ -1445,9 +1519,9 @@
    "target": 16.4
   },
   "VERX": {
-   "checked_to": "2026-12-30T17:35:00Z",
+   "checked_to": "2026-12-30T18:35:00Z",
    "entry": 17.5888,
-   "last": 17.8,
+   "last": 17.775,
    "meta": {
     "info": [
      [
