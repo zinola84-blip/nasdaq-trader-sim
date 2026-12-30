@@ -1018,17 +1018,13 @@
   }
  ],
  "meta": {
-  "day": "2026-12-29",
-  "traded": [
-   "ALM",
-   "ALVO",
-   "HLIT"
-  ],
-  "trades_today": 3
+  "day": "2026-12-30",
+  "traded": [],
+  "trades_today": 0
  },
  "park": {
   "cost": 9458.074704227405,
-  "last": 674.54,
+  "last": 677.37,
   "qty": 14,
   "realized": 71.04910422740556,
   "sym": "QQQ"
