@@ -574,7 +574,7 @@
  "meta": {},
  "park": {
   "cost": 1343.824141025641,
-  "last": 661.5,
+  "last": 662.11,
   "qty": 2,
   "realized": -13.39925897435944,
   "sym": "QQQ"
@@ -677,9 +677,9 @@
    "target": null
   },
   "RPD": {
-   "checked_to": "2026-12-31T15:35:00Z",
+   "checked_to": "2026-12-31T15:40:00Z",
    "entry": 24.7474,
-   "last": 22.93,
+   "last": 23.02,
    "meta": {
     "high": 25.01,
     "info": [

@@ -1,5 +1,5 @@
 {
- "cash": 618.7824,
+ "cash": 349.3561,
  "closed": [
   {
    "closed": "2026-12-21T18:00:00Z",
@@ -1235,6 +1235,14 @@
   {
    "msg": "ERROR TypeError: '>=' not supported between instances of 'NoneType' and 'int'",
    "t": "2026-12-31T15:40:52Z"
+  },
+  {
+   "msg": "BUY 4 JAZZ @ 232.80 (research plan)",
+   "t": "2026-12-31T15:42:24Z"
+  },
+  {
+   "msg": "UNPARK -1 QQQ @ 661.78",
+   "t": "2026-12-31T15:42:24Z"
   }
  ],
  "meta": {
@@ -1243,17 +1251,17 @@
    "final": true,
    "status": {
     "GEN": "kept",
-    "JAZZ": "no price yet",
+    "JAZZ": "bought",
     "MRNA": "kept",
     "NTSK": "kept"
    }
   }
  },
  "park": {
-  "cost": 7393.118263636364,
-  "last": 661.5,
-  "qty": 11,
-  "realized": 3.9897636363638185,
+  "cost": 6721.016603305785,
+  "last": 662.11,
+  "qty": 10,
+  "realized": -6.332996694214671,
   "sym": "QQQ"
  },
  "positions": {
@@ -1319,10 +1327,66 @@
    "stop": 34.05,
    "target": 36.5
   },
+  "JAZZ": {
+   "entry": 232.8013,
+   "last": 232.685,
+   "meta": {
+    "exit_by": "2027-01-07",
+    "info": [
+     [
+      "\u05d4\u05e1\u05d9\u05d1\u05d4",
+      "Stifel \u05d4\u05e2\u05dc\u05ea\u05d4 \u05d4\u05d9\u05d5\u05dd \u05d9\u05e2\u05d3 \u05dc-300$ (\u05de-275$) \u05d5\u05d4\u05e9\u05d0\u05d9\u05e8\u05d4 \u05d4\u05de\u05dc\u05e6\u05ea \u05e7\u05e0\u05d9\u05d9\u05d4, \u05d0\u05d1\u05dc \u05d4\u05de\u05e0\u05d9\u05d4 \u05d9\u05e8\u05d3\u05d4 2.6% \u05e2\u05dd \u05d4\u05e9\u05d5\u05e7. \u05d1\u05d7\u05d5\u05d3\u05e9 \u05d4\u05d1\u05d0 \u05d4\u05d7\u05d1\u05e8\u05d4 \u05de\u05e6\u05d9\u05d2\u05d4 \u05d1\u05db\u05e0\u05e1 \u05d4\u05d1\u05e8\u05d9\u05d0\u05d5\u05ea \u05e9\u05dc JPMorgan."
+     ],
+     [
+      "\u05d4\u05d8\u05d9\u05e2\u05d5\u05df \u05d4\u05e0\u05d2\u05d3\u05d9",
+      "Bernstein \u05d4\u05d5\u05e8\u05d9\u05d3\u05d4 \u05d9\u05e2\u05d3 \u05dc-220$ \u05d1\u05d2\u05dc\u05dc \u05ea\u05d7\u05e8\u05d5\u05ea, \u05d5\u05d4\u05de\u05e0\u05d9\u05d4 \u05d7\u05dc\u05e9\u05d4 \u05de\u05d4\u05e9\u05d5\u05e7 \u05db\u05d1\u05e8 \u05d7\u05d5\u05d3\u05e9."
+     ],
+     [
+      "\u05de\u05e7\u05d5\u05e8 (\u05d0\u05e0\u05dc\u05d9\u05e1\u05d8, \u05d7\u05d5\u05d6\u05e7 2/3, 2026-12-30)",
+      "Stifel \u05de\u05e2\u05dc\u05d4 \u05d9\u05e2\u05d3 \u05dc-Jazz \u05dc-300$ \u05de-275$, \u05d4\u05de\u05dc\u05e6\u05ea \u05e7\u05e0\u05d9\u05d9\u05d4 \u00b7 https://www.marketscreener.com/news/stifel-adjusts-price-target-on-jazz-pharmaceuticals-public-to-300-from-275-maintains-buy-rating-ce7959d8de8ff526"
+     ],
+     [
+      "\u05de\u05e7\u05d5\u05e8 (other, \u05d7\u05d5\u05d6\u05e7 1/3, 2026-12-30)",
+      "Tickeron: \u05e1\u05d9\u05db\u05d5\u05dd \u05e2\u05dc Jazz, \u05d6\u05e8\u05d6\u05d9\u05dd \u05d5\u05e1\u05d9\u05db\u05d5\u05e0\u05d9\u05dd \u00b7 https://tickeron.com/blogs/jazz-pharmaceuticals-jazz-stifel-s-300-target-points-to-29-upside-as-ziihera-s-2027-ramp-takes-shape-82518/"
+     ],
+     [
+      "\u05ea\u05e0\u05d0\u05d9 \u05d4\u05db\u05e0\u05d9\u05e1\u05d4",
+      "\u05d1\u05e4\u05ea\u05d9\u05d7\u05d4 \u00b7 \u05dc\u05d0 \u05de\u05e2\u05dc $235.00 \u00b7 \u05e2\u05d3 15:30 \u05e0\u05d9\u05d5 \u05d9\u05d5\u05e8\u05e7"
+     ],
+     [
+      "\u05d9\u05e6\u05d9\u05d0\u05d4 \u05de\u05ea\u05d5\u05db\u05e0\u05e0\u05ea",
+      "\u05e1\u05d8\u05d5\u05e4, \u05d9\u05e2\u05d3, \u05d0\u05d5 15:45 \u05e0\u05d9\u05d5 \u05d9\u05d5\u05e8\u05e7 \u05d1-2027-01-07"
+     ],
+     [
+      "\u05e1\u05d8\u05d5\u05e4",
+      "$223.50 (-3.9%)"
+     ],
+     [
+      "\u05d9\u05e2\u05d3",
+      "$252.50 (+8.5%)"
+     ],
+     [
+      "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
+      "4 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 9.6% \u05de\u05d4\u05ea\u05d9\u05e7"
+     ],
+     [
+      "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
+      "$37 (0.4% \u05de\u05d4\u05ea\u05d9\u05e7)"
+     ]
+    ],
+    "plan_day": "2026-12-31",
+    "trigger": "\u05ea\u05d5\u05db\u05e0\u05d9\u05ea \u05d4\u05de\u05d7\u05e7\u05e8: Stifel \u05d4\u05e2\u05dc\u05ea\u05d4 \u05d4\u05d9\u05d5\u05dd \u05d9\u05e2\u05d3 \u05dc-300$ (\u05de-275$) \u05d5\u05d4\u05e9\u05d0\u05d9\u05e8\u05d4 \u05d4\u05de\u05dc\u05e6\u05ea \u05e7\u05e0\u05d9\u05d9\u05d4, \u05d0\u05d1\u05dc \u05d4\u05de\u05e0\u05d9\u05d4 \u05d9\u05e8\u05d3\u05d4 2.6% \u05e2\u05dd \u05d4\u05e9\u05d5\u05e7. \u05d1\u05d7\u05d5\u05d3\u05e9 \u05d4\u05d1\u05d0 \u05d4\u05d7\u05d1\u05e8\u05d4 \u05de\u05e6\u05d9\u05d2\u05d4 \u05d1\u05db\u05e0\u05e1 \u05d4\u05d1\u05e8\u05d9\u05d0"
+   },
+   "opened": "2026-12-31T15:42:24Z",
+   "qty": 4,
+   "reason": "research plan",
+   "stop": 223.5,
+   "target": 252.5
+  },
   "MRNA": {
    "checked_to": "2026-12-30T20:35:00Z",
    "entry": 251.0955,
-   "last": 258.01,
+   "last": 257.355,
    "meta": {
     "exit_by": "2027-01-07",
     "info": [
