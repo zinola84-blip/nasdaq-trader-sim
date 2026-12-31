@@ -677,7 +677,7 @@
  "meta": {},
  "park": {
   "cost": 0.0,
-  "last": 662.175,
+  "last": 662.84,
   "qty": 0,
   "realized": -34.01770000000056,
   "sym": "QQQ"
@@ -732,11 +732,11 @@
    "target": null
   },
   "ARQQ": {
-   "checked_to": "2026-12-31T20:10:00Z",
+   "checked_to": "2026-12-31T20:15:00Z",
    "entry": 20.03,
-   "last": 23.24,
+   "last": 23.36,
    "meta": {
-    "high": 23.24,
+    "high": 23.36,
     "info": [
      [
       "\u05e2\u05dc\u05d9\u05d9\u05d4 \u05d4\u05d9\u05d5\u05dd",
@@ -776,13 +776,13 @@
    "opened": "2026-12-29T14:45:14Z",
    "qty": 98,
    "reason": "chase +10.2% today",
-   "stop": 20.916,
+   "stop": 21.024,
    "target": null
   },
   "RPD": {
-   "checked_to": "2026-12-31T20:10:00Z",
+   "checked_to": "2026-12-31T20:15:00Z",
    "entry": 24.7474,
-   "last": 23.25,
+   "last": 23.32,
    "meta": {
     "high": 25.01,
     "info": [
@@ -828,9 +828,9 @@
    "target": null
   },
   "SILC": {
-   "checked_to": "2026-12-31T20:10:00Z",
+   "checked_to": "2026-12-31T20:15:00Z",
    "entry": 53.2766,
-   "last": 49.76,
+   "last": 49.82,
    "meta": {
     "high": 53.25,
     "info": [
@@ -877,9 +877,9 @@
   },
   "SLS": {
    "entry": 10.3252,
-   "last": 10.32,
+   "last": 10.37,
    "meta": {
-    "high": 10.32,
+    "high": 10.37,
     "info": [
      [
       "\u05e2\u05dc\u05d9\u05d9\u05d4 \u05d4\u05d9\u05d5\u05dd",
@@ -919,7 +919,7 @@
    "opened": "2026-12-31T20:15:14Z",
    "qty": 192,
    "reason": "chase +8.3% today",
-   "stop": 9.288,
+   "stop": 9.333,
    "target": null
   }
  }
