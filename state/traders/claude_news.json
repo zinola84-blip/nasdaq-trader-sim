@@ -1164,7 +1164,7 @@
    "final": true,
    "status": {
     "GEN": "kept",
-    "JAZZ": "waiting for the open",
+    "JAZZ": "no price yet",
     "MRNA": "kept",
     "NTSK": "kept"
    }
@@ -1172,7 +1172,7 @@
  },
  "park": {
   "cost": 6060.852463636364,
-  "last": 664.41,
+  "last": 666.78,
   "qty": 9,
   "realized": 3.9897636363638185,
   "sym": "QQQ"
@@ -1181,7 +1181,7 @@
   "GEN": {
    "checked_to": "2026-12-30T20:40:00Z",
    "entry": 33.1716,
-   "last": 34.645,
+   "last": 34.9,
    "meta": {
     "exit_by": "2027-01-07",
     "info": [
@@ -1243,7 +1243,7 @@
   "MRNA": {
    "checked_to": "2026-12-30T20:35:00Z",
    "entry": 251.0955,
-   "last": 256.68,
+   "last": 259.03,
    "meta": {
     "exit_by": "2027-01-07",
     "info": [
@@ -1305,7 +1305,7 @@
   "NTSK": {
    "checked_to": "2026-12-30T20:40:00Z",
    "entry": 43.947,
-   "last": 44.19,
+   "last": 44.59,
    "meta": {
     "exit_by": "2027-01-07",
     "info": [
