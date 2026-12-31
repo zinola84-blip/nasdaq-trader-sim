@@ -1,5 +1,5 @@
 {
- "cash": 147.8108,
+ "cash": 346.3497,
  "closed": [
   {
    "closed": "2026-12-21T16:41:34Z",
@@ -1607,6 +1607,14 @@
   {
    "msg": "PARK +3 QQQ @ 664.74",
    "t": "2026-12-31T14:45:16Z"
+  },
+  {
+   "msg": "BUY 16 SAIL @ 28.91 (research plan)",
+   "t": "2026-12-31T15:40:52Z"
+  },
+  {
+   "msg": "UNPARK -1 QQQ @ 661.17",
+   "t": "2026-12-31T15:40:52Z"
   }
  ],
  "meta": {
@@ -1614,16 +1622,73 @@
    "day": "2026-12-31",
    "final": true,
    "status": {
-    "SAIL": "waiting: above max price"
+    "SAIL": "bought"
    }
   }
  },
  "park": {
-  "cost": 9407.522505578512,
-  "last": 664.42,
-  "qty": 14,
-  "realized": -4.012594421487506,
+  "cost": 8735.556612322904,
+  "last": 661.5,
+  "qty": 13,
+  "realized": -14.809187677095451,
   "sym": "QQQ"
  },
- "positions": {}
+ "positions": {
+  "SAIL": {
+   "entry": 28.9144,
+   "last": 28.9,
+   "meta": {
+    "exit_by": "2027-01-07",
+    "info": [
+     [
+      "\u05d4\u05e1\u05d9\u05d1\u05d4",
+      "\u05d4\u05db\u05e1\u05e3 \u05d6\u05e8\u05dd \u05d4\u05d9\u05d5\u05dd \u05dc\u05e1\u05d9\u05d9\u05d1\u05e8. SailPoint \u05e9\u05d1\u05e8\u05d4 \u05e9\u05d9\u05d0 \u05e9\u05dc 28.95$ \u05e2\u05dd \u05d9\u05e2\u05d3\u05d9\u05dd \u05e9\u05dc 30$ \u05e2\u05d3 32$ \u05de\u05db\u05de\u05d4 \u05d1\u05ea\u05d9 \u05d4\u05e9\u05e7\u05e2\u05d5\u05ea. \u05e7\u05d5\u05e0\u05d9\u05dd \u05e8\u05e7 \u05d0\u05dd \u05d4\u05d9\u05d0 \u05d7\u05d5\u05d6\u05e8\u05ea \u05dc\u05d0\u05d6\u05d5\u05e8 \u05d4\u05e4\u05e8\u05d9\u05e6\u05d4."
+     ],
+     [
+      "\u05d4\u05d8\u05d9\u05e2\u05d5\u05df \u05d4\u05e0\u05d2\u05d3\u05d9",
+      "\u05de\u05d5\u05d3\u05dc \u05d4\u05e9\u05d5\u05d5\u05d9 \u05e9\u05dc InvestingPro \u05e8\u05d5\u05d0\u05d4 \u05d0\u05d5\u05ea\u05d4 \u05d9\u05e7\u05e8\u05d4, \u05d5\u05d4\u05d9\u05e2\u05d3\u05d9\u05dd \u05e7\u05e8\u05d5\u05d1\u05d9\u05dd \u05de\u05d0\u05d5\u05d3 \u05dc\u05de\u05d7\u05d9\u05e8."
+     ],
+     [
+      "\u05de\u05e7\u05d5\u05e8 (\u05d7\u05d3\u05e9\u05d5\u05ea, \u05d7\u05d5\u05d6\u05e7 2/3, 2026-12-30)",
+      "Investing.com: SailPoint \u05d1\u05e9\u05d9\u05d0, \u05d9\u05e2\u05d3\u05d9 \u05d4\u05d0\u05e0\u05dc\u05d9\u05e1\u05d8\u05d9\u05dd \u00b7 https://www.investing.com/news/company-news/sailpoint-stock-hits-alltime-high-at-2895-usd-93CH-5107452"
+     ],
+     [
+      "\u05de\u05e7\u05d5\u05e8 (\u05d7\u05d3\u05e9\u05d5\u05ea, \u05d7\u05d5\u05d6\u05e7 2/3, 2026-12-30)",
+      "Unusual Whales: \u05e1\u05d9\u05db\u05d5\u05dd \u05d4\u05e1\u05d2\u05d9\u05e8\u05d4, \u05e8\u05d0\u05dc\u05d9 \u05e1\u05d9\u05d9\u05d1\u05e8 \u05d5\u05e4\u05e8\u05d5\u05d8\u05d5\u05e7\u05d5\u05dc \u05d4\u05e4\u05d3 \u00b7 https://unusualwhales.com/news/stock-market-close-fed-minutes-cybersecurity-rally-2026-12-30"
+     ],
+     [
+      "\u05ea\u05e0\u05d0\u05d9 \u05d4\u05db\u05e0\u05d9\u05e1\u05d4",
+      "\u05e2\u05d3 $29.00 \u00b7 \u05dc\u05d0 \u05de\u05e2\u05dc $29.00 \u00b7 \u05e2\u05d3 15:00 \u05e0\u05d9\u05d5 \u05d9\u05d5\u05e8\u05e7"
+     ],
+     [
+      "\u05d9\u05e6\u05d9\u05d0\u05d4 \u05de\u05ea\u05d5\u05db\u05e0\u05e0\u05ea",
+      "\u05e1\u05d8\u05d5\u05e4, \u05d9\u05e2\u05d3, \u05d0\u05d5 15:45 \u05e0\u05d9\u05d5 \u05d9\u05d5\u05e8\u05e7 \u05d1-2027-01-07"
+     ],
+     [
+      "\u05e1\u05d8\u05d5\u05e4",
+      "$27.60 (-4.5%)"
+     ],
+     [
+      "\u05d9\u05e2\u05d3",
+      "$31.20 (+8.0%)"
+     ],
+     [
+      "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
+      "16 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 4.9% \u05de\u05d4\u05ea\u05d9\u05e7"
+     ],
+     [
+      "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
+      "$21 (0.2% \u05de\u05d4\u05ea\u05d9\u05e7)"
+     ]
+    ],
+    "plan_day": "2026-12-31",
+    "trigger": "\u05ea\u05d5\u05db\u05e0\u05d9\u05ea \u05d4\u05de\u05d7\u05e7\u05e8: \u05d4\u05db\u05e1\u05e3 \u05d6\u05e8\u05dd \u05d4\u05d9\u05d5\u05dd \u05dc\u05e1\u05d9\u05d9\u05d1\u05e8. SailPoint \u05e9\u05d1\u05e8\u05d4 \u05e9\u05d9\u05d0 \u05e9\u05dc 28.95$ \u05e2\u05dd \u05d9\u05e2\u05d3\u05d9\u05dd \u05e9\u05dc 30$ \u05e2\u05d3 32$ \u05de\u05db\u05de\u05d4 \u05d1\u05ea\u05d9 \u05d4\u05e9\u05e7\u05e2\u05d5\u05ea. \u05e7\u05d5\u05e0\u05d9\u05dd \u05e8\u05e7 \u05d0\u05dd \u05d4\u05d9\u05d0 \u05d7\u05d5\u05d6\u05e8\u05ea \u05dc\u05d0\u05d6\u05d5\u05e8 \u05d4"
+   },
+   "opened": "2026-12-31T15:40:52Z",
+   "qty": 16,
+   "reason": "research plan",
+   "stop": 27.6,
+   "target": 31.2
+  }
+ }
 }
