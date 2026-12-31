@@ -1,5 +1,5 @@
 {
- "cash": 339.172,
+ "cash": 243.4609,
  "closed": [
   {
    "closed": "2026-12-28T17:40:00Z",
@@ -13,6 +13,121 @@
    "reason": "stop (gap)",
    "ret": -0.05463,
    "sym": "BBIO",
+   "trigger": null
+  },
+  {
+   "closed": "2026-12-31T14:45:16Z",
+   "entry": 31.2856,
+   "entry_reason": "VCP breakout over 30.75",
+   "exit": 30.6946,
+   "info": null,
+   "opened": "2026-12-16T18:18:51Z",
+   "pnl": -23.05,
+   "qty": 39,
+   "reason": "plan switch: not supported by the research",
+   "ret": -0.01889,
+   "sym": "CBLL",
+   "trigger": null
+  },
+  {
+   "closed": "2026-12-31T14:45:16Z",
+   "entry": 7.7389,
+   "entry_reason": "VCP breakout over 7.73",
+   "exit": 7.7461,
+   "info": null,
+   "opened": "2026-12-18T15:40:54Z",
+   "pnl": 0.01,
+   "qty": 1,
+   "reason": "plan switch: not supported by the research",
+   "ret": 0.00093,
+   "sym": "CCC",
+   "trigger": null
+  },
+  {
+   "closed": "2026-12-31T14:45:16Z",
+   "entry": 87.1035,
+   "entry_reason": "VCP breakout over 87.00",
+   "exit": 87.2014,
+   "info": null,
+   "opened": "2026-12-17T17:40:46Z",
+   "pnl": 2.15,
+   "qty": 22,
+   "reason": "plan switch: not supported by the research",
+   "ret": 0.00112,
+   "sym": "GSAT",
+   "trigger": null
+  },
+  {
+   "closed": "2026-12-31T14:45:16Z",
+   "entry": 734.6671,
+   "entry_reason": "VCP breakout over 732.97",
+   "exit": 719.1502,
+   "info": [
+    [
+     "\u05de\u05d2\u05de\u05d4",
+     "\u05de\u05d7\u05d9\u05e8 > SMA50 $669.11 > SMA150 $587.93 > SMA200 $582.58 (\u05e2\u05d5\u05dc\u05d4)"
+    ],
+    [
+     "\u05de\u05d5\u05dc \u05e9\u05d9\u05d0 52 \u05e9\u05d1\u05d5\u05e2\u05d5\u05ea",
+     "+0.0%"
+    ],
+    [
+     "\u05de\u05e2\u05dc \u05e9\u05e4\u05dc 52 \u05e9\u05d1\u05d5\u05e2\u05d5\u05ea",
+     "+46.7%"
+    ],
+    [
+     "\u05d1\u05e1\u05d9\u05e1 10 \u05d9\u05de\u05d9\u05dd",
+     "$684.00 \u2013 $732.97 \u00b7 \u05e8\u05d5\u05d7\u05d1 6.7%"
+    ],
+    [
+     "\u05d9\u05d9\u05d1\u05d5\u05e9 \u05de\u05d7\u05d6\u05d5\u05e8",
+     "\u05de\u05de\u05d5\u05e6\u05e2 10 \u05d9\u05de\u05d9\u05dd = 88.8% \u05de\u05de\u05de\u05d5\u05e6\u05e2 50"
+    ],
+    [
+     "\u05ea\u05e9\u05d5\u05d0\u05d4 3 \u05d7\u05d5\u05d3\u05e9\u05d9\u05dd",
+     "+41.0%"
+    ],
+    [
+     "\u05db\u05dc\u05dc \u05d9\u05e6\u05d9\u05d0\u05d4",
+     "\u05d9\u05e2\u05d3 25%, \u05e1\u05d8\u05d5\u05e4 \u05dc\u05e0\u05e7\u05d5\u05d3\u05ea \u05db\u05e0\u05d9\u05e1\u05d4 \u05d1-10%+, \u05e1\u05d2\u05d9\u05e8\u05d4 \u05de\u05ea\u05d7\u05ea SMA50"
+    ],
+    [
+     "\u05e1\u05d8\u05d5\u05e4",
+     "$684.00 (-6.9%)"
+    ],
+    [
+     "\u05d9\u05e2\u05d3",
+     "$917.88 (+25.0%)"
+    ],
+    [
+     "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
+     "1 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 7.3% \u05de\u05d4\u05ea\u05d9\u05e7"
+    ],
+    [
+     "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
+     "$50 (0.5% \u05de\u05d4\u05ea\u05d9\u05e7)"
+    ]
+   ],
+   "opened": "2026-12-28T17:45:15Z",
+   "pnl": -15.52,
+   "qty": 1,
+   "reason": "plan switch: not supported by the research",
+   "ret": -0.02112,
+   "sym": "IDXX",
+   "trigger": "\u05e4\u05e8\u05d9\u05e6\u05d4 \u05de\u05e2\u05dc \u05d1\u05e1\u05d9\u05e1 \u05e6\u05e8 \u05e9\u05dc 10 \u05d9\u05de\u05d9\u05dd ($732.97) \u05d1\u05de\u05d2\u05de\u05d4 \u05e2\u05d5\u05dc\u05d4"
+  },
+  {
+   "closed": "2026-12-31T14:45:16Z",
+   "entry": 27.1936,
+   "entry_reason": "VCP breakout over 26.61",
+   "exit": 27.5962,
+   "info": null,
+   "opened": "2026-12-18T15:40:54Z",
+   "pnl": 20.13,
+   "qty": 50,
+   "reason": "plan switch: not supported by the research",
+   "ret": 0.0148,
+   "sym": "SGRY",
    "trigger": null
   }
  ],
@@ -65,6 +180,30 @@
   {
    "msg": "PLTR stop to breakeven",
    "t": "2026-12-30T20:45:15Z"
+  },
+  {
+   "msg": "SELL 39 CBLL @ 30.69 pnl -23.05 (plan switch: not supported by the research)",
+   "t": "2026-12-31T14:45:16Z"
+  },
+  {
+   "msg": "SELL 1 CCC @ 7.75 pnl 0.01 (plan switch: not supported by the research)",
+   "t": "2026-12-31T14:45:16Z"
+  },
+  {
+   "msg": "SELL 22 GSAT @ 87.20 pnl 2.15 (plan switch: not supported by the research)",
+   "t": "2026-12-31T14:45:16Z"
+  },
+  {
+   "msg": "SELL 1 IDXX @ 719.15 pnl -15.52 (plan switch: not supported by the research)",
+   "t": "2026-12-31T14:45:16Z"
+  },
+  {
+   "msg": "SELL 50 SGRY @ 27.60 pnl 20.13 (plan switch: not supported by the research)",
+   "t": "2026-12-31T14:45:16Z"
+  },
+  {
+   "msg": "PARK +8 QQQ @ 664.74",
+   "t": "2026-12-31T14:45:16Z"
   }
  ],
  "meta": {
@@ -79,9 +218,9 @@
   }
  },
  "park": {
-  "cost": 675.8878,
-  "last": 668.55,
-  "qty": 1,
+  "cost": 5993.8254,
+  "last": 664.41,
+  "qty": 9,
   "realized": 0.0,
   "sym": "QQQ"
  },
@@ -89,7 +228,7 @@
   "AVAH": {
    "checked_to": "2026-12-30T20:40:00Z",
    "entry": 13.2066,
-   "last": 13.37,
+   "last": 13.305,
    "meta": {
     "exit_by": "2027-01-05",
     "plan_day": "2026-12-31",
@@ -116,102 +255,10 @@
    "stop": 63.0,
    "target": 77.0
   },
-  "CBLL": {
-   "checked_to": "2026-12-30T20:30:00Z",
-   "entry": 31.2856,
-   "last": 30.83,
-   "meta": {},
-   "opened": "2026-12-16T18:18:51Z",
-   "qty": 39,
-   "reason": "VCP breakout over 30.75",
-   "stop": 28.7684,
-   "target": 39.0875
-  },
-  "CCC": {
-   "checked_to": "2026-12-30T20:30:00Z",
-   "entry": 7.7389,
-   "last": 7.75,
-   "meta": {},
-   "opened": "2026-12-18T15:40:54Z",
-   "qty": 1,
-   "reason": "VCP breakout over 7.73",
-   "stop": 7.7,
-   "target": 9.6688
-  },
-  "GSAT": {
-   "checked_to": "2026-12-30T20:35:00Z",
-   "entry": 87.1035,
-   "last": 87.32,
-   "meta": {},
-   "opened": "2026-12-17T17:40:46Z",
-   "qty": 22,
-   "reason": "VCP breakout over 87.00",
-   "stop": 85.82,
-   "target": 108.825
-  },
-  "IDXX": {
-   "checked_to": "2026-12-30T20:40:00Z",
-   "entry": 734.6671,
-   "last": 725.18,
-   "meta": {
-    "info": [
-     [
-      "\u05de\u05d2\u05de\u05d4",
-      "\u05de\u05d7\u05d9\u05e8 > SMA50 $669.11 > SMA150 $587.93 > SMA200 $582.58 (\u05e2\u05d5\u05dc\u05d4)"
-     ],
-     [
-      "\u05de\u05d5\u05dc \u05e9\u05d9\u05d0 52 \u05e9\u05d1\u05d5\u05e2\u05d5\u05ea",
-      "+0.0%"
-     ],
-     [
-      "\u05de\u05e2\u05dc \u05e9\u05e4\u05dc 52 \u05e9\u05d1\u05d5\u05e2\u05d5\u05ea",
-      "+46.7%"
-     ],
-     [
-      "\u05d1\u05e1\u05d9\u05e1 10 \u05d9\u05de\u05d9\u05dd",
-      "$684.00 \u2013 $732.97 \u00b7 \u05e8\u05d5\u05d7\u05d1 6.7%"
-     ],
-     [
-      "\u05d9\u05d9\u05d1\u05d5\u05e9 \u05de\u05d7\u05d6\u05d5\u05e8",
-      "\u05de\u05de\u05d5\u05e6\u05e2 10 \u05d9\u05de\u05d9\u05dd = 88.8% \u05de\u05de\u05de\u05d5\u05e6\u05e2 50"
-     ],
-     [
-      "\u05ea\u05e9\u05d5\u05d0\u05d4 3 \u05d7\u05d5\u05d3\u05e9\u05d9\u05dd",
-      "+41.0%"
-     ],
-     [
-      "\u05db\u05dc\u05dc \u05d9\u05e6\u05d9\u05d0\u05d4",
-      "\u05d9\u05e2\u05d3 25%, \u05e1\u05d8\u05d5\u05e4 \u05dc\u05e0\u05e7\u05d5\u05d3\u05ea \u05db\u05e0\u05d9\u05e1\u05d4 \u05d1-10%+, \u05e1\u05d2\u05d9\u05e8\u05d4 \u05de\u05ea\u05d7\u05ea SMA50"
-     ],
-     [
-      "\u05e1\u05d8\u05d5\u05e4",
-      "$684.00 (-6.9%)"
-     ],
-     [
-      "\u05d9\u05e2\u05d3",
-      "$917.88 (+25.0%)"
-     ],
-     [
-      "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
-      "1 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 7.3% \u05de\u05d4\u05ea\u05d9\u05e7"
-     ],
-     [
-      "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
-      "$50 (0.5% \u05de\u05d4\u05ea\u05d9\u05e7)"
-     ]
-    ],
-    "trigger": "\u05e4\u05e8\u05d9\u05e6\u05d4 \u05de\u05e2\u05dc \u05d1\u05e1\u05d9\u05e1 \u05e6\u05e8 \u05e9\u05dc 10 \u05d9\u05de\u05d9\u05dd ($732.97) \u05d1\u05de\u05d2\u05de\u05d4 \u05e2\u05d5\u05dc\u05d4"
-   },
-   "opened": "2026-12-28T17:45:15Z",
-   "qty": 1,
-   "reason": "VCP breakout over 732.97",
-   "stop": 684.0,
-   "target": 917.875
-  },
   "PLTR": {
    "checked_to": "2026-12-30T20:40:00Z",
    "entry": 192.5162,
-   "last": 214.87,
+   "last": 212.865,
    "meta": {
     "exit_by": "2027-01-14",
     "plan_day": "2026-12-31",
@@ -222,17 +269,6 @@
    "reason": "VCP breakout over 192.22",
    "stop": 202.0,
    "target": 240.5
-  },
-  "SGRY": {
-   "checked_to": "2026-12-30T20:40:00Z",
-   "entry": 27.1936,
-   "last": 27.65,
-   "meta": {},
-   "opened": "2026-12-18T15:40:54Z",
-   "qty": 50,
-   "reason": "VCP breakout over 26.61",
-   "stop": 25.58,
-   "target": 33.975
   }
  }
 }

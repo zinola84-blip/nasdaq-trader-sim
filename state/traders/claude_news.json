@@ -1152,6 +1152,10 @@
   {
    "msg": "GEN stop -> 34.05 (Just below today's low of 34.12; protects the gain overnight)",
    "t": "2026-12-30T20:41:15Z"
+  },
+  {
+   "msg": "ERROR TypeError: '>=' not supported between instances of 'NoneType' and 'int'",
+   "t": "2026-12-31T14:45:16Z"
   }
  ],
  "meta": {
@@ -1168,7 +1172,7 @@
  },
  "park": {
   "cost": 6060.852463636364,
-  "last": 668.55,
+  "last": 664.41,
   "qty": 9,
   "realized": 3.9897636363638185,
   "sym": "QQQ"
@@ -1177,7 +1181,7 @@
   "GEN": {
    "checked_to": "2026-12-30T20:40:00Z",
    "entry": 33.1716,
-   "last": 34.84,
+   "last": 34.645,
    "meta": {
     "exit_by": "2027-01-07",
     "info": [
@@ -1239,7 +1243,7 @@
   "MRNA": {
    "checked_to": "2026-12-30T20:35:00Z",
    "entry": 251.0955,
-   "last": 261.78,
+   "last": 256.68,
    "meta": {
     "exit_by": "2027-01-07",
     "info": [
@@ -1301,7 +1305,7 @@
   "NTSK": {
    "checked_to": "2026-12-30T20:40:00Z",
    "entry": 43.947,
-   "last": 44.39,
+   "last": 44.19,
    "meta": {
     "exit_by": "2027-01-07",
     "info": [
