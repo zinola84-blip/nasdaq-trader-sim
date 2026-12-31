@@ -1375,16 +1375,16 @@
  },
  "park": {
   "cost": 6662.765130209883,
-  "last": 659.72,
+  "last": 658.89,
   "qty": 10,
   "realized": 30.03283020988249,
   "sym": "QQQ"
  },
  "positions": {
   "SSRM": {
-   "checked_to": "2026-12-31T16:55:00Z",
+   "checked_to": "2026-12-31T17:10:00Z",
    "entry": 23.5017,
-   "last": 23.425,
+   "last": 23.445,
    "meta": {
     "info": [
      [
