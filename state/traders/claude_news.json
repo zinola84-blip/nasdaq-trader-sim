@@ -1,5 +1,5 @@
 {
- "cash": 501.0942,
+ "cash": 618.7824,
  "closed": [
   {
    "closed": "2026-12-21T18:00:00Z",
@@ -609,6 +609,65 @@
    "ret": -0.03253,
    "sym": "TLS",
    "trigger": "\u05e1\u05e7\u05d8\u05d5\u05e8 \u05d4\u05e1\u05d9\u05d9\u05d1\u05e8 \u05e2\u05d5\u05dc\u05d4 \u05d1\u05db-4% \u05d1\u05d6\u05de\u05df \u05e9-QQQ \u05d9\u05d5\u05e8\u05d3, \u05d5-TLS \u05d1\u05e9\u05d9\u05d0 \u05d7\u05d3\u05e9 \u05dc\u05d3\u05e6\u05de\u05d1\u05e8 \u05d0\u05d1\u05dc \u05e2\u05dc\u05ea\u05d4 \u05e4\u05d7\u05d5\u05ea \u05de\u05d4\u05d0\u05d7\u05e8\u05d5\u05ea"
+  },
+  {
+   "closed": "2026-12-31T15:15:16Z",
+   "entry": 43.947,
+   "entry_reason": "Rosenblatt raised its target to $48 from $38 this morning (Buy) while the whole cybersecurity group rallies and QQQ is down; new high after the 40.55 breakout, holding above the day's average price",
+   "exit": 43.938,
+   "info": [
+    [
+     "\u05e7\u05d8\u05dc\u05d9\u05d6\u05d8\u05d5\u05e8",
+     "Rosenblatt \u05d4\u05e2\u05dc\u05d5 \u05de\u05d7\u05d9\u05e8 \u05d9\u05e2\u05d3 \u05dc-48$ \u05de-38$ (Buy)"
+    ],
+    [
+     "\u05de\u05d5\u05e2\u05d3 \u05d4\u05d9\u05d3\u05d9\u05e2\u05d4",
+     "30.12.2026, 09:32 \u05e9\u05e2\u05d5\u05df \u05e0\u05d9\u05d5 \u05d9\u05d5\u05e8\u05e7"
+    ],
+    [
+     "\u05ea\u05e0\u05d5\u05e2\u05ea \u05e1\u05e7\u05d8\u05d5\u05e8",
+     "\u05e7\u05e8\u05df CIBR \u05db-+4.5%; CRWD \u05db-+6.4%, OKTA \u05db-+8%, \u05d0\u05d7\u05e8\u05d9 \u05de\u05e6\u05d1 \u05d7\u05d9\u05e8\u05d5\u05dd \u05e1\u05d9\u05d9\u05d1\u05e8 \u05d1\u05d5\u05d5\u05d9\u05d5\u05de\u05d9\u05e0\u05d2 (28.12)"
+    ],
+    [
+     "\u05e9\u05d9\u05e0\u05d5\u05d9 \u05d4\u05d9\u05d5\u05dd",
+     "\u05db-+5.9%, \u05de\u05d5\u05dc QQQ \u05db-0.2%-"
+    ],
+    [
+     "\u05de\u05d5\u05dc \u05d4\u05de\u05d7\u05d9\u05e8 \u05d4\u05de\u05de\u05d5\u05e6\u05e2 \u05d4\u05d9\u05d5\u05de\u05d9",
+     "\u05db-43.9$ \u05de\u05d5\u05dc 43.61$; \u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05dd 44.41$ (IEX)"
+    ],
+    [
+     "\u05d1\u05d3\u05d9\u05e7\u05ea \u05d3\u05d9\u05dc\u05d5\u05dc \u05d5\u05e1\u05d9\u05db\u05d5\u05df",
+     "\u05dc\u05d0 \u05e0\u05de\u05e6\u05d0\u05d4 \u05d4\u05e0\u05e4\u05e7\u05d4; \u05e7\u05e8\u05df Lightspeed \u05de\u05d5\u05db\u05e8\u05ea \u05db\u05de\u05d5\u05d9\u05d5\u05ea \u05e7\u05d8\u05e0\u05d5\u05ea. \u05d4\u05de\u05e0\u05d9\u05d4 \u05db\u05d1\u05e8 \u05e2\u05dc\u05ea\u05d4 \u05d7\u05d6\u05e7 \u05d4\u05d7\u05d5\u05d3\u05e9, \u05d5\u05d9\u05e9 \u05d1\u05ea\u05d9\u05e7 \u05e2\u05d5\u05d3 \u05de\u05e0\u05d9\u05d9\u05ea \u05e1\u05d9\u05d9\u05d1\u05e8 (GEN)"
+    ],
+    [
+     "\u05e0\u05d9\u05de\u05d5\u05e7",
+     "Rosenblatt raised its target to $48 from $38 this morning (Buy) while the whole cybersecurity group rallies and QQQ is down; new high after the 40.55 breakout, holding above the day's average price"
+    ],
+    [
+     "\u05e1\u05d8\u05d5\u05e4",
+     "$41.90 (-4.6%)"
+    ],
+    [
+     "\u05d9\u05e2\u05d3",
+     "$49.00 (+11.6%)"
+    ],
+    [
+     "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
+     "33 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 14.8% \u05de\u05d4\u05ea\u05d9\u05e7"
+    ],
+    [
+     "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
+     "$67 (0.7% \u05de\u05d4\u05ea\u05d9\u05e7)"
+    ]
+   ],
+   "opened": "2026-12-30T15:42:12Z",
+   "pnl": -0.3,
+   "qty": 33,
+   "reason": "plan: stop",
+   "ret": -0.0002,
+   "sym": "NTSK",
+   "trigger": "Rosenblatt \u05d4\u05e2\u05dc\u05d5 \u05d4\u05d1\u05d5\u05e7\u05e8 \u05de\u05d7\u05d9\u05e8 \u05d9\u05e2\u05d3 \u05dc-48$ \u05de-38$, \u05d5\u05db\u05dc \u05e1\u05e7\u05d8\u05d5\u05e8 \u05d4\u05e1\u05d9\u05d9\u05d1\u05e8 \u05e2\u05d5\u05dc\u05d4 \u05d1\u05d6\u05de\u05df \u05e9-QQQ \u05d9\u05d5\u05e8\u05d3"
   }
  ],
  "id": "claude_news",
@@ -1156,6 +1215,18 @@
   {
    "msg": "ERROR TypeError: '>=' not supported between instances of 'NoneType' and 'int'",
    "t": "2026-12-31T14:45:16Z"
+  },
+  {
+   "msg": "SELL 33 NTSK @ 43.94 pnl -0.30 (plan: stop)",
+   "t": "2026-12-31T15:15:16Z"
+  },
+  {
+   "msg": "ERROR TypeError: '>=' not supported between instances of 'NoneType' and 'int'",
+   "t": "2026-12-31T15:15:16Z"
+  },
+  {
+   "msg": "PARK +2 QQQ @ 666.13",
+   "t": "2026-12-31T15:15:16Z"
   }
  ],
  "meta": {
@@ -1171,9 +1242,9 @@
   }
  },
  "park": {
-  "cost": 6060.852463636364,
-  "last": 666.78,
-  "qty": 9,
+  "cost": 7393.118263636364,
+  "last": 665.8,
+  "qty": 11,
   "realized": 3.9897636363638185,
   "sym": "QQQ"
  },
@@ -1181,7 +1252,7 @@
   "GEN": {
    "checked_to": "2026-12-30T20:40:00Z",
    "entry": 33.1716,
-   "last": 34.9,
+   "last": 34.63,
    "meta": {
     "exit_by": "2027-01-07",
     "info": [
@@ -1243,7 +1314,7 @@
   "MRNA": {
    "checked_to": "2026-12-30T20:35:00Z",
    "entry": 251.0955,
-   "last": 259.03,
+   "last": 257.07,
    "meta": {
     "exit_by": "2027-01-07",
     "info": [
@@ -1301,68 +1372,6 @@
    "reason": "Positive registrational results in propionic acidemia (Dec 24), after FDA priority review for the cancer vaccine (Dec 22); first strong rebound since the Dec 28 drop, +7% and holding near the day high while QQQ is down. No separate news found for today's move",
    "stop": 255.0,
    "target": 272.0
-  },
-  "NTSK": {
-   "checked_to": "2026-12-30T20:40:00Z",
-   "entry": 43.947,
-   "last": 44.59,
-   "meta": {
-    "exit_by": "2027-01-07",
-    "info": [
-     [
-      "\u05e7\u05d8\u05dc\u05d9\u05d6\u05d8\u05d5\u05e8",
-      "Rosenblatt \u05d4\u05e2\u05dc\u05d5 \u05de\u05d7\u05d9\u05e8 \u05d9\u05e2\u05d3 \u05dc-48$ \u05de-38$ (Buy)"
-     ],
-     [
-      "\u05de\u05d5\u05e2\u05d3 \u05d4\u05d9\u05d3\u05d9\u05e2\u05d4",
-      "30.12.2026, 09:32 \u05e9\u05e2\u05d5\u05df \u05e0\u05d9\u05d5 \u05d9\u05d5\u05e8\u05e7"
-     ],
-     [
-      "\u05ea\u05e0\u05d5\u05e2\u05ea \u05e1\u05e7\u05d8\u05d5\u05e8",
-      "\u05e7\u05e8\u05df CIBR \u05db-+4.5%; CRWD \u05db-+6.4%, OKTA \u05db-+8%, \u05d0\u05d7\u05e8\u05d9 \u05de\u05e6\u05d1 \u05d7\u05d9\u05e8\u05d5\u05dd \u05e1\u05d9\u05d9\u05d1\u05e8 \u05d1\u05d5\u05d5\u05d9\u05d5\u05de\u05d9\u05e0\u05d2 (28.12)"
-     ],
-     [
-      "\u05e9\u05d9\u05e0\u05d5\u05d9 \u05d4\u05d9\u05d5\u05dd",
-      "\u05db-+5.9%, \u05de\u05d5\u05dc QQQ \u05db-0.2%-"
-     ],
-     [
-      "\u05de\u05d5\u05dc \u05d4\u05de\u05d7\u05d9\u05e8 \u05d4\u05de\u05de\u05d5\u05e6\u05e2 \u05d4\u05d9\u05d5\u05de\u05d9",
-      "\u05db-43.9$ \u05de\u05d5\u05dc 43.61$; \u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05dd 44.41$ (IEX)"
-     ],
-     [
-      "\u05d1\u05d3\u05d9\u05e7\u05ea \u05d3\u05d9\u05dc\u05d5\u05dc \u05d5\u05e1\u05d9\u05db\u05d5\u05df",
-      "\u05dc\u05d0 \u05e0\u05de\u05e6\u05d0\u05d4 \u05d4\u05e0\u05e4\u05e7\u05d4; \u05e7\u05e8\u05df Lightspeed \u05de\u05d5\u05db\u05e8\u05ea \u05db\u05de\u05d5\u05d9\u05d5\u05ea \u05e7\u05d8\u05e0\u05d5\u05ea. \u05d4\u05de\u05e0\u05d9\u05d4 \u05db\u05d1\u05e8 \u05e2\u05dc\u05ea\u05d4 \u05d7\u05d6\u05e7 \u05d4\u05d7\u05d5\u05d3\u05e9, \u05d5\u05d9\u05e9 \u05d1\u05ea\u05d9\u05e7 \u05e2\u05d5\u05d3 \u05de\u05e0\u05d9\u05d9\u05ea \u05e1\u05d9\u05d9\u05d1\u05e8 (GEN)"
-     ],
-     [
-      "\u05e0\u05d9\u05de\u05d5\u05e7",
-      "Rosenblatt raised its target to $48 from $38 this morning (Buy) while the whole cybersecurity group rallies and QQQ is down; new high after the 40.55 breakout, holding above the day's average price"
-     ],
-     [
-      "\u05e1\u05d8\u05d5\u05e4",
-      "$41.90 (-4.6%)"
-     ],
-     [
-      "\u05d9\u05e2\u05d3",
-      "$49.00 (+11.6%)"
-     ],
-     [
-      "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
-      "33 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 14.8% \u05de\u05d4\u05ea\u05d9\u05e7"
-     ],
-     [
-      "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
-      "$67 (0.7% \u05de\u05d4\u05ea\u05d9\u05e7)"
-     ]
-    ],
-    "plan_day": "2026-12-31",
-    "plan_why": "Rosenblatt \u05d4\u05e2\u05dc\u05ea\u05d4 \u05d9\u05e2\u05d3 \u05dc-48$ \u05de-38$, \u05d5\u05db\u05dc \u05e2\u05e0\u05e3 \u05d4\u05e1\u05d9\u05d9\u05d1\u05e8 \u05d7\u05d6\u05e7. \u05de\u05de\u05e9\u05d9\u05db\u05d9\u05dd \u05dc\u05d4\u05d7\u05d6\u05d9\u05e7 \u05e2\u05dd \u05e1\u05d8\u05d5\u05e4 \u05e6\u05de\u05d5\u05d3.",
-    "trigger": "Rosenblatt \u05d4\u05e2\u05dc\u05d5 \u05d4\u05d1\u05d5\u05e7\u05e8 \u05de\u05d7\u05d9\u05e8 \u05d9\u05e2\u05d3 \u05dc-48$ \u05de-38$, \u05d5\u05db\u05dc \u05e1\u05e7\u05d8\u05d5\u05e8 \u05d4\u05e1\u05d9\u05d9\u05d1\u05e8 \u05e2\u05d5\u05dc\u05d4 \u05d1\u05d6\u05de\u05df \u05e9-QQQ \u05d9\u05d5\u05e8\u05d3"
-   },
-   "opened": "2026-12-30T15:42:12Z",
-   "qty": 33,
-   "reason": "Rosenblatt raised its target to $48 from $38 this morning (Buy) while the whole cybersecurity group rallies and QQQ is down; new high after the 40.55 breakout, holding above the day's average price",
-   "stop": 44.0,
-   "target": 49.0
   }
  }
 }
