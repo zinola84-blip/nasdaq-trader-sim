@@ -1,0 +1,314 @@
+{
+ "made": "2026-12-31T22:33:51Z",
+ "rows": [
+  {
+   "day": "2026-12-31",
+   "trader": "claude_news",
+   "sym": "JAZZ",
+   "kind": "pick",
+   "d1": 0.89
+  },
+  {
+   "day": "2026-12-31",
+   "trader": "claude_news",
+   "sym": "NTSK",
+   "kind": "keep",
+   "d1": -0.4
+  },
+  {
+   "day": "2026-12-31",
+   "trader": "claude_news",
+   "sym": "GEN",
+   "kind": "keep",
+   "d1": 0.31
+  },
+  {
+   "day": "2026-12-31",
+   "trader": "claude_news",
+   "sym": "MRNA",
+   "kind": "keep",
+   "d1": -0.24
+  },
+  {
+   "day": "2026-12-31",
+   "trader": "claude_discretionary",
+   "sym": "SAIL",
+   "kind": "pick",
+   "d1": 0.56
+  },
+  {
+   "day": "2026-12-31",
+   "trader": "oversold",
+   "sym": "VOR",
+   "kind": "keep",
+   "d1": 1.48
+  },
+  {
+   "day": "2026-12-31",
+   "trader": "momentum",
+   "sym": "PLTR",
+   "kind": "keep",
+   "d1": -0.98
+  },
+  {
+   "day": "2026-12-31",
+   "trader": "momentum",
+   "sym": "AXGN",
+   "kind": "keep",
+   "d1": 1.11
+  },
+  {
+   "day": "2026-12-31",
+   "trader": "momentum",
+   "sym": "AVAH",
+   "kind": "keep",
+   "d1": -2.65
+  },
+  {
+   "day": "2026-12-31",
+   "trader": "claude_news",
+   "sym": "SHOP",
+   "kind": "skipped",
+   "d1": 0.1
+  },
+  {
+   "day": "2026-12-31",
+   "trader": "claude_news",
+   "sym": "CHYM",
+   "kind": "skipped",
+   "d1": 1.16
+  },
+  {
+   "day": "2026-12-31",
+   "trader": "claude_news",
+   "sym": "CAI",
+   "kind": "skipped",
+   "d1": -0.69
+  },
+  {
+   "day": "2026-12-31",
+   "trader": "claude_news",
+   "sym": "KTOS",
+   "kind": "skipped",
+   "d1": 0.93
+  },
+  {
+   "day": "2026-12-31",
+   "trader": "claude_news",
+   "sym": "DDOG",
+   "kind": "skipped",
+   "d1": -2.69
+  },
+  {
+   "day": "2026-12-31",
+   "trader": "claude_discretionary",
+   "sym": "PANW",
+   "kind": "skipped",
+   "d1": -2.13
+  },
+  {
+   "day": "2026-12-31",
+   "trader": "claude_discretionary",
+   "sym": "OKTA",
+   "kind": "skipped",
+   "d1": -1.78
+  },
+  {
+   "day": "2026-12-31",
+   "trader": "claude_discretionary",
+   "sym": "CSCO",
+   "kind": "skipped",
+   "d1": -1.54
+  },
+  {
+   "day": "2026-12-31",
+   "trader": "claude_discretionary",
+   "sym": "CHKP",
+   "kind": "skipped",
+   "d1": -0.8
+  },
+  {
+   "day": "2026-12-31",
+   "trader": "claude_discretionary",
+   "sym": "AMPL",
+   "kind": "skipped",
+   "d1": 1.39
+  },
+  {
+   "day": "2026-12-31",
+   "trader": "claude_discretionary",
+   "sym": "SGHT",
+   "kind": "skipped",
+   "d1": 0.91
+  },
+  {
+   "day": "2026-12-31",
+   "trader": "claude_discretionary",
+   "sym": "VERX",
+   "kind": "skipped",
+   "d1": 0.33
+  },
+  {
+   "day": "2026-12-31",
+   "trader": "oversold",
+   "sym": "DNTH",
+   "kind": "skipped",
+   "d1": 1.38
+  },
+  {
+   "day": "2026-12-31",
+   "trader": "oversold",
+   "sym": "TMDX",
+   "kind": "skipped",
+   "d1": 1.57
+  },
+  {
+   "day": "2026-12-31",
+   "trader": "oversold",
+   "sym": "PI",
+   "kind": "skipped",
+   "d1": -0.06
+  },
+  {
+   "day": "2026-12-31",
+   "trader": "oversold",
+   "sym": "ARQT",
+   "kind": "skipped",
+   "d1": 1.34
+  },
+  {
+   "day": "2026-12-31",
+   "trader": "oversold",
+   "sym": "TARS",
+   "kind": "skipped",
+   "d1": 2.25
+  },
+  {
+   "day": "2026-12-31",
+   "trader": "oversold",
+   "sym": "BSY",
+   "kind": "skipped",
+   "d1": 0.4
+  },
+  {
+   "day": "2026-12-31",
+   "trader": "oversold",
+   "sym": "PERI",
+   "kind": "skipped",
+   "d1": 0.41
+  },
+  {
+   "day": "2026-12-31",
+   "trader": "oversold",
+   "sym": "MMSI",
+   "kind": "skipped",
+   "d1": 1.58
+  },
+  {
+   "day": "2026-12-31",
+   "trader": "momentum",
+   "sym": "SGRY",
+   "kind": "skipped",
+   "d1": 0.74
+  },
+  {
+   "day": "2026-12-31",
+   "trader": "momentum",
+   "sym": "CCC",
+   "kind": "skipped",
+   "d1": 0.42
+  },
+  {
+   "day": "2026-12-31",
+   "trader": "momentum",
+   "sym": "GSAT",
+   "kind": "skipped",
+   "d1": 0.61
+  },
+  {
+   "day": "2026-12-31",
+   "trader": "momentum",
+   "sym": "CDW",
+   "kind": "skipped",
+   "d1": 0.07
+  },
+  {
+   "day": "2026-12-31",
+   "trader": "momentum",
+   "sym": "IDXX",
+   "kind": "skipped",
+   "d1": 0.78
+  },
+  {
+   "day": "2026-12-31",
+   "trader": "momentum",
+   "sym": "CBLL",
+   "kind": "skipped",
+   "d1": 0.0
+  }
+ ],
+ "summary": {
+  "claude_news": {
+   "pick": {
+    "d1": {
+     "n": 1,
+     "avg": 0.89
+    }
+   },
+   "keep": {
+    "d1": {
+     "n": 3,
+     "avg": -0.11
+    }
+   },
+   "skipped": {
+    "d1": {
+     "n": 5,
+     "avg": -0.24
+    }
+   }
+  },
+  "claude_discretionary": {
+   "pick": {
+    "d1": {
+     "n": 1,
+     "avg": 0.56
+    }
+   },
+   "skipped": {
+    "d1": {
+     "n": 7,
+     "avg": -0.52
+    }
+   }
+  },
+  "oversold": {
+   "keep": {
+    "d1": {
+     "n": 1,
+     "avg": 1.48
+    }
+   },
+   "skipped": {
+    "d1": {
+     "n": 8,
+     "avg": 1.11
+    }
+   }
+  },
+  "momentum": {
+   "keep": {
+    "d1": {
+     "n": 3,
+     "avg": -0.84
+    }
+   },
+   "skipped": {
+    "d1": {
+     "n": 6,
+     "avg": 0.44
+    }
+   }
+  }
+ }
+}

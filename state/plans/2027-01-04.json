@@ -1,0 +1,512 @@
+{
+ "made": "2026-12-31T22:38:21Z",
+ "by": "מחקר ערב, טיוטה",
+ "final": false,
+ "plans": {
+  "claude_news": [
+   {
+    "sym": "CHRW",
+    "side": "buy",
+    "why": "החברה הודיעה שהביטוח ל-2027 יתייקר רק בכ-15 מיליון דולר, בלי שינוי מהותי בתנאים. זה מוריד חשש שליווה את המניה אחרי פסק דין של 604 מיליון דולר ביולי. היעד הממוצע של האנליסטים הוא 179$. קונים רק בירידה קלה.",
+    "against": "המניה כבר עלתה 3.3% על הידיעה. היא רוכשת את RXO, גם במניות חדשות, ואסיפת RXO מתכנסת ב-12.1.",
+    "sources": [
+     {
+      "title": "C.H. Robinson: עדכון על חידוש הביטוח ל-2027",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/c-h-robinson-provides-2027-140000077.html",
+      "kind": "filing",
+      "strength": 3,
+      "date": "2026-12-31"
+     },
+     {
+      "title": "GuruFocus: למה CHRW עולה היום",
+      "url": "https://www.gurufocus.com/news/9276973/why-ch-robinson-chrw-stock-is-up-today-contained-2027-insurance-costs",
+      "kind": "news",
+      "strength": 2,
+      "date": "2026-12-31"
+     },
+     {
+      "title": "Defense World: יעדי האנליסטים ל-C.H. Robinson, Bank of America 176$ קנייה",
+      "url": "https://www.defenseworld.net/2026/12/25/c-h-robinson-worldwide-nasdaqchrw-price-target-cut-to-176-00-by-analysts-at-bank-of-america.html",
+      "kind": "analyst",
+      "strength": 2,
+      "date": "2026-12-25"
+     },
+     {
+      "title": "תשקיף העסקה עם RXO (הסכם מ-4.10): מזומן ומניות, אסיפה ב-12.1",
+      "url": "https://www.stocktitan.net/sec-filings/CHRW/424b3-c-h-robinson-worldwide-inc-prospectus-filed-pursuant-to-rule-42-39cf94c8e11b.html",
+      "kind": "filing",
+      "strength": 3,
+      "date": "2026-10-04"
+     }
+    ],
+    "entry": {
+     "type": "limit",
+     "price": 149.5,
+     "until": "15:00"
+    },
+    "max_price": 149.5,
+    "stop": 143.0,
+    "target": 160.0,
+    "size_pct": 0.1,
+    "exit_by": "2027-01-08"
+   }
+  ],
+  "claude_discretionary": [],
+  "oversold": [
+   {
+    "sym": "CELH",
+    "side": "buy",
+    "why": "ירדה 9% בחמישה ימים בלי חדשה רעה חדשה שמצאתי. בדצמבר החברה הגדילה את הרכישה העצמית ב-300 מיליון דולר, ו-Goldman נתנה יעד 45$. היעד שלנו צנוע, מעט מעל הממוצע של חמישה ימים (33.06$).",
+    "against": "המותג המרכזי מתכווץ, שולי הרווח ירדו, ועליית מחירי האלומיניום והדלק ממשיכה ללחוץ. המניה יורדת כמעט כל יום מאז 24.12 והתנודות בה חדות.",
+    "sources": [
+     {
+      "title": "Trefis: למה Celsius ירדה לאזור 33$",
+      "url": "https://www.trefis.com/stock/celh/articles/640217/celsius-stock-fell-to-about-33-as-sales-grew/2026-12-30",
+      "kind": "analyst",
+      "strength": 2,
+      "date": "2026-12-30"
+     },
+     {
+      "title": "GuruFocus: Celsius מגדילה רכישה עצמית ב-300 מיליון דולר",
+      "url": "https://www.gurufocus.com/news/9266236/celh-stock-falls-6-as-celsius-boosts-buyback-by-300m",
+      "kind": "news",
+      "strength": 2,
+      "date": "2026-12-21"
+     },
+     {
+      "title": "TIKR: Goldman הכניסה את Celsius לרשימת המועדפות, יעד 45$",
+      "url": "https://www.tikr.com/blog/celsius-is-still-down-23-in-2026-goldman-sachs-just-put-it-on-its-conviction-list-time-to-buy",
+      "kind": "analyst",
+      "strength": 2,
+      "date": "2026-12-15"
+     },
+     {
+      "title": "Quiver: Celsius יורדת עם השוק, מנהלים קנו מניות",
+      "url": "https://www.quiverquant.com/news/Celsius+slips+as+investors+weigh+a+cautious+recovery+outlook+amid+a+softer+market",
+      "kind": "other",
+      "strength": 1,
+      "date": "2026-12-28"
+     }
+    ],
+    "entry": {
+     "type": "limit",
+     "price": 32.0,
+     "until": "11:30"
+    },
+    "max_price": 32.0,
+    "stop": 30.6,
+    "target": 33.6,
+    "size_pct": 0.1,
+    "exit_by": "2027-01-08"
+   }
+  ],
+  "momentum": [
+   {
+    "sym": "GM",
+    "side": "buy",
+    "why": "טראמפ חתם על חוק שאוסר מכירת רכב סיני בארה״ב ל-15 שנה לפחות. Morgan Stanley העלתה יעד ל-112$. המניה 3% מתחת לשיא, וקונים רק אם היא פורצת את 92.40$.",
+    "against": "המניה לא הגיבה לחתימה על החוק, אז אולי זה כבר במחיר. סין עלולה להגיב, ו-GM מוכרת שם. נפט יקר פוגע בטנדרים.",
+    "sources": [
+     {
+      "title": "PBS: טראמפ חתם על איסור מכירת רכב סיני",
+      "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-banning-chinese-autos-from-u-s-for-at-least-15-years-handing-a-win-to-u-s-automakers",
+      "kind": "news",
+      "strength": 2,
+      "date": "2026-12-31"
+     },
+     {
+      "title": "Invezz: מי מרוויחה מהאיסור, GM, פורד או טסלה",
+      "url": "https://invezz.com/en-ae/news/2026/12/31/tesla-ford-and-gm-stocks-who-wins-from-trumps-2042-chinese-car-ban/",
+      "kind": "news",
+      "strength": 2,
+      "date": "2026-12-31"
+     },
+     {
+      "title": "TIKR: Morgan Stanley העלתה יעד ל-GM ל-112$",
+      "url": "https://www.tikr.com/blog/morgan-stanley-raises-its-general-motors-target-to-112-is-it-still-too-low",
+      "kind": "analyst",
+      "strength": 2,
+      "date": "2026-12-07"
+     },
+     {
+      "title": "GM: דוח רבעוני ב-27.1 (נבדק ב-31.12)",
+      "url": "https://investors.gm.com/news-releases/news-release-details/gm-announces-fourth-quarter-and-full-year-2026-earnings",
+      "kind": "filing",
+      "strength": 3,
+      "date": "2026-12-31"
+     }
+    ],
+    "entry": {
+     "type": "above",
+     "price": 92.4,
+     "until": "15:00"
+    },
+    "max_price": 93.5,
+    "stop": 88.5,
+    "target": 101.0,
+    "size_pct": 0.1,
+    "exit_by": "2027-01-15"
+   }
+  ]
+ },
+ "notes": {
+  "claude_news": {
+   "headline": "קנייה אחת אפשרית: CHRW, רק בירידה ל-149.50$",
+   "summary": "עברתי על הידיעות מאז הסגירה של 30.12. רובן קטנות, ישנות או כבר במחיר. אחת בולטת: C.H. Robinson הסירה חשש גדול סביב עלות הביטוח. המניה כבר קפצה, ולכן אני מחכה לירידה ולא רודף. JAZZ נשארת עם אותו סטופ.",
+   "learned": [
+    {
+     "what": "C.H. Robinson: פרמיית הביטוח תעלה בכ-15 מיליון דולר ב-2027, בלי שינוי מהותי בכיסוי.",
+     "source": {
+      "title": "C.H. Robinson: עדכון על חידוש הביטוח ל-2027",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/c-h-robinson-provides-2027-140000077.html",
+      "kind": "filing",
+      "strength": 3,
+      "date": "2026-12-31"
+     },
+     "led_to": "CHRW"
+    },
+    {
+     "what": "Bank of America הורידה יעד ל-176$ אבל נשארה בקנייה. היעד הממוצע הוא 179$, כ-19% מעל המחיר.",
+     "source": {
+      "title": "Defense World: יעדי האנליסטים ל-C.H. Robinson, Bank of America 176$ קנייה",
+      "url": "https://www.defenseworld.net/2026/12/25/c-h-robinson-worldwide-nasdaqchrw-price-target-cut-to-176-00-by-analysts-at-bank-of-america.html",
+      "kind": "analyst",
+      "strength": 2,
+      "date": "2026-12-25"
+     },
+     "led_to": "CHRW"
+    },
+    {
+     "what": "פורצים נכנסו למערכת של Datadog והגיעו למידע על חברה שותפה.",
+     "source": {
+      "title": "MT Newswires: פריצה למערכת של Datadog",
+      "url": "https://www.marketscreener.com/news/hackers-breach-datadog-s-system-obtain-sensitive-data-ce7959d9da8ff520",
+      "kind": "news",
+      "strength": 2,
+      "date": "2026-12-31"
+     },
+     "led_to": null
+    },
+    {
+     "what": "JPMorgan העלתה יעד ל-United Airlines ל-215$, אבל המניה ירדה 4.2% כי הנפט קפץ.",
+     "source": {
+      "title": "MT Newswires: JPMorgan מעלה יעד ל-United ל-215$",
+      "url": "https://www.marketscreener.com/news/jpmorgan-adjusts-price-target-on-united-airlines-to-215-from-203-ce7959d9db89f42d",
+      "kind": "analyst",
+      "strength": 2,
+      "date": "2026-12-31"
+     },
+     "led_to": null
+    },
+    {
+     "what": "הנפט קפץ בכ-6% אחרי דיווחים שטראמפ שוקל תקיפות באיראן. ההחלטה עוד לא התקבלה, והבורסה סגורה עד יום שני.",
+     "source": {
+      "title": "CTOL: הנפט קופץ, טראמפ שוקל תקיפות באיראן",
+      "url": "https://www.ctol.digital/news/oil-prices-trump-iran-strikes-hormuz-brent-gulf-export-risks/",
+      "kind": "news",
+      "strength": 2,
+      "date": "2026-12-31"
+     },
+     "led_to": null
+    }
+   ],
+   "skipped": [
+    {
+     "sym": "DDOG",
+     "why_not": "פריצה למערכות החברה. לא ידוע עדיין כמה זה חמור."
+    },
+    {
+     "sym": "UAL",
+     "why_not": "היעד עלה, אבל הנפט יכול לקפוץ שוב בסוף השבוע."
+    },
+    {
+     "sym": "OMDA",
+     "why_not": "הכותרת על שיתוף הפעולה עם Abbott דומה להודעה מ-2019. לא מצאתי הודעה חדשה."
+    },
+    {
+     "sym": "CMRC",
+     "why_not": "הידיעה על דחיית ההצעה של Rezolve היא מאפריל ופורסמה שוב."
+    },
+    {
+     "sym": "INO",
+     "why_not": "הגישה בקשה למכור מניות ב-100 מיליון דולר. דילול."
+    },
+    {
+     "sym": "PTEN",
+     "why_not": "קנתה פעילות קידוח בארגנטינה ב-45 מיליון דולר. קטן מכדי להזיז את המניה."
+    },
+    {
+     "sym": "HOOD",
+     "why_not": "Bernstein הורידה יעד ל-125$ מ-160$."
+    }
+   ]
+  },
+  "claude_discretionary": {
+   "headline": "אין קנייה חדשה. מחזיקים SAIL ולא מהמרים על איראן",
+   "summary": "שני נושאים בולטים: נפט וסייבר. הנפט קפץ, אבל מניות האנרגיה כמעט לא עלו, וכל כותרת בסוף השבוע יכולה להפוך את הכיוון. בסייבר המניות הגדולות כבר מעל יעדי האנליסטים. לכן נשארים עם SAIL, שהסטופ שלה ב-27.60$ והיעד ב-31.20$.",
+   "learned": [
+    {
+     "what": "Brent עלה לכ-89$ ו-WTI לכ-81$, אבל APA ו-ConocoPhillips עלו באותו זמן פחות מאחוז. השוק לא בטוח שתהיה תקיפה.",
+     "source": {
+      "title": "Benzinga: מניות האנרגיה עולות, חברות התעופה יורדות",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64539225/energy-stocks-climb-cruise-lines-and-airlines-sink-as-oil-spikes-on-iran-report",
+      "kind": "news",
+      "strength": 2,
+      "date": "2026-12-31"
+     },
+     "led_to": null
+    },
+    {
+     "what": "סוכנות האנרגיה הבינלאומית צופה ב-2027 עודף נפט של 2.5 מיליון חביות ביום. בלי תקיפה, העלייה יכולה להימחק.",
+     "source": {
+      "title": "CTOL: הנפט קופץ, טראמפ שוקל תקיפות באיראן",
+      "url": "https://www.ctol.digital/news/oil-prices-trump-iran-strikes-hormuz-brent-gulf-export-risks/",
+      "kind": "news",
+      "strength": 2,
+      "date": "2026-12-31"
+     },
+     "led_to": null
+    },
+    {
+     "what": "שש מניות סייבר גדולות, ובהן PANW, CRWD ו-OKTA, נסחרות מעל יעדי האנליסטים.",
+     "source": {
+      "title": "Investing.com: מניות הסייבר מול יעדי האנליסטים",
+      "url": "https://www.investing.com/news/stock-market-news/cybersecurity-stocks-2027-upside-potential-biggest-names-compared-93CH-5107270",
+      "kind": "analyst",
+      "strength": 2,
+      "date": "2026-12-30"
+     },
+     "led_to": null
+    },
+    {
+     "what": "SailPoint קפצה עד 30.64$ ב-30.12 אחרי אזהרת הסייבר של ביל אקמן, ומאז לא עברה את השיא הזה.",
+     "source": {
+      "title": "Benzinga: SailPoint קופצת אחרי אזהרת הסייבר של ביל אקמן",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64514695/sailpoint-stock-surges-amid-bill-ackmans-stark-cybersecurity-warning",
+      "kind": "news",
+      "strength": 2,
+      "date": "2026-12-30"
+     },
+     "led_to": "SAIL"
+    },
+    {
+     "what": "ב-Reddit האזכורים של PANW עלו ב-125% ביממה. סימן להתלהבות, לא סיבה לקנות.",
+     "source": {
+      "title": "ApeWisdom: המניות המדוברות ב-r/wallstreetbets",
+      "url": "https://apewisdom.io/wallstreetbets/",
+      "kind": "forum",
+      "strength": 1,
+      "date": "2026-12-31"
+     },
+     "led_to": null
+    }
+   ],
+   "skipped": [
+    {
+     "sym": "APA",
+     "why_not": "עלתה בבוקר עד 43.91$ וסגרה בירידה, 42.64$, גם כשהנפט עלה."
+    },
+    {
+     "sym": "VNOM",
+     "why_not": "הייתה בין החזקות באנרגיה ב-31.12, אבל Citigroup הורידה יעד ל-40$ באמצע דצמבר, והכול תלוי באיראן."
+    },
+    {
+     "sym": "TENB",
+     "why_not": "61.83$, הרבה מעל היעד הממוצע של 49.40$."
+    },
+    {
+     "sym": "CRWD",
+     "why_not": "מעל יעדי האנליסטים, והמנכ״ל מכר מניות ב-5 מיליון דולר."
+    },
+    {
+     "sym": "PANW",
+     "why_not": "מעל יעדי האנליסטים, וההתלהבות בפורומים גדלה."
+    }
+   ]
+  },
+  "oversold": {
+   "headline": "קנייה אחת אפשרית: CELH עד 32$. לשאר הנפילות יש סיבה",
+   "summary": "בדקתי למה מניות חזקות נפלו השבוע. ברובן מצאתי סיבה: בדיקה של ה-FDA, הנפקה או מכירות של מנהלים. ב-Celsius לא מצאתי חדשה רעה חדשה, רק חולשה מוכרת ושוק יורד. VOR נשארת בלי שינוי.",
+   "learned": [
+    {
+     "what": "Celsius ירדה בגלל שולי רווח נמוכים יותר ומותג מרכזי שמתכווץ. אלה דברים ידועים מהדוח האחרון, לא חדשה מהשבוע.",
+     "source": {
+      "title": "Trefis: למה Celsius ירדה לאזור 33$",
+      "url": "https://www.trefis.com/stock/celh/articles/640217/celsius-stock-fell-to-about-33-as-sales-grew/2026-12-30",
+      "kind": "analyst",
+      "strength": 2,
+      "date": "2026-12-30"
+     },
+     "led_to": "CELH"
+    },
+    {
+     "what": "Celsius הגדילה את הרכישה העצמית ב-300 מיליון דולר.",
+     "source": {
+      "title": "GuruFocus: Celsius מגדילה רכישה עצמית ב-300 מיליון דולר",
+      "url": "https://www.gurufocus.com/news/9266236/celh-stock-falls-6-as-celsius-boosts-buyback-by-300m",
+      "kind": "news",
+      "strength": 2,
+      "date": "2026-12-21"
+     },
+     "led_to": "CELH"
+    },
+    {
+     "what": "ה-FDA הכניס את התרופה המרכזית של Kiniksa לרשימת מעקב בגלל חשש לפגיעה בכבד.",
+     "source": {
+      "title": "GuruFocus: ה-FDA בודק דיווחים על פגיעה בכבד, Kiniksa יורדת",
+      "url": "https://www.gurufocus.com/news/9277044/why-is-kiniksa-knsa-stock-down-today-fda-liver-injury-listing-for-arcalyst",
+      "kind": "news",
+      "strength": 2,
+      "date": "2026-12-31"
+     },
+     "led_to": null
+    },
+    {
+     "what": "Medline קיבלה מכתב אזהרה שלישי השנה מה-FDA.",
+     "source": {
+      "title": "Tickeron: Medline יורדת אחרי מכתב אזהרה של ה-FDA",
+      "url": "https://tickeron.com/blogs/why-is-medline-mdln-stock-down-4-16-today-83991/",
+      "kind": "other",
+      "strength": 1,
+      "date": "2026-12-31"
+     },
+     "led_to": null
+    },
+    {
+     "what": "שני מנכ״לי Amneal מכרו יחד מניות בכ-67 מיליון דולר בדצמבר, ב-22.28$ למניה.",
+     "source": {
+      "title": "EdgarHawk: מכירות בעלי עניין ב-Amneal, דצמבר",
+      "url": "https://edgarhawk.com/insider/AMRX",
+      "kind": "filing",
+      "strength": 2,
+      "date": "2026-12-11"
+     },
+     "led_to": null
+    },
+    {
+     "what": "Oruka גייסה 800 מיליון דולר ב-100$ למניה.",
+     "source": {
+      "title": "GuruFocus: Oruka גייסה 800 מיליון דולר ב-100$ למניה",
+      "url": "https://www.gurufocus.com/news/9258865/oruka-therapeutics-orka-prices-800m-public-offering-at-100-per-share",
+      "kind": "news",
+      "strength": 2,
+      "date": "2026-12-16"
+     },
+     "led_to": null
+    }
+   ],
+   "skipped": [
+    {
+     "sym": "KNSA",
+     "why_not": "בדיקת בטיחות של ה-FDA בתרופה המרכזית."
+    },
+    {
+     "sym": "MDLN",
+     "why_not": "מכתב אזהרה של ה-FDA ותביעה ייצוגית."
+    },
+    {
+     "sym": "AMRX",
+     "why_not": "שלושה בתי השקעות העלו יעד בדצמבר, אבל המנכ״לים מכרו הרבה ואין מקור טרי מהשבוע."
+    },
+    {
+     "sym": "ORKA",
+     "why_not": "הנפקה גדולה ב-100$, מתחת למחיר היום."
+    },
+    {
+     "sym": "RVMD",
+     "why_not": "כל ענף תרופות הסרטן מהסוג הזה חלש. לא מצאתי סיבה שהירידה תיעצר עכשיו."
+    }
+   ]
+  },
+  "momentum": {
+   "headline": "קנייה אחת אפשרית: GM, רק בפריצה מעל 92.40$",
+   "summary": "השוק ירד ארבעה ימים ברציפות, ולכן אני דורשת פריצה אמיתית לפני קנייה. ל-GM יש סיבה עסקית: חוק שחוסם מתחרים מסין. PLTR ו-AXGN נשארות. AVAH קרובה מאוד לסטופ, 12.84$ מול 12.70$, ותימכר עד 5.1.",
+   "learned": [
+    {
+     "what": "האיסור על רכב סיני בארה״ב יימשך 15 שנה לפחות.",
+     "source": {
+      "title": "PBS: טראמפ חתם על איסור מכירת רכב סיני",
+      "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-banning-chinese-autos-from-u-s-for-at-least-15-years-handing-a-win-to-u-s-automakers",
+      "kind": "news",
+      "strength": 2,
+      "date": "2026-12-31"
+     },
+     "led_to": "GM"
+    },
+    {
+     "what": "Morgan Stanley העלתה את היעד ל-GM ל-112$ מ-95$. היעד הממוצע היה כ-101$.",
+     "source": {
+      "title": "TIKR: Morgan Stanley העלתה יעד ל-GM ל-112$",
+      "url": "https://www.tikr.com/blog/morgan-stanley-raises-its-general-motors-target-to-112-is-it-still-too-low",
+      "kind": "analyst",
+      "strength": 2,
+      "date": "2026-12-07"
+     },
+     "led_to": "GM"
+    },
+    {
+     "what": "GM מפרסמת דוח ב-27.1, אחרי תאריך היציאה שלי.",
+     "source": {
+      "title": "GM: דוח רבעוני ב-27.1 (נבדק ב-31.12)",
+      "url": "https://investors.gm.com/news-releases/news-release-details/gm-announces-fourth-quarter-and-full-year-2026-earnings",
+      "kind": "filing",
+      "strength": 3,
+      "date": "2026-12-31"
+     },
+     "led_to": "GM"
+    },
+    {
+     "what": "RBC העלתה יעד ל-Aveanna ל-17$, אבל JPMorgan הורידה ל-14$.",
+     "source": {
+      "title": "Defense World: Aveanna, יעדי RBC ו-JPMorgan",
+      "url": "https://www.defenseworld.net/2026/12/31/aveanna-healthcare-nasdaqavah-shares-gap-up-heres-what-happened.html",
+      "kind": "analyst",
+      "strength": 2,
+      "date": "2026-12-31"
+     },
+     "led_to": "AVAH"
+    },
+    {
+     "what": "השבוע הבא עמוס: מדד התעשייה ביום שלישי 5.1 ודוח התעסוקה ביום שישי 8.1.",
+     "source": {
+      "title": "Finviz: יומן כלכלי, 4 עד 8 בינואר",
+      "url": "https://finviz.com/calendar/economic?dateFrom=2027-01-04",
+      "kind": "other",
+      "strength": 2,
+      "date": "2026-12-31"
+     },
+     "led_to": null
+    },
+    {
+     "what": "התשואה ל-10 שנים עלתה לכ-5.18%, וזה לוחץ על מניות צמיחה.",
+     "source": {
+      "title": "Yahoo Finance: וול סטריט ביום המסחר האחרון של 2026",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-headed-weakest-since-144555348.html",
+      "kind": "news",
+      "strength": 2,
+      "date": "2026-12-31"
+     },
+     "led_to": null
+    }
+   ],
+   "skipped": [
+    {
+     "sym": "CVLT",
+     "why_not": "בשיא של 200$, מעל היעד הממוצע של 178$. לא מצאתי חדשה של החברה."
+    },
+    {
+     "sym": "AVPT",
+     "why_not": "עלתה 16% בחמישה ימים עם כל הסייבר. רדיפה."
+    },
+    {
+     "sym": "RCEL",
+     "why_not": "Freedom פתחה סיקור בקנייה, אבל לא הצלחתי לפתוח את המקור ולראות יעד."
+    },
+    {
+     "sym": "RPD",
+     "why_not": "עלתה 21% בחמישה ימים, וירדה 2.8% ביום המסחר האחרון."
+    }
+   ]
+  }
+ }
+}
