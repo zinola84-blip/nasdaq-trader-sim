@@ -1253,15 +1253,16 @@
  },
  "park": {
   "cost": 3351.135130209883,
-  "last": 665.8,
+  "last": 664.42,
   "qty": 5,
   "realized": 30.03283020988249,
   "sym": "QQQ"
  },
  "positions": {
   "HYMC": {
+   "checked_to": "2026-12-31T15:25:00Z",
    "entry": 16.9785,
-   "last": 16.97,
+   "last": 17.09,
    "meta": {
     "info": [
      [
@@ -1316,6 +1317,7 @@
    "target": 17.58
   },
   "SGML": {
+   "checked_to": "2026-12-31T15:25:00Z",
    "entry": 3.952,
    "last": 3.95,
    "meta": {
@@ -1372,8 +1374,9 @@
    "target": 4.09
   },
   "SSRM": {
+   "checked_to": "2026-12-31T15:25:00Z",
    "entry": 23.5017,
-   "last": 23.49,
+   "last": 23.72,
    "meta": {
     "info": [
      [

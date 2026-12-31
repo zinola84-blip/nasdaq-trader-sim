@@ -1227,6 +1227,10 @@
   {
    "msg": "PARK +2 QQQ @ 666.13",
    "t": "2026-12-31T15:15:16Z"
+  },
+  {
+   "msg": "ERROR TypeError: '>=' not supported between instances of 'NoneType' and 'int'",
+   "t": "2026-12-31T15:30:16Z"
   }
  ],
  "meta": {
@@ -1243,7 +1247,7 @@
  },
  "park": {
   "cost": 7393.118263636364,
-  "last": 665.8,
+  "last": 664.42,
   "qty": 11,
   "realized": 3.9897636363638185,
   "sym": "QQQ"
@@ -1252,7 +1256,7 @@
   "GEN": {
    "checked_to": "2026-12-30T20:40:00Z",
    "entry": 33.1716,
-   "last": 34.63,
+   "last": 34.53,
    "meta": {
     "exit_by": "2027-01-07",
     "info": [
@@ -1314,7 +1318,7 @@
   "MRNA": {
    "checked_to": "2026-12-30T20:35:00Z",
    "entry": 251.0955,
-   "last": 257.07,
+   "last": 258.04,
    "meta": {
     "exit_by": "2027-01-07",
     "info": [
