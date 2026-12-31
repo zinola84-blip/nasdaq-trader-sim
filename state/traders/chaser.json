@@ -628,12 +628,16 @@
   {
    "msg": "BLOCKED WNW by the desk manager",
    "t": "2026-12-31T16:45:25Z"
+  },
+  {
+   "msg": "BLOCKED WNW by the desk manager",
+   "t": "2026-12-31T17:30:14Z"
   }
  ],
  "meta": {},
  "park": {
   "cost": 2006.150141025641,
-  "last": 658.89,
+  "last": 659.285,
   "qty": 3,
   "realized": -13.39925897435944,
   "sym": "QQQ"
@@ -642,7 +646,7 @@
   "ALLT": {
    "checked_to": "2026-12-31T17:05:00Z",
    "entry": 10.8154,
-   "last": 10.43,
+   "last": 10.45,
    "meta": {
     "high": 11.005,
     "info": [
@@ -688,9 +692,9 @@
    "target": null
   },
   "ARQQ": {
-   "checked_to": "2026-12-31T17:10:00Z",
+   "checked_to": "2026-12-31T17:25:00Z",
    "entry": 20.03,
-   "last": 22.47,
+   "last": 22.78,
    "meta": {
     "high": 23.02,
     "info": [
@@ -736,9 +740,9 @@
    "target": null
   },
   "RPD": {
-   "checked_to": "2026-12-31T17:10:00Z",
+   "checked_to": "2026-12-31T17:25:00Z",
    "entry": 24.7474,
-   "last": 23.065,
+   "last": 23.17,
    "meta": {
     "high": 25.01,
     "info": [
