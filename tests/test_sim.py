@@ -795,3 +795,19 @@ class ResearchPlanTest(unittest.TestCase):
         self.assertEqual(run.effective(t, "2026-12-30")["strategy"], "claude_news")
         self.assertEqual(run.effective(t, "2026-12-31")["strategy"], "research_plan")
         self.assertEqual(run.effective(t, "2026-12-31")["params"], {"cap": 0.05})
+
+
+class SipFallbackTest(unittest.TestCase):
+    def test_stale_iex_uses_recent_sip_bar_only(self):
+        now = dt.datetime(2026, 12, 15, 15, 15, tzinfo=dt.timezone.utc)
+        class Api:
+            def bars(self, syms, tf, start, end=None, feed="sip", adjustment="all"):
+                assert feed == "sip" and end <= "2026-12-15T14:59:00Z"
+                return {"JAZZ": [{"t": "2026-12-15T14:58:00Z", "c": 101.5}],
+                        "OLD": [{"t": "2026-12-15T14:40:00Z", "c": 5.0}]}
+        ctx = {"prices": {"AAA": 10.0}}
+        got = run.sip_fallback(Api(), ctx, now, {"AAA", "JAZZ", "OLD"})
+        self.assertEqual(ctx["prices"]["JAZZ"], 101.5)
+        self.assertNotIn("OLD", ctx["prices"])          # 35 minutes old: too stale
+        self.assertEqual(list(got), ["JAZZ"])
+        self.assertEqual(run.sip_fallback(Api(), {"prices": {"JAZZ": 1}}, now, {"JAZZ"}), {})

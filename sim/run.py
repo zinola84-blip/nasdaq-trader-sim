@@ -120,6 +120,34 @@ def park_repark(cfg, pf, prices, ts):
     pf.repark(pk["symbol"], prices.get(pk["symbol"]), ts, pk.get("buffer", 25.0))
 
 
+SIP_DELAY_MIN = 16   # the free plan may read the full-market (SIP) feed only this far back
+SIP_MAX_AGE_MIN = 25
+
+
+def sip_fallback(api, ctx, now_utc, symbols):
+    """For held and planned symbols whose IEX price is stale or missing, use the last bar of the
+    delayed full-market feed if it is at most SIP_MAX_AGE_MIN old. Returns {sym: bar time}."""
+    want = sorted(s for s in symbols if s not in ctx["prices"])
+    if not want:
+        return {}
+    end = now_utc - dt.timedelta(minutes=SIP_DELAY_MIN)
+    try:
+        raw = api.bars(want, "1Min", utc_iso(end - dt.timedelta(minutes=30)), utc_iso(end), feed="sip", adjustment="raw")
+    except Exception as e:  # a failed fallback must not stop the tick
+        print("sip fallback failed:", repr(e), file=sys.stderr)
+        return {}
+    out = {}
+    for s, bs in raw.items():
+        if not bs:
+            continue
+        b = bs[-1]
+        t = dt.datetime.fromisoformat(str(b["t"]).replace("Z", "+00:00"))
+        if now_utc - t <= dt.timedelta(minutes=SIP_MAX_AGE_MIN) and b.get("c"):
+            ctx["prices"][s] = float(b["c"])
+            out[s] = b["t"]
+    return out
+
+
 def effective(t, day):
     """A trader as it trades on `day`: from plan_from on, the researched-plan executor with its own
     plan_params (the trader's own caps)."""
@@ -156,6 +184,7 @@ def tick(root=ROOT, api=None, now_utc=None):
         print("no session today")
         return
     ctx["root"] = root
+    ctx["delayed"] = sip_fallback(api, ctx, now_utc, (held | plans.symbols(root, today)) - {"QQQ", "TQQQ"})
     if rotating:
         ctx["etf_closes"] = etf_closes(api, root, now.date())
     manager.attach(root, cfg, pfs, ctx["rows"], ctx["prices"], now, ctx["ts"], extra=others)
