@@ -1,7 +1,7 @@
 {
- "made": "2026-12-30T22:35:15Z",
- "by": "מחקר ערב, חוט האסטרטגיה",
- "final": false,
+ "made": "2026-12-31T13:31:19Z",
+ "by": "עדכון בוקר לפני הפתיחה, חוט האסטרטגיה",
+ "final": true,
  "plans": {
   "claude_news": [
    {
@@ -298,6 +298,17 @@
       "date": "2026-12-29"
      },
      "led_to": "MRNA"
+    },
+    {
+     "what": "עדכון בוקר: הנפט עלה כ-5% מחשש לתקיפה אמריקאית באיראן, ו-QQQ יורד כ-0.6% לפני הפתיחה. לא מצאתי חדשה רעה על המניות בתוכנית.",
+     "source": {
+      "title": "Unusual Whales: תדריך לפני הפתיחה, הנפט קופץ",
+      "url": "https://unusualwhales.com/news/premarket-brief-stocks-futures-oil-final-trading-day-2026-12-31",
+      "kind": "news",
+      "strength": 2,
+      "date": "2026-12-31"
+     },
+     "led_to": null
     }
    ],
    "skipped": [
@@ -308,6 +319,10 @@
     {
      "sym": "CHYM",
      "why_not": "Texas Capital הורידה המלצה להחזק ב-29.12."
+    },
+    {
+     "sym": "CAI",
+     "why_not": "נכנסת למדד S&P SmallCap 600, אבל כבר קפצה 5% לפני הפתיחה. לא רודפים."
     },
     {
      "sym": "KTOS",
@@ -355,6 +370,17 @@
       "date": "2026-12-30"
      },
      "led_to": null
+    },
+    {
+     "what": "עדכון בוקר: הסייבר ממשיך לעלות לפני הפתיחה. SAIL סביב 29.70$, מעל מחיר הקנייה שלי, אז מחכים.",
+     "source": {
+      "title": "Yahoo Finance: מניות בולטות לפני הפתיחה",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-copper-miners-cybersecurity-123023558.html",
+      "kind": "news",
+      "strength": 2,
+      "date": "2026-12-31"
+     },
+     "led_to": "SAIL"
     },
     {
      "what": "ב-Reddit האזכורים של PANW ו-CRWD קפצו פי 13 ויותר ביממה. זה סימן להתחממות, לא סיבה לקנות.",
@@ -488,13 +514,24 @@
    "summary": "גיליתי ששלוש מהמניות שלי הן חברות בתהליך רכישה, והמחיר שלהן כמעט לא יכול לעלות. הן נמכרות. נשארות PLTR, AXGN ו-AVAH, שיש להן סיבה עסקית. לא מצאתי פריצה חדשה עם סיבה טרייה וחזקה.",
    "learned": [
     {
-     "what": "JPMorgan מחזיקה ב-Palantir כמועדפת ל-2027, יעד 262$.",
+     "what": "JPMorgan סימנה את Palantir כמועדפת ל-2027, יעד 262$.",
      "source": {
       "title": "TIKR: JPMorgan רואה 262$ ב-Palantir, Burry בשורט",
       "url": "https://www.tikr.com/blog/jpmorgan-sees-palantir-at-262-michael-burry-is-short-new-contracts-will-settle-it",
       "kind": "analyst",
       "strength": 2,
       "date": "2026-12-27"
+     },
+     "led_to": "PLTR"
+    },
+    {
+     "what": "עדכון בוקר: Palantir בשיא על רקע תחזיות לחוזה Maven עם הפנטגון.",
+     "source": {
+      "title": "Moomoo: Palantir בשיא על רקע תחזיות לחוזה Maven",
+      "url": "https://www.moomoo.com/news/post/1008931031/palantir-pltrus-shares-have-doubled-from-their-june-lows-to",
+      "kind": "news",
+      "strength": 2,
+      "date": "2026-12-31"
      },
      "led_to": "PLTR"
     },
