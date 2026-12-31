@@ -7,3 +7,5 @@
 {"t": "2026-12-31T17:40:45Z", "trader": "chaser", "sym": "JEM", "action": "block", "rule": "הפסד יומי", "detail": "-3.4% היום: אין קניות חדשות עד מחר"}
 {"t": "2026-12-31T18:00:18Z", "trader": "chaser", "sym": "WNW", "action": "block", "rule": "זינוק שכבר קרה", "detail": "+871.9% היום"}
 {"t": "2026-12-31T18:00:18Z", "trader": "chaser", "sym": "JEM", "action": "block", "rule": "זינוק שכבר קרה", "detail": "+42.6% היום"}
+{"t": "2026-12-31T18:15:16Z", "trader": "chaser", "sym": "WNW", "action": "block", "rule": "הפסד יומי", "detail": "-3.4% היום: אין קניות חדשות עד מחר"}
+{"t": "2026-12-31T18:15:16Z", "trader": "chaser", "sym": "JEM", "action": "block", "rule": "הפסד יומי", "detail": "-3.4% היום: אין קניות חדשות עד מחר"}

@@ -648,21 +648,29 @@
   {
    "msg": "BLOCKED JEM by the desk manager",
    "t": "2026-12-31T18:00:18Z"
+  },
+  {
+   "msg": "BLOCKED WNW by the desk manager",
+   "t": "2026-12-31T18:15:16Z"
+  },
+  {
+   "msg": "BLOCKED JEM by the desk manager",
+   "t": "2026-12-31T18:15:16Z"
   }
  ],
  "meta": {},
  "park": {
   "cost": 2006.150141025641,
-  "last": 658.805,
+  "last": 657.98,
   "qty": 3,
   "realized": -13.39925897435944,
   "sym": "QQQ"
  },
  "positions": {
   "ALLT": {
-   "checked_to": "2026-12-31T17:55:00Z",
+   "checked_to": "2026-12-31T18:00:00Z",
    "entry": 10.8154,
-   "last": 10.455,
+   "last": 10.465,
    "meta": {
     "high": 11.005,
     "info": [
@@ -708,9 +716,9 @@
    "target": null
   },
   "ARQQ": {
-   "checked_to": "2026-12-31T17:40:00Z",
+   "checked_to": "2026-12-31T18:10:00Z",
    "entry": 20.03,
-   "last": 23.08,
+   "last": 22.585,
    "meta": {
     "high": 23.08,
     "info": [
@@ -756,9 +764,9 @@
    "target": null
   },
   "RPD": {
-   "checked_to": "2026-12-31T17:55:00Z",
+   "checked_to": "2026-12-31T18:10:00Z",
    "entry": 24.7474,
-   "last": 23.21,
+   "last": 23.16,
    "meta": {
     "high": 25.01,
     "info": [
@@ -804,9 +812,9 @@
    "target": null
   },
   "SILC": {
-   "checked_to": "2026-12-31T17:55:00Z",
+   "checked_to": "2026-12-31T18:05:00Z",
    "entry": 53.2766,
-   "last": 50.1,
+   "last": 49.94,
    "meta": {
     "high": 53.25,
     "info": [
