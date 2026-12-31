@@ -561,10 +561,18 @@
    "t": "2026-12-30T20:30:38Z"
   }
  ],
- "meta": {},
+ "meta": {
+  "plan": {
+   "day": "2026-12-31",
+   "final": true,
+   "status": {
+    "VOR": "kept"
+   }
+  }
+ },
  "park": {
   "cost": 0.0,
-  "last": 669.155,
+  "last": 668.55,
   "qty": 0,
   "realized": -15.582400000000234,
   "sym": "QQQ"
@@ -573,7 +581,7 @@
   "ANTX": {
    "checked_to": "2026-12-30T20:40:00Z",
    "entry": 5.0125,
-   "last": 4.92,
+   "last": 5.115,
    "meta": {
     "info": [
      [
@@ -620,7 +628,7 @@
   "BSY": {
    "checked_to": "2026-12-30T20:40:00Z",
    "entry": 38.2941,
-   "last": 36.13,
+   "last": 36.08,
    "meta": {},
    "opened": "2026-12-17T20:40:51Z",
    "qty": 26,
@@ -960,8 +968,9 @@
   "VOR": {
    "checked_to": "2026-12-30T20:40:00Z",
    "entry": 19.7599,
-   "last": 19.2,
+   "last": 19.11,
    "meta": {
+    "exit_by": "2027-01-07",
     "info": [
      [
       "RSI(2)",
@@ -996,13 +1005,15 @@
       "$101 (1.0% \u05de\u05d4\u05ea\u05d9\u05e7)"
      ]
     ],
+    "plan_day": "2026-12-31",
+    "plan_why": "Jefferies \u05d1\u05d7\u05e8\u05d4 \u05d1\u05d4 \u05db\u05d0\u05d7\u05ea \u05d4\u05de\u05e0\u05d9\u05d5\u05ea \u05d4\u05de\u05d5\u05d1\u05d9\u05dc\u05d5\u05ea \u05dc-2027 \u05e2\u05dd \u05d9\u05e2\u05d3 55$. \u05dc\u05d7\u05d1\u05e8\u05d4 482 \u05de\u05d9\u05dc\u05d9\u05d5\u05df \u05d3\u05d5\u05dc\u05e8 \u05d1\u05de\u05d6\u05d5\u05de\u05df. \u05dc\u05d0 \u05de\u05e6\u05d0\u05ea\u05d9 \u05d7\u05d3\u05e9\u05d4 \u05e8\u05e2\u05d4 \u05de\u05d0\u05d7\u05d5\u05e8\u05d9 \u05d4\u05d9\u05e8\u05d9\u05d3\u05d4 \u05e9\u05dc 23% \u05de\u05d4\u05e9\u05d9\u05d0.",
     "trigger": "\u05d9\u05e8\u05d9\u05d3\u05d4 \u05d7\u05d3\u05d4 (RSI2 4.0) \u05d1\u05ea\u05d5\u05da \u05de\u05d2\u05de\u05d4 \u05e2\u05d5\u05dc\u05d4"
    },
    "opened": "2026-12-23T20:30:17Z",
    "qty": 51,
    "reason": "RSI2 4.0",
    "stop": 17.775,
-   "target": null
+   "target": 20.9
   }
  }
 }

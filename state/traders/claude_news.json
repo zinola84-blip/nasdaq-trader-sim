@@ -1154,10 +1154,21 @@
    "t": "2026-12-30T20:41:15Z"
   }
  ],
- "meta": {},
+ "meta": {
+  "plan": {
+   "day": "2026-12-31",
+   "final": true,
+   "status": {
+    "GEN": "kept",
+    "JAZZ": "waiting for the open",
+    "MRNA": "kept",
+    "NTSK": "kept"
+   }
+  }
+ },
  "park": {
   "cost": 6060.852463636364,
-  "last": 669.445,
+  "last": 668.55,
   "qty": 9,
   "realized": 3.9897636363638185,
   "sym": "QQQ"
@@ -1166,8 +1177,9 @@
   "GEN": {
    "checked_to": "2026-12-30T20:40:00Z",
    "entry": 33.1716,
-   "last": 34.65,
+   "last": 34.84,
    "meta": {
+    "exit_by": "2027-01-07",
     "info": [
      [
       "\u05e7\u05d8\u05dc\u05d9\u05d6\u05d8\u05d5\u05e8",
@@ -1214,19 +1226,22 @@
       "$25 (0.3% \u05de\u05d4\u05ea\u05d9\u05e7)"
      ]
     ],
+    "plan_day": "2026-12-31",
+    "plan_why": "\u05d7\u05dc\u05e7 \u05de\u05d4\u05e8\u05d0\u05dc\u05d9 \u05d1\u05e1\u05d9\u05d9\u05d1\u05e8, \u05e2\u05dc\u05ea\u05d4 \u05d4\u05d9\u05d5\u05dd 4.6% \u05db\u05e9\u05d4\u05e9\u05d5\u05e7 \u05d9\u05e8\u05d3. \u05de\u05de\u05e9\u05d9\u05db\u05d9\u05dd \u05dc\u05d4\u05d7\u05d6\u05d9\u05e7 \u05e2\u05dd \u05e1\u05d8\u05d5\u05e4 \u05de\u05ea\u05d7\u05ea \u05dc\u05e9\u05e4\u05dc \u05e9\u05dc \u05d4\u05d9\u05d5\u05dd.",
     "trigger": "\u05e1\u05e7\u05e8 \u05e9\u05dc Jefferies \u05de\u05d4\u05d1\u05d5\u05e7\u05e8 \u05de\u05e6\u05d1\u05d9\u05e2 \u05e2\u05dc \u05d2\u05d9\u05d3\u05d5\u05dc \u05d1\u05ea\u05e7\u05e6\u05d9\u05d1\u05d9 \u05d0\u05d1\u05d8\u05d7\u05ea \u05de\u05d9\u05d3\u05e2 \u05d1-2027, \u05db\u05dc \u05d4\u05e1\u05e7\u05d8\u05d5\u05e8 \u05e2\u05d5\u05dc\u05d4 \u05d5-GEN \u05e4\u05d5\u05e8\u05e6\u05ea \u05e9\u05d9\u05d0"
    },
    "opened": "2026-12-29T16:42:07Z",
    "qty": 29,
    "reason": "Cybersecurity stocks are rallying together after a Jefferies survey today pointed to strong 2027 security budgets; GEN breaks above its Dec 24 high of 32.98 and has moved less than its peers",
    "stop": 34.05,
-   "target": 35.8
+   "target": 36.5
   },
   "MRNA": {
    "checked_to": "2026-12-30T20:35:00Z",
    "entry": 251.0955,
-   "last": 259.705,
+   "last": 261.78,
    "meta": {
+    "exit_by": "2027-01-07",
     "info": [
      [
       "\u05e7\u05d8\u05dc\u05d9\u05d6\u05d8\u05d5\u05e8",
@@ -1273,6 +1288,8 @@
       "$19 (0.2% \u05de\u05d4\u05ea\u05d9\u05e7)"
      ]
     ],
+    "plan_day": "2026-12-31",
+    "plan_why": "\u05d1\u05d9\u05ea \u05de\u05e9\u05e4\u05d8 \u05dc\u05e2\u05e8\u05e2\u05d5\u05e8\u05d9\u05dd \u05e4\u05e1\u05e7 \u05dc\u05d8\u05d5\u05d1\u05ea\u05d4 \u05d1\u05ea\u05d9\u05e7 \u05d4\u05e4\u05d8\u05e0\u05d8 \u05de\u05d5\u05dc Arbutus, \u05d5\u05d4-FDA \u05e0\u05ea\u05df \u05e2\u05d3\u05d9\u05e4\u05d5\u05ea \u05dc\u05d1\u05d3\u05d9\u05e7\u05ea \u05d4\u05d7\u05d9\u05e1\u05d5\u05df \u05dc\u05de\u05dc\u05e0\u05d5\u05de\u05d4. \u05de\u05de\u05e9\u05d9\u05db\u05d9\u05dd \u05dc\u05d4\u05d7\u05d6\u05d9\u05e7.",
     "trigger": "\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05d7\u05d9\u05d5\u05d1\u05d9\u05d5\u05ea \u05d1\u05e0\u05d9\u05e1\u05d5\u05d9 \u05d4\u05e8\u05d9\u05e9\u05d5\u05dd \u05e9\u05dc mRNA-3927 (24.12), \u05d5\u05d4\u05de\u05e0\u05d9\u05d4 \u05de\u05ea\u05d0\u05d5\u05e9\u05e9\u05ea \u05d1\u05d7\u05d5\u05d6\u05e7\u05d4 \u05d5\u05de\u05d7\u05d6\u05d9\u05e7\u05d4 \u05dc\u05d9\u05d3 \u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05dd"
    },
    "opened": "2026-12-29T17:41:55Z",
@@ -1284,8 +1301,9 @@
   "NTSK": {
    "checked_to": "2026-12-30T20:40:00Z",
    "entry": 43.947,
-   "last": 44.9,
+   "last": 44.39,
    "meta": {
+    "exit_by": "2027-01-07",
     "info": [
      [
       "\u05e7\u05d8\u05dc\u05d9\u05d6\u05d8\u05d5\u05e8",
@@ -1332,6 +1350,8 @@
       "$67 (0.7% \u05de\u05d4\u05ea\u05d9\u05e7)"
      ]
     ],
+    "plan_day": "2026-12-31",
+    "plan_why": "Rosenblatt \u05d4\u05e2\u05dc\u05ea\u05d4 \u05d9\u05e2\u05d3 \u05dc-48$ \u05de-38$, \u05d5\u05db\u05dc \u05e2\u05e0\u05e3 \u05d4\u05e1\u05d9\u05d9\u05d1\u05e8 \u05d7\u05d6\u05e7. \u05de\u05de\u05e9\u05d9\u05db\u05d9\u05dd \u05dc\u05d4\u05d7\u05d6\u05d9\u05e7 \u05e2\u05dd \u05e1\u05d8\u05d5\u05e4 \u05e6\u05de\u05d5\u05d3.",
     "trigger": "Rosenblatt \u05d4\u05e2\u05dc\u05d5 \u05d4\u05d1\u05d5\u05e7\u05e8 \u05de\u05d7\u05d9\u05e8 \u05d9\u05e2\u05d3 \u05dc-48$ \u05de-38$, \u05d5\u05db\u05dc \u05e1\u05e7\u05d8\u05d5\u05e8 \u05d4\u05e1\u05d9\u05d9\u05d1\u05e8 \u05e2\u05d5\u05dc\u05d4 \u05d1\u05d6\u05de\u05df \u05e9-QQQ \u05d9\u05d5\u05e8\u05d3"
    },
    "opened": "2026-12-30T15:42:12Z",

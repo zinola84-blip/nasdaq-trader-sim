@@ -1227,17 +1227,13 @@
   }
  ],
  "meta": {
-  "day": "2026-12-30",
-  "traded": [
-   "TENB",
-   "SAIL",
-   "CVLT"
-  ],
-  "trades_today": 3
+  "day": "2026-12-31",
+  "traded": [],
+  "trades_today": 0
  },
  "park": {
   "cost": 9383.178364587671,
-  "last": 669.155,
+  "last": 668.55,
   "qty": 14,
   "realized": 72.87216458767136,
   "sym": "QQQ"

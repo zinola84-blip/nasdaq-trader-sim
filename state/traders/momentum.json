@@ -67,10 +67,20 @@
    "t": "2026-12-30T20:45:15Z"
   }
  ],
- "meta": {},
+ "meta": {
+  "plan": {
+   "day": "2026-12-31",
+   "final": true,
+   "status": {
+    "AVAH": "kept",
+    "AXGN": "kept",
+    "PLTR": "kept"
+   }
+  }
+ },
  "park": {
   "cost": 675.8878,
-  "last": 669.155,
+  "last": 668.55,
   "qty": 1,
   "realized": 0.0,
   "sym": "QQQ"
@@ -79,24 +89,32 @@
   "AVAH": {
    "checked_to": "2026-12-30T20:40:00Z",
    "entry": 13.2066,
-   "last": 13.455,
-   "meta": {},
+   "last": 13.37,
+   "meta": {
+    "exit_by": "2027-01-05",
+    "plan_day": "2026-12-31",
+    "plan_why": "\u05e0\u05db\u05e0\u05e1\u05ea \u05dc\u05de\u05d3\u05d3 S&P SmallCap 600 \u05d1-5.1, \u05d5\u05e7\u05e8\u05e0\u05d5\u05ea \u05d4\u05de\u05d3\u05d3 \u05e6\u05e8\u05d9\u05db\u05d5\u05ea \u05dc\u05e7\u05e0\u05d5\u05ea \u05d0\u05d5\u05ea\u05d4 \u05e2\u05d3 \u05d0\u05d6. \u05de\u05d5\u05db\u05e8\u05d9\u05dd \u05d1\u05d9\u05d5\u05dd \u05d4\u05db\u05e0\u05d9\u05e1\u05d4."
+   },
    "opened": "2026-12-17T16:41:04Z",
    "qty": 94,
    "reason": "VCP breakout over 13.00",
-   "stop": 12.144,
-   "target": 16.5
+   "stop": 12.7,
+   "target": 15.0
   },
   "AXGN": {
    "checked_to": "2026-12-30T20:40:00Z",
    "entry": 65.7328,
    "last": 67.29,
-   "meta": {},
+   "meta": {
+    "exit_by": "2027-01-14",
+    "plan_day": "2026-12-31",
+    "plan_why": "\u05e7\u05e8\u05d5\u05d1\u05d4 \u05dc\u05e9\u05d9\u05d0, \u05de\u05e6\u05d9\u05d2\u05d4 \u05d1\u05db\u05e0\u05e1 \u05d4\u05d1\u05e8\u05d9\u05d0\u05d5\u05ea \u05e9\u05dc JPMorgan \u05d1\u05d9\u05e0\u05d5\u05d0\u05e8, \u05d5-Truist \u05e0\u05ea\u05e0\u05d4 \u05d9\u05e2\u05d3 77$. \u05d4\u05e1\u05d8\u05d5\u05e4 \u05e2\u05d5\u05dc\u05d4 \u05dc-63$."
+   },
    "opened": "2026-12-16T18:18:51Z",
    "qty": 19,
    "reason": "VCP breakout over 64.87",
-   "stop": 60.444,
-   "target": 82.125
+   "stop": 63.0,
+   "target": 77.0
   },
   "CBLL": {
    "checked_to": "2026-12-30T20:30:00Z",
@@ -123,7 +141,7 @@
   "GSAT": {
    "checked_to": "2026-12-30T20:35:00Z",
    "entry": 87.1035,
-   "last": 87.375,
+   "last": 87.32,
    "meta": {},
    "opened": "2026-12-17T17:40:46Z",
    "qty": 22,
@@ -193,13 +211,17 @@
   "PLTR": {
    "checked_to": "2026-12-30T20:40:00Z",
    "entry": 192.5162,
-   "last": 212.705,
-   "meta": {},
+   "last": 214.87,
+   "meta": {
+    "exit_by": "2027-01-14",
+    "plan_day": "2026-12-31",
+    "plan_why": "JPMorgan \u05e9\u05de\u05d4 \u05d0\u05d5\u05ea\u05d4 \u05d1\u05d9\u05df \u05de\u05e0\u05d9\u05d5\u05ea \u05d4\u05ea\u05d5\u05db\u05e0\u05d4 \u05d4\u05de\u05d5\u05e2\u05d3\u05e4\u05d5\u05ea \u05dc-2027 \u05e2\u05dd \u05d9\u05e2\u05d3 262$. \u05e7\u05e8\u05d5\u05d1\u05d4 \u05dc\u05e9\u05d9\u05d0. \u05d4\u05e1\u05d8\u05d5\u05e4 \u05e2\u05d5\u05dc\u05d4 \u05dc-202$ \u05db\u05d3\u05d9 \u05dc\u05e0\u05e2\u05d5\u05dc \u05d7\u05dc\u05e7 \u05de\u05d4\u05e8\u05d5\u05d5\u05d7."
+   },
    "opened": "2026-12-17T17:40:46Z",
    "qty": 6,
    "reason": "VCP breakout over 192.22",
-   "stop": 192.5162,
-   "target": 240.525
+   "stop": 202.0,
+   "target": 240.5
   },
   "SGRY": {
    "checked_to": "2026-12-30T20:40:00Z",

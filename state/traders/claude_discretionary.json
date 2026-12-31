@@ -1416,10 +1416,18 @@
    "t": "2026-12-30T20:41:16Z"
   }
  ],
- "meta": {},
+ "meta": {
+  "plan": {
+   "day": "2026-12-31",
+   "final": true,
+   "status": {
+    "SAIL": "waiting for the open"
+   }
+  }
+ },
  "park": {
   "cost": 7413.295905578511,
-  "last": 669.53,
+  "last": 668.55,
   "qty": 11,
   "realized": -4.012594421487506,
   "sym": "QQQ"
@@ -1546,7 +1554,7 @@
   "VERX": {
    "checked_to": "2026-12-30T20:40:00Z",
    "entry": 17.5888,
-   "last": 18.08,
+   "last": 18.005,
    "meta": {
     "info": [
      [
