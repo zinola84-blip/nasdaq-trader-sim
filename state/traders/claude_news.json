@@ -1,5 +1,5 @@
 {
- "cash": 450.5199,
+ "cash": 116.3973,
  "closed": [
   {
    "closed": "2026-12-21T18:00:00Z",
@@ -727,6 +727,65 @@
    "ret": 0.01138,
    "sym": "MRNA",
    "trigger": "\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05d7\u05d9\u05d5\u05d1\u05d9\u05d5\u05ea \u05d1\u05e0\u05d9\u05e1\u05d5\u05d9 \u05d4\u05e8\u05d9\u05e9\u05d5\u05dd \u05e9\u05dc mRNA-3927 (24.12), \u05d5\u05d4\u05de\u05e0\u05d9\u05d4 \u05de\u05ea\u05d0\u05d5\u05e9\u05e9\u05ea \u05d1\u05d7\u05d5\u05d6\u05e7\u05d4 \u05d5\u05de\u05d7\u05d6\u05d9\u05e7\u05d4 \u05dc\u05d9\u05d3 \u05e9\u05d9\u05d0 \u05d4\u05d9\u05d5\u05dd"
+  },
+  {
+   "closed": "2026-12-31T16:40:48Z",
+   "entry": 33.1716,
+   "entry_reason": "Cybersecurity stocks are rallying together after a Jefferies survey today pointed to strong 2027 security budgets; GEN breaks above its Dec 24 high of 32.98 and has moved less than its peers",
+   "exit": 33.993,
+   "info": [
+    [
+     "\u05e7\u05d8\u05dc\u05d9\u05d6\u05d8\u05d5\u05e8",
+     "\u05e1\u05e7\u05d8\u05d5\u05e8\u05d9, \u05dc\u05d0 \u05d9\u05d3\u05d9\u05e2\u05d4 \u05e2\u05dc \u05d4\u05d7\u05d1\u05e8\u05d4: \u05e1\u05e7\u05e8 Jefferies \u05e2\u05dc \u05ea\u05e7\u05e6\u05d9\u05d1\u05d9 \u05d0\u05d1\u05d8\u05d7\u05ea \u05de\u05d9\u05d3\u05e2 \u05dc-2027"
+    ],
+    [
+     "\u05de\u05d5\u05e2\u05d3 \u05d4\u05d9\u05d3\u05d9\u05e2\u05d4",
+     "29.12.2026, 07:31 \u05e9\u05e2\u05d5\u05df \u05e0\u05d9\u05d5 \u05d9\u05d5\u05e8\u05e7"
+    ],
+    [
+     "\u05ea\u05e0\u05d5\u05e2\u05ea \u05e1\u05e7\u05d8\u05d5\u05e8",
+     "OKTA \u05db-+4.8%, CRWD \u05db-+2.5%, PANW \u05db-+2.3%, \u05e7\u05e8\u05df CIBR \u05db-+1.7%"
+    ],
+    [
+     "\u05e9\u05d9\u05e0\u05d5\u05d9 \u05d4\u05d9\u05d5\u05dd",
+     "\u05db-+1.9%, \u05de\u05d5\u05dc QQQ -0.2%"
+    ],
+    [
+     "\u05de\u05d5\u05dc \u05d4\u05e4\u05d9\u05d1\u05d5\u05d8",
+     "33.16$, \u05de\u05e2\u05dc 32.98$ (\u05d4\u05e9\u05d9\u05d0 \u05e9\u05dc 24.12)"
+    ],
+    [
+     "\u05d1\u05d3\u05d9\u05e7\u05ea \u05d3\u05d9\u05dc\u05d5\u05dc \u05d5\u05e1\u05d9\u05db\u05d5\u05df",
+     "\u05dc\u05d0 \u05e0\u05de\u05e6\u05d0\u05d4 \u05d4\u05e0\u05e4\u05e7\u05d4 \u05d1-30 \u05d9\u05d5\u05dd; \u05d1\u05db\u05d9\u05e8 \u05de\u05db\u05e8 \u05de\u05e0\u05d9\u05d5\u05ea \u05d1\u05db-8 \u05de\u05d9\u05dc\u05d9\u05d5\u05df \u05d3\u05d5\u05dc\u05e8 (7.12). \u05d6\u05d5 \u05d0\u05d7\u05d6\u05e7\u05ea \u05e1\u05d9\u05d9\u05d1\u05e8 \u05e9\u05dc\u05d9\u05e9\u05d9\u05ea \u05d1\u05ea\u05d9\u05e7"
+    ],
+    [
+     "\u05e0\u05d9\u05de\u05d5\u05e7",
+     "Cybersecurity stocks are rallying together after a Jefferies survey today pointed to strong 2027 security budgets; GEN breaks above its Dec 24 high of 32.98 and has moved less than its peers"
+    ],
+    [
+     "\u05e1\u05d8\u05d5\u05e4",
+     "$32.30 (-2.6%)"
+    ],
+    [
+     "\u05d9\u05e2\u05d3",
+     "$35.80 (+8.0%)"
+    ],
+    [
+     "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
+     "29 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 9.8% \u05de\u05d4\u05ea\u05d9\u05e7"
+    ],
+    [
+     "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
+     "$25 (0.3% \u05de\u05d4\u05ea\u05d9\u05e7)"
+    ]
+   ],
+   "opened": "2026-12-29T16:42:07Z",
+   "pnl": 23.82,
+   "qty": 29,
+   "reason": "plan: stop",
+   "ret": 0.02476,
+   "sym": "GEN",
+   "trigger": "\u05e1\u05e7\u05e8 \u05e9\u05dc Jefferies \u05de\u05d4\u05d1\u05d5\u05e7\u05e8 \u05de\u05e6\u05d1\u05d9\u05e2 \u05e2\u05dc \u05d2\u05d9\u05d3\u05d5\u05dc \u05d1\u05ea\u05e7\u05e6\u05d9\u05d1\u05d9 \u05d0\u05d1\u05d8\u05d7\u05ea \u05de\u05d9\u05d3\u05e2 \u05d1-2027, \u05db\u05dc \u05d4\u05e1\u05e7\u05d8\u05d5\u05e8 \u05e2\u05d5\u05dc\u05d4 \u05d5-GEN \u05e4\u05d5\u05e8\u05e6\u05ea \u05e9\u05d9\u05d0"
   }
  ],
  "id": "claude_news",
@@ -1310,6 +1369,14 @@
   {
    "msg": "PARK +1 QQQ @ 660.70",
    "t": "2026-12-31T16:15:12Z"
+  },
+  {
+   "msg": "SELL 29 GEN @ 33.99 pnl 23.82 (plan: stop)",
+   "t": "2026-12-31T16:40:48Z"
+  },
+  {
+   "msg": "PARK +2 QQQ @ 659.96",
+   "t": "2026-12-31T16:40:48Z"
   }
  ],
  "meta": {
@@ -1325,78 +1392,16 @@
   }
  },
  "park": {
-  "cost": 7381.711803305785,
-  "last": 659.27,
-  "qty": 11,
+  "cost": 8701.631403305784,
+  "last": 659.63,
+  "qty": 13,
   "realized": -6.332996694214671,
   "sym": "QQQ"
  },
  "positions": {
-  "GEN": {
-   "checked_to": "2026-12-30T20:40:00Z",
-   "entry": 33.1716,
-   "last": 34.07,
-   "meta": {
-    "exit_by": "2027-01-07",
-    "info": [
-     [
-      "\u05e7\u05d8\u05dc\u05d9\u05d6\u05d8\u05d5\u05e8",
-      "\u05e1\u05e7\u05d8\u05d5\u05e8\u05d9, \u05dc\u05d0 \u05d9\u05d3\u05d9\u05e2\u05d4 \u05e2\u05dc \u05d4\u05d7\u05d1\u05e8\u05d4: \u05e1\u05e7\u05e8 Jefferies \u05e2\u05dc \u05ea\u05e7\u05e6\u05d9\u05d1\u05d9 \u05d0\u05d1\u05d8\u05d7\u05ea \u05de\u05d9\u05d3\u05e2 \u05dc-2027"
-     ],
-     [
-      "\u05de\u05d5\u05e2\u05d3 \u05d4\u05d9\u05d3\u05d9\u05e2\u05d4",
-      "29.12.2026, 07:31 \u05e9\u05e2\u05d5\u05df \u05e0\u05d9\u05d5 \u05d9\u05d5\u05e8\u05e7"
-     ],
-     [
-      "\u05ea\u05e0\u05d5\u05e2\u05ea \u05e1\u05e7\u05d8\u05d5\u05e8",
-      "OKTA \u05db-+4.8%, CRWD \u05db-+2.5%, PANW \u05db-+2.3%, \u05e7\u05e8\u05df CIBR \u05db-+1.7%"
-     ],
-     [
-      "\u05e9\u05d9\u05e0\u05d5\u05d9 \u05d4\u05d9\u05d5\u05dd",
-      "\u05db-+1.9%, \u05de\u05d5\u05dc QQQ -0.2%"
-     ],
-     [
-      "\u05de\u05d5\u05dc \u05d4\u05e4\u05d9\u05d1\u05d5\u05d8",
-      "33.16$, \u05de\u05e2\u05dc 32.98$ (\u05d4\u05e9\u05d9\u05d0 \u05e9\u05dc 24.12)"
-     ],
-     [
-      "\u05d1\u05d3\u05d9\u05e7\u05ea \u05d3\u05d9\u05dc\u05d5\u05dc \u05d5\u05e1\u05d9\u05db\u05d5\u05df",
-      "\u05dc\u05d0 \u05e0\u05de\u05e6\u05d0\u05d4 \u05d4\u05e0\u05e4\u05e7\u05d4 \u05d1-30 \u05d9\u05d5\u05dd; \u05d1\u05db\u05d9\u05e8 \u05de\u05db\u05e8 \u05de\u05e0\u05d9\u05d5\u05ea \u05d1\u05db-8 \u05de\u05d9\u05dc\u05d9\u05d5\u05df \u05d3\u05d5\u05dc\u05e8 (7.12). \u05d6\u05d5 \u05d0\u05d7\u05d6\u05e7\u05ea \u05e1\u05d9\u05d9\u05d1\u05e8 \u05e9\u05dc\u05d9\u05e9\u05d9\u05ea \u05d1\u05ea\u05d9\u05e7"
-     ],
-     [
-      "\u05e0\u05d9\u05de\u05d5\u05e7",
-      "Cybersecurity stocks are rallying together after a Jefferies survey today pointed to strong 2027 security budgets; GEN breaks above its Dec 24 high of 32.98 and has moved less than its peers"
-     ],
-     [
-      "\u05e1\u05d8\u05d5\u05e4",
-      "$32.30 (-2.6%)"
-     ],
-     [
-      "\u05d9\u05e2\u05d3",
-      "$35.80 (+8.0%)"
-     ],
-     [
-      "\u05d2\u05d5\u05d3\u05dc \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4",
-      "29 \u05de\u05e0\u05d9\u05d5\u05ea \u00b7 9.8% \u05de\u05d4\u05ea\u05d9\u05e7"
-     ],
-     [
-      "\u05e1\u05d9\u05db\u05d5\u05df \u05d1\u05e2\u05e1\u05e7\u05d4",
-      "$25 (0.3% \u05de\u05d4\u05ea\u05d9\u05e7)"
-     ]
-    ],
-    "plan_day": "2026-12-31",
-    "plan_why": "\u05d7\u05dc\u05e7 \u05de\u05d4\u05e8\u05d0\u05dc\u05d9 \u05d1\u05e1\u05d9\u05d9\u05d1\u05e8, \u05e2\u05dc\u05ea\u05d4 \u05d4\u05d9\u05d5\u05dd 4.6% \u05db\u05e9\u05d4\u05e9\u05d5\u05e7 \u05d9\u05e8\u05d3. \u05de\u05de\u05e9\u05d9\u05db\u05d9\u05dd \u05dc\u05d4\u05d7\u05d6\u05d9\u05e7 \u05e2\u05dd \u05e1\u05d8\u05d5\u05e4 \u05de\u05ea\u05d7\u05ea \u05dc\u05e9\u05e4\u05dc \u05e9\u05dc \u05d4\u05d9\u05d5\u05dd.",
-    "trigger": "\u05e1\u05e7\u05e8 \u05e9\u05dc Jefferies \u05de\u05d4\u05d1\u05d5\u05e7\u05e8 \u05de\u05e6\u05d1\u05d9\u05e2 \u05e2\u05dc \u05d2\u05d9\u05d3\u05d5\u05dc \u05d1\u05ea\u05e7\u05e6\u05d9\u05d1\u05d9 \u05d0\u05d1\u05d8\u05d7\u05ea \u05de\u05d9\u05d3\u05e2 \u05d1-2027, \u05db\u05dc \u05d4\u05e1\u05e7\u05d8\u05d5\u05e8 \u05e2\u05d5\u05dc\u05d4 \u05d5-GEN \u05e4\u05d5\u05e8\u05e6\u05ea \u05e9\u05d9\u05d0"
-   },
-   "opened": "2026-12-29T16:42:07Z",
-   "qty": 29,
-   "reason": "Cybersecurity stocks are rallying together after a Jefferies survey today pointed to strong 2027 security budgets; GEN breaks above its Dec 24 high of 32.98 and has moved less than its peers",
-   "stop": 34.05,
-   "target": 36.5
-  },
   "JAZZ": {
    "entry": 232.8013,
-   "last": 231.79,
+   "last": 231.67,
    "meta": {
     "exit_by": "2027-01-07",
     "info": [
