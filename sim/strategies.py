@@ -809,7 +809,7 @@ def research_plan(pf, ctx):
         if e.get("against"):
             info.append(["הטיעון הנגדי", e["against"]])
         info += [_src_line(s_) for s_ in (e.get("sources") or [])[:4]]
-        cond = {"open": "בפתיחה", "limit": "עד %s" % _px(en.get("price")), "above": "מעל %s" % _px(en.get("price"))}[en["type"]]
+        cond = "בפתיחה" if en["type"] == "open" else ("עד %s" if en["type"] == "limit" else "מעל %s") % _px(en.get("price"))
         info.append(["תנאי הכניסה", cond + " · לא מעל %s" % _px(e["max_price"]) + ((" · עד %s ניו יורק" % en["until"]) if en.get("until") else "")])
         if sym in (ctx.get("delayed") or {}):
             info.append(["מחיר", "מחיר מושהה של כל השוק (SIP, בר של %s UTC): ל-IEX לא היה מחיר עדכני" % str(ctx["delayed"][sym])[11:16]])

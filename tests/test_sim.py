@@ -811,3 +811,20 @@ class SipFallbackTest(unittest.TestCase):
         self.assertNotIn("OLD", ctx["prices"])          # 35 minutes old: too stale
         self.assertEqual(list(got), ["JAZZ"])
         self.assertEqual(run.sip_fallback(Api(), {"prices": {"JAZZ": 1}}, now, {"JAZZ"}), {})
+
+
+class PlanOpenEntryTest(unittest.TestCase):
+    def test_open_entry_without_price_buys(self):
+        from sim import plans
+        with Root() as root:
+            api = FakeApi(TODAY)
+            ctx = dict(ctx_for(api, root, et(10, 0)), root=root)
+            b = ctx["rows"]["BBB"]["close"]
+            os.makedirs(os.path.join(root, "state", "plans"), exist_ok=True)
+            with open(plans.path(root, TODAY.isoformat()), "w") as f:
+                json.dump({"final": True, "plans": {"r1": [{"sym": "BBB", "why": "w", "entry": {"type": "open"},
+                           "max_price": b * 2, "stop": b * 0.5, "target": b * 1.5, "size_pct": 0.1}]}}, f)
+            pf = Portfolio("r1")
+            strategies.research_plan(pf, ctx)
+            self.assertIn("BBB", pf.positions)
+            self.assertEqual(pf.meta["plan"]["status"]["BBB"], "bought")
