@@ -677,7 +677,7 @@
  "meta": {},
  "park": {
   "cost": 0.0,
-  "last": 662.505,
+  "last": 662.16,
   "qty": 0,
   "realized": -34.01770000000056,
   "sym": "QQQ"
@@ -732,9 +732,9 @@
    "target": null
   },
   "ARQQ": {
-   "checked_to": "2026-12-31T20:35:00Z",
+   "checked_to": "2026-12-31T20:40:00Z",
    "entry": 20.03,
-   "last": 23.27,
+   "last": 23.21,
    "meta": {
     "high": 23.4,
     "info": [
@@ -780,9 +780,9 @@
    "target": null
   },
   "RPD": {
-   "checked_to": "2026-12-31T20:35:00Z",
+   "checked_to": "2026-12-31T20:40:00Z",
    "entry": 24.7474,
-   "last": 23.46,
+   "last": 23.59,
    "meta": {
     "high": 25.01,
     "info": [
@@ -876,9 +876,9 @@
    "target": null
   },
   "SLS": {
-   "checked_to": "2026-12-31T20:35:00Z",
+   "checked_to": "2026-12-31T20:40:00Z",
    "entry": 10.3252,
-   "last": 10.39,
+   "last": 10.3,
    "meta": {
     "high": 10.405,
     "info": [
