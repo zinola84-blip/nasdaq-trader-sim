@@ -624,21 +624,25 @@
   {
    "msg": "PARK +1 QQQ @ 662.33",
    "t": "2026-12-31T16:00:25Z"
+  },
+  {
+   "msg": "BLOCKED WNW by the desk manager",
+   "t": "2026-12-31T16:45:25Z"
   }
  ],
  "meta": {},
  "park": {
   "cost": 2006.150141025641,
-  "last": 659.63,
+  "last": 659.565,
   "qty": 3,
   "realized": -13.39925897435944,
   "sym": "QQQ"
  },
  "positions": {
   "ALLT": {
-   "checked_to": "2026-12-31T16:30:00Z",
+   "checked_to": "2026-12-31T16:40:00Z",
    "entry": 10.8154,
-   "last": 10.47,
+   "last": 10.42,
    "meta": {
     "high": 11.005,
     "info": [
@@ -732,9 +736,9 @@
    "target": null
   },
   "RPD": {
-   "checked_to": "2026-12-31T16:35:00Z",
+   "checked_to": "2026-12-31T16:40:00Z",
    "entry": 24.7474,
-   "last": 23.14,
+   "last": 23.08,
    "meta": {
     "high": 25.01,
     "info": [
