@@ -36,6 +36,35 @@ class Manager:
         self.start = float(cfg["starting_cash"])
         self.day = now.date().isoformat()
         self.buys = {}
+        self.halts_path = os.path.join(root, "state", "manager", "halts.json")
+        try:
+            with open(self.halts_path) as f:
+                h = json.load(f)
+        except (OSError, ValueError):
+            h = {}
+        self.halts = h if h.get("day") == self.day else {"day": self.day, "traders": {}}
+
+    def _halt(self, tid, day_ret):
+        """Record a daily-loss breach: no new buys for the rest of the session, even if it recovers."""
+        if tid in self.halts["traders"]:
+            return
+        self.halts["traders"][tid] = {"t": self.ts, "day_ret": round(day_ret, 5)}
+        os.makedirs(os.path.dirname(self.halts_path), exist_ok=True)
+        with open(self.halts_path, "w") as f:
+            json.dump(self.halts, f, ensure_ascii=False, indent=1)
+        self._log(tid, "", "halt", "הפסד יומי", "%.1f%% היום: אין קניות חדשות עד מחר" % (day_ret * 100))
+
+    def check_halts(self):
+        """Each tick: halt any trader whose own day loss crossed the line, buy attempt or not."""
+        lim = self.rules.get("day_loss_freeze", 0.03)
+        for tid, pf in self.pfs.items():
+            t = self.traders.get(tid)
+            if not t or (t.get("strategy") or t.get("kind")) in INDEX_STRATEGIES:
+                continue
+            own = pf.equity(self.prices) - pf.park_pnl(self.prices)
+            day_ret, _ = self.standing(tid, own)
+            if day_ret <= -lim:
+                self._halt(tid, day_ret)
 
     # ------------------------------------------------------------ helpers
     def _log(self, tid, sym, action, rule, detail=""):
@@ -91,7 +120,11 @@ class Manager:
             return 0
         if not index:
             if day_ret <= -r.get("day_loss_freeze", 0.03):
-                self._log(tid, sym, "block", "הפסד יומי", "%.1f%% היום: אין קניות חדשות עד מחר" % (day_ret * 100))
+                self._halt(tid, day_ret)
+            if tid in self.halts["traders"]:
+                h = self.halts["traders"][tid]
+                self._log(tid, sym, "block", "הפסד יומי", "נעצר היום ב-%s (%.1f%%); עכשיו %.1f%%: אין קניות חדשות עד מחר"
+                          % (str(h["t"])[11:16], h["day_ret"] * 100, day_ret * 100))
                 return 0
             prev = row.get("close")
             if prev and price / prev - 1 >= r.get("max_gain_today", 0.15):
@@ -229,6 +262,7 @@ def attach(root, cfg, portfolios, rows, prices, now, ts, extra=None):
     mgr = Manager(root, cfg, allp, rows, prices, now, ts)
     for pf in portfolios.values():
         pf.gate = mgr.gate
+    mgr.check_halts()
     return mgr
 
 

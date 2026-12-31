@@ -656,6 +656,22 @@ class ManagerTest(unittest.TestCase):
             self._mgr(root, {"chaser": ch}, {"AAA": {"close": 10.0}}, {"AAA": 10.0})
             self.assertIsNone(ch.buy("AAA", 10.0, 50, "t"))
 
+    def test_day_loss_halt_lasts_the_session(self):
+        from sim import manager
+        with Root() as root:
+            metrics.write_daily_point(root, "orb", "2026-12-14", 10000)
+            o = Portfolio("orb")
+            o.cash = 9600                                           # -4% today, no buy attempted
+            self._mgr(root, {"orb": o}, {"AAA": {"close": 10.0}}, {"AAA": 10.0})
+            self.assertIn("orb", json.load(open(os.path.join(root, "state", "manager", "halts.json")))["traders"])
+            o.cash = 9950                                           # recovered to -0.5%
+            self._mgr(root, {"orb": o}, {"AAA": {"close": 10.0}}, {"AAA": 10.0})
+            self.assertIsNone(o.buy("AAA", 10.0, 10, "t"))         # still halted today
+            cfg = run.load_cfg(root)
+            manager.attach(root, cfg, {"orb": o}, {"AAA": {"close": 10.0}}, {"AAA": 10.0},
+                           et(11, 0) + dt.timedelta(days=1), "2026-12-16T16:00:00Z")
+            self.assertIsNotNone(o.buy("AAA", 10.0, 10, "t"))      # next session: free again
+
     def test_index_traders_skip_stock_rules(self):
         with Root() as root:
             cfg = run.load_cfg(root)
